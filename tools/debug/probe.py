@@ -5,6 +5,84 @@ from pathlib import Path
 from warp import Game, ROOT, BASE, ISO, rows, STEP
 
 
+def overlay(g, kind):
+    """Run the game's reward window or RF caption draw block on a paused map."""
+    hook = BASE + 0x5a0
+    g.stop_at(hook)
+
+    def call(pc, *args, end=None):
+        for r, v in zip(('a0', 'a1', 'a2', 'a3', 't0'), args):
+            g.set_reg(r, v)
+        g.set_reg('ra', hook)
+        g.set_reg('pc', BASE + pc)
+        g.stop_at(end or hook)
+        return g.reg('v0')
+
+    obj = call(0xd588, 0x600)
+    if not obj:
+        raise RuntimeError('no memory')
+    g.write(obj, bytes(0x600))
+    if kind == 'reward':
+        # Construct GWinReward and let its loader create all textures. Skip
+        # notifying a results parent (the map has none) and force visibility.
+        call(0xc26e4, obj, 0, 0, 0, 0)
+        call(0xc28d4, obj, 0, 0, 100, 200, end=BASE + 0xc2974)
+        g.set_reg('pc', BASE + 0xc29b0)
+        g.stop_at(hook)
+        g.go(100)
+        hook = BASE + 0xe6858
+        g.stop_at(hook)
+        if not g.ws.mem(obj + 0x9c, 1)[0]:
+            raise RuntimeError('reward texture not loaded')
+        call(0xc2c3c, obj, end=BASE + 0xc2c70)
+        g.set_reg('v0', 1)
+        g.stop_at(hook)
+    else:
+        g.write(obj + 0x400, b'disc0:/PSP_GAME/USRDIR/RF/TEX.BIN\0')
+        count = call(0xe09c, g.u32(BASE + 0x2fd290), obj + 0x400, obj + 0x240)
+        if count <= 0:
+            raise RuntimeError('missing RF texture')
+        call(0xd7dc, g.u32(BASE + 0x2fd290), g.u32(obj + 0x240))
+        # Use CHARADAT's first quote in the current image.
+        import iso9660
+        with g.iso.open('rb') as f:
+            lba = next(lba for p, lba, _, _ in iso9660.listing(f) if p.endswith('/CHARADAT.BIN'))
+            f.seek(2048*lba + 0x339)
+            g.write(obj + 0x400, f.read(64))
+        call(0x1e4d00, obj + 0x480, 0x80, obj + 0x400)
+        tex = call(0x14d50, obj + 0x480)
+        g.write(obj + 0x294, struct.pack('<I', tex))
+        g.write(obj + 0x21c, struct.pack('<I', obj + 0x300))
+        g.go(30)
+        hook = BASE + 0xe6858
+        g.stop_at(hook)
+        call(0x1ddd18, 9)
+        call(0x1de9f8, 0, 0)
+        sp = g.reg('sp')
+        saved = {r: g.reg(r) for r in 's0 s1 s2 s3 s4 s5 s6 s7 fp'.split()}
+        g.set_reg('sp', sp - 0x80)
+        g.write(sp - 0x80 + 0x18, struct.pack('<I', obj))
+        # Set up the left-side cut-in with final opacity, outside the slide.
+        call(0xb7570, end=BASE + 0xb7598)
+        g.set_reg('s5', 0)
+        g.set_reg('s7', 0xff000000)
+        call(0xb7634, end=BASE + 0xb7644)
+        call(0xb7714, end=BASE + 0xb7854)
+        if g.reg('a0') != tex or g.reg('a3') != 331:
+            raise RuntimeError('unexpected RF caption draw')
+        g.stop_at(BASE + 0xb785c)
+        call(0x13df4)
+        for r, v in saved.items():
+            g.set_reg(r, v)
+        g.set_reg('sp', sp)
+        g.set_reg('pc', hook)
+    g.stop_at(BASE + 0x598)
+    print(g.run.shot(kind + '.png'), flush=True)
+    for i in range(7):
+        g.go(1)
+        g.run.shot(f'{kind}{i}.png')
+
+
 def trace(g, offset):
     """Identify the draw path and the active callers at a libfont import."""
     import elfx
@@ -27,7 +105,10 @@ def trace(g, offset):
 def probe(iso, name, scene, steps):
     out = ROOT / "work" / "qa" / "marker" / name
     with Game(iso, out) as g:
-        if scene == 'raw':
+        if scene.endswith('.ppst'):
+            g.ws.call('game.state.load', path=str(ROOT / 'work/states' / scene), wait=True)
+            g.run.base = g.ws.call('cpu.status')['us']
+        elif scene == 'raw':
             pass
         elif scene == 'new':
             g.new_game()
@@ -42,8 +123,13 @@ def probe(iso, name, scene, steps):
             step = {'l': 'ltrigger', 'r': 'rtrigger'}.get(step, step)
             if step.startswith('@'):
                 print(g.run.shot(step[1:] + '.png'), g.frame, flush=True)
+            elif step.startswith('save '):
+                g.run.save_state(str(ROOT / 'work/states' / (step.split()[1] + '.ppst')))
             elif step.startswith('!'):
                 trace(g, int(step[1:], 16))
+            elif step in ('reward', 'caption'):
+                overlay(g, step)
+                return  # single-use window, no parent to dispose it
             elif step == 'gallery_rows':
                 # Substitute scene indices for -1 (locked) for the current page only.
                 # The textures are all built by 3df08, even with no system save.

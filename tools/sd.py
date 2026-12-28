@@ -164,15 +164,38 @@ def inspect(original):
     return labels, code, strings, jumps
 
 
-def rewrite(original, parsed, edits):
+def rewrite(original, parsed, edits, *, messages=None):
     """Replace cstrings by original code-relative address and relocate all direct references."""
     labels, code, strings, jumps = parsed
     out = bytearray()
     ends, deltas = [], [0]
     cursor = 0
+    messages = dict(messages or {})
+    spans = {}
+    for slot in strings:
+        if slot.kind == "line":
+            spans.setdefault(slot.command, []).append(slot)
+    pages = {v[0].pos: v[-1].end for v in spans.values()}
+    used = 0
     for pos, end, _, _ in strings:
+        if pos in messages:
+            lines = messages.pop(pos)
+            if pos not in pages or not 1 <= len(lines) <= 3 or any(
+                    b"\0" in s or not s.endswith(b"\n") or s.count(b"\n") != 1 for s in lines):
+                raise ValueError(f"bad message at {pos:x}")
+            out.extend(code[cursor:pos-4])
+            out.extend(struct.pack("<I", len(lines)))
+            for raw in lines:
+                out.extend(raw + b"\0")
+            cursor = pages[pos] + 1
+            ends.append(cursor)
+            deltas.append(len(out) - cursor)
+            continue
         if pos not in edits:
             continue
+        if pos < cursor:
+            raise ValueError(f"overlapping edit at {pos:x}")
+        used += 1
         raw = edits[pos]
         if b"\0" in raw:
             raise ValueError(f"embedded NUL at {pos:x}")
@@ -181,7 +204,7 @@ def rewrite(original, parsed, edits):
         cursor = end + 1
         ends.append(cursor)
         deltas.append(len(out) - cursor)
-    if len(ends) != len(edits):
+    if used != len(edits) or messages:
         raise ValueError("edit outside a string")
     out.extend(code[cursor:])
 

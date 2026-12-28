@@ -1,14 +1,17 @@
-"""Check the stress build's editing rules independently of a PPSSPP slot."""
+"""Phase 5 checks which do not depend on locally captured proof images."""
+import json
 from pathlib import Path
-import sys
 import struct
+import sys
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-import marker  # noqa: E402
-import extract  # noqa: E402
-import fields  # noqa: E402
-import sd  # noqa: E402
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+import extract
+import fields
+import layout
+import marker
+import sd
 
 
 def test_markers():
@@ -19,16 +22,18 @@ def test_markers():
         ids.add(r['id'])
         assert r['status'] != 'data'
         assert en and en.isascii() and '\0' not in en
-        assert en.count('\n') == r['jp'].count('\n')
+        expected = 3 if r['id'] == 'SLG/CHAPTER1_00_SLG:68a63' else r['jp'].count('\n')
+        assert en.count('\n') == expected
         assert not r['max'] or len(en) <= r['max']
         if bank == extract.EBOOT:
-            assert marker.FMT.findall(r['jp']) == marker.FMT.findall(en)
+            assert layout.FMT.findall(r['jp']) == layout.FMT.findall(en)
             assert len(en) <= len(r['jp'].encode(r.get('codec','cp932')))
         if r['box'] in ('unit', 'weapon', 'production'):
             assert linked.setdefault((r['box'], r['jp']), en) == en
             assert ',' not in en
     assert 'SYSDIR/EBOOT.BIN:28bdfc' not in ids
-    assert len(ids) == 91839 - 2141
+    # Residual banks, preset names and 61 non-display executable strings.
+    assert len(ids) == 91839 - 2141 - 3702 - 32 - 61
 
 
 def test_marker_insertion():
@@ -64,6 +69,9 @@ def test_signed_program_and_adv_grid():
     signed = marker.insert(extract.EBOOT, original, rows)
     elf, segment = fields.executable(signed)
     assert elf.cstr(0x28bdfc) == '○'
+    assert elf.ref_at[0x10e4f0] == 0x29d318
+    assert elf.ref_at[0x1176a0] == 0x29e7c8
+    assert elf.cstr(elf.u32(0x29e7cc)) == '戦闘機'
     assert elf.u32(0xebc78) == 0x3408000a
     assert elf.u32(0xeb8cc) == 0x3409000a
     assert elf.u32(0x14658) == 0x10000092
@@ -72,3 +80,72 @@ def test_signed_program_and_adv_grid():
     for r, en in rows:
         pos = int(r['id'].rsplit(':', 1)[1], 16)
         assert segment[pos:segment.index(0, pos)] == en.encode('ascii')
+
+
+def test_message_reflow():
+    bank = 'SLG/CHAPTER1_00_SLG'
+    raw = next(data for name, data in extract.sources() if name == extract.SD_PREFIX + bank + '.SD')
+    parsed = sd.inspect(raw)
+    start = 0x68a63
+    slots = [s for s in parsed[2] if s.kind == 'line' and s.pos >= start][:4]
+    assert slots[0].pos == start and slots[0].command == slots[-1].command
+    lines = [b'First\n', b'Next\n', b'Last\n']
+    changed = sd.rewrite(raw, parsed, {}, messages={start: lines})
+    _, code, strings, _ = sd.inspect(changed)
+    assert struct.unpack_from('<I', code, start-4) == (3,)
+    assert [code[s.pos:s.end] for s in strings if s.kind == 'line'
+            and s.command == slots[0].command] == lines
+    for invalid in ([], [b'missing LF'], [b'bad\0string\n'], lines * 2):
+        with pytest.raises(ValueError):
+            sd.rewrite(raw, parsed, {}, messages={start: invalid})
+    with pytest.raises(ValueError, match='overlapping'):
+        sd.rewrite(raw, parsed, {slots[1].pos: b'overlap'}, messages={start: lines})
+
+
+def test_residual_banks_have_no_disc_reader_name():
+    # Check both literal paths and basename stems used with a dynamic extension.
+    stems = [Path(path).stem.lower() for path in layout.RESIDUAL]
+    seen = set()
+    for name, data in extract.sources():
+        if name == extract.EBOOT:
+            data = fields.executable(data)[0].d
+        if name in layout.RESIDUAL:
+            seen.add(name)
+            continue
+        lower = data.lower()
+        for stem in stems:
+            for codec in ('ascii', 'utf-16le'):
+                assert stem.encode(codec) not in lower, (name, stem)
+    assert seen == layout.RESIDUAL
+
+
+def test_marker_keys_and_limits():
+    keys = {}
+    linked = 0
+    for bank, row, en in marker.markers():
+        assert en.isascii()
+        assert bank not in layout.RESIDUAL
+        if row['box'] in ('production', 'weapon', 'unit', 'part'):
+            key = row['box'], row['jp']
+            if row['box'] != 'part':
+                assert keys.setdefault(key, en) == en
+            else:
+                keys[key] = en
+        if bank == extract.EBOOT:
+            kind = layout.link(int(row['id'].split(':')[1], 16))
+            if kind:
+                assert keys[kind, row['jp']] == en
+                linked += 1
+    assert linked == 38
+    assert keys['production', 'SAGE'] == 'SAGE'
+    assert marker.line('FF', 5) == '[0FF]'
+    with pytest.raises(ValueError, match='unknown interface'):
+        layout.interface(0x123456)
+    row = dict(id='demo:0', box='dialogue', jp='one\n', status='new', speaker='X')
+    for bad, reason in [('X'*39+'\n', 'characters'), ('a\nb\n', 'rows')]:
+        with pytest.raises(ValueError, match=reason):
+            layout.check({'demo': [(row, bad)]}, marker.BOXES)
+    row = next(r for r in json.loads((extract.SCRIPT / (extract.EBOOT + '.json')).read_text(
+        encoding='utf8')) if r['id'].endswith(':281f40'))
+    with pytest.raises(ValueError, match='format'):
+        layout.check({'demo': [(row, 'bad %s')]}, marker.BOXES)

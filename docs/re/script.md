@@ -38,7 +38,8 @@ Plain cp932, NUL-terminated, inline in the bytecode. `\n` is a line break. No fo
 - The 345 label names beginning with * duplicate the original heading. Their offsets point one byte past
   6b, exactly at the start of the string. Keep symbolic names intact when relocating. Other labels point to
   instructions, EOF, or zero (unresolved). `sd.rewrite` adjusts both labels and direct offsets. Input edits
-  map old string offsets to bytes without NUL. It keeps the original message line count.
+  map old string offsets to bytes without NUL. The optional messages mapping rewrites a whole
+  message by first line offset including its u32 count. Each replacement line ends with LF.
 - Cold boot proof in `work/qa/relocate/first.png`: prepend 17 bytes to each of the 177 message lines before
   the MAIN opening, replace the first story line (5cda5) with "Jump target reached!" and LF, patch the ISO
   and start New Game. The start label moved from 379982 to 382991. PPSSPP reached that message (pc 5d97c)

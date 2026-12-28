@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-psp.md` §Font: ULJS00392 compares part names at 111f20 and 196ed4. Keep comparison literals synchronized with displayed part names, even when the UI and key strings have separate addresses.
+- `references/emulator-qa.md` §PPSSPP: after injecting a single native draw, capture several frames. ULJS00392's reward and caption windows appeared two frames after submission.
+
 - `references/emulator-qa.md` §PPSSPP: `Run.press` silently ignores unknown button names. Use `ltrigger`/`rtrigger` or validate against `psp.BUTTONS` before sending.
 - `references/platform-psp.md` §Font: ULJS00392's 55-column grid still cut at 27 because each unscaled glyph occupied about 19 pixels of a 512px texture. Pack the texture and update UVs as well as the on-screen advance.
 - `references/pipeline.md` §Marker: `[10]` becomes byte 10 hex in tbl.py. Pad two-digit hex tags to three digits.
