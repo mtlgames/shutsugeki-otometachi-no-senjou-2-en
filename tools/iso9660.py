@@ -1,6 +1,7 @@
 """ISO9660 (PSP UMD) list / extract / replace files in place.
 usage: iso9660.py list ISO | iso9660.py x ISO OUTDIR | iso9660.py put ISO OUT PSP_GAME/USRDIR/x.cpk=localfile [...]
 Library: listing(f) -> [(path, lba, size, rec_pos)];  patch(iso_in, iso_out, {path: bytes})
+repack(iso_in, iso_out, transform) rewrites every file via transform(path, original_bytes).
 A replacement that fits the old sector count stays in place; a larger one is appended at the end of the image."""
 import struct, sys, os, shutil
 
@@ -31,10 +32,25 @@ def patch(iso_in, iso_out, repl):
     for p in repl:   # before the copy: a failed put must not leave OUT as an unpatched copy
         if p not in files: raise ValueError(f'{p}: not in the image (give the path `list` prints, without the leading /)')
     if os.path.abspath(iso_in) != os.path.abspath(iso_out): shutil.copyfile(iso_in, iso_out)
+    _write_files(iso_out, ((files[p], data) for p, data in repl.items()))
+
+def repack(iso_in, iso_out, transform):
+    """Keep the disc layout and gaps. Stream payloads in sector order to bound memory."""
+    shutil.copyfile(iso_in, iso_out)
+    with open(iso_in, 'rb') as src:
+        def payloads():
+            for path, lba, size, pos in sorted(listing(src), key=lambda row: row[1]):
+                src.seek(lba * 2048)
+                data = src.read(size)
+                if len(data) != size:
+                    raise ValueError(f'{path}: truncated file')
+                yield (lba, size, pos), transform(path, data)
+        _write_files(iso_out, payloads())
+
+def _write_files(iso_out, payloads):
     with open(iso_out, 'r+b') as f:
         f.seek(0, 2); end = f.tell(); assert end % 2048 == 0
-        for p, data in repl.items():
-            lba, ln, pos = files[p]
+        for (lba, ln, pos), data in payloads:
             if -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
             else:
                 new_lba = end // 2048; f.seek(end); f.write(b'\0' * (-(-len(data) // 2048) * 2048)); end += -(-len(data) // 2048) * 2048

@@ -30,6 +30,8 @@ the draw call.
 
 ## Free space
 
-Loose files on an ISO9660 image (no archive, no sector table found so far): `tools/iso9660.py patch` appends a file
-that outgrew its sectors. No size limit in ROM terms. Unverified: that the EBOOT holds no table of file LBAs/sizes;
-the phase-3/5 boot test of a grown file settles it.
+Verified for MAIN.SD in phase 3. `iso9660.patch` appended a copy with 4,096 zero bytes and a 40-byte marker,
+moving it from LBA 109856 to 799632. A PPSSPP cold boot into New Game stopped at the first VM step. The VM
+reported the new size (1,908,585 bytes at obj+0x124) and the marker was present at the end of the buffer
+pointed to by obj+0x114. Opening dialogue after 600 more frames is in `work/qa/growth/grown.png`.
+Other loaders may have their own size or sector constraints. This test left all bytecode offsets unchanged.

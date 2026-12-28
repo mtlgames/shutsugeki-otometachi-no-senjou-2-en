@@ -4,9 +4,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Setup once per clone: `git config core.hooksPath tools/hooks`
-- Build:    `python -X utf8 tools/build.py`  -> build/otometachi2_en.iso (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py`  -> build/otometachi2_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 tools/skill.py emu.py build/otometachi2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (until phase 3: the ISO in `rom/`)
+- Smoke:    `python -X utf8 tools/skill.py emu.py build/otometachi2_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600`
 - Warp:     `python -X utf8 tools/debug/warp.py regen [NAME ...]` (rows in `tools/debug/scenes.tsv`; states in `work/states/<name>.ppst`); string viewer: `python -X utf8 tools/debug/warp.py view SCRIPT:OFFSET ...` (PPSSPP has no Lua); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

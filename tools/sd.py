@@ -28,3 +28,20 @@ def parse(d):
         counts.append(n)
         pos += n * size
     return labels, tuple(counts), pos + 4
+
+
+def rebuild(original, labels, code):
+    """Write code-relative labels and bytecode, retaining the header and variable tables."""
+    _, counts, base = parse(original)
+    if len(labels) != counts[0]:
+        raise ValueError("changing the number of labels would invalidate label indices")
+    out = bytearray(original[:0x184])
+    out.extend(struct.pack("<I", len(labels)))
+    for name, offset in labels:
+        raw = name.encode("cp932")
+        if len(raw) > 64 or b"\0" in raw or not 0 <= offset <= len(code):
+            raise ValueError(f"invalid label {name!r} at {offset}")
+        out.extend(struct.pack("<64sI", raw, offset))
+    out.extend(original[len(out):base])
+    out.extend(code)
+    return bytes(out)

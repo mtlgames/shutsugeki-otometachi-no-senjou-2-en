@@ -13,6 +13,10 @@
 Label offsets are relative to the code base (two labels in CHAPTER1_00_SLG.SD point at the very end). The loader reads the whole file into a buffer sized from the file (0xe240),
 so a file may grow.
 
+`tests/test_identity.py` verifies that `sd.rebuild` writes the 3,727 labels across all scripts byte-exactly
+(cp932 names padded with zeros, little-endian offsets). It preserves the variable and third tables verbatim.
+Pass updated label offsets with edited code. The caller must also update jumps within the code.
+
 ## Encoding - verified (decoded strings)
 
 Plain cp932, NUL-terminated, inline in the bytecode. `\n` is a line break. No font table.
