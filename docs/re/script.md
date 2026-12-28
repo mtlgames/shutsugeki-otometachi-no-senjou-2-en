@@ -27,6 +27,17 @@ Plain cp932, NUL-terminated, inline in the bytecode. `\n` is a line break. No fo
   extractor must know every opcode's operands to relocate jumps and label offsets. Read the three handler tables for
   operand formats, then prove with `encode(decode()) == file` and a moved-jump boot test.
 
+## Script VM at run time - verified (used by `tools/debug/warp.py`)
+
+Module base 0x08804000. `step(obj)` 0x1e4a0: obj+0x114 file buffer, +0x118 code base, +0x11c pc (absolute),
++0x13c script name. `load(obj, name)` 0x1d6bc reads `DATA/SCRIPT/<name>.SD` and leaves the pc alone; it yields
+while reading, so steps of the same VM run in between. All ADV chapters are in MAIN/MAIN (`N_XX_ADV_Start` labels);
+the intermission swaps the VM between `main\main` and `INTER\<chapter>_<who>`. An INTER script loaded cold and run
+from `start` returns to the title, so reach the intermission through the chapter flow.
+
+Message opcode `0x15`: u32 id, `00 ffffffff 00 ffffffff 00`, speaker cstr, second cstr (empty), u32 line count,
+line cstrs (each ends `\n`). `%` (0x25) ends a script.
+
 ## Text inventory (unique cp932 strings holding kana, NUL-split)
 
 | Where | Unique strings | Chars |

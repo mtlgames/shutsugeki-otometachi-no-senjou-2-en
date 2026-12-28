@@ -2,15 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phases 0 and 1 passed 2026-12-29. No build yet.
-- **Done:** repo setup; recon (`docs/re/`: scripts, data/EBOOT text, graphics survey), `tools/sd.py` (script
-  container), `tools/elfx.py` (EBOOT strings, xrefs, disassembly), boot route to the title menu
-  (`tools/routes/boot.txt`, about 1200 frames).
-- **Next:** phase 2: warp to any scene and a string viewer. Start from the script VM (`docs/re/script.md`): label
-  jump 0x1ff988, script load 0x1d6bc (path `DATA/SCRIPT/%s.SD`), `DBG FONT`/`WIN_SCRIPT_DEBUG` strings may mark a
-  leftover debug menu (unchecked). PPSSPP has no Lua.
+- **Phase:** 3. Identity build, not started. Phases 0-2 passed 2026-12-29. No build yet.
+- **Done:** repo setup; recon (`docs/re/`), `tools/sd.py` (script container), `tools/elfx.py` (EBOOT), boot route
+  (`tools/routes/boot.txt`); debug tool `tools/debug/warp.py` (30 scenes: all ADV chapter starts and ending,
+  intermission, title menus, single-mode battle and its system menu, string viewer; `docs/re/script.md` §Script VM).
+- **Next:** phase 3: unpack/repack the disc byte-identical (`references/pipeline.md` §Identity), EBOOT handling.
+- **Not covered by the debug tool** (add when needed): story (SLG script) battles and their results screens, gallery
+  sub-screens, tutorial pages, save/load with data, EBOOT strings in the string viewer (it shows script strings), a
+  save editor (no save is needed for the warps).
 - **Boot notes:** circle confirms. Two system dialogs come before the title: the autosave notice, then "no system data,
-  start anyway?" which defaults to No. Start skips the opening movie. The title menu is EBOOT font text.
+  start anyway?" which defaults to No. Start skips the opening movie. Single mode: after START, answer "load army data
+  from save?" with No.
 - **Open bugs:** none.
 - **Waiting on the user** (nothing blocks):
   - Keyboard input in the windowed emulator (`tools/ppsspp/`) is not tested (unattended run). Scripted input in the
