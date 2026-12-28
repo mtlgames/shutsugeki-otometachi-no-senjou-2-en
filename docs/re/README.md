@@ -10,7 +10,9 @@ proven, so a later session doesn't build on a guess:
 
 Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
-No subsystem files yet (phase 1 writes them).
+- `script.md`: `.SD` scripts (container, encoding, interpreter, text volume).
+- `data.md`: EBOOT and data-file text, pointers, font, free space.
+- `graphics.md`: graphics-text survey.
 
 ## First look at the disc (phase 0; paths under `PSP_GAME/`)
 

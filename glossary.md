@@ -15,6 +15,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 伏見茜 | Akane Fushimi | | official (OP movie name card) | |
+| リーリア | Ri-Ria | | official (OP movie name card) | Riria, Lilia |
+| 佐山裕子 | Yuko Sayama | | official (OP movie name card) | Yuuko |
+| 柏原ミサキ | Misaki Kashiwabara | | official (OP movie name card) | Kashiwara |
 
 ## Places
 | JP | EN | max | notes | Avoid |
