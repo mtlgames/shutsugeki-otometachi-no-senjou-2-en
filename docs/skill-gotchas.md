@@ -2,6 +2,10 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/emulator-qa.md` §PPSSPP: `Run.press` silently ignores unknown button names. Use `ltrigger`/`rtrigger` or validate against `psp.BUTTONS` before sending.
+- `references/platform-psp.md` §Font: ULJS00392's 55-column grid still cut at 27 because each unscaled glyph occupied about 19 pixels of a 512px texture. Pack the texture and update UVs as well as the on-screen advance.
+- `references/pipeline.md` §Marker: `[10]` becomes byte 10 hex in tbl.py. Pad two-digit hex tags to three digits.
+
 - `references/platform-psp.md` §EBOOT: ULJS00392 mixes UTF-8 save prompts with cp932 UI strings. Scan both, and decode at relocation targets even when the preceding byte is nonzero (e.g. 0x281264).
 - `references/pipeline.md` §Extract: some MoesenDX label offsets point directly to chapter text after opcode 6b. Validate those separately from executable jump targets.
 - `references/emulator-qa.md` §PPSSPP: a game call that reads a file yields, so a breakpoint in a per-frame routine hits before it returns; wait on the call's return address (`ra`) instead.

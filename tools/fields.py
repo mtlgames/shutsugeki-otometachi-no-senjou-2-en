@@ -177,7 +177,8 @@ def elf_fields(e, d):
             continue
         refs = tuple(e.xrefs.get(p, ()))
         # The CSV and key=value readers compare against these tables, e.g. 0x116538.
-        token = any(0x29e740 <= a < 0x29ea84 for a in refs)
+        # 28bdfc is the boolean true token for LAND, WARM and WEAPON.
+        token = p == 0x28bdfc or any(0x29e740 <= a < 0x29ea84 for a in refs)
         data = "ゴシック" in v or p in extra or token
         box = "parser" if token else "system" if system else "interface"
         yield Field(p, end, box, data=data, codec=codec, refs=refs)

@@ -10,20 +10,16 @@ warp = pytest.importorskip("warp")
 
 
 def test_message_matches_the_games_own_bytes():
-    d = (warp.SCRIPTS / "MAIN" / "MAIN.SD")
-    if not d.is_file():
-        pytest.skip("disc not extracted")
-    d = d.read_bytes()
+    d = warp.script_file("MAIN/MAIN")
     line = warp.read_string("MAIN/MAIN:5cda5")
     assert line.startswith("「くっ")
     assert warp.message("庄　一", [line], 0xb1) in d
 
 
 def test_scene_rows_point_at_real_labels():
-    if not (warp.SCRIPTS / "MAIN" / "MAIN.SD").is_file():
-        pytest.skip("disc not extracted")
     rows = list(warp.rows())
     assert rows
+    labels = {}
     for name, kind, target, *_ in rows:
         if kind == "title":
             continue
@@ -31,4 +27,6 @@ def test_scene_rows_point_at_real_labels():
             assert warp.read_string(target)
             continue
         script, _, label = target.partition("#") if kind == "script" else ("MAIN/MAIN", "", target)
-        assert (label or "start") in dict(warp.sd.parse(warp.script_file(script))[0]), name
+        if script not in labels:
+            labels[script] = dict(warp.sd.parse(warp.script_file(script))[0])
+        assert (label or "start") in labels[script], name

@@ -35,7 +35,8 @@ The extracted source is committed. No working ELF or unpacked disc is needed for
 
 `python -X utf8 -m pytest -q tests/test_extract.py` checks 804 files directly from the original
 disc. It recreates the source fields and compares IDs, JP, references, limits and context with
-the committed JSON. There are 345 banks and 91,839 rows, including 2,140 data rows and 35,844
+the committed JSON. There are 345 banks and 91,839 rows, including 2,141 data rows after the
+phase 5 reclassification of the boolean at 28bdfc, and 35,844
 independent translation IDs. The walker checks the full instruction stream and rewrites all
 strings including paths. See [script.md](script.md) for command and relocation evidence.
 Outside the scripts, 55,906 fields round-trip, including 1,021 executable literals with

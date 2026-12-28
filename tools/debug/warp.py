@@ -27,22 +27,25 @@ from skill import SKILL  # noqa: E402
 sys.path.append(SKILL + "/scripts")
 import psp  # noqa: E402
 import sd  # noqa: E402
+import iso9660  # noqa: E402
 
 BASE = 0x08804000          # where the module loads; EBOOT vaddr 0
 STEP = BASE + 0x1e4a0      # script VM step(obj): obj+0x114 file buffer, +0x118 code base, +0x11c pc, +0x13c name
 LOAD = BASE + 0x1d6bc      # load(obj, name): reads DATA/SCRIPT/<name>.SD; does not set the pc
 ISO = ROOT / "rom" / "Shutsugeki Otometachi no Senjou 2.iso"
-SCRIPTS = ROOT / "work" / "disc_x" / "PSP_GAME" / "USRDIR" / "DATA" / "SCRIPT"
 BOOT = ROOT / "tools" / "routes" / "boot.txt"
 TSV = ROOT / "tools" / "debug" / "scenes.tsv"
 MSG = 0x15                 # message opcode: u32 id, 2 x (00 ffffffff), 00, speaker, second name (empty), u32 n, lines
 
 
-def script_file(name):
-    p = SCRIPTS / (name.replace("\\", "/") + ".SD")
-    if not p.is_file():
-        raise SystemExit(f"no script {name}")
-    return p.read_bytes()
+def script_file(name, iso=ISO):
+    path = "/PSP_GAME/USRDIR/DATA/SCRIPT/" + name.replace("\\", "/").upper() + ".SD"
+    with iso.open("rb") as f:
+        for p, lba, size, _ in iso9660.listing(f):
+            if p == path:
+                f.seek(2048 * lba)
+                return f.read(size)
+    raise SystemExit(f"no script {name}")
 
 
 def message(speaker, lines, msg_id=0):
@@ -61,12 +64,26 @@ def read_string(string_id):
 
 class Game:
     def __init__(self, iso, out):
+        self.iso = Path(iso)
         self.run = psp.Run(psp.find_emu(None), str(iso), str(out))
+        print(f"PPSSPP pid {self.run.p.pid}", flush=True)
         self.ws = self.run.ws
         self.ws.s.settimeout(300)
         self.frame = 0
         self.obj = None
         self.seen = set()          # script names held by the VM during mashing
+        self.last_stop = None
+        self.repeat = 0
+        self.run.wait_stop = self.wait_stop
+
+    def wait_stop(self, end):
+        psp.Run.wait_stop(self.run, end)
+        st = self.ws.call("cpu.status")
+        here = (st["us"], st["pc"])
+        self.repeat = self.repeat + 1 if here == self.last_stop else 0
+        self.last_stop = here
+        if self.repeat > 8:
+            raise RuntimeError(f"CPU stalled at {st['pc']:#x}, see {self.run.log.name}")
 
     def __enter__(self):
         return self
@@ -75,7 +92,10 @@ class Game:
         self.run.close()
 
     def go(self, frames, keys=()):
-        self.run.press(set(keys))
+        buttons = set(keys)
+        if buttons - psp.BUTTONS:
+            raise ValueError(f"unknown PSP input: {buttons - psp.BUTTONS}")
+        self.run.press(buttons)
         self.frame += frames
         self.run.run_to(self.frame)
 
@@ -161,7 +181,7 @@ class Game:
             self.load(name)
         else:
             self.stop_at(STEP)
-        labels = dict(sd.parse(script_file(name))[0])
+        labels = dict(sd.parse(script_file(name, self.iso))[0])
         at = self.codebase() + labels[label or "start"]
         self.set_pc(at)
         return name, at
@@ -179,7 +199,7 @@ class Game:
                 break
         else:
             raise RuntimeError("the injected message was not read")
-        self.go(240)            # typewriter printing
+        self.go(90 + 11 * sum(map(len, lines)))  # allow the last glyph to finish fading in
         self.run.shot(shot)
 
 

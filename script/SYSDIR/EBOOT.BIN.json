@@ -11454,18 +11454,17 @@
  },
  {
   "id": "SYSDIR/EBOOT.BIN:28bdfc",
-  "box": "interface",
+  "box": "parser",
   "jp": "○",
   "en": "",
   "max": null,
-  "status": "new",
+  "status": "data",
   "notes": "",
   "ptr": [
    1139896,
    1142428,
    1144524
-  ],
-  "ref": "SYSDIR/EBOOT.BIN:284734"
+  ]
  },
  {
   "id": "SYSDIR/EBOOT.BIN:28be28",

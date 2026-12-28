@@ -1,0 +1,28 @@
+#group	wrap	line_max	shot	note
+dialogue	px	380	work/qa/marker/proof/full.png	3 rows x=68 step 10 y=186,206,226. 38 ASCII. LF per line.
+narration	px	380	work/qa/marker/proof/narrate.png	3 rows. Same grid without name.
+history	px	380	work/qa/marker/proof/log.png	3 rows. x=84..462 before scrollbar at 470.
+speaker	px	108	work/qa/marker/proof/full.png	1 row. Center x=60, right bevel x=124. 12 marker chars fit.
+choice	px	350	work/qa/marker/proof/choice.png	1 row per option. x=63 to right bevel at 418. 24 marker chars.
+gallery_title	px	338	work/qa/marker/headings/titles.png	1 row. x=72 to x=425. 20 ASCII, 28 cut after 20.
+map_title	px	224	work/qa/marker/sortie/brief.png	1 row. Tightest is single list x=246..469, see single/maps.png. 20 ASCII.
+objectives	px	421	work/qa/marker/sortie/brief.png	5 rows at 15px. x=32..452, 30 marker chars per nonblank row.
+scenario	px	421	work/qa/marker/sortie/brief.png	3 rows at 16px. x=32..452, 38 marker chars.
+army	px	138	work/qa/marker/sortie/army.png	List x=98..235 before behavior x=242. 14 marker chars.
+production	px	213	work/qa/marker/single/army.png	Right aligned x=234..451, 12 marker chars. Also see database footer.
+terrain	px	56	work/qa/marker/sortie/stats.png	1 row before (B) at x=55. 6 marker chars. Budget shared with status fields.
+unit	px	126	work/qa/marker/gear/pilot.png	1 row. Formation x=307..436, also weapons/db.png x=110..295.
+weapon	px	90	work/qa/marker/weapons/sub.png	1 row. x=9..99 before ammo x=106. 8 marker chars.
+pilot	px	133	work/qa/marker/gear/p.png	1 row. x=123 to bevel x=260. 19 marker chars.
+system	px	353	work/qa/marker/smoke/f000200.png	Firmware notice x=70..423 variable advances. Auto wrap and scroll.
+gallery_track	px	364	work/qa/marker/extras/music.png	x=55..424, 7 rows.
+controls	px	460	work/qa/marker/proof/first.png	1 row centered at x=240. 60+ ASCII overflows. Keep to 46 at 10px.
+confirm	px	294	work/qa/marker/sortie/s.png	2 lines above buttons, x=105..398.
+chapter	px	190	work/qa/marker/chapter/load.png	Save detail x=264..454 after prefix. 24 ASCII.
+place	px	220	work/qa/marker/chapter/load.png	Save detail x=233..454 after prefix. 18 ASCII.
+skill	px	127	work/qa/marker/skills/r3.png	Formation x=81..208. 18 ASCII runs to x=233, shorten the marker.
+skill_help	px	426	work/qa/marker/details2/c.png	Details overlay x=27..452, under skill heading. 44 ASCII shown.
+part	px	134	work/qa/marker/stock2/slots.png	Small list x=318..452 before bevel. 18 marker chars fit.
+compatible	px	269	work/qa/marker/stock2/select.png	Orange row x=118..386 before cost. 30 marker chars fit.
+part_help	px	426	work/qa/marker/parts/c2.png	Details overlay x=27..452 under part heading, 36 ASCII shown.
+short_name	px	90	work/qa/marker/battle3/unit.png	Battle HUD right aligned to x=150, portrait ends x=57. 12 marker chars run into portrait.

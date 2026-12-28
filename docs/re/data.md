@@ -36,9 +36,9 @@ Retain these bytes on a no-op rebuild. Cross-check WARM, WEAPON and RF names tog
 
 ## Font
 
-guess: text goes through Sony libfont (`MODULE/LIBFONT.PRX`) with the console's firmware fonts; no font file is on
-the disc. The EBOOT names `USRDIR/FONT/FONT.BIN.GZ`, which the disc does not have. Phase 5 confirms with a hook on
-the draw call.
+Verified via PPSSPP breakpoints on the libfont imports. See [marker.md](marker.md) for
+the two draw paths and the ADV glyph texture. The EBOOT names `USRDIR/FONT/FONT.BIN.GZ`,
+which the disc does not have.
 
 ## Free space
 
