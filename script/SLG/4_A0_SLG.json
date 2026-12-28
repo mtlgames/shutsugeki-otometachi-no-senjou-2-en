@@ -9970,9 +9970,9 @@
   "id": "SLG/4_A0_SLG:64001",
   "box": "speaker",
   "jp": "負傷者Ａ",
-  "en": "",
+  "en": "Wounded A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10096,9 +10096,9 @@
   "id": "SLG/4_A0_SLG:64253",
   "box": "speaker",
   "jp": "負傷者Ｂ",
-  "en": "",
+  "en": "Wounded B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

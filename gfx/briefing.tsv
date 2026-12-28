@@ -1,0 +1,19 @@
+# key	rect	bg	style	align	text
+1783_6BB50	6,1,95,18	row	headline	lm	Victory Conditions
+1783_6BB50	6,23,140,18	row	headline	lm	Map Comments
+1783_6BB50	33,48,42,17	row	head	lm	Army
+1783_6BB50	109,48,28,17	row	head2	cm@108,46,30,20	City
+1783_6BB50	140,48,28,17	row	head2	cm@139,46,30,20	Air\nBase
+1783_6BB50	170,48,28,17	row	head2	cm@169,46,30,20	Air-\nport
+1783_6BB50	200,48,28,17	row	head2	cm@199,46,30,20	Army\nBase
+1783_6BB50	231,48,28,17	row	head2	cm@230,46,30,20	Plant
+1783_6BB50	261,48,28,17	row	head2	cm@260,46,30,20	Naval\nBase
+1783_6BB50	297,48,17,17	row	head2	cm@291,46,28,20	Port
+1783_6BB50	321,48,33,17	row	head2	cm@321,46,34,20	Radar
+1783_6BB50	33,70,42,17	row	head	lm	Army
+1783_6BB50	129,70,40,17	row	head	cm@124,70,50,17	Funds
+1783_6BB50	181,70,42,17	row	head	cm@178,70,47,17	Max Units
+1783_6BB50	230,70,42,17	row	head	cm@227,70,48,17	Max Output
+1783_6BB50	296,70,50,17	row	head	cm@290,70,62,17	Alliance
+1783_6BB50	14,137,69,14	row	bubble	cm@8,136,80,16	Armies
+1783_6BB50	111,137,69,14	row	bubble	cm@104,136,84,16	Conditions

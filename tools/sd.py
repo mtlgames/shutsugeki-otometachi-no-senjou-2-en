@@ -165,28 +165,40 @@ def inspect(original):
 
 
 def rewrite(original, parsed, edits, *, messages=None):
-    """Replace cstrings by original code-relative address and relocate all direct references."""
+    """Replace cstrings by original code-relative address and relocate all direct references.
+
+    messages: first line offset -> [line, ..] or, for text that needs several boxes, [[line, ..], ..]. Each further
+    box is a copy of the message command (same id, face and speaker) with an empty voice path."""
     labels, code, strings, jumps = parsed
     out = bytearray()
     ends, deltas = [], [0]
     cursor = 0
     messages = dict(messages or {})
-    spans = {}
+    spans, speakers = {}, {}
     for slot in strings:
         if slot.kind == "line":
             spans.setdefault(slot.command, []).append(slot)
+        elif slot.kind == "speaker":
+            speakers[slot.command] = slot
     pages = {v[0].pos: v[-1].end for v in spans.values()}
     used = 0
-    for pos, end, _, _ in strings:
+    for pos, end, _, command in strings:
         if pos in messages:
-            lines = messages.pop(pos)
-            if pos not in pages or not 1 <= len(lines) <= 3 or any(
-                    b"\0" in s or not s.endswith(b"\n") or s.count(b"\n") != 1 for s in lines):
+            boxes = messages.pop(pos)
+            if boxes and not isinstance(boxes[0], list):
+                boxes = [boxes]
+            if pos not in pages or not boxes or any(not 1 <= len(lines) <= 3 or any(
+                    b"\0" in s or not s.endswith(b"\n") or s.count(b"\n") != 1 for s in lines) for lines in boxes):
                 raise ValueError(f"bad message at {pos:x}")
             out.extend(code[cursor:pos-4])
-            out.extend(struct.pack("<I", len(lines)))
-            for raw in lines:
-                out.extend(raw + b"\0")
+            who = speakers[command]
+            who = edits.get(who.pos, code[who.pos:who.end])
+            for n, lines in enumerate(boxes):
+                if n:
+                    out.extend(code[command:command+15] + b"\0" + who + b"\0\0")
+                out.extend(struct.pack("<I", len(lines)))
+                for raw in lines:
+                    out.extend(raw + b"\0")
             cursor = pages[pos] + 1
             ends.append(cursor)
             deltas.append(len(out) - cursor)

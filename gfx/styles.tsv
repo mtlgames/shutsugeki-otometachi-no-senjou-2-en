@@ -1,0 +1,13 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+# white headline on a grey hatched bar
+headline	sans-b	16	#ffffff	2	#404040	0.75	0.3
+# column heads on coloured bars, and their two-line form for narrow columns
+head	sans-b	12	#ffffff	1	#5a2408	0.7	0
+head2	sans-cond-b	10	#ffffff	1	#5a2408	0.8	0
+# black text on light panels: labels, small labels
+label	sans-b	12	#101010	0	#000000	0.65	0
+small	sans-cond-b	11	#101010	0	#000000	0.75	0
+# dark text on a light bubble or button
+bubble	sans-b	13	#303030	1	#f4f4f4	0.7	0
+button	sans-b	13	#101010	2	#ffffff	0.7	0
+buttonw	sans-b	13	#ffffff	1	#303030	0.7	0

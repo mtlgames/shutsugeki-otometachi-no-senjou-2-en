@@ -3,9 +3,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e7c4",
   "box": "system",
   "jp": "出撃！！乙女たちの戦場２",
-  "en": "",
+  "en": "Shutsugeki!! Otometachi no Senjou 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -16,9 +16,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e7ec",
   "box": "system",
   "jp": "システムデータ",
-  "en": "",
+  "en": "System Data",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -29,9 +29,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e804",
   "box": "system",
   "jp": "共通のシステムデータです。\n削除すると解放されたＣＧの閲覧が出来なくなりますのでご注意ください。",
-  "en": "",
+  "en": "Shared system data.\\nIf you delete it, unlocked CGs can no longer be viewed.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -42,9 +42,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e894",
   "box": "system",
   "jp": "システムデータがありません。\n新しく作成しますか？",
-  "en": "",
+  "en": "There is no system data.\\nCreate it now?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -55,9 +55,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e8e0",
   "box": "system",
   "jp": "セーブデータ",
-  "en": "",
+  "en": "Save Data",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -70,9 +70,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e8f4",
   "box": "system",
   "jp": "モード名：ＡＤＶ\nシーン名：%s\n地名：%s",
-  "en": "",
+  "en": "Mode: Story\\nScene: %s\\nPlace: %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -83,9 +83,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e92c",
   "box": "system",
   "jp": "モード名：ＳＬＧ\nマップ名：%s\n地名：%s\n陣営名：%s",
-  "en": "",
+  "en": "Mode: Battle\\nMap: %s\\nPlace: %s\\nArmy: %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -96,9 +96,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e974",
   "box": "system",
   "jp": "モード名：ＳＩＮＧＬＥ\nマップ名：%s\n陣営名：%s",
-  "en": "",
+  "en": "Mode: Single\\nMap: %s\\nArmy: %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -109,9 +109,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e9b8",
   "box": "system",
   "jp": "マップデータ",
-  "en": "",
+  "en": "Map Data",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -122,9 +122,9 @@
   "id": "SYSDIR/EBOOT.BIN:23e9cc",
   "box": "system",
   "jp": "“プレイステーション ３”で作成したマップデータ",
-  "en": "",
+  "en": "Map data created on a PlayStation 3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -135,9 +135,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ea14",
   "box": "system",
   "jp": "新規データ",
-  "en": "",
+  "en": "New Data",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -148,9 +148,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ea24",
   "box": "system",
   "jp": "本ゲームはオートセーブ機能に対応しています。\n“メモリースティック デュオ”アクセスランプが\n点滅している間は、記録メディアを抜いたり、\n本体の電源を切ったりしないでください。",
-  "en": "",
+  "en": "This game has an autosave feature.\\nWhile the Memory Stick Duo access indicator\\nis flashing, do not remove the storage media\\nor turn off the system.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -161,9 +161,9 @@
   "id": "SYSDIR/EBOOT.BIN:23eb28",
   "box": "system",
   "jp": "記録メディアにアクセス中です。\n記録メディアを抜いたり、\n本体の電源を切ったりしないでください。",
-  "en": "",
+  "en": "Accessing the storage media.\\nDo not remove the storage media\\nor turn off the system.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -174,9 +174,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ebb8",
   "box": "system",
   "jp": "記録メディアが差し込まれていません。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量がある\n記録メディアが必要です。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "No storage media is inserted.\\nTo save system data\\nand your progress in this game,\\nyou need storage media\\nwith at least 3392 KB of free space.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -187,9 +187,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ed10",
   "box": "system",
   "jp": "記録メディアが抜かれました。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量がある\n記録メディアが必要です。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "The storage media was removed.\\nTo save system data\\nand your progress in this game,\\nyou need storage media\\nwith at least 3392 KB of free space.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -200,9 +200,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ee5c",
   "box": "system",
   "jp": "記録メディアの空き容量が不足しています。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量が必要です。\n不要なデータを削除しますか？",
-  "en": "",
+  "en": "Not enough free space on the storage media.\\nTo save system data\\nand your progress in this game,\\nyou need at least 3392 KB of free space.\\nDelete unneeded data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -213,9 +213,9 @@
   "id": "SYSDIR/EBOOT.BIN:23ef54",
   "box": "system",
   "jp": "システムデータが存在しません。\nシステムデータはゲーム中にセーブを\n行うと作成されます。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "There is no system data.\\nSystem data is created when you save\\nduring the game.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -226,9 +226,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f04c",
   "box": "system",
   "jp": "システムデータのロードに失敗しました。\n記録メディアが差し込まれていません。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "Failed to load the system data.\\nNo storage media is inserted.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -239,9 +239,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f134",
   "box": "system",
   "jp": "システムデータのロードに失敗しました。\n記録メディアが抜かれました。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "Failed to load the system data.\\nThe storage media was removed.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -252,9 +252,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f210",
   "box": "system",
   "jp": "システムデータのロードに失敗しました。\nシステムデータが壊れています。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
-  "en": "",
+  "en": "Failed to load the system data.\\nThe system data is corrupted.\\nStart the game anyway?\\n*System data is loaded when the game starts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -265,9 +265,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f2f0",
   "box": "system",
   "jp": "システムデータが存在しません。\nセーブしたシステムデータは、\nゲーム起動時にロードされます。\n新規に作成しますか？",
-  "en": "",
+  "en": "There is no system data.\\nSaved system data is loaded\\nwhen the game starts.\\nCreate it now?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -278,9 +278,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f398",
   "box": "system",
   "jp": "システムデータのセーブに失敗しました。\n記録メディアが差し込まれていません。\nセーブを中止しますか？",
-  "en": "",
+  "en": "Failed to save the system data.\\nNo storage media is inserted.\\nCancel saving?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -291,9 +291,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f42c",
   "box": "system",
   "jp": "システムデータのセーブに失敗しました。\n記録メディアが抜かれました。\nセーブを中止しますか？",
-  "en": "",
+  "en": "Failed to save the system data.\\nThe storage media was removed.\\nCancel saving?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -304,9 +304,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f4b4",
   "box": "system",
   "jp": "システムデータのセーブに失敗しました。\n記録メディアの空き容量が不足しています。\nシステムデータをセーブするには、\n３２０ＫＢ 以上の空き容量が必要です。\n不要なデータを削除しますか？",
-  "en": "",
+  "en": "Failed to save the system data.\\nNot enough free space on the storage media.\\nTo save system data,\\nyou need at least 320 KB of free space.\\nDelete unneeded data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -317,9 +317,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f5c0",
   "box": "system",
   "jp": "不要なデータを削除しますか？",
-  "en": "",
+  "en": "Delete unneeded data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -330,9 +330,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f5ec",
   "box": "system",
   "jp": "システムデータをセーブしました。",
-  "en": "",
+  "en": "System data saved.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -343,9 +343,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f620",
   "box": "system",
   "jp": "システムデータをロードしました。",
-  "en": "",
+  "en": "System data loaded.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -356,9 +356,9 @@
   "id": "SYSDIR/EBOOT.BIN:23f654",
   "box": "system",
   "jp": "ダウンロードに失敗しました。",
-  "en": "",
+  "en": "Download failed.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "codec": "utf-8",
   "ptr": [
@@ -369,9 +369,9 @@
   "id": "SYSDIR/EBOOT.BIN:27fd74",
   "box": "interface",
   "jp": "%sが\n開けません",
-  "en": "",
+  "en": "Cannot open\\n%s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    107756,
@@ -394,9 +394,9 @@
   "id": "SYSDIR/EBOOT.BIN:28035c",
   "box": "interface",
   "jp": "ゲームを終了します",
-  "en": "",
+  "en": "Quit the game?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709180
@@ -406,9 +406,9 @@
   "id": "SYSDIR/EBOOT.BIN:280370",
   "box": "interface",
   "jp": "ロードします",
-  "en": "",
+  "en": "Load this data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709184
@@ -418,9 +418,9 @@
   "id": "SYSDIR/EBOOT.BIN:280380",
   "box": "interface",
   "jp": "セーブします",
-  "en": "",
+  "en": "Save the game?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709188
@@ -430,9 +430,9 @@
   "id": "SYSDIR/EBOOT.BIN:280390",
   "box": "interface",
   "jp": "タイトルに戻ります",
-  "en": "",
+  "en": "Return to the title?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709192
@@ -442,9 +442,9 @@
   "id": "SYSDIR/EBOOT.BIN:2803a4",
   "box": "interface",
   "jp": "生産タイプにSAGE870がありませんがよろしいですか？",
-  "en": "",
+  "en": "No army has the production type\\nSAGE870. Continue anyway?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709196
@@ -454,9 +454,9 @@
   "id": "SYSDIR/EBOOT.BIN:2803d8",
   "box": "interface",
   "jp": "生産を委任しますか？",
-  "en": "",
+  "en": "Automate production?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709200
@@ -466,9 +466,9 @@
   "id": "SYSDIR/EBOOT.BIN:2803f0",
   "box": "interface",
   "jp": "このマップをやり直しますか？",
-  "en": "",
+  "en": "Restart this map?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709204
@@ -478,9 +478,9 @@
   "id": "SYSDIR/EBOOT.BIN:280410",
   "box": "interface",
   "jp": "クリアデータを保存しますか？",
-  "en": "",
+  "en": "Save your clear data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709208
@@ -490,9 +490,9 @@
   "id": "SYSDIR/EBOOT.BIN:280430",
   "box": "interface",
   "jp": "ターンを更新しますか？",
-  "en": "",
+  "en": "End this turn?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709212
@@ -502,9 +502,9 @@
   "id": "SYSDIR/EBOOT.BIN:280448",
   "box": "interface",
   "jp": "最後の部隊ですが、解散しますか？",
-  "en": "",
+  "en": "This is your last unit.\\nDisband it anyway?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709216
@@ -514,9 +514,9 @@
   "id": "SYSDIR/EBOOT.BIN:28046c",
   "box": "interface",
   "jp": "締結している全ての同盟が破棄されます。よろしいですか？",
-  "en": "",
+  "en": "This will break all of your alliances.\\nAre you sure?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709220
@@ -526,9 +526,9 @@
   "id": "SYSDIR/EBOOT.BIN:2804a4",
   "box": "interface",
   "jp": "勝敗条件が設定されていますが解散しますか？",
-  "en": "",
+  "en": "A win/loss condition is set on it.\\nDisband it anyway?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709224
@@ -538,9 +538,9 @@
   "id": "SYSDIR/EBOOT.BIN:2804d0",
   "box": "interface",
   "jp": "部隊を解散します。よろしいですか？",
-  "en": "",
+  "en": "Disband this unit?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709228
@@ -550,9 +550,9 @@
   "id": "SYSDIR/EBOOT.BIN:2804f4",
   "box": "interface",
   "jp": "設定の変更を確定しコンフィグを終了しますか？",
-  "en": "",
+  "en": "Save your changes and exit Config?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709236
@@ -562,9 +562,9 @@
   "id": "SYSDIR/EBOOT.BIN:280524",
   "box": "interface",
   "jp": "設定の変更を破棄しコンフィグを終了しますか？",
-  "en": "",
+  "en": "Discard your changes and exit Config?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709240
@@ -574,9 +574,9 @@
   "id": "SYSDIR/EBOOT.BIN:280554",
   "box": "interface",
   "jp": "生産しますか？",
-  "en": "",
+  "en": "Produce this unit?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709244
@@ -586,9 +586,9 @@
   "id": "SYSDIR/EBOOT.BIN:280564",
   "box": "interface",
   "jp": "設定の変更を確定し終了しますか？",
-  "en": "",
+  "en": "Save changes and exit?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709248
@@ -598,9 +598,9 @@
   "id": "SYSDIR/EBOOT.BIN:280588",
   "box": "interface",
   "jp": "設定の変更を破棄し終了しますか？",
-  "en": "",
+  "en": "Discard changes and exit?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709252
@@ -610,9 +610,9 @@
   "id": "SYSDIR/EBOOT.BIN:2805ac",
   "box": "interface",
   "jp": "パーツを装備しますか？",
-  "en": "",
+  "en": "Equip this part?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709256
@@ -622,9 +622,9 @@
   "id": "SYSDIR/EBOOT.BIN:2805c4",
   "box": "interface",
   "jp": "パーツを解除しますか？",
-  "en": "",
+  "en": "Remove this part?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709260
@@ -634,9 +634,9 @@
   "id": "SYSDIR/EBOOT.BIN:2805dc",
   "box": "interface",
   "jp": "ブリーフィングへ戻りますか？",
-  "en": "",
+  "en": "Return to the briefing?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709264
@@ -646,9 +646,9 @@
   "id": "SYSDIR/EBOOT.BIN:2805fc",
   "box": "interface",
   "jp": "ここへ移動しますか？",
-  "en": "",
+  "en": "Move here?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709268
@@ -658,9 +658,9 @@
   "id": "SYSDIR/EBOOT.BIN:280614",
   "box": "interface",
   "jp": "セーブデータから\n軍団データを読み込みますか？",
-  "en": "",
+  "en": "Import your army from\\nsave data?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709272
@@ -670,9 +670,9 @@
   "id": "SYSDIR/EBOOT.BIN:280644",
   "box": "interface",
   "jp": "マップを開始します",
-  "en": "",
+  "en": "Start this map?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709276
@@ -682,9 +682,9 @@
   "id": "SYSDIR/EBOOT.BIN:280658",
   "box": "interface",
   "jp": "出撃します。よろしいですか？",
-  "en": "",
+  "en": "Deploy now?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709280
@@ -694,9 +694,9 @@
   "id": "SYSDIR/EBOOT.BIN:280678",
   "box": "interface",
   "jp": "現在搭乗しているキャラクターと入れ替えますか？",
-  "en": "",
+  "en": "Swap with the current crew member?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2709284
@@ -706,9 +706,9 @@
   "id": "SYSDIR/EBOOT.BIN:280d98",
   "box": "interface",
   "jp": "マップのセーブを中止しますか？",
-  "en": "",
+  "en": "Cancel saving the map?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    205732
@@ -718,9 +718,9 @@
   "id": "SYSDIR/EBOOT.BIN:280ecc",
   "box": "interface",
   "jp": "ニューゲーム",
-  "en": "",
+  "en": "New Game",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    212976
@@ -730,9 +730,9 @@
   "id": "SYSDIR/EBOOT.BIN:280edc",
   "box": "interface",
   "jp": "ロードゲーム",
-  "en": "",
+  "en": "Load Game",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    212988
@@ -742,9 +742,9 @@
   "id": "SYSDIR/EBOOT.BIN:280eec",
   "box": "interface",
   "jp": "ギャラリー",
-  "en": "",
+  "en": "Gallery",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213000
@@ -754,9 +754,9 @@
   "id": "SYSDIR/EBOOT.BIN:280ef8",
   "box": "interface",
   "jp": "シングルモード",
-  "en": "",
+  "en": "Single Mode",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213012
@@ -766,9 +766,9 @@
   "id": "SYSDIR/EBOOT.BIN:280f08",
   "box": "interface",
   "jp": "シングルモード(DL)",
-  "en": "",
+  "en": "Single Mode (DL)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213024
@@ -778,9 +778,9 @@
   "id": "SYSDIR/EBOOT.BIN:280f1c",
   "box": "interface",
   "jp": "チュートリアル",
-  "en": "",
+  "en": "Tutorial",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213036
@@ -790,9 +790,9 @@
   "id": "SYSDIR/EBOOT.BIN:280f2c",
   "box": "interface",
   "jp": "コンフィグ",
-  "en": "",
+  "en": "Config",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213048
@@ -802,9 +802,9 @@
   "id": "SYSDIR/EBOOT.BIN:280f38",
   "box": "interface",
   "jp": "ダウンロード",
-  "en": "",
+  "en": "Download",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    213060
@@ -814,9 +814,9 @@
   "id": "SYSDIR/EBOOT.BIN:281264",
   "box": "interface",
   "jp": "このマップを選択しますか？",
-  "en": "",
+  "en": "Select this map?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    225892
@@ -826,9 +826,9 @@
   "id": "SYSDIR/EBOOT.BIN:281354",
   "box": "interface",
   "jp": "◯：決定　×：タイトルへ戻る",
-  "en": "",
+  "en": "○: OK ×: Title Screen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    237572
@@ -838,9 +838,9 @@
   "id": "SYSDIR/EBOOT.BIN:2814b0",
   "box": "interface",
   "jp": "%d％",
-  "en": "",
+  "en": "%d pct",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    240652
@@ -850,9 +850,9 @@
   "id": "SYSDIR/EBOOT.BIN:2814b8",
   "box": "interface",
   "jp": "○ : 次へ × : 戻る",
-  "en": "",
+  "en": "○: Next ×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    241676
@@ -862,9 +862,9 @@
   "id": "SYSDIR/EBOOT.BIN:2814cc",
   "box": "interface",
   "jp": "○× : 戻る",
-  "en": "",
+  "en": "○/×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    241700
@@ -874,9 +874,9 @@
   "id": "SYSDIR/EBOOT.BIN:2814d8",
   "box": "interface",
   "jp": "○ : 選択 × : ギャラリー選択へ戻る LR : キャラクター切り替え  ページ%d/%d",
-  "en": "",
+  "en": "○: Select ×: Gallery Menu L/R: Character Page %d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    241744
@@ -886,9 +886,9 @@
   "id": "SYSDIR/EBOOT.BIN:281668",
   "box": "interface",
   "jp": "◯：選択　×：キャンセル",
-  "en": "",
+  "en": "○: Select ×: Cancel",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    250788
@@ -898,9 +898,9 @@
   "id": "SYSDIR/EBOOT.BIN:28178c",
   "box": "interface",
   "jp": "？？？？？？？？",
-  "en": "",
+  "en": "????????",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    253756
@@ -910,9 +910,9 @@
   "id": "SYSDIR/EBOOT.BIN:2817a0",
   "box": "interface",
   "jp": "○ : 選択   × : ギャラリー選択へ戻る   ページ%d/%d",
-  "en": "",
+  "en": "○: Select   ×: Gallery Menu   Page %d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    254148
@@ -922,9 +922,9 @@
   "id": "SYSDIR/EBOOT.BIN:28187c",
   "box": "interface",
   "jp": "　僕らの旅 ～Endless World～",
-  "en": "",
+  "en": " Our Journey ~Endless World~",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713612
@@ -934,9 +934,9 @@
   "id": "SYSDIR/EBOOT.BIN:28189c",
   "box": "interface",
   "jp": "　陽だまりの中で",
-  "en": "",
+  "en": " In the Sunshine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713616
@@ -946,9 +946,9 @@
   "id": "SYSDIR/EBOOT.BIN:2818b0",
   "box": "interface",
   "jp": "　ちょっと待ってよ!",
-  "en": "",
+  "en": " Hey, Wait Up!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713620
@@ -958,9 +958,9 @@
   "id": "SYSDIR/EBOOT.BIN:2818c4",
   "box": "interface",
   "jp": "　火花散る、戦い",
-  "en": "",
+  "en": " Sparks Fly in Battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713624
@@ -970,9 +970,9 @@
   "id": "SYSDIR/EBOOT.BIN:2818d8",
   "box": "interface",
   "jp": "　Private Time",
-  "en": "",
+  "en": " Private Time",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713628
@@ -982,9 +982,9 @@
   "id": "SYSDIR/EBOOT.BIN:2818e8",
   "box": "interface",
   "jp": "　Phantom",
-  "en": "",
+  "en": " Phantom",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713632
@@ -994,9 +994,9 @@
   "id": "SYSDIR/EBOOT.BIN:2818f4",
   "box": "interface",
   "jp": "　In The Dark",
-  "en": "",
+  "en": " In The Dark",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713636
@@ -1006,9 +1006,9 @@
   "id": "SYSDIR/EBOOT.BIN:281904",
   "box": "interface",
   "jp": "　Hysteric Moon",
-  "en": "",
+  "en": " Hysteric Moon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713640
@@ -1018,9 +1018,9 @@
   "id": "SYSDIR/EBOOT.BIN:281914",
   "box": "interface",
   "jp": "　一緒にいようよ",
-  "en": "",
+  "en": " Let's Stay Together",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713644
@@ -1030,9 +1030,9 @@
   "id": "SYSDIR/EBOOT.BIN:281928",
   "box": "interface",
   "jp": "　激動",
-  "en": "",
+  "en": " Upheaval",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713648
@@ -1042,9 +1042,9 @@
   "id": "SYSDIR/EBOOT.BIN:281930",
   "box": "interface",
   "jp": "　Change for Future",
-  "en": "",
+  "en": " Change for Future",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713652
@@ -1054,9 +1054,9 @@
   "id": "SYSDIR/EBOOT.BIN:281944",
   "box": "interface",
   "jp": "　裁きの始まり",
-  "en": "",
+  "en": " The Judgment Begins",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713656
@@ -1066,9 +1066,9 @@
   "id": "SYSDIR/EBOOT.BIN:281954",
   "box": "interface",
   "jp": "　新たなる戦い",
-  "en": "",
+  "en": " A New Battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713660
@@ -1078,9 +1078,9 @@
   "id": "SYSDIR/EBOOT.BIN:281964",
   "box": "interface",
   "jp": "　Last Battle",
-  "en": "",
+  "en": " Last Battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713664
@@ -1090,9 +1090,9 @@
   "id": "SYSDIR/EBOOT.BIN:281974",
   "box": "interface",
   "jp": "　強敵出現",
-  "en": "",
+  "en": " A Mighty Foe Appears",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713668
@@ -1102,9 +1102,9 @@
   "id": "SYSDIR/EBOOT.BIN:281980",
   "box": "interface",
   "jp": "　インターミッション",
-  "en": "",
+  "en": " Intermission",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713672
@@ -1114,9 +1114,9 @@
   "id": "SYSDIR/EBOOT.BIN:281998",
   "box": "interface",
   "jp": "　Operation Success",
-  "en": "",
+  "en": " Operation Success",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713676
@@ -1126,9 +1126,9 @@
   "id": "SYSDIR/EBOOT.BIN:2819ac",
   "box": "interface",
   "jp": "　Operation Failure ",
-  "en": "",
+  "en": " Operation Failure",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713680
@@ -1138,9 +1138,9 @@
   "id": "SYSDIR/EBOOT.BIN:2819c4",
   "box": "interface",
   "jp": "　真夜中のお楽しみ",
-  "en": "",
+  "en": " Midnight Fun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713684
@@ -1150,9 +1150,9 @@
   "id": "SYSDIR/EBOOT.BIN:2819d8",
   "box": "interface",
   "jp": "　あなたのために…",
-  "en": "",
+  "en": " For You...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713688
@@ -1162,9 +1162,9 @@
   "id": "SYSDIR/EBOOT.BIN:2819ec",
   "box": "interface",
   "jp": "　大切な人",
-  "en": "",
+  "en": " Someone Dear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2713692
@@ -1174,9 +1174,9 @@
   "id": "SYSDIR/EBOOT.BIN:281a08",
   "box": "interface",
   "jp": "◯：再生　×：ギャラリーへ戻る　%s　ページ%d/%d",
-  "en": "",
+  "en": "○: Play ×: Gallery %s Page %d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    264200
@@ -1186,9 +1186,9 @@
   "id": "SYSDIR/EBOOT.BIN:281a38",
   "box": "interface",
   "jp": "□：ＢＧＭの停止　　",
-  "en": "",
+  "en": "□: Stop Music",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    264212
@@ -1198,9 +1198,9 @@
   "id": "SYSDIR/EBOOT.BIN:281a50",
   "box": "interface",
   "jp": "□：停止位置から再生",
-  "en": "",
+  "en": "□: Resume Music",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    264220
@@ -1438,9 +1438,9 @@
   "id": "SYSDIR/EBOOT.BIN:281d94",
   "box": "interface",
   "jp": "全て",
-  "en": "",
+  "en": "All",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714760
@@ -1474,9 +1474,9 @@
   "id": "SYSDIR/EBOOT.BIN:281dac",
   "box": "interface",
   "jp": "射撃",
-  "en": "",
+  "en": "Fire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714772
@@ -1486,9 +1486,9 @@
   "id": "SYSDIR/EBOOT.BIN:281db4",
   "box": "interface",
   "jp": "占領",
-  "en": "",
+  "en": "Capture",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714776
@@ -1498,9 +1498,9 @@
   "id": "SYSDIR/EBOOT.BIN:281dbc",
   "box": "interface",
   "jp": "変形",
-  "en": "",
+  "en": "Convert",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714780
@@ -1522,9 +1522,9 @@
   "id": "SYSDIR/EBOOT.BIN:281dd0",
   "box": "interface",
   "jp": "妨害",
-  "en": "",
+  "en": "Jam",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714788
@@ -1534,9 +1534,9 @@
   "id": "SYSDIR/EBOOT.BIN:281dd8",
   "box": "interface",
   "jp": "修復",
-  "en": "",
+  "en": "Rebuild",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714792
@@ -1570,9 +1570,9 @@
   "id": "SYSDIR/EBOOT.BIN:281df4",
   "box": "interface",
   "jp": "空挺",
-  "en": "",
+  "en": "Airdrop",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714804
@@ -1582,9 +1582,9 @@
   "id": "SYSDIR/EBOOT.BIN:281dfc",
   "box": "interface",
   "jp": "武装交換",
-  "en": "",
+  "en": "Change Loadout",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714808
@@ -1594,9 +1594,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e08",
   "box": "interface",
   "jp": "架橋",
-  "en": "",
+  "en": "Bridge",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714812
@@ -1606,9 +1606,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e10",
   "box": "interface",
   "jp": "トーチカ設営",
-  "en": "",
+  "en": "Build Pillbox",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714816
@@ -1630,9 +1630,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e2c",
   "box": "interface",
   "jp": "補給",
-  "en": "",
+  "en": "Resupply",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311736,
@@ -1703,9 +1703,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e6c",
   "box": "interface",
   "jp": "キャラクター選択",
-  "en": "",
+  "en": "Select Character",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2714848
@@ -1715,9 +1715,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e80",
   "box": "interface",
   "jp": "の鹵獲を行いました",
-  "en": "",
+  "en": ": Seized!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    310752
@@ -1727,9 +1727,9 @@
   "id": "SYSDIR/EBOOT.BIN:281e94",
   "box": "interface",
   "jp": "◯：選択　×：キャンセル　△：情報切替　□：メニュー　L/R：簡易部隊表",
-  "en": "",
+  "en": "○: Select ×: Cancel △: Info □: Menu L/R: Quick List",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311616
@@ -1739,9 +1739,9 @@
   "id": "SYSDIR/EBOOT.BIN:281edc",
   "box": "interface",
   "jp": "◯：選択　×：キャンセル　□：行動メニュー",
-  "en": "",
+  "en": "○: Select ×: Cancel □: Action Menu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311536
@@ -1751,9 +1751,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f08",
   "box": "interface",
   "jp": "昼",
-  "en": "",
+  "en": "Day",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311684
@@ -1763,9 +1763,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f0c",
   "box": "interface",
   "jp": "夜",
-  "en": "",
+  "en": "Night",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311696
@@ -1775,9 +1775,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f10",
   "box": "interface",
   "jp": "開始",
-  "en": "",
+  "en": "Start",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311708
@@ -1787,9 +1787,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f18",
   "box": "interface",
   "jp": "収入",
-  "en": "",
+  "en": "Income",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311724
@@ -1799,9 +1799,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f20",
   "box": "interface",
   "jp": "補充",
-  "en": "",
+  "en": "Reinforce",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311748
@@ -1811,9 +1811,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f28",
   "box": "interface",
   "jp": "行動",
-  "en": "",
+  "en": "Action",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311760
@@ -1823,9 +1823,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f30",
   "box": "interface",
   "jp": "生産",
-  "en": "",
+  "en": "Production",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311772
@@ -1835,9 +1835,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f38",
   "box": "interface",
   "jp": "終了",
-  "en": "",
+  "en": "End",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311784
@@ -1847,9 +1847,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f40",
   "box": "interface",
   "jp": "ターン：%03d/%03d %s",
-  "en": "",
+  "en": "Turn: %03d/%03d %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311876
@@ -1859,9 +1859,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f58",
   "box": "interface",
   "jp": "ターン：%03d/%03d",
-  "en": "",
+  "en": "Turn: %03d/%03d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    311952
@@ -1871,9 +1871,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f6c",
   "box": "interface",
   "jp": "　フェイズ：%s",
-  "en": "",
+  "en": " Phase: %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    312000
@@ -1883,9 +1883,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f7c",
   "box": "interface",
   "jp": "　軍資金：%u",
-  "en": "",
+  "en": " War Funds:%u",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    312032
@@ -1895,9 +1895,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f8c",
   "box": "interface",
   "jp": "　相場：%d%%",
-  "en": "",
+  "en": " Market: %d%%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    312084
@@ -1907,9 +1907,9 @@
   "id": "SYSDIR/EBOOT.BIN:281f9c",
   "box": "interface",
   "jp": "　収入：%d",
-  "en": "",
+  "en": " Income: %d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    312448,
@@ -1921,9 +1921,9 @@
   "id": "SYSDIR/EBOOT.BIN:281fa8",
   "box": "interface",
   "jp": "　地形回避率：%d%%",
-  "en": "",
+  "en": " Evasion: %d%%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    312632
@@ -1933,9 +1933,9 @@
   "id": "SYSDIR/EBOOT.BIN:281fbc",
   "box": "interface",
   "jp": "　視界：%d/%d/%d/%d/%d",
-  "en": "",
+  "en": " Sight: %d/%d/%d/%d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313040
@@ -1945,9 +1945,9 @@
   "id": "SYSDIR/EBOOT.BIN:281fd4",
   "box": "interface",
   "jp": "　視界：-/-/-/-/-",
-  "en": "",
+  "en": " Sight: -/-/-/-/-",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313076,
@@ -1958,9 +1958,9 @@
   "id": "SYSDIR/EBOOT.BIN:281fe8",
   "box": "interface",
   "jp": "　占領：%d/%d",
-  "en": "",
+  "en": " Capt: %d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313152
@@ -1970,9 +1970,9 @@
   "id": "SYSDIR/EBOOT.BIN:281ff8",
   "box": "interface",
   "jp": "　占領：1/1",
-  "en": "",
+  "en": " Capt: 1/1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313180,
@@ -1983,9 +1983,9 @@
   "id": "SYSDIR/EBOOT.BIN:282004",
   "box": "interface",
   "jp": "　建物：%d/%d",
-  "en": "",
+  "en": " Bldg: %d/%d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313436
@@ -1995,9 +1995,9 @@
   "id": "SYSDIR/EBOOT.BIN:282014",
   "box": "interface",
   "jp": "　建物：1/1",
-  "en": "",
+  "en": " Bldg: 1/1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    313464,
@@ -2008,9 +2008,9 @@
   "id": "SYSDIR/EBOOT.BIN:2825cc",
   "box": "interface",
   "jp": "ゲーム説明",
-  "en": "",
+  "en": "Game Basics",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715672
@@ -2020,9 +2020,9 @@
   "id": "SYSDIR/EBOOT.BIN:2825d8",
   "box": "interface",
   "jp": "画面説明",
-  "en": "",
+  "en": "Screen Guide",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715680
@@ -2032,9 +2032,9 @@
   "id": "SYSDIR/EBOOT.BIN:2825e4",
   "box": "interface",
   "jp": "ユニットコマンドの流れ",
-  "en": "",
+  "en": "Giving Orders",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715688
@@ -2044,9 +2044,9 @@
   "id": "SYSDIR/EBOOT.BIN:2825fc",
   "box": "interface",
   "jp": "視界",
-  "en": "",
+  "en": "Sight",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715696
@@ -2056,9 +2056,9 @@
   "id": "SYSDIR/EBOOT.BIN:282604",
   "box": "interface",
   "jp": "移動（陸、単純移動）",
-  "en": "",
+  "en": "Moving (Land)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715704
@@ -2068,9 +2068,9 @@
   "id": "SYSDIR/EBOOT.BIN:28261c",
   "box": "interface",
   "jp": "攻撃",
-  "en": "",
+  "en": "Attacking",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715712
@@ -2080,9 +2080,9 @@
   "id": "SYSDIR/EBOOT.BIN:282624",
   "box": "interface",
   "jp": "移動（空、単純移動）",
-  "en": "",
+  "en": "Moving (Air)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715720
@@ -2092,9 +2092,9 @@
   "id": "SYSDIR/EBOOT.BIN:28263c",
   "box": "interface",
   "jp": "部隊の配置",
-  "en": "",
+  "en": "Deploying Units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715728
@@ -2104,9 +2104,9 @@
   "id": "SYSDIR/EBOOT.BIN:28264c",
   "box": "interface",
   "jp": "搭載＆降車",
-  "en": "",
+  "en": "Load & Unload",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715800
@@ -2142,9 +2142,9 @@
   "id": "SYSDIR/EBOOT.BIN:282668",
   "box": "interface",
   "jp": "破壊",
-  "en": "",
+  "en": "Destroy",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715824
@@ -2193,9 +2193,9 @@
   "id": "SYSDIR/EBOOT.BIN:282688",
   "box": "interface",
   "jp": "収納",
-  "en": "",
+  "en": "Garrison",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715856
@@ -2257,9 +2257,9 @@
   "id": "SYSDIR/EBOOT.BIN:2826bc",
   "box": "interface",
   "jp": "兵器詳細情報",
-  "en": "",
+  "en": "Unit Details",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715960
@@ -2269,9 +2269,9 @@
   "id": "SYSDIR/EBOOT.BIN:2826cc",
   "box": "interface",
   "jp": "高度などの説明",
-  "en": "",
+  "en": "Altitude & More",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715968
@@ -2281,9 +2281,9 @@
   "id": "SYSDIR/EBOOT.BIN:2826dc",
   "box": "interface",
   "jp": "シングルマップ",
-  "en": "",
+  "en": "Single Maps",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2715976
@@ -2293,9 +2293,9 @@
   "id": "SYSDIR/EBOOT.BIN:282774",
   "box": "interface",
   "jp": "◯：選択　×：キャンセル　←/→：大項目　↑/↓：小項目",
-  "en": "",
+  "en": "○: Select ×: Cancel ←/→: Category ↑/↓: Item",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    328808
@@ -2305,9 +2305,9 @@
   "id": "SYSDIR/EBOOT.BIN:282818",
   "box": "interface",
   "jp": "(中立)",
-  "en": "",
+  "en": "(Neutral)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337148
@@ -2317,9 +2317,9 @@
   "id": "SYSDIR/EBOOT.BIN:282844",
   "box": "interface",
   "jp": "河川",
-  "en": "",
+  "en": "River",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337516
@@ -2329,9 +2329,9 @@
   "id": "SYSDIR/EBOOT.BIN:28284c",
   "box": "interface",
   "jp": "深河川",
-  "en": "",
+  "en": "Deep River",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337552
@@ -2341,9 +2341,9 @@
   "id": "SYSDIR/EBOOT.BIN:282854",
   "box": "interface",
   "jp": "凍結河川",
-  "en": "",
+  "en": "Frozen River",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337588
@@ -2353,9 +2353,9 @@
   "id": "SYSDIR/EBOOT.BIN:282860",
   "box": "interface",
   "jp": " (道路)",
-  "en": "",
+  "en": " (Road)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337696,
@@ -2366,9 +2366,9 @@
   "id": "SYSDIR/EBOOT.BIN:282868",
   "box": "interface",
   "jp": "線路",
-  "en": "",
+  "en": "Railway",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    337712,
@@ -2385,9 +2385,9 @@
   "id": "SYSDIR/EBOOT.BIN:2829b8",
   "box": "interface",
   "jp": "★%s★",
-  "en": "",
+  "en": "★%s★",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    351048
@@ -2433,9 +2433,9 @@
   "id": "SYSDIR/EBOOT.BIN:284244",
   "box": "interface",
   "jp": "ＸＸＸ",
-  "en": "",
+  "en": "XXX",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723624
@@ -2445,9 +2445,9 @@
   "id": "SYSDIR/EBOOT.BIN:28424c",
   "box": "interface",
   "jp": "　茜　",
-  "en": "",
+  "en": " Akane",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723628
@@ -2457,9 +2457,9 @@
   "id": "SYSDIR/EBOOT.BIN:284254",
   "box": "interface",
   "jp": "ミサキ",
-  "en": "",
+  "en": "Misaki",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723632
@@ -2469,9 +2469,9 @@
   "id": "SYSDIR/EBOOT.BIN:28425c",
   "box": "interface",
   "jp": "リーリア",
-  "en": "",
+  "en": "Ri-Ria",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723636
@@ -2481,9 +2481,9 @@
   "id": "SYSDIR/EBOOT.BIN:284268",
   "box": "interface",
   "jp": "祐　子",
-  "en": "",
+  "en": "Yuko",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723640
@@ -2493,9 +2493,9 @@
   "id": "SYSDIR/EBOOT.BIN:284270",
   "box": "interface",
   "jp": "エステル",
-  "en": "",
+  "en": "Estelle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723644
@@ -2505,9 +2505,9 @@
   "id": "SYSDIR/EBOOT.BIN:28427c",
   "box": "interface",
   "jp": "学　美",
-  "en": "",
+  "en": "Manabi",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723648
@@ -2517,9 +2517,9 @@
   "id": "SYSDIR/EBOOT.BIN:284284",
   "box": "interface",
   "jp": "ツカサ",
-  "en": "",
+  "en": "Tsukasa",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723652
@@ -2529,9 +2529,9 @@
   "id": "SYSDIR/EBOOT.BIN:28428c",
   "box": "interface",
   "jp": "　優　",
-  "en": "",
+  "en": " Yuu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723656
@@ -2541,9 +2541,9 @@
   "id": "SYSDIR/EBOOT.BIN:284294",
   "box": "interface",
   "jp": "ユーリア",
-  "en": "",
+  "en": "Yulia",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723660
@@ -2553,9 +2553,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842a0",
   "box": "interface",
   "jp": "昌　子",
-  "en": "",
+  "en": "Shoko",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723664
@@ -2565,9 +2565,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842a8",
   "box": "interface",
   "jp": "アリス",
-  "en": "",
+  "en": "Alice",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723668
@@ -2577,9 +2577,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842b0",
   "box": "interface",
   "jp": "マリナ",
-  "en": "",
+  "en": "Marina",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723672
@@ -2589,9 +2589,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842b8",
   "box": "interface",
   "jp": "アンネリーゼ",
-  "en": "",
+  "en": "Anneliese",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723676
@@ -2601,9 +2601,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842c8",
   "box": "interface",
   "jp": "アンネローゼ",
-  "en": "",
+  "en": "Annerose",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723680
@@ -2613,9 +2613,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842d8",
   "box": "interface",
   "jp": "リリア",
-  "en": "",
+  "en": "Lilia",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723684
@@ -2625,9 +2625,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842e0",
   "box": "interface",
   "jp": "メリッサ",
-  "en": "",
+  "en": "Melissa",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723688
@@ -2637,9 +2637,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842ec",
   "box": "interface",
   "jp": "ラルフ",
-  "en": "",
+  "en": "Ralf",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723692
@@ -2649,9 +2649,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842f4",
   "box": "interface",
   "jp": "リ　ナ",
-  "en": "",
+  "en": "Rina",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723696
@@ -2661,9 +2661,9 @@
   "id": "SYSDIR/EBOOT.BIN:2842fc",
   "box": "interface",
   "jp": "シオリ",
-  "en": "",
+  "en": "Shiori",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723700
@@ -2673,9 +2673,9 @@
   "id": "SYSDIR/EBOOT.BIN:284304",
   "box": "interface",
   "jp": "エリナ",
-  "en": "",
+  "en": "Elina",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723704
@@ -2685,9 +2685,9 @@
   "id": "SYSDIR/EBOOT.BIN:28430c",
   "box": "interface",
   "jp": "エレーナ",
-  "en": "",
+  "en": "Elena",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723708
@@ -2697,9 +2697,9 @@
   "id": "SYSDIR/EBOOT.BIN:284318",
   "box": "interface",
   "jp": "エシュロン",
-  "en": "",
+  "en": "Echelon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723712
@@ -2709,9 +2709,9 @@
   "id": "SYSDIR/EBOOT.BIN:284324",
   "box": "interface",
   "jp": "牟田口",
-  "en": "",
+  "en": "Mutaguchi",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723716
@@ -2721,9 +2721,9 @@
   "id": "SYSDIR/EBOOT.BIN:28432c",
   "box": "interface",
   "jp": "ツバサ",
-  "en": "",
+  "en": "Tsubasa",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723720
@@ -2733,9 +2733,9 @@
   "id": "SYSDIR/EBOOT.BIN:284334",
   "box": "interface",
   "jp": "伊　藤",
-  "en": "",
+  "en": "Ito",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723724
@@ -2745,9 +2745,9 @@
   "id": "SYSDIR/EBOOT.BIN:28433c",
   "box": "interface",
   "jp": "紅　葉",
-  "en": "",
+  "en": "Momiji",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723728
@@ -2757,9 +2757,9 @@
   "id": "SYSDIR/EBOOT.BIN:284344",
   "box": "interface",
   "jp": "本　多",
-  "en": "",
+  "en": "Honda",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723732
@@ -2769,9 +2769,9 @@
   "id": "SYSDIR/EBOOT.BIN:28434c",
   "box": "interface",
   "jp": "ハイン",
-  "en": "",
+  "en": "Hein",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723736
@@ -2781,9 +2781,9 @@
   "id": "SYSDIR/EBOOT.BIN:284354",
   "box": "interface",
   "jp": "ブラム",
-  "en": "",
+  "en": "Bram",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723740
@@ -2793,9 +2793,9 @@
   "id": "SYSDIR/EBOOT.BIN:28435c",
   "box": "interface",
   "jp": "ヘルモード",
-  "en": "",
+  "en": "Hermod",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723744
@@ -2805,9 +2805,9 @@
   "id": "SYSDIR/EBOOT.BIN:284368",
   "box": "interface",
   "jp": "ヴォルト",
-  "en": "",
+  "en": "Volt",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723748
@@ -2817,9 +2817,9 @@
   "id": "SYSDIR/EBOOT.BIN:284374",
   "box": "interface",
   "jp": "カエデ",
-  "en": "",
+  "en": "Kaede",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723752
@@ -2829,9 +2829,9 @@
   "id": "SYSDIR/EBOOT.BIN:28437c",
   "box": "interface",
   "jp": "シモン",
-  "en": "",
+  "en": "Simon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723756
@@ -2841,9 +2841,9 @@
   "id": "SYSDIR/EBOOT.BIN:284384",
   "box": "interface",
   "jp": "斉　藤",
-  "en": "",
+  "en": "Saito",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723760
@@ -2853,9 +2853,9 @@
   "id": "SYSDIR/EBOOT.BIN:28438c",
   "box": "interface",
   "jp": "ケイタ",
-  "en": "",
+  "en": "Keita",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723764
@@ -2865,9 +2865,9 @@
   "id": "SYSDIR/EBOOT.BIN:284394",
   "box": "interface",
   "jp": "アレク",
-  "en": "",
+  "en": "Alek",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723768
@@ -2877,9 +2877,9 @@
   "id": "SYSDIR/EBOOT.BIN:28439c",
   "box": "interface",
   "jp": "ミハイル",
-  "en": "",
+  "en": "Mikhail",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723772
@@ -2889,9 +2889,9 @@
   "id": "SYSDIR/EBOOT.BIN:2843a8",
   "box": "interface",
   "jp": "ユーリー",
-  "en": "",
+  "en": "Yuri",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723776
@@ -2901,9 +2901,9 @@
   "id": "SYSDIR/EBOOT.BIN:2843b4",
   "box": "interface",
   "jp": "ウィリアム",
-  "en": "",
+  "en": "William",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2723780
@@ -2913,9 +2913,9 @@
   "id": "SYSDIR/EBOOT.BIN:284418",
   "box": "interface",
   "jp": "↑/↓：移動　◯：音声再生　×：戻る",
-  "en": "",
+  "en": "↑/↓: Move ○: Play Voice ×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    551588
@@ -2938,9 +2938,9 @@
   "id": "SYSDIR/EBOOT.BIN:284610",
   "box": "interface",
   "jp": "不参戦",
-  "en": "",
+  "en": "Sit Out",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    565160
@@ -2950,9 +2950,9 @@
   "id": "SYSDIR/EBOOT.BIN:284678",
   "box": "interface",
   "jp": "◯：切り替え　×：戻る　START：確定",
-  "en": "",
+  "en": "○: Switch ×: Back START: Confirm",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    566500
@@ -2962,9 +2962,9 @@
   "id": "SYSDIR/EBOOT.BIN:2846d4",
   "box": "interface",
   "jp": "地形情報",
-  "en": "",
+  "en": "Terrain",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724616
@@ -2974,9 +2974,9 @@
   "id": "SYSDIR/EBOOT.BIN:2846e0",
   "box": "interface",
   "jp": "移動表",
-  "en": "",
+  "en": "Movement",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724620
@@ -2986,9 +2986,9 @@
   "id": "SYSDIR/EBOOT.BIN:2846e8",
   "box": "interface",
   "jp": "地形回避",
-  "en": "",
+  "en": "Evasion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724624
@@ -2998,9 +2998,9 @@
   "id": "SYSDIR/EBOOT.BIN:2846f4",
   "box": "interface",
   "jp": "輸送可能地形",
-  "en": "",
+  "en": "Transport",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724628
@@ -3010,9 +3010,9 @@
   "id": "SYSDIR/EBOOT.BIN:284704",
   "box": "interface",
   "jp": "０",
-  "en": "",
+  "en": "0",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724632
@@ -3022,9 +3022,9 @@
   "id": "SYSDIR/EBOOT.BIN:284708",
   "box": "interface",
   "jp": "１",
-  "en": "",
+  "en": "1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724636
@@ -3034,9 +3034,9 @@
   "id": "SYSDIR/EBOOT.BIN:28470c",
   "box": "interface",
   "jp": "２",
-  "en": "",
+  "en": "2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724640
@@ -3046,9 +3046,9 @@
   "id": "SYSDIR/EBOOT.BIN:284710",
   "box": "interface",
   "jp": "３",
-  "en": "",
+  "en": "3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724644
@@ -3058,9 +3058,9 @@
   "id": "SYSDIR/EBOOT.BIN:284714",
   "box": "interface",
   "jp": "４",
-  "en": "",
+  "en": "4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724648
@@ -3070,9 +3070,9 @@
   "id": "SYSDIR/EBOOT.BIN:284718",
   "box": "interface",
   "jp": "５",
-  "en": "",
+  "en": "5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724652
@@ -3082,9 +3082,9 @@
   "id": "SYSDIR/EBOOT.BIN:28471c",
   "box": "interface",
   "jp": "６",
-  "en": "",
+  "en": "6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724656
@@ -3094,9 +3094,9 @@
   "id": "SYSDIR/EBOOT.BIN:284720",
   "box": "interface",
   "jp": "７",
-  "en": "",
+  "en": "7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724660
@@ -3106,9 +3106,9 @@
   "id": "SYSDIR/EBOOT.BIN:284724",
   "box": "interface",
   "jp": "８",
-  "en": "",
+  "en": "8",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724664
@@ -3118,9 +3118,9 @@
   "id": "SYSDIR/EBOOT.BIN:284728",
   "box": "interface",
   "jp": "９",
-  "en": "",
+  "en": "9",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724668
@@ -3130,9 +3130,9 @@
   "id": "SYSDIR/EBOOT.BIN:28472c",
   "box": "interface",
   "jp": "━",
-  "en": "",
+  "en": "-",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724672
@@ -3142,9 +3142,9 @@
   "id": "SYSDIR/EBOOT.BIN:284730",
   "box": "interface",
   "jp": "×",
-  "en": "",
+  "en": "×",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724676
@@ -3154,9 +3154,9 @@
   "id": "SYSDIR/EBOOT.BIN:284734",
   "box": "interface",
   "jp": "○",
-  "en": "",
+  "en": "○",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724680
@@ -3166,9 +3166,9 @@
   "id": "SYSDIR/EBOOT.BIN:284738",
   "box": "interface",
   "jp": "自",
-  "en": "",
+  "en": "P",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724684
@@ -3178,9 +3178,9 @@
   "id": "SYSDIR/EBOOT.BIN:28473c",
   "box": "interface",
   "jp": "味",
-  "en": "",
+  "en": "F",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724688
@@ -3203,9 +3203,9 @@
   "id": "SYSDIR/EBOOT.BIN:284748",
   "box": "interface",
   "jp": "視界(高空)",
-  "en": "",
+  "en": "Sight High",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724696
@@ -3215,9 +3215,9 @@
   "id": "SYSDIR/EBOOT.BIN:284754",
   "box": "interface",
   "jp": "視界(低空)",
-  "en": "",
+  "en": "Sight Low",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724700
@@ -3227,9 +3227,9 @@
   "id": "SYSDIR/EBOOT.BIN:284760",
   "box": "interface",
   "jp": "視界(地上)",
-  "en": "",
+  "en": "Sight Land",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724704
@@ -3239,9 +3239,9 @@
   "id": "SYSDIR/EBOOT.BIN:28476c",
   "box": "interface",
   "jp": "視界(海上)",
-  "en": "",
+  "en": "Sight Sea",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724708
@@ -3251,9 +3251,9 @@
   "id": "SYSDIR/EBOOT.BIN:284778",
   "box": "interface",
   "jp": "視界(海中)",
-  "en": "",
+  "en": "Sight Sub",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724712
@@ -3263,9 +3263,9 @@
   "id": "SYSDIR/EBOOT.BIN:284784",
   "box": "interface",
   "jp": "占領耐久度",
-  "en": "",
+  "en": "Capture HP",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724716
@@ -3275,9 +3275,9 @@
   "id": "SYSDIR/EBOOT.BIN:284790",
   "box": "interface",
   "jp": "破壊耐久度",
-  "en": "",
+  "en": "Destr. HP",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724720
@@ -3313,9 +3313,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847ac",
   "box": "interface",
   "jp": "修理",
-  "en": "",
+  "en": "Repair",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724732
@@ -3325,9 +3325,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847b4",
   "box": "interface",
   "jp": "弾薬補給",
-  "en": "",
+  "en": "Rearm",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724736
@@ -3337,9 +3337,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847c0",
   "box": "interface",
   "jp": "燃料補給",
-  "en": "",
+  "en": "Refuel",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724740
@@ -3349,9 +3349,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847cc",
   "box": "interface",
   "jp": "隠蔽",
-  "en": "",
+  "en": "Conceal",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724744
@@ -3374,9 +3374,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847dc",
   "box": "interface",
   "jp": "ヘリ着陸",
-  "en": "",
+  "en": "Heli Land",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724752
@@ -3386,9 +3386,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847e8",
   "box": "interface",
   "jp": "VTOL着陸",
-  "en": "",
+  "en": "VTOL Land",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724756
@@ -3411,9 +3411,9 @@
   "id": "SYSDIR/EBOOT.BIN:2847fc",
   "box": "interface",
   "jp": "トーチカ",
-  "en": "",
+  "en": "Pillbox",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724764
@@ -3423,9 +3423,9 @@
   "id": "SYSDIR/EBOOT.BIN:284808",
   "box": "interface",
   "jp": "道路",
-  "en": "",
+  "en": "Road",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724768
@@ -3435,9 +3435,9 @@
   "id": "SYSDIR/EBOOT.BIN:284810",
   "box": "interface",
   "jp": "高空",
-  "en": "",
+  "en": "High Alt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724772
@@ -3447,9 +3447,9 @@
   "id": "SYSDIR/EBOOT.BIN:284818",
   "box": "interface",
   "jp": "低空",
-  "en": "",
+  "en": "Low Alt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724776
@@ -3459,9 +3459,9 @@
   "id": "SYSDIR/EBOOT.BIN:284820",
   "box": "interface",
   "jp": "キャタピラＡ",
-  "en": "",
+  "en": "Tracked A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724780
@@ -3471,9 +3471,9 @@
   "id": "SYSDIR/EBOOT.BIN:284830",
   "box": "interface",
   "jp": "キャタピラＢ",
-  "en": "",
+  "en": "Tracked B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724784
@@ -3483,9 +3483,9 @@
   "id": "SYSDIR/EBOOT.BIN:284840",
   "box": "interface",
   "jp": "キャタピラＣ",
-  "en": "",
+  "en": "Tracked C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724788
@@ -3495,9 +3495,9 @@
   "id": "SYSDIR/EBOOT.BIN:284850",
   "box": "interface",
   "jp": "車両Ａ",
-  "en": "",
+  "en": "Wheeled A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724792
@@ -3507,9 +3507,9 @@
   "id": "SYSDIR/EBOOT.BIN:284858",
   "box": "interface",
   "jp": "車両Ｂ",
-  "en": "",
+  "en": "Wheeled B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724796
@@ -3519,9 +3519,9 @@
   "id": "SYSDIR/EBOOT.BIN:284860",
   "box": "interface",
   "jp": "車両Ｃ",
-  "en": "",
+  "en": "Wheeled C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724800
@@ -3531,9 +3531,9 @@
   "id": "SYSDIR/EBOOT.BIN:284868",
   "box": "interface",
   "jp": "歩兵",
-  "en": "",
+  "en": "Infantry",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724804
@@ -3543,9 +3543,9 @@
   "id": "SYSDIR/EBOOT.BIN:284870",
   "box": "interface",
   "jp": "山岳歩兵",
-  "en": "",
+  "en": "Mtn. Inf.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724808
@@ -3555,9 +3555,9 @@
   "id": "SYSDIR/EBOOT.BIN:28487c",
   "box": "interface",
   "jp": "海兵隊",
-  "en": "",
+  "en": "Marines",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724812
@@ -3567,9 +3567,9 @@
   "id": "SYSDIR/EBOOT.BIN:284884",
   "box": "interface",
   "jp": "ホバークラフト",
-  "en": "",
+  "en": "Hovercraft",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724816,
@@ -3580,9 +3580,9 @@
   "id": "SYSDIR/EBOOT.BIN:284894",
   "box": "interface",
   "jp": "海上Ａ",
-  "en": "",
+  "en": "Naval A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724820
@@ -3592,9 +3592,9 @@
   "id": "SYSDIR/EBOOT.BIN:28489c",
   "box": "interface",
   "jp": "海上Ｂ",
-  "en": "",
+  "en": "Naval B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724824
@@ -3604,9 +3604,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848a4",
   "box": "interface",
   "jp": "海上Ｃ",
-  "en": "",
+  "en": "Naval C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724828
@@ -3616,9 +3616,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848ac",
   "box": "interface",
   "jp": "海中Ａ",
-  "en": "",
+  "en": "Subsea A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724832
@@ -3628,9 +3628,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848b4",
   "box": "interface",
   "jp": "海中Ｂ",
-  "en": "",
+  "en": "Subsea B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724836
@@ -3640,9 +3640,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848bc",
   "box": "interface",
   "jp": "輸送機",
-  "en": "",
+  "en": "Transport",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724840
@@ -3652,9 +3652,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848c4",
   "box": "interface",
   "jp": "輸送ヘリ",
-  "en": "",
+  "en": "Cargo Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724844
@@ -3664,9 +3664,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848d0",
   "box": "interface",
   "jp": "歩兵戦闘車",
-  "en": "",
+  "en": "IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724848
@@ -3676,9 +3676,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848dc",
   "box": "interface",
   "jp": "兵員輸送車",
-  "en": "",
+  "en": "APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724852
@@ -3688,9 +3688,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848e8",
   "box": "interface",
   "jp": "空母",
-  "en": "",
+  "en": "Carrier",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724856
@@ -3700,9 +3700,9 @@
   "id": "SYSDIR/EBOOT.BIN:2848f0",
   "box": "interface",
   "jp": "ヘリ空母／空",
-  "en": "",
+  "en": "HeliCV:Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724860
@@ -3712,9 +3712,9 @@
   "id": "SYSDIR/EBOOT.BIN:284900",
   "box": "interface",
   "jp": "ヘリ空母／陸",
-  "en": "",
+  "en": "HeliCV:Gnd",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724864
@@ -3724,9 +3724,9 @@
   "id": "SYSDIR/EBOOT.BIN:284910",
   "box": "interface",
   "jp": "揚陸艦／空",
-  "en": "",
+  "en": "Amph:Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724868
@@ -3736,9 +3736,9 @@
   "id": "SYSDIR/EBOOT.BIN:28491c",
   "box": "interface",
   "jp": "揚陸艦／陸",
-  "en": "",
+  "en": "Amph:Gnd",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724872
@@ -3748,9 +3748,9 @@
   "id": "SYSDIR/EBOOT.BIN:284928",
   "box": "interface",
   "jp": "輸送艦",
-  "en": "",
+  "en": "Cargo Ship",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2724880
@@ -3760,9 +3760,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ac4",
   "box": "interface",
   "jp": "ウィンドウ設定",
-  "en": "",
+  "en": "Window Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725432
@@ -3772,9 +3772,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ad4",
   "box": "interface",
   "jp": "サウンド設定",
-  "en": "",
+  "en": "Sound Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725436,
@@ -3785,9 +3785,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ae4",
   "box": "interface",
   "jp": "マップ表示設定",
-  "en": "",
+  "en": "Map Display Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725440
@@ -3797,9 +3797,9 @@
   "id": "SYSDIR/EBOOT.BIN:284af4",
   "box": "interface",
   "jp": "確認ウィンドウ",
-  "en": "",
+  "en": "Confirmation Windows",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725444
@@ -3809,9 +3809,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b04",
   "box": "interface",
   "jp": "戦闘表示設定",
-  "en": "",
+  "en": "Battle Display Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725448
@@ -3821,9 +3821,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b14",
   "box": "interface",
   "jp": "その他の表示設定",
-  "en": "",
+  "en": "Other Display Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725456
@@ -3833,9 +3833,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b28",
   "box": "interface",
   "jp": "ルール設定",
-  "en": "",
+  "en": "Rule Settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725460
@@ -3845,9 +3845,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b34",
   "box": "interface",
   "jp": "画面エフェクト",
-  "en": "",
+  "en": "Screen Effects",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725464
@@ -3857,9 +3857,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b44",
   "box": "interface",
   "jp": "スキップモード",
-  "en": "",
+  "en": "Skip Mode",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725468
@@ -3869,9 +3869,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b58",
   "box": "interface",
   "jp": "メッセージウィンドウ",
-  "en": "",
+  "en": "Message Window",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725476
@@ -3881,9 +3881,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b70",
   "box": "interface",
   "jp": "オートモードスピード",
-  "en": "",
+  "en": "Auto Mode Speed",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725480
@@ -3893,9 +3893,9 @@
   "id": "SYSDIR/EBOOT.BIN:284b88",
   "box": "interface",
   "jp": "メッセージスピード",
-  "en": "",
+  "en": "Message Speed",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725484
@@ -3905,9 +3905,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ba4",
   "box": "interface",
   "jp": "効果音",
-  "en": "",
+  "en": "Sound Effects",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725492
@@ -3917,9 +3917,9 @@
   "id": "SYSDIR/EBOOT.BIN:284bac",
   "box": "interface",
   "jp": "音声",
-  "en": "",
+  "en": "Voices",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725496
@@ -3929,9 +3929,9 @@
   "id": "SYSDIR/EBOOT.BIN:284bb4",
   "box": "interface",
   "jp": "その他女性ボイス",
-  "en": "",
+  "en": "Other Females",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725500
@@ -3941,9 +3941,9 @@
   "id": "SYSDIR/EBOOT.BIN:284bc8",
   "box": "interface",
   "jp": "その他男性ボイス",
-  "en": "",
+  "en": "Other Males",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725504
@@ -3953,9 +3953,9 @@
   "id": "SYSDIR/EBOOT.BIN:284bdc",
   "box": "interface",
   "jp": "機数の表示",
-  "en": "",
+  "en": "Show Strength",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725508
@@ -3965,9 +3965,9 @@
   "id": "SYSDIR/EBOOT.BIN:284be8",
   "box": "interface",
   "jp": "地形ラベルの表示",
-  "en": "",
+  "en": "Terrain Labels",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725512
@@ -3977,9 +3977,9 @@
   "id": "SYSDIR/EBOOT.BIN:284bfc",
   "box": "interface",
   "jp": "勝利条件ラベルの表示",
-  "en": "",
+  "en": "Victory Labels",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725516
@@ -3989,9 +3989,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c14",
   "box": "interface",
   "jp": "戦闘地点へ移動",
-  "en": "",
+  "en": "Go to Battles",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725520
@@ -4001,9 +4001,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c24",
   "box": "interface",
   "jp": "HEX枠の表示",
-  "en": "",
+  "en": "Hex Grid",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725524
@@ -4013,9 +4013,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c30",
   "box": "interface",
   "jp": "思考中マップ描画",
-  "en": "",
+  "en": "Show AI Moves",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725528
@@ -4025,9 +4025,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c44",
   "box": "interface",
   "jp": "移動確認を行う",
-  "en": "",
+  "en": "Confirm Moves",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725532
@@ -4037,9 +4037,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c54",
   "box": "interface",
   "jp": "収入報告を表示",
-  "en": "",
+  "en": "Income Report",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725536
@@ -4049,9 +4049,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c64",
   "box": "interface",
   "jp": "建物状態を表示",
-  "en": "",
+  "en": "Building Info",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725540
@@ -4061,9 +4061,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c74",
   "box": "interface",
   "jp": "誤射情報を表示",
-  "en": "",
+  "en": "Friendly Hits",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725544
@@ -4073,9 +4073,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c84",
   "box": "interface",
   "jp": "補給確認を行う",
-  "en": "",
+  "en": "Confirm Supply",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725548
@@ -4085,9 +4085,9 @@
   "id": "SYSDIR/EBOOT.BIN:284c94",
   "box": "interface",
   "jp": "戦闘シーンの表示",
-  "en": "",
+  "en": "Battle Scenes",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725552
@@ -4097,9 +4097,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ca8",
   "box": "interface",
   "jp": "戦闘表示条件",
-  "en": "",
+  "en": "Show Battles",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725556
@@ -4109,9 +4109,9 @@
   "id": "SYSDIR/EBOOT.BIN:284cb8",
   "box": "interface",
   "jp": "迎撃確認を行う",
-  "en": "",
+  "en": "Interceptions",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725560
@@ -4121,9 +4121,9 @@
   "id": "SYSDIR/EBOOT.BIN:284cc8",
   "box": "interface",
   "jp": "資金警告音の再生",
-  "en": "",
+  "en": "Funds Alarm",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725564
@@ -4133,9 +4133,9 @@
   "id": "SYSDIR/EBOOT.BIN:284cdc",
   "box": "interface",
   "jp": "カットイン演出",
-  "en": "",
+  "en": "Cut-Ins",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725572
@@ -4145,9 +4145,9 @@
   "id": "SYSDIR/EBOOT.BIN:284cec",
   "box": "interface",
   "jp": "部隊移動描画",
-  "en": "",
+  "en": "Move Animation",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725576
@@ -4157,9 +4157,9 @@
   "id": "SYSDIR/EBOOT.BIN:284cfc",
   "box": "interface",
   "jp": "ルール",
-  "en": "",
+  "en": "Rules",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725580
@@ -4169,9 +4169,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d04",
   "box": "interface",
   "jp": "[同盟陣営建物行動]",
-  "en": "",
+  "en": "[Allied Bldgs]",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725584
@@ -4194,9 +4194,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d20",
   "box": "interface",
   "jp": "補充/修理",
-  "en": "",
+  "en": "Reinf./Repair",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725592
@@ -4219,9 +4219,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d38",
   "box": "interface",
   "jp": "[建物関連]",
-  "en": "",
+  "en": "[Buildings]",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725600
@@ -4244,9 +4244,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d50",
   "box": "interface",
   "jp": "建物の破壊",
-  "en": "",
+  "en": "Destruction",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725608
@@ -4256,9 +4256,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d5c",
   "box": "interface",
   "jp": "首都の破壊",
-  "en": "",
+  "en": "Raze Capitals",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725612
@@ -4268,9 +4268,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d68",
   "box": "interface",
   "jp": "建物の補強",
-  "en": "",
+  "en": "Fortification",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725616
@@ -4280,9 +4280,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d74",
   "box": "interface",
   "jp": "[部隊関連]",
-  "en": "",
+  "en": "[Units]",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725620
@@ -4292,9 +4292,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d80",
   "box": "interface",
   "jp": "補給フェイズ",
-  "en": "",
+  "en": "Resupply Phase",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725624
@@ -4304,9 +4304,9 @@
   "id": "SYSDIR/EBOOT.BIN:284d90",
   "box": "interface",
   "jp": "スタック",
-  "en": "",
+  "en": "Stacking",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725628
@@ -4316,9 +4316,9 @@
   "id": "SYSDIR/EBOOT.BIN:284da0",
   "box": "interface",
   "jp": "ZOC発生に武器",
-  "en": "",
+  "en": "Armed ZOC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725636
@@ -4328,9 +4328,9 @@
   "id": "SYSDIR/EBOOT.BIN:284db0",
   "box": "interface",
   "jp": "索敵",
-  "en": "",
+  "en": "Recon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725640
@@ -4340,9 +4340,9 @@
   "id": "SYSDIR/EBOOT.BIN:284db8",
   "box": "interface",
   "jp": "索敵の階層化",
-  "en": "",
+  "en": "Layered Recon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725644
@@ -4365,9 +4365,9 @@
   "id": "SYSDIR/EBOOT.BIN:284dd0",
   "box": "interface",
   "jp": "疲労度",
-  "en": "",
+  "en": "Fatigue",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725652
@@ -4377,9 +4377,9 @@
   "id": "SYSDIR/EBOOT.BIN:284dd8",
   "box": "interface",
   "jp": "最低燃料消費",
-  "en": "",
+  "en": "Min. Fuel Use",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725656
@@ -4389,9 +4389,9 @@
   "id": "SYSDIR/EBOOT.BIN:284de8",
   "box": "interface",
   "jp": "迎撃",
-  "en": "",
+  "en": "Intercept",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725660
@@ -4401,9 +4401,9 @@
   "id": "SYSDIR/EBOOT.BIN:284df0",
   "box": "interface",
   "jp": "誤射",
-  "en": "",
+  "en": "Friendly Fire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725664
@@ -4413,9 +4413,9 @@
   "id": "SYSDIR/EBOOT.BIN:284df8",
   "box": "interface",
   "jp": "味方命中時の損害",
-  "en": "",
+  "en": "Ally Damage",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725668
@@ -4425,9 +4425,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e0c",
   "box": "interface",
   "jp": "包囲効果",
-  "en": "",
+  "en": "Encirclement",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725672
@@ -4437,9 +4437,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e18",
   "box": "interface",
   "jp": "先制間接攻撃",
-  "en": "",
+  "en": "Indirect First",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725676
@@ -4449,9 +4449,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e28",
   "box": "interface",
   "jp": "地上指定攻撃",
-  "en": "",
+  "en": "Target Ground",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725680
@@ -4461,9 +4461,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e44",
   "box": "interface",
   "jp": "押下中",
-  "en": "",
+  "en": "While Held",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725692
@@ -4473,9 +4473,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e4c",
   "box": "interface",
   "jp": "再入力まで",
-  "en": "",
+  "en": "Until Pressed",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725696
@@ -4485,9 +4485,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e58",
   "box": "interface",
   "jp": "既読",
-  "en": "",
+  "en": "Read Text",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    93880,
@@ -4514,9 +4514,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e68",
   "box": "interface",
   "jp": "大",
-  "en": "",
+  "en": "High",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725708
@@ -4526,9 +4526,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e6c",
   "box": "interface",
   "jp": "中",
-  "en": "",
+  "en": "Medium",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725712
@@ -4538,9 +4538,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e70",
   "box": "interface",
   "jp": "簡易表示",
-  "en": "",
+  "en": "Simple",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725716
@@ -4550,9 +4550,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e7c",
   "box": "interface",
   "jp": "リアルファイト",
-  "en": "",
+  "en": "Real Fight",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725720
@@ -4562,9 +4562,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e8c",
   "box": "interface",
   "jp": "自国戦闘のみ",
-  "en": "",
+  "en": "Own Battles",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725724
@@ -4574,9 +4574,9 @@
   "id": "SYSDIR/EBOOT.BIN:284e9c",
   "box": "interface",
   "jp": "全ての戦闘",
-  "en": "",
+  "en": "All Battles",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725728
@@ -4586,9 +4586,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ea8",
   "box": "interface",
   "jp": "通常",
-  "en": "",
+  "en": "Normal",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725732,
@@ -4599,9 +4599,9 @@
   "id": "SYSDIR/EBOOT.BIN:284eb0",
   "box": "interface",
   "jp": "高速",
-  "en": "",
+  "en": "Fast",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725736
@@ -4611,9 +4611,9 @@
   "id": "SYSDIR/EBOOT.BIN:284eb8",
   "box": "interface",
   "jp": "カスタム",
-  "en": "",
+  "en": "Custom",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725740
@@ -4623,9 +4623,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ec4",
   "box": "interface",
   "jp": "簡易",
-  "en": "",
+  "en": "Basic",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725744
@@ -4635,9 +4635,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ecc",
   "box": "interface",
   "jp": "上級",
-  "en": "",
+  "en": "Advanced",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725752
@@ -4647,9 +4647,9 @@
   "id": "SYSDIR/EBOOT.BIN:284ed4",
   "box": "interface",
   "jp": "あり",
-  "en": "",
+  "en": "On",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725756
@@ -4659,9 +4659,9 @@
   "id": "SYSDIR/EBOOT.BIN:284edc",
   "box": "interface",
   "jp": "なし",
-  "en": "",
+  "en": "Off",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2725760
@@ -4671,9 +4671,9 @@
   "id": "SYSDIR/EBOOT.BIN:285354",
   "box": "interface",
   "jp": "×：戻る　START：確定　L/R：項目の切り替え",
-  "en": "",
+  "en": "×: Back START: Confirm L/R: Switch Tab",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    592648
@@ -4683,9 +4683,9 @@
   "id": "SYSDIR/EBOOT.BIN:286468",
   "box": "interface",
   "jp": "全ての兵器からパーツを解除します。",
-  "en": "",
+  "en": "Remove the parts from all units.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2728396
@@ -4695,9 +4695,9 @@
   "id": "SYSDIR/EBOOT.BIN:28648c",
   "box": "interface",
   "jp": "兵器の売却を行うことができます。",
-  "en": "",
+  "en": "Sell units.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2728400
@@ -4707,9 +4707,9 @@
   "id": "SYSDIR/EBOOT.BIN:2864b0",
   "box": "interface",
   "jp": "パーツの売却を行うことができます。",
-  "en": "",
+  "en": "Sell parts.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2728404
@@ -4719,9 +4719,9 @@
   "id": "SYSDIR/EBOOT.BIN:2864d4",
   "box": "interface",
   "jp": "搭乗員の解雇を行うことができます。",
-  "en": "",
+  "en": "Dismiss crew members.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2728408
@@ -4731,9 +4731,9 @@
   "id": "SYSDIR/EBOOT.BIN:2865b4",
   "box": "interface",
   "jp": "要出撃",
-  "en": "",
+  "en": "Must Deploy",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    622000
@@ -4743,9 +4743,9 @@
   "id": "SYSDIR/EBOOT.BIN:2865c0",
   "box": "interface",
   "jp": "給与",
-  "en": "",
+  "en": "Salary",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    622064
@@ -4755,9 +4755,9 @@
   "id": "SYSDIR/EBOOT.BIN:2865c8",
   "box": "interface",
   "jp": "費用",
-  "en": "",
+  "en": "Cost",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    622096
@@ -4767,9 +4767,9 @@
   "id": "SYSDIR/EBOOT.BIN:2865d0",
   "box": "interface",
   "jp": "個数",
-  "en": "",
+  "en": "Quantity",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    622128
@@ -4779,9 +4779,9 @@
   "id": "SYSDIR/EBOOT.BIN:2865d8",
   "box": "interface",
   "jp": "価格",
-  "en": "",
+  "en": "Price",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    622160
@@ -4791,9 +4791,9 @@
   "id": "SYSDIR/EBOOT.BIN:286668",
   "box": "interface",
   "jp": "\n解雇します。よろしいですか？",
-  "en": "",
+  "en": "\\nDismiss them?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    631360
@@ -4803,9 +4803,9 @@
   "id": "SYSDIR/EBOOT.BIN:286688",
   "box": "interface",
   "jp": "\n売却します。よろしいですか？",
-  "en": "",
+  "en": "\\nSell this?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    632576,
@@ -4816,9 +4816,9 @@
   "id": "SYSDIR/EBOOT.BIN:2866a8",
   "box": "interface",
   "jp": "\n破棄します。よろしいですか？",
-  "en": "",
+  "en": "\\nDiscard this?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    632856
@@ -4828,9 +4828,9 @@
   "id": "SYSDIR/EBOOT.BIN:286708",
   "box": "interface",
   "jp": "○：決定　×：戻る",
-  "en": "",
+  "en": "○: OK ×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653240
@@ -4840,9 +4840,9 @@
   "id": "SYSDIR/EBOOT.BIN:28671c",
   "box": "interface",
   "jp": "←→：高度変更　○：選択　×：戻る　△：詳細情報　L/R：パック変更",
-  "en": "",
+  "en": "←→: Altitude ○: Select ×: Back △: Details L/R: Pack",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653348,
@@ -4854,9 +4854,9 @@
   "id": "SYSDIR/EBOOT.BIN:286760",
   "box": "interface",
   "jp": "○：選択　×：戻る　△：詳細情報　L/R：サブ情報",
-  "en": "",
+  "en": "○: Select ×: Back △: Details L/R: Sub Info",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653508,
@@ -4867,9 +4867,9 @@
   "id": "SYSDIR/EBOOT.BIN:286790",
   "box": "interface",
   "jp": "○：選択　×：戻る　L/R：サブ情報",
-  "en": "",
+  "en": "○: Select ×: Back L/R: Sub Info",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653468
@@ -4879,9 +4879,9 @@
   "id": "SYSDIR/EBOOT.BIN:2867b4",
   "box": "interface",
   "jp": "○：選択　×：降車　△：詳細情報　□：メニュー　L/R：サブ情報　START：出撃",
-  "en": "",
+  "en": "○: Select ×: Unload △: Details □: Menu L/R: Sub Info START: Deploy",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653628
@@ -4891,9 +4891,9 @@
   "id": "SYSDIR/EBOOT.BIN:286800",
   "box": "interface",
   "jp": "○：パーツ装着　×：戻る　△：詳細情報　L/R：サブ情報",
-  "en": "",
+  "en": "○: Equip Part ×: Back △: Details L/R: Sub Info",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653684,
@@ -4904,9 +4904,9 @@
   "id": "SYSDIR/EBOOT.BIN:286838",
   "box": "interface",
   "jp": "○：パーツ解除　×：戻る　△：詳細情報　L/R：サブ情報　START：決定",
-  "en": "",
+  "en": "○: Remove Part ×: Back △: Details L/R: Sub Info START: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653748
@@ -4916,9 +4916,9 @@
   "id": "SYSDIR/EBOOT.BIN:28687c",
   "box": "interface",
   "jp": "○：パーツ選択　×：戻る　△：詳細情報　L/R：サブ情報　START：決定",
-  "en": "",
+  "en": "○: Select Part ×: Back △: Details L/R: Sub Info START: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653780
@@ -4928,9 +4928,9 @@
   "id": "SYSDIR/EBOOT.BIN:2868c0",
   "box": "interface",
   "jp": "←→：高度変更　○：兵器購入　×：戻る　△：詳細情報　L/R：パック変更",
-  "en": "",
+  "en": "←→: Altitude ○: Buy Unit ×: Back △: Details L/R: Pack",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    653840
@@ -4940,9 +4940,9 @@
   "id": "SYSDIR/EBOOT.BIN:286908",
   "box": "interface",
   "jp": "○：パーツ解除　△：詳細情報　L/R：サブ情報　START：決定",
-  "en": "",
+  "en": "○: Remove Part △: Details L/R: Sub Info START: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    654024
@@ -4952,9 +4952,9 @@
   "id": "SYSDIR/EBOOT.BIN:286944",
   "box": "interface",
   "jp": "○：パーツ選択　△：詳細情報　L/R：サブ情報　START：決定",
-  "en": "",
+  "en": "○: Select Part △: Details L/R: Sub Info START: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    654056
@@ -4977,9 +4977,9 @@
   "id": "SYSDIR/EBOOT.BIN:286b34",
   "box": "interface",
   "jp": "運営費",
-  "en": "",
+  "en": "Upkeep",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    660104
@@ -4989,9 +4989,9 @@
   "id": "SYSDIR/EBOOT.BIN:286b3c",
   "box": "interface",
   "jp": "軍資金",
-  "en": "",
+  "en": "War Funds",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    660124
@@ -5001,9 +5001,9 @@
   "id": "SYSDIR/EBOOT.BIN:286b44",
   "box": "interface",
   "jp": "相場",
-  "en": "",
+  "en": "Market Rate",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    660144
@@ -5013,9 +5013,9 @@
   "id": "SYSDIR/EBOOT.BIN:286b50",
   "box": "interface",
   "jp": "%5d％",
-  "en": "",
+  "en": "%5d pct",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    660416
@@ -5025,9 +5025,9 @@
   "id": "SYSDIR/EBOOT.BIN:286c98",
   "box": "interface",
   "jp": "○：決定　×：キャンセル　△：最大　□：最小",
-  "en": "",
+  "en": "○: OK ×: Cancel △: Max □: Min",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    667804
@@ -5050,9 +5050,9 @@
   "id": "SYSDIR/EBOOT.BIN:28714c",
   "box": "interface",
   "jp": "首都",
-  "en": "",
+  "en": "Capital",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731284
@@ -5062,9 +5062,9 @@
   "id": "SYSDIR/EBOOT.BIN:287154",
   "box": "interface",
   "jp": "大都市",
-  "en": "",
+  "en": "Large City",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731288
@@ -5074,9 +5074,9 @@
   "id": "SYSDIR/EBOOT.BIN:28715c",
   "box": "interface",
   "jp": "中都市",
-  "en": "",
+  "en": "Medium City",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731292
@@ -5086,9 +5086,9 @@
   "id": "SYSDIR/EBOOT.BIN:287164",
   "box": "interface",
   "jp": "小都市",
-  "en": "",
+  "en": "Small City",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731296
@@ -5098,9 +5098,9 @@
   "id": "SYSDIR/EBOOT.BIN:28716c",
   "box": "interface",
   "jp": "空軍基地",
-  "en": "",
+  "en": "Air Base",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731300
@@ -5110,9 +5110,9 @@
   "id": "SYSDIR/EBOOT.BIN:287178",
   "box": "interface",
   "jp": "空港",
-  "en": "",
+  "en": "Airport",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731304
@@ -5122,9 +5122,9 @@
   "id": "SYSDIR/EBOOT.BIN:287180",
   "box": "interface",
   "jp": "陸軍基地",
-  "en": "",
+  "en": "Army Base",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731308
@@ -5134,9 +5134,9 @@
   "id": "SYSDIR/EBOOT.BIN:28718c",
   "box": "interface",
   "jp": "工場",
-  "en": "",
+  "en": "Factory",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731312
@@ -5146,9 +5146,9 @@
   "id": "SYSDIR/EBOOT.BIN:287194",
   "box": "interface",
   "jp": "海軍基地",
-  "en": "",
+  "en": "Naval Base",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731316
@@ -5158,9 +5158,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871a0",
   "box": "interface",
   "jp": "港",
-  "en": "",
+  "en": "Port",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731320
@@ -5170,9 +5170,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871a4",
   "box": "interface",
   "jp": "レーダー基地",
-  "en": "",
+  "en": "Radar Base",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731324
@@ -5182,9 +5182,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871b4",
   "box": "interface",
   "jp": "要塞",
-  "en": "",
+  "en": "Fortress",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731328
@@ -5194,9 +5194,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871bc",
   "box": "interface",
   "jp": "研究施設",
-  "en": "",
+  "en": "Laboratory",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731332
@@ -5206,9 +5206,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871c8",
   "box": "interface",
   "jp": "発電所",
-  "en": "",
+  "en": "Power Plant",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731336
@@ -5218,9 +5218,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871d0",
   "box": "interface",
   "jp": "油田",
-  "en": "",
+  "en": "Oil Field",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731340
@@ -5230,9 +5230,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871d8",
   "box": "interface",
   "jp": "ダム",
-  "en": "",
+  "en": "Dam",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731344
@@ -5242,9 +5242,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871e0",
   "box": "interface",
   "jp": "退避壕",
-  "en": "",
+  "en": "Shelter",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731348
@@ -5254,9 +5254,9 @@
   "id": "SYSDIR/EBOOT.BIN:2871e8",
   "box": "interface",
   "jp": "橋",
-  "en": "",
+  "en": "Bridge",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2731352
@@ -5409,9 +5409,9 @@
   "id": "SYSDIR/EBOOT.BIN:2876ec",
   "box": "interface",
   "jp": "○×：閉じる",
-  "en": "",
+  "en": "○/×: Close",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    759476
@@ -5421,9 +5421,9 @@
   "id": "SYSDIR/EBOOT.BIN:2876fc",
   "box": "interface",
   "jp": "　□ : 部隊破棄(%d/%d)",
-  "en": "",
+  "en": " □: Scrap Unit (%d/%d)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    759540
@@ -5433,9 +5433,9 @@
   "id": "SYSDIR/EBOOT.BIN:287a9c",
   "box": "interface",
   "jp": "さすが『紅き曙光』\nです～～～っ☆",
-  "en": "",
+  "en": "Wow, Crimson\\nDawn~~~! ☆",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2733352
@@ -5445,9 +5445,9 @@
   "id": "SYSDIR/EBOOT.BIN:287ac0",
   "box": "interface",
   "jp": "やりましたね！\n隊長っ☆",
-  "en": "",
+  "en": "We did it,\\nCaptain! ☆",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2733356
@@ -5457,9 +5457,9 @@
   "id": "SYSDIR/EBOOT.BIN:287ad8",
   "box": "interface",
   "jp": "さすが隊長っ！\n頼りにしてます☆",
-  "en": "",
+  "en": "Nice, Captain!\\nI rely on you☆",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2733360
@@ -5469,9 +5469,9 @@
   "id": "SYSDIR/EBOOT.BIN:287af8",
   "box": "interface",
   "jp": "帰ったらちゃんと\n休んでくださいねっ",
-  "en": "",
+  "en": "Rest up once\\nwe get home!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2733364
@@ -5481,9 +5481,9 @@
   "id": "SYSDIR/EBOOT.BIN:287b1c",
   "box": "interface",
   "jp": "たぁいちょーぅ～～\nもう私だめですぅ",
-  "en": "",
+  "en": "Captaaain...\\nI'm done for...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2733368
@@ -5493,9 +5493,9 @@
   "id": "SYSDIR/EBOOT.BIN:287cc0",
   "box": "interface",
   "jp": "◯：決定　←→：キャラ選択　↑↓：階層移動　□：メニュー",
-  "en": "",
+  "en": "○: OK ←→: Character ↑↓: Change Floor □: Menu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    808112
@@ -5505,9 +5505,9 @@
   "id": "SYSDIR/EBOOT.BIN:287cfc",
   "box": "interface",
   "jp": "◯：進む　×：ウィンドウ消去　△：オート　R：スキップ　↑：ログ",
-  "en": "",
+  "en": "○: Next ×: Hide Window △: Auto R: Skip ↑: Log",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    808208
@@ -5517,9 +5517,9 @@
   "id": "SYSDIR/EBOOT.BIN:287d3c",
   "box": "interface",
   "jp": "◯：進む　×：ウィンドウ消去　△：オート　□：メニュー　R：スキップ　↑：ログ",
-  "en": "",
+  "en": "○: Next ×: Hide Window △: Auto □: Menu R: Skip ↑: Log",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    808240
@@ -5529,9 +5529,9 @@
   "id": "SYSDIR/EBOOT.BIN:287d8c",
   "box": "interface",
   "jp": "◯：進む　×：ウィンドウ消去　△：オート　R：スキップ",
-  "en": "",
+  "en": "○: Next ×: Hide Window △: Auto R: Skip",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    808276
@@ -5578,9 +5578,9 @@
   "id": "SYSDIR/EBOOT.BIN:28809c",
   "box": "interface",
   "jp": "◯：選択中の陣営の設定　×：マップ選択画面に戻る　START：マップ開始",
-  "en": "",
+  "en": "○: Set Up Army ×: Map Selection START: Begin Map",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734512
@@ -5590,9 +5590,9 @@
   "id": "SYSDIR/EBOOT.BIN:2880e0",
   "box": "interface",
   "jp": "◯：設定　×：キャンセル　□：決定",
-  "en": "",
+  "en": "○: Set ×: Cancel □: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734516
@@ -5615,9 +5615,9 @@
   "id": "SYSDIR/EBOOT.BIN:288118",
   "box": "interface",
   "jp": "Map既定",
-  "en": "",
+  "en": "Default",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734532
@@ -5627,9 +5627,9 @@
   "id": "SYSDIR/EBOOT.BIN:288120",
   "box": "interface",
   "jp": "バランス",
-  "en": "",
+  "en": "Balance",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734536
@@ -5639,9 +5639,9 @@
   "id": "SYSDIR/EBOOT.BIN:28812c",
   "box": "interface",
   "jp": "空戦重視",
-  "en": "",
+  "en": "Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734540
@@ -5651,9 +5651,9 @@
   "id": "SYSDIR/EBOOT.BIN:288138",
   "box": "interface",
   "jp": "陸戦重視",
-  "en": "",
+  "en": "Land",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734544
@@ -5663,9 +5663,9 @@
   "id": "SYSDIR/EBOOT.BIN:288144",
   "box": "interface",
   "jp": "海戦重視",
-  "en": "",
+  "en": "Naval",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734548
@@ -5675,9 +5675,9 @@
   "id": "SYSDIR/EBOOT.BIN:28816c",
   "box": "interface",
   "jp": "陽だまりの中で",
-  "en": "",
+  "en": "In the Sunshine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734556
@@ -5687,9 +5687,9 @@
   "id": "SYSDIR/EBOOT.BIN:28817c",
   "box": "interface",
   "jp": "ちょっと待ってよ!",
-  "en": "",
+  "en": "Hey, Wait Up!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734560
@@ -5699,9 +5699,9 @@
   "id": "SYSDIR/EBOOT.BIN:288190",
   "box": "interface",
   "jp": "火花散る、戦い",
-  "en": "",
+  "en": "Sparks Fly in Battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734564
@@ -5711,9 +5711,9 @@
   "id": "SYSDIR/EBOOT.BIN:2881d4",
   "box": "interface",
   "jp": "一緒にいようよ",
-  "en": "",
+  "en": "Let's Stay Together",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734584
@@ -5723,9 +5723,9 @@
   "id": "SYSDIR/EBOOT.BIN:2881e4",
   "box": "interface",
   "jp": "激動",
-  "en": "",
+  "en": "Upheaval",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734588
@@ -5735,9 +5735,9 @@
   "id": "SYSDIR/EBOOT.BIN:288200",
   "box": "interface",
   "jp": "裁きの始まり",
-  "en": "",
+  "en": "The Judgment Begins",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734596
@@ -5747,9 +5747,9 @@
   "id": "SYSDIR/EBOOT.BIN:288210",
   "box": "interface",
   "jp": "新たなる戦い",
-  "en": "",
+  "en": "A New Battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734600
@@ -5759,9 +5759,9 @@
   "id": "SYSDIR/EBOOT.BIN:28822c",
   "box": "interface",
   "jp": "強敵出現",
-  "en": "",
+  "en": "A Mighty Foe Appears",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734608
@@ -5771,9 +5771,9 @@
   "id": "SYSDIR/EBOOT.BIN:288238",
   "box": "interface",
   "jp": "インターミッション",
-  "en": "",
+  "en": "Intermission",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734612
@@ -5783,9 +5783,9 @@
   "id": "SYSDIR/EBOOT.BIN:288274",
   "box": "interface",
   "jp": "真夜中のお楽しみ",
-  "en": "",
+  "en": "Midnight Fun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734624
@@ -5795,9 +5795,9 @@
   "id": "SYSDIR/EBOOT.BIN:288288",
   "box": "interface",
   "jp": "あなたのために…",
-  "en": "",
+  "en": "For You...",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734628
@@ -5807,9 +5807,9 @@
   "id": "SYSDIR/EBOOT.BIN:28829c",
   "box": "interface",
   "jp": "大切な人",
-  "en": "",
+  "en": "Someone Dear",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734632
@@ -5819,9 +5819,9 @@
   "id": "SYSDIR/EBOOT.BIN:2882b8",
   "box": "interface",
   "jp": "侵攻重視",
-  "en": "",
+  "en": "Attack",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734644
@@ -5831,9 +5831,9 @@
   "id": "SYSDIR/EBOOT.BIN:2882c4",
   "box": "interface",
   "jp": "防御重視",
-  "en": "",
+  "en": "Defense",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734648
@@ -5843,9 +5843,9 @@
   "id": "SYSDIR/EBOOT.BIN:2882d0",
   "box": "interface",
   "jp": "攻防均等",
-  "en": "",
+  "en": "Even",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2734652
@@ -5855,9 +5855,9 @@
   "id": "SYSDIR/EBOOT.BIN:288334",
   "box": "interface",
   "jp": "資金",
-  "en": "",
+  "en": "Funds",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    835516
@@ -5867,9 +5867,9 @@
   "id": "SYSDIR/EBOOT.BIN:28833c",
   "box": "interface",
   "jp": "同盟設定",
-  "en": "",
+  "en": "Alliance",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    835548
@@ -5891,9 +5891,9 @@
   "id": "SYSDIR/EBOOT.BIN:2885b0",
   "box": "interface",
   "jp": "＜",
-  "en": "",
+  "en": "<",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    855188
@@ -5903,9 +5903,9 @@
   "id": "SYSDIR/EBOOT.BIN:2885b4",
   "box": "interface",
   "jp": "＞",
-  "en": "",
+  "en": ">",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    855220
@@ -5915,9 +5915,9 @@
   "id": "SYSDIR/EBOOT.BIN:288794",
   "box": "interface",
   "jp": "セーブを行ないます",
-  "en": "",
+  "en": "Save the game",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736312
@@ -5927,9 +5927,9 @@
   "id": "SYSDIR/EBOOT.BIN:2887a8",
   "box": "interface",
   "jp": "ロードを行ないます",
-  "en": "",
+  "en": "Load a saved game",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736316
@@ -5939,9 +5939,9 @@
   "id": "SYSDIR/EBOOT.BIN:2887bc",
   "box": "interface",
   "jp": "設定の変更を行ないます",
-  "en": "",
+  "en": "Change the settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736320
@@ -5951,9 +5951,9 @@
   "id": "SYSDIR/EBOOT.BIN:2887d4",
   "box": "interface",
   "jp": "全登場兵器の能力を確認できます",
-  "en": "",
+  "en": "View the stats of every unit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736324
@@ -5963,9 +5963,9 @@
   "id": "SYSDIR/EBOOT.BIN:2887f4",
   "box": "interface",
   "jp": "情報の確認を行なえます",
-  "en": "",
+  "en": "Check information",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736328
@@ -5975,9 +5975,9 @@
   "id": "SYSDIR/EBOOT.BIN:28880c",
   "box": "interface",
   "jp": "タイトル画面へ戻ります",
-  "en": "",
+  "en": "Return to the title screen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2736332
@@ -6130,9 +6130,9 @@
   "id": "SYSDIR/EBOOT.BIN:288ae0",
   "box": "interface",
   "jp": "　━━━━━　",
-  "en": "",
+  "en": " -----",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    898420
@@ -6142,9 +6142,9 @@
   "id": "SYSDIR/EBOOT.BIN:288af0",
   "box": "interface",
   "jp": "◯：次へ",
-  "en": "",
+  "en": "○: Next",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    904432
@@ -6154,9 +6154,9 @@
   "id": "SYSDIR/EBOOT.BIN:288ba0",
   "box": "interface",
   "jp": "L/R：武器変更　Ｘ：なし　◯：決定",
-  "en": "",
+  "en": "L/R: Change Weapon ×: None ○: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    905952
@@ -6166,9 +6166,9 @@
   "id": "SYSDIR/EBOOT.BIN:288bc4",
   "box": "interface",
   "jp": "L/R：武器変更　◯：決定",
-  "en": "",
+  "en": "L/R: Change Weapon ○: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    905988,
@@ -6250,9 +6250,9 @@
   "id": "SYSDIR/EBOOT.BIN:288c4c",
   "box": "interface",
   "jp": "  残り%d",
-  "en": "",
+  "en": "  %d left",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    917748,
@@ -6263,9 +6263,9 @@
   "id": "SYSDIR/EBOOT.BIN:288c58",
   "box": "interface",
   "jp": "L/R：武器変更　×：なし　◯：決定",
-  "en": "",
+  "en": "L/R: Change Weapon ×: None ○: OK",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    919860
@@ -6352,9 +6352,9 @@
   "id": "SYSDIR/EBOOT.BIN:28909c",
   "box": "interface",
   "jp": "収入%5d",
-  "en": "",
+  "en": "Income%5d",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    952784
@@ -6494,9 +6494,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894ac",
   "box": "interface",
   "jp": "夜間10%",
-  "en": "",
+  "en": "Night 10%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740396
@@ -6506,9 +6506,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894b4",
   "box": "interface",
   "jp": "夜間20%",
-  "en": "",
+  "en": "Night 20%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740400
@@ -6518,9 +6518,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894bc",
   "box": "interface",
   "jp": "夜間30%",
-  "en": "",
+  "en": "Night 30%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740404
@@ -6530,9 +6530,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894c4",
   "box": "interface",
   "jp": "夜間40%",
-  "en": "",
+  "en": "Night 40%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740408
@@ -6542,9 +6542,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894cc",
   "box": "interface",
   "jp": "夜間50%",
-  "en": "",
+  "en": "Night 50%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740412
@@ -6554,9 +6554,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894d4",
   "box": "interface",
   "jp": "夜間60%",
-  "en": "",
+  "en": "Night 60%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740416
@@ -6566,9 +6566,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894dc",
   "box": "interface",
   "jp": "夜間70%",
-  "en": "",
+  "en": "Night 70%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740420
@@ -6578,9 +6578,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894e4",
   "box": "interface",
   "jp": "夜間80%",
-  "en": "",
+  "en": "Night 80%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740424
@@ -6590,9 +6590,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894ec",
   "box": "interface",
   "jp": "夜間90%",
-  "en": "",
+  "en": "Night 90%",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740428
@@ -6602,9 +6602,9 @@
   "id": "SYSDIR/EBOOT.BIN:2894f4",
   "box": "interface",
   "jp": "夜間100%",
-  "en": "",
+  "en": "Night Max",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740432
@@ -6614,9 +6614,9 @@
   "id": "SYSDIR/EBOOT.BIN:289500",
   "box": "interface",
   "jp": "ステルス1",
-  "en": "",
+  "en": "Stealth 1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740436
@@ -6626,9 +6626,9 @@
   "id": "SYSDIR/EBOOT.BIN:28950c",
   "box": "interface",
   "jp": "ステルス2",
-  "en": "",
+  "en": "Stealth 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740440
@@ -6638,9 +6638,9 @@
   "id": "SYSDIR/EBOOT.BIN:289518",
   "box": "interface",
   "jp": "ステルス3",
-  "en": "",
+  "en": "Stealth 3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740444
@@ -6650,9 +6650,9 @@
   "id": "SYSDIR/EBOOT.BIN:289524",
   "box": "interface",
   "jp": "ステルス4",
-  "en": "",
+  "en": "Stealth 4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740448
@@ -6662,9 +6662,9 @@
   "id": "SYSDIR/EBOOT.BIN:289530",
   "box": "interface",
   "jp": "ステルス5",
-  "en": "",
+  "en": "Stealth 5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740452
@@ -6674,9 +6674,9 @@
   "id": "SYSDIR/EBOOT.BIN:28953c",
   "box": "interface",
   "jp": "ステルス6",
-  "en": "",
+  "en": "Stealth 6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740456
@@ -6686,9 +6686,9 @@
   "id": "SYSDIR/EBOOT.BIN:289548",
   "box": "interface",
   "jp": "ステルス7",
-  "en": "",
+  "en": "Stealth 7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740460
@@ -6698,9 +6698,9 @@
   "id": "SYSDIR/EBOOT.BIN:289554",
   "box": "interface",
   "jp": "ステルス8",
-  "en": "",
+  "en": "Stealth 8",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740464
@@ -6710,9 +6710,9 @@
   "id": "SYSDIR/EBOOT.BIN:289560",
   "box": "interface",
   "jp": "ステルス9",
-  "en": "",
+  "en": "Stealth 9",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740468
@@ -6722,9 +6722,9 @@
   "id": "SYSDIR/EBOOT.BIN:28956c",
   "box": "interface",
   "jp": "隠蔽1",
-  "en": "",
+  "en": "Conceal 1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740472
@@ -6734,9 +6734,9 @@
   "id": "SYSDIR/EBOOT.BIN:289574",
   "box": "interface",
   "jp": "隠蔽2",
-  "en": "",
+  "en": "Conceal 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740476
@@ -6746,9 +6746,9 @@
   "id": "SYSDIR/EBOOT.BIN:28957c",
   "box": "interface",
   "jp": "隠蔽3",
-  "en": "",
+  "en": "Conceal 3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740480
@@ -6758,9 +6758,9 @@
   "id": "SYSDIR/EBOOT.BIN:289584",
   "box": "interface",
   "jp": "隠蔽4",
-  "en": "",
+  "en": "Conceal 4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740484
@@ -6770,9 +6770,9 @@
   "id": "SYSDIR/EBOOT.BIN:28958c",
   "box": "interface",
   "jp": "隠蔽5",
-  "en": "",
+  "en": "Conceal 5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740488
@@ -6782,9 +6782,9 @@
   "id": "SYSDIR/EBOOT.BIN:289594",
   "box": "interface",
   "jp": "隠蔽6",
-  "en": "",
+  "en": "Conceal 6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740492
@@ -6794,9 +6794,9 @@
   "id": "SYSDIR/EBOOT.BIN:28959c",
   "box": "interface",
   "jp": "隠蔽7",
-  "en": "",
+  "en": "Conceal 7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740496
@@ -6806,9 +6806,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895a4",
   "box": "interface",
   "jp": "隠蔽8",
-  "en": "",
+  "en": "Conceal 8",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740500
@@ -6818,9 +6818,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895ac",
   "box": "interface",
   "jp": "隠蔽9",
-  "en": "",
+  "en": "Conceal 9",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740504
@@ -6830,9 +6830,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895b4",
   "box": "interface",
   "jp": "潜水1",
-  "en": "",
+  "en": "Dive 1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740508
@@ -6842,9 +6842,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895bc",
   "box": "interface",
   "jp": "潜水2",
-  "en": "",
+  "en": "Dive 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740512
@@ -6854,9 +6854,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895c4",
   "box": "interface",
   "jp": "潜水3",
-  "en": "",
+  "en": "Dive 3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740516
@@ -6866,9 +6866,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895cc",
   "box": "interface",
   "jp": "潜水4",
-  "en": "",
+  "en": "Dive 4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740520
@@ -6878,9 +6878,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895d4",
   "box": "interface",
   "jp": "潜水5",
-  "en": "",
+  "en": "Dive 5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740524
@@ -6890,9 +6890,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895dc",
   "box": "interface",
   "jp": "潜水6",
-  "en": "",
+  "en": "Dive 6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740528
@@ -6902,9 +6902,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895e4",
   "box": "interface",
   "jp": "潜水7",
-  "en": "",
+  "en": "Dive 7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740532
@@ -6914,9 +6914,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895ec",
   "box": "interface",
   "jp": "潜水8",
-  "en": "",
+  "en": "Dive 8",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740536
@@ -6926,9 +6926,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895f4",
   "box": "interface",
   "jp": "潜水9",
-  "en": "",
+  "en": "Dive 9",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740540
@@ -6938,9 +6938,9 @@
   "id": "SYSDIR/EBOOT.BIN:2895fc",
   "box": "interface",
   "jp": "装甲(硬)",
-  "en": "",
+  "en": "Armored",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740544
@@ -6950,9 +6950,9 @@
   "id": "SYSDIR/EBOOT.BIN:289608",
   "box": "interface",
   "jp": "装甲(軟)",
-  "en": "",
+  "en": "Soft",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740548
@@ -6962,9 +6962,9 @@
   "id": "SYSDIR/EBOOT.BIN:289614",
   "box": "interface",
   "jp": "搭載",
-  "en": "",
+  "en": "Carry",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740552
@@ -6974,9 +6974,9 @@
   "id": "SYSDIR/EBOOT.BIN:28961c",
   "box": "interface",
   "jp": "揚陸",
-  "en": "",
+  "en": "Landing",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740556
@@ -7025,9 +7025,9 @@
   "id": "SYSDIR/EBOOT.BIN:289684",
   "box": "interface",
   "jp": "自爆",
-  "en": "",
+  "en": "Suicide",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740608
@@ -7115,9 +7115,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896bc",
   "box": "interface",
   "jp": "補強",
-  "en": "",
+  "en": "Fortify",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740636
@@ -7140,9 +7140,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896cc",
   "box": "interface",
   "jp": "設営",
-  "en": "",
+  "en": "Build",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740644
@@ -7166,9 +7166,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896dc",
   "box": "interface",
   "jp": "地雷撤去",
-  "en": "",
+  "en": "Demine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740652
@@ -7178,9 +7178,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896e8",
   "box": "interface",
   "jp": "掃海",
-  "en": "",
+  "en": "Sweep",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740656
@@ -7190,9 +7190,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896f0",
   "box": "interface",
   "jp": "被補給(機)",
-  "en": "",
+  "en": "Sup:Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740660
@@ -7202,9 +7202,9 @@
   "id": "SYSDIR/EBOOT.BIN:2896fc",
   "box": "interface",
   "jp": "被補給(車)",
-  "en": "",
+  "en": "Sup:Veh",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740664
@@ -7214,9 +7214,9 @@
   "id": "SYSDIR/EBOOT.BIN:289708",
   "box": "interface",
   "jp": "被補給(艦)",
-  "en": "",
+  "en": "Sup:Sea",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740668
@@ -7226,9 +7226,9 @@
   "id": "SYSDIR/EBOOT.BIN:289714",
   "box": "interface",
   "jp": "搭載：航空",
-  "en": "",
+  "en": "Carry:Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740672
@@ -7238,9 +7238,9 @@
   "id": "SYSDIR/EBOOT.BIN:289720",
   "box": "interface",
   "jp": "搭載：ＶＴ",
-  "en": "",
+  "en": "Carry:VT",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740676
@@ -7250,9 +7250,9 @@
   "id": "SYSDIR/EBOOT.BIN:28972c",
   "box": "interface",
   "jp": "搭載：ヘリ",
-  "en": "",
+  "en": "Carry:Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740680
@@ -7262,9 +7262,9 @@
   "id": "SYSDIR/EBOOT.BIN:289738",
   "box": "interface",
   "jp": "搭載：重車",
-  "en": "",
+  "en": "Carry:HV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740684
@@ -7274,9 +7274,9 @@
   "id": "SYSDIR/EBOOT.BIN:289744",
   "box": "interface",
   "jp": "搭載：車両",
-  "en": "",
+  "en": "Carry:Veh",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740688
@@ -7286,9 +7286,9 @@
   "id": "SYSDIR/EBOOT.BIN:289750",
   "box": "interface",
   "jp": "搭載：軽車",
-  "en": "",
+  "en": "Carry:LV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740692
@@ -7298,9 +7298,9 @@
   "id": "SYSDIR/EBOOT.BIN:28975c",
   "box": "interface",
   "jp": "搭載：歩兵",
-  "en": "",
+  "en": "Carry:Inf",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740696
@@ -7310,9 +7310,9 @@
   "id": "SYSDIR/EBOOT.BIN:289768",
   "box": "interface",
   "jp": "搭載：ＬＣ",
-  "en": "",
+  "en": "Carry:LC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2740700
@@ -7322,9 +7322,9 @@
   "id": "SYSDIR/EBOOT.BIN:2897ec",
   "box": "interface",
   "jp": "◯：特殊効果　×：戻る",
-  "en": "",
+  "en": "○: Effects ×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    978556
@@ -7334,9 +7334,9 @@
   "id": "SYSDIR/EBOOT.BIN:289804",
   "box": "interface",
   "jp": "　L/R：pack切り替え",
-  "en": "",
+  "en": " L/R: Switch Pack",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    978564
@@ -7346,9 +7346,9 @@
   "id": "SYSDIR/EBOOT.BIN:289818",
   "box": "interface",
   "jp": "　△：変形",
-  "en": "",
+  "en": " △: Convert",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    978576
@@ -7358,9 +7358,9 @@
   "id": "SYSDIR/EBOOT.BIN:289824",
   "box": "interface",
   "jp": "　↑↓：兵器切り替え",
-  "en": "",
+  "en": " ↑↓: Switch Unit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    978588
@@ -7370,9 +7370,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899ac",
   "box": "interface",
   "jp": "要撃機",
-  "en": "",
+  "en": "Intercept.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741016
@@ -7382,9 +7382,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899b4",
   "box": "interface",
   "jp": "戦闘機",
-  "en": "",
+  "en": "Fighter",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741020
@@ -7394,9 +7394,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899bc",
   "box": "interface",
   "jp": "戦闘攻撃機",
-  "en": "",
+  "en": "Multirole",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741024
@@ -7406,9 +7406,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899c8",
   "box": "interface",
   "jp": "攻撃機",
-  "en": "",
+  "en": "Attacker",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741028
@@ -7418,9 +7418,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899d8",
   "box": "interface",
   "jp": "爆撃機",
-  "en": "",
+  "en": "Bomber",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741036
@@ -7430,9 +7430,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899e0",
   "box": "interface",
   "jp": "電子戦機",
-  "en": "",
+  "en": "EW Plane",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741040
@@ -7442,9 +7442,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899ec",
   "box": "interface",
   "jp": "早期警戒機",
-  "en": "",
+  "en": "AEW Plane",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741044
@@ -7454,9 +7454,9 @@
   "id": "SYSDIR/EBOOT.BIN:2899f8",
   "box": "interface",
   "jp": "偵察機",
-  "en": "",
+  "en": "Recon Jet",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741048
@@ -7466,9 +7466,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a00",
   "box": "interface",
   "jp": "対潜哨戒機",
-  "en": "",
+  "en": "ASW Plane",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741052
@@ -7491,9 +7491,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a14",
   "box": "interface",
   "jp": "給油機",
-  "en": "",
+  "en": "Tanker",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741060
@@ -7503,9 +7503,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a1c",
   "box": "interface",
   "jp": "弾道弾迎撃機",
-  "en": "",
+  "en": "ABM Plane",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741064
@@ -7515,9 +7515,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a2c",
   "box": "interface",
   "jp": "攻撃ﾍﾘ",
-  "en": "",
+  "en": "Atk. Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741068
@@ -7527,9 +7527,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a34",
   "box": "interface",
   "jp": "兵員輸送ﾍﾘ",
-  "en": "",
+  "en": "Troop Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741072
@@ -7539,9 +7539,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a40",
   "box": "interface",
   "jp": "大型輸送ﾍﾘ",
-  "en": "",
+  "en": "Heavy Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741076
@@ -7551,9 +7551,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a4c",
   "box": "interface",
   "jp": "偵察ﾍﾘ",
-  "en": "",
+  "en": "Scout Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741080
@@ -7563,9 +7563,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a54",
   "box": "interface",
   "jp": "対潜哨戒ﾍﾘ",
-  "en": "",
+  "en": "ASW Heli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741084,
@@ -7576,9 +7576,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a60",
   "box": "interface",
   "jp": "主力戦車",
-  "en": "",
+  "en": "MBT",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741092
@@ -7614,9 +7614,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a84",
   "box": "interface",
   "jp": "偵察車",
-  "en": "",
+  "en": "Recon Car",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741104
@@ -7626,9 +7626,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a8c",
   "box": "interface",
   "jp": "戦車駆逐車",
-  "en": "",
+  "en": "AT Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741108
@@ -7638,9 +7638,9 @@
   "id": "SYSDIR/EBOOT.BIN:289a98",
   "box": "interface",
   "jp": "自走砲",
-  "en": "",
+  "en": "SP Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741112
@@ -7650,9 +7650,9 @@
   "id": "SYSDIR/EBOOT.BIN:289aa0",
   "box": "interface",
   "jp": "牽引野砲",
-  "en": "",
+  "en": "Field Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741116
@@ -7662,9 +7662,9 @@
   "id": "SYSDIR/EBOOT.BIN:289aac",
   "box": "interface",
   "jp": "自走ﾛｹｯﾄ砲",
-  "en": "",
+  "en": "SP Rockets",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741120
@@ -7674,9 +7674,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ab8",
   "box": "interface",
   "jp": "対地ﾐｻｲﾙ車両",
-  "en": "",
+  "en": "SSM Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741124
@@ -7686,9 +7686,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ac8",
   "box": "interface",
   "jp": "対空車両",
-  "en": "",
+  "en": "AA Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741128
@@ -7698,9 +7698,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ad4",
   "box": "interface",
   "jp": "牽引対空砲",
-  "en": "",
+  "en": "Towed AA",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741132
@@ -7710,9 +7710,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ae0",
   "box": "interface",
   "jp": "自走対空ﾐｻｲﾙ",
-  "en": "",
+  "en": "SP SAM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741136
@@ -7722,9 +7722,9 @@
   "id": "SYSDIR/EBOOT.BIN:289af0",
   "box": "interface",
   "jp": "対空ﾐｻｲﾙ車両",
-  "en": "",
+  "en": "SAM Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741140
@@ -7734,9 +7734,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b00",
   "box": "interface",
   "jp": "対艦ﾐｻｲﾙ車両",
-  "en": "",
+  "en": "ASM Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741144
@@ -7746,9 +7746,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b10",
   "box": "interface",
   "jp": "弾道ﾐｻｲﾙ車両",
-  "en": "",
+  "en": "BM Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741148
@@ -7758,9 +7758,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b20",
   "box": "interface",
   "jp": "弾頭",
-  "en": "",
+  "en": "Warhead",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741152
@@ -7770,9 +7770,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b28",
   "box": "interface",
   "jp": "ﾚｰﾀﾞｰ車両",
-  "en": "",
+  "en": "Radar Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741156
@@ -7782,9 +7782,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b34",
   "box": "interface",
   "jp": "補給車",
-  "en": "",
+  "en": "Supply Trk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741160
@@ -7808,9 +7808,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b44",
   "box": "interface",
   "jp": "工作部隊",
-  "en": "",
+  "en": "Engineers",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741168
@@ -7820,9 +7820,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b50",
   "box": "interface",
   "jp": "司令部",
-  "en": "",
+  "en": "HQ",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741172
@@ -7832,9 +7832,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b58",
   "box": "interface",
   "jp": "戦艦",
-  "en": "",
+  "en": "Battleship",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741176
@@ -7844,9 +7844,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b60",
   "box": "interface",
   "jp": "ｲｰｼﾞｽ巡洋艦",
-  "en": "",
+  "en": "Aegis Cruiser",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741180
@@ -7856,9 +7856,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b6c",
   "box": "interface",
   "jp": "巡洋艦",
-  "en": "",
+  "en": "Cruiser",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741184
@@ -7868,9 +7868,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b74",
   "box": "interface",
   "jp": "ｲｰｼﾞｽ駆逐艦",
-  "en": "",
+  "en": "Aegis Destr.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741188
@@ -7880,9 +7880,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b80",
   "box": "interface",
   "jp": "駆逐艦",
-  "en": "",
+  "en": "Destroyer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741192
@@ -7892,9 +7892,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b88",
   "box": "interface",
   "jp": "ﾌﾘｹﾞｰﾄ",
-  "en": "",
+  "en": "Frigate",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741196
@@ -7904,9 +7904,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b90",
   "box": "interface",
   "jp": "ｺﾙﾍﾞｯﾄ",
-  "en": "",
+  "en": "Corvette",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741200
@@ -7916,9 +7916,9 @@
   "id": "SYSDIR/EBOOT.BIN:289b98",
   "box": "interface",
   "jp": "高速ﾐｻｲﾙ艇",
-  "en": "",
+  "en": "Missile Boat",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741204
@@ -7941,9 +7941,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bac",
   "box": "interface",
   "jp": "ﾍﾘ空母",
-  "en": "",
+  "en": "Heli CV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741212
@@ -7953,9 +7953,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bb4",
   "box": "interface",
   "jp": "揚陸艦",
-  "en": "",
+  "en": "Amphib",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741216
@@ -7965,9 +7965,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bbc",
   "box": "interface",
   "jp": "ﾎﾊﾞｰｸﾗﾌﾄ",
-  "en": "",
+  "en": "Hovercraft",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986900,
@@ -7991,9 +7991,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bd0",
   "box": "interface",
   "jp": "補給艦",
-  "en": "",
+  "en": "Tender",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741228
@@ -8003,9 +8003,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bd8",
   "box": "interface",
   "jp": "潜水艦",
-  "en": "",
+  "en": "Submarine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987120,
@@ -8016,9 +8016,9 @@
   "id": "SYSDIR/EBOOT.BIN:289be0",
   "box": "interface",
   "jp": "戦略型潜水艦",
-  "en": "",
+  "en": "SSBN",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741236
@@ -8028,9 +8028,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bf0",
   "box": "interface",
   "jp": "特殊潜航艇",
-  "en": "",
+  "en": "Midget Sub",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741240
@@ -8040,9 +8040,9 @@
   "id": "SYSDIR/EBOOT.BIN:289bfc",
   "box": "interface",
   "jp": "超高空",
-  "en": "",
+  "en": "Ultra High",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986740,
@@ -8081,9 +8081,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c14",
   "box": "interface",
   "jp": "キャタピラA",
-  "en": "",
+  "en": "Tracked A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741272
@@ -8093,9 +8093,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c20",
   "box": "interface",
   "jp": "キャタピラB",
-  "en": "",
+  "en": "Tracked B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741276
@@ -8105,9 +8105,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c2c",
   "box": "interface",
   "jp": "キャタピラC",
-  "en": "",
+  "en": "Tracked C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741280
@@ -8117,9 +8117,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c38",
   "box": "interface",
   "jp": "キャタピラD",
-  "en": "",
+  "en": "Tracked D",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741284
@@ -8129,9 +8129,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c44",
   "box": "interface",
   "jp": "キャタピラE",
-  "en": "",
+  "en": "Tracked E",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741288
@@ -8141,9 +8141,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c50",
   "box": "interface",
   "jp": "キャタピラF",
-  "en": "",
+  "en": "Tracked F",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741292
@@ -8153,9 +8153,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c5c",
   "box": "interface",
   "jp": "車両A",
-  "en": "",
+  "en": "Wheeled A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741296
@@ -8165,9 +8165,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c64",
   "box": "interface",
   "jp": "車両B",
-  "en": "",
+  "en": "Wheeled B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741300
@@ -8177,9 +8177,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c6c",
   "box": "interface",
   "jp": "車両C",
-  "en": "",
+  "en": "Wheeled C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741304
@@ -8189,9 +8189,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c74",
   "box": "interface",
   "jp": "列車",
-  "en": "",
+  "en": "Train",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741308
@@ -8201,9 +8201,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c7c",
   "box": "interface",
   "jp": "車両E",
-  "en": "",
+  "en": "Wheeled E",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741312
@@ -8213,9 +8213,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c84",
   "box": "interface",
   "jp": "歩兵A",
-  "en": "",
+  "en": "Infantry A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741316
@@ -8225,9 +8225,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c8c",
   "box": "interface",
   "jp": "歩兵B",
-  "en": "",
+  "en": "Infantry B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741320
@@ -8237,9 +8237,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c94",
   "box": "interface",
   "jp": "歩兵C",
-  "en": "",
+  "en": "Infantry C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741324
@@ -8249,9 +8249,9 @@
   "id": "SYSDIR/EBOOT.BIN:289c9c",
   "box": "interface",
   "jp": "海上A",
-  "en": "",
+  "en": "Naval A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741328
@@ -8261,9 +8261,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ca4",
   "box": "interface",
   "jp": "海上B",
-  "en": "",
+  "en": "Naval B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741332
@@ -8273,9 +8273,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cac",
   "box": "interface",
   "jp": "海上C",
-  "en": "",
+  "en": "Naval C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741336
@@ -8285,9 +8285,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cb4",
   "box": "interface",
   "jp": "海中A",
-  "en": "",
+  "en": "Undersea A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741340
@@ -8297,9 +8297,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cbc",
   "box": "interface",
   "jp": "海中B",
-  "en": "",
+  "en": "Undersea B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741344
@@ -8322,9 +8322,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cd4",
   "box": "interface",
   "jp": "ホバークラフトB",
-  "en": "",
+  "en": "Hovercraft B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741352
@@ -8334,9 +8334,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ce4",
   "box": "interface",
   "jp": "特殊",
-  "en": "",
+  "en": "Special",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741360
@@ -8346,9 +8346,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cec",
   "box": "interface",
   "jp": "地上",
-  "en": "",
+  "en": "Ground",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986776
@@ -8358,9 +8358,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cf4",
   "box": "interface",
   "jp": "海上",
-  "en": "",
+  "en": "Naval",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986788
@@ -8370,9 +8370,9 @@
   "id": "SYSDIR/EBOOT.BIN:289cfc",
   "box": "interface",
   "jp": "海中",
-  "en": "",
+  "en": "Undersea",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986800
@@ -8382,9 +8382,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d04",
   "box": "interface",
   "jp": "艦載機",
-  "en": "",
+  "en": "Carrier Air",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986812
@@ -8394,9 +8394,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d0c",
   "box": "interface",
   "jp": "ヘリ",
-  "en": "",
+  "en": "Helicopter",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986836
@@ -8406,9 +8406,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d14",
   "box": "interface",
   "jp": "重車両",
-  "en": "",
+  "en": "Heavy Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986848
@@ -8418,9 +8418,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d1c",
   "box": "interface",
   "jp": "車両",
-  "en": "",
+  "en": "Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986860
@@ -8430,9 +8430,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d24",
   "box": "interface",
   "jp": "軽車両",
-  "en": "",
+  "en": "Light Veh.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    986872
@@ -8442,9 +8442,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d2c",
   "box": "interface",
   "jp": "航空機",
-  "en": "",
+  "en": "Aircraft",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987080
@@ -8454,9 +8454,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d34",
   "box": "interface",
   "jp": "装甲硬",
-  "en": "",
+  "en": "Armored",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987096
@@ -8466,9 +8466,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d3c",
   "box": "interface",
   "jp": "艦船",
-  "en": "",
+  "en": "Ship",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987108
@@ -8478,9 +8478,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d44",
   "box": "interface",
   "jp": "装甲軟",
-  "en": "",
+  "en": "Soft",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987132
@@ -8490,9 +8490,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d4c",
   "box": "interface",
   "jp": "弾道ﾐｻｲﾙ",
-  "en": "",
+  "en": "Ballistic Msl",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987144
@@ -8502,9 +8502,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d58",
   "box": "interface",
   "jp": "巡航ﾐｻｲﾙ",
-  "en": "",
+  "en": "Cruise Msl",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    987156
@@ -8514,9 +8514,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d68",
   "box": "interface",
   "jp": "Ｅ",
-  "en": "",
+  "en": "E",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    988932
@@ -8526,9 +8526,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d6c",
   "box": "interface",
   "jp": "間",
-  "en": "",
+  "en": "I",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    988944
@@ -8538,9 +8538,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d74",
   "box": "interface",
   "jp": "◯ %s\n%s\n",
-  "en": "",
+  "en": "○ %s\\n%s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    990428
@@ -8550,9 +8550,9 @@
   "id": "SYSDIR/EBOOT.BIN:289d80",
   "box": "interface",
   "jp": "● %s\n%s\n",
-  "en": "",
+  "en": "◇ %s\\n%s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    991392
@@ -8562,9 +8562,9 @@
   "id": "SYSDIR/EBOOT.BIN:289e00",
   "box": "interface",
   "jp": "↑↓：上下移動　←→：ページアップ/ダウン　◯：選択　×：戻る",
-  "en": "",
+  "en": "↑↓: Move ←→: Page Up/Down ○: Select ×: Back",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    994176
@@ -8574,9 +8574,9 @@
   "id": "SYSDIR/EBOOT.BIN:289f54",
   "box": "interface",
   "jp": "このルールはストーリーモード中には変更できません",
-  "en": "",
+  "en": "This rule can't be changed\\nin Story Mode",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741880
@@ -8586,9 +8586,9 @@
   "id": "SYSDIR/EBOOT.BIN:289f88",
   "box": "interface",
   "jp": "シナリオが変更されたため、開始位置を巻き戻します",
-  "en": "",
+  "en": "The scenario was changed. Returning\\nto the starting position",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741884
@@ -8598,9 +8598,9 @@
   "id": "SYSDIR/EBOOT.BIN:289fbc",
   "box": "interface",
   "jp": "同盟中の国は不参戦にできません",
-  "en": "",
+  "en": "Allied nations\\ncan't sit out",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741888
@@ -8610,9 +8610,9 @@
   "id": "SYSDIR/EBOOT.BIN:289fdc",
   "box": "interface",
   "jp": "その設定は平和すぎます",
-  "en": "",
+  "en": "That's far too peaceful!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741892
@@ -8622,9 +8622,9 @@
   "id": "SYSDIR/EBOOT.BIN:289ff4",
   "box": "interface",
   "jp": "出撃しなければならないキャラクターが編制されていません",
-  "en": "",
+  "en": "A character who must deploy\\nhasn't been assigned to a unit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741896
@@ -8634,9 +8634,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a02c",
   "box": "interface",
   "jp": "オート移動で移動できませんでした",
-  "en": "",
+  "en": "Auto-move couldn't\\nreach its destination",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741900
@@ -8646,9 +8646,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a050",
   "box": "interface",
   "jp": "オート追尾目標部隊を見失いました",
-  "en": "",
+  "en": "Auto-follow has lost\\nits target unit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741904
@@ -8658,9 +8658,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a074",
   "box": "interface",
   "jp": "機雷原に進入しました",
-  "en": "",
+  "en": "Entered a naval minefield",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741908
@@ -8670,9 +8670,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a08c",
   "box": "interface",
   "jp": "機雷を除去しました",
-  "en": "",
+  "en": "Naval mines cleared",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741912
@@ -8682,9 +8682,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a0a0",
   "box": "interface",
   "jp": "敵部隊の迎撃に遭いました",
-  "en": "",
+  "en": "Intercepted by an enemy!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741916
@@ -8694,9 +8694,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a0bc",
   "box": "interface",
   "jp": "誤射が発生しました",
-  "en": "",
+  "en": "Friendly fire!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741920
@@ -8706,9 +8706,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a0d0",
   "box": "interface",
   "jp": "敵部隊に遭遇しました",
-  "en": "",
+  "en": "Enemy unit encountered!",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741924
@@ -8718,9 +8718,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a0e8",
   "box": "interface",
   "jp": "増援部隊が到着しました",
-  "en": "",
+  "en": "Reinforcements arrived",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741928
@@ -8730,9 +8730,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a100",
   "box": "interface",
   "jp": "地雷原に進入しました",
-  "en": "",
+  "en": "Entered a land minefield",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741932
@@ -8742,9 +8742,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a118",
   "box": "interface",
   "jp": "地雷を除去しました",
-  "en": "",
+  "en": "Land mines cleared",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741936
@@ -8754,9 +8754,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a12c",
   "box": "interface",
   "jp": "ミサイルが同盟領に着弾しました",
-  "en": "",
+  "en": "A missile has struck\\nallied territory",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741940
@@ -8766,9 +8766,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a14c",
   "box": "interface",
   "jp": "燃料切れで墜落しました",
-  "en": "",
+  "en": "Out of fuel: unit crashed",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741944
@@ -8778,9 +8778,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a164",
   "box": "interface",
   "jp": "輸送目標地点に到着しました",
-  "en": "",
+  "en": "Arrived at the transport\\ndestination",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741948
@@ -8790,9 +8790,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a180",
   "box": "interface",
   "jp": "現在のマップ設定では、このルールの変更はできません",
-  "en": "",
+  "en": "This rule can't be changed under\\nthe current map settings",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741952
@@ -8802,9 +8802,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a1b4",
   "box": "interface",
   "jp": "生産タイプ「SAGE」は\n一陣営しか設定ができない生産タイプです",
-  "en": "",
+  "en": "Only one army can use the\\n\"SAGE\" production type",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741956
@@ -8814,9 +8814,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a1f0",
   "box": "interface",
   "jp": "部隊数が多すぎます。SAGEに加入できません",
-  "en": "",
+  "en": "You have too many units\\nto join SAGE",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741960
@@ -8826,9 +8826,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a21c",
   "box": "interface",
   "jp": "要出撃隊員用の部隊が不足します",
-  "en": "",
+  "en": "Not enough units for the\\ncrew who must deploy",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741964
@@ -8838,9 +8838,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a23c",
   "box": "interface",
   "jp": "クイックセーブを行いました",
-  "en": "",
+  "en": "Quick save complete",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741968
@@ -8850,9 +8850,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a258",
   "box": "interface",
   "jp": "クイックロードを行いました",
-  "en": "",
+  "en": "Quick load complete",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741972
@@ -8862,9 +8862,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a274",
   "box": "interface",
   "jp": "軍資金が不足しています",
-  "en": "",
+  "en": "Not enough war funds",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741976
@@ -8886,9 +8886,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a2c8",
   "box": "interface",
   "jp": "SLG中にはルールの変更を行えません",
-  "en": "",
+  "en": "Rules can't be changed\\nduring a battle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741984
@@ -8898,9 +8898,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a2ec",
   "box": "interface",
   "jp": "配置部隊以下の設定は行えません",
-  "en": "",
+  "en": "Can't go below the number\\nof deployed units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741988
@@ -8910,9 +8910,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a30c",
   "box": "interface",
   "jp": "総陣営部隊数は最大５００です",
-  "en": "",
+  "en": "All armies combined are\\nlimited to 500 units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741992
@@ -8922,9 +8922,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a32c",
   "box": "interface",
   "jp": "部隊数が上限の99を超えるため降車できません",
-  "en": "",
+  "en": "Can't unload: this would exceed\\nthe limit of 99 units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2741996
@@ -8934,9 +8934,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a358",
   "box": "interface",
   "jp": "部隊数が80を超えるため出撃できません",
-  "en": "",
+  "en": "Can't deploy with more\\nthan 80 units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2742000
@@ -8946,9 +8946,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a380",
   "box": "interface",
   "jp": "生産上限に達しています",
-  "en": "",
+  "en": "Production limit reached",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2742004
@@ -8958,9 +8958,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a398",
   "box": "interface",
   "jp": "部隊数上限に達しています",
-  "en": "",
+  "en": "Unit limit reached",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2742008
@@ -8970,9 +8970,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a3b4",
   "box": "interface",
   "jp": "収納数が最大で生産が行えません",
-  "en": "",
+  "en": "Garrison is full.\\nCan't produce any more",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2742012
@@ -8982,9 +8982,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a47c",
   "box": "interface",
   "jp": "L/R：生産タイプの変更(%s)　SELECT：ソート(%s)",
-  "en": "",
+  "en": "L/R: Production Type (%s) SELECT: Sort (%s)",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1007496
@@ -8994,9 +8994,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a4ac",
   "box": "interface",
   "jp": "兵器タイプ",
-  "en": "",
+  "en": "Unit Type",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1007504
@@ -9006,9 +9006,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a4b8",
   "box": "interface",
   "jp": "兵器名称",
-  "en": "",
+  "en": "Unit Name",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1007516
@@ -9018,9 +9018,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a4c4",
   "box": "interface",
   "jp": "機数",
-  "en": "",
+  "en": "Strength",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1007528
@@ -9056,9 +9056,9 @@
   "id": "SYSDIR/EBOOT.BIN:28a7e4",
   "box": "interface",
   "jp": "マップデータの読み込みに\n失敗しました。",
-  "en": "",
+  "en": "Failed to load\\nthe map data.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1025284
@@ -9068,9 +9068,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ae84",
   "box": "interface",
   "jp": "エラー",
-  "en": "",
+  "en": "Error",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1047436
@@ -9080,9 +9080,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ae8c",
   "box": "interface",
   "jp": "クリアデータ",
-  "en": "",
+  "en": "Clear Data",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1047780
@@ -11300,9 +11300,9 @@
   "id": "SYSDIR/EBOOT.BIN:28bba0",
   "box": "interface",
   "jp": "民間人",
-  "en": "",
+  "en": "Civilian",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2747044
@@ -11312,9 +11312,9 @@
   "id": "SYSDIR/EBOOT.BIN:28bba8",
   "box": "interface",
   "jp": "　",
-  "en": "",
+  "en": " -",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1107448
@@ -11470,9 +11470,9 @@
   "id": "SYSDIR/EBOOT.BIN:28be28",
   "box": "interface",
   "jp": "一致する武装がみつかりませんでした。\n%s %s",
-  "en": "",
+  "en": "No matching weapon found.\\n%s %s",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1144452
@@ -11503,9 +11503,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cb58",
   "box": "interface",
   "jp": "新規ゲーム",
-  "en": "",
+  "en": "New Game",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1217944
@@ -11515,9 +11515,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ce08",
   "box": "interface",
   "jp": "%s との国境を越えます。\n不戦協定が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This crosses the border with %s.\\nBreak your non-aggression pact?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1243044
@@ -11527,9 +11527,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ce4c",
   "box": "interface",
   "jp": "確認",
-  "en": "",
+  "en": "Confirm",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1243048,
@@ -11545,9 +11545,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ce54",
   "box": "interface",
   "jp": "オート移動では移動経由地点は８地点までしか設定できません。",
-  "en": "",
+  "en": "Auto-move can have up to 8 waypoints.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1243644
@@ -11557,9 +11557,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ce90",
   "box": "interface",
   "jp": "注意",
-  "en": "",
+  "en": "Warning",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1243652
@@ -11569,9 +11569,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cea0",
   "box": "interface",
   "jp": "%s陣営領へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This attacks %s territory.\\nBreak your non-aggression pact?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1250940
@@ -11581,9 +11581,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cee8",
   "box": "interface",
   "jp": "同盟国の建物があります。\n射撃をおこなうと同盟が破棄されますがよろしいですか？",
-  "en": "",
+  "en": "There is an allied building here.\\nFire and break the alliance?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1251228
@@ -11593,9 +11593,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cf38",
   "box": "interface",
   "jp": "%s の建物へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This attacks a building of %s.\\nBreak your non-aggression pact?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1251348
@@ -11605,9 +11605,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cf80",
   "box": "interface",
   "jp": "同盟国の部隊へ攻撃を行います。\n締結している全ての同盟が破棄されます。よろしいですか？",
-  "en": "",
+  "en": "This attacks an allied unit and will\\nbreak all of your alliances. Proceed?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1251592
@@ -11617,9 +11617,9 @@
   "id": "SYSDIR/EBOOT.BIN:28cfd8",
   "box": "interface",
   "jp": "%s の部隊へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This attacks a unit of %s.\\nBreak your non-aggression pact?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1251688
@@ -11629,9 +11629,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d020",
   "box": "interface",
   "jp": "%s の部隊へ自爆攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This suicide-attacks a unit of %s.\\nBreak your non-aggression pact?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1253296
@@ -11641,9 +11641,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d06c",
   "box": "interface",
   "jp": "攻撃確認",
-  "en": "",
+  "en": "Confirm Attack",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1253340,
@@ -11654,9 +11654,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d078",
   "box": "interface",
   "jp": "%s の部隊へ自爆攻撃を行います。\n締結している全ての同盟が破棄されますが、よろしいですか？",
-  "en": "",
+  "en": "This suicide-attacks a unit of %s.\\nBreak all of your alliances?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1253420
@@ -11666,9 +11666,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d0d4",
   "box": "interface",
   "jp": "自爆攻撃を行います。\n最後の部隊ですがよろしいですか？",
-  "en": "",
+  "en": "Launch a suicide attack\\nwith your last unit?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1261204
@@ -11678,9 +11678,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d10c",
   "box": "interface",
   "jp": "自爆攻撃を行います。\n勝敗条件が設定されていますがよろしいですか？",
-  "en": "",
+  "en": "A win/loss condition is set on it.\\nLaunch a suicide attack anyway?",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1261248
@@ -11690,9 +11690,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d150",
   "box": "interface",
   "jp": "射撃可能まで、後 %d ターン必要です。",
-  "en": "",
+  "en": "Can't fire for another %d turn(s).",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1262292
@@ -11702,9 +11702,9 @@
   "id": "SYSDIR/EBOOT.BIN:28d178",
   "box": "interface",
   "jp": "報告",
-  "en": "",
+  "en": "Report",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1262332
@@ -11787,9 +11787,9 @@
   "id": "SYSDIR/EBOOT.BIN:28df04",
   "box": "interface",
   "jp": "部隊表",
-  "en": "",
+  "en": "Unit List",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2765256
@@ -11799,9 +11799,9 @@
   "id": "SYSDIR/EBOOT.BIN:28df34",
   "box": "interface",
   "jp": "部隊配置",
-  "en": "",
+  "en": "Deploy Units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2765264
@@ -11811,9 +11811,9 @@
   "id": "SYSDIR/EBOOT.BIN:28dfc8",
   "box": "interface",
   "jp": "兵器一覧",
-  "en": "",
+  "en": "Unit Database",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    2765428
@@ -12209,9 +12209,9 @@
   "id": "SYSDIR/EBOOT.BIN:28e488",
   "box": "interface",
   "jp": "兵士",
-  "en": "",
+  "en": "Soldier",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1810684
@@ -12245,9 +12245,9 @@
   "id": "SYSDIR/EBOOT.BIN:28ea9b",
   "box": "interface",
   "jp": "ファイルのオープンに失敗しました",
-  "en": "",
+  "en": "Failed to open the file",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825652
@@ -12257,9 +12257,9 @@
   "id": "SYSDIR/EBOOT.BIN:28eabc",
   "box": "interface",
   "jp": "ファイルの読み込みに失敗しました",
-  "en": "",
+  "en": "Failed to read the file",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825672
@@ -12269,9 +12269,9 @@
   "id": "SYSDIR/EBOOT.BIN:28eadd",
   "box": "interface",
   "jp": "ファイルの書き込みに失敗しました",
-  "en": "",
+  "en": "Failed to write the file",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825692
@@ -12281,9 +12281,9 @@
   "id": "SYSDIR/EBOOT.BIN:28eafe",
   "box": "interface",
   "jp": "ファイルのシークに失敗しました",
-  "en": "",
+  "en": "File seek failed",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825712
@@ -12293,9 +12293,9 @@
   "id": "SYSDIR/EBOOT.BIN:28eb1d",
   "box": "interface",
   "jp": "ファイルのクローズに失敗しました",
-  "en": "",
+  "en": "Failed to close the file",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825732
@@ -12305,9 +12305,9 @@
   "id": "SYSDIR/EBOOT.BIN:28eb3e",
   "box": "interface",
   "jp": "ファイルエラーが発生しました",
-  "en": "",
+  "en": "A file error occurred",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1825736
@@ -12407,9 +12407,9 @@
   "id": "SYSDIR/EBOOT.BIN:29d7a0",
   "box": "interface",
   "jp": "全兵器",
-  "en": "",
+  "en": "All Units",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": "",
   "ptr": [
    1007084,

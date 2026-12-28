@@ -13,18 +13,18 @@
   "id": "MAP/MAP908.OTM:4033",
   "box": "scenario",
   "jp": "運命の裁きからは逃げられない―。",
-  "en": "",
+  "en": "There is no escaping the judgment of fate.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP908.OTM:423d",
   "box": "map_title",
   "jp": "Judgement Me",
-  "en": "",
+  "en": "Judgement Me",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

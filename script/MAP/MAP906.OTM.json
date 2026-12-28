@@ -13,18 +13,18 @@
   "id": "MAP/MAP906.OTM:4033",
   "box": "scenario",
   "jp": "これは聖杯を捜し求める騎士の物語である。",
-  "en": "",
+  "en": "This is the tale of a knight who seeks the Holy Grail.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP906.OTM:423d",
   "box": "map_title",
   "jp": "聖杯戦争",
-  "en": "",
+  "en": "Holy Grail War",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,9 +41,9 @@
   "id": "MAP/MAP906.OTM:43b9",
   "box": "army",
   "jp": "華北",
-  "en": "",
+  "en": "North China",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

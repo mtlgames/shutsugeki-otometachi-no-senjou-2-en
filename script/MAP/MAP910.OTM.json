@@ -13,18 +13,18 @@
   "id": "MAP/MAP910.OTM:4033",
   "box": "scenario",
   "jp": "システムソフト・アルファーの本拠地である\r\n某福●県を、モチーフに作ってみました。",
-  "en": "",
+  "en": "A map modeled on a certain Fuku*ka Prefecture,\\nhome of SystemSoft Alpha.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP910.OTM:423d",
   "box": "map_title",
   "jp": "福岡県うぉーず☆",
-  "en": "",
+  "en": "Fukuoka Wars☆",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -101,45 +101,45 @@
   "id": "MAP/MAP910.OTM:1cab3",
   "box": "production",
   "jp": "スウェーデン",
-  "en": "",
+  "en": "Sweden",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP910.OTM:1d499",
   "box": "production",
   "jp": "イギリス",
-  "en": "",
+  "en": "United Kingdom",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP910.OTM:1de7f",
   "box": "production",
   "jp": "フランス",
-  "en": "",
+  "en": "France",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP910.OTM:1e865",
   "box": "production",
   "jp": "イタリア",
-  "en": "",
+  "en": "Italy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP910.OTM:1f24b",
   "box": "production",
   "jp": "イスラエル",
-  "en": "",
+  "en": "Israel",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

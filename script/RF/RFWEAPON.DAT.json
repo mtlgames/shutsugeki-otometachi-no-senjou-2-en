@@ -313,9 +313,9 @@
   "id": "RF/RFWEAPON.DAT:ccd",
   "box": "weapon",
   "jp": "20mmバルカン砲",
-  "en": "",
+  "en": "20mm Vulcan",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1062,9 +1062,9 @@
   "id": "RF/RFWEAPON.DAT:22a8",
   "box": "weapon",
   "jp": "AS-34コルモラン",
-  "en": "",
+  "en": "Kormoran",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1921,9 +1921,9 @@
   "id": "RF/RFWEAPON.DAT:3b3a",
   "box": "weapon",
   "jp": "30mmガトリング砲",
-  "en": "",
+  "en": "30mm Gatling",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4620,9 +4620,9 @@
   "id": "RF/RFWEAPON.DAT:b0f3",
   "box": "weapon",
   "jp": "140mm滑腔砲",
-  "en": "",
+  "en": "140mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5799,9 +5799,9 @@
   "id": "RF/RFWEAPON.DAT:daba",
   "box": "weapon",
   "jp": "40mmグレネード",
-  "en": "",
+  "en": "40mm Grenade",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7458,9 +7458,9 @@
   "id": "RF/RFWEAPON.DAT:124f1",
   "box": "weapon",
   "jp": "300mmロケット弾",
-  "en": "",
+  "en": "300mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7477,9 +7477,9 @@
   "id": "RF/RFWEAPON.DAT:12604",
   "box": "weapon",
   "jp": "120mmロケット弾",
-  "en": "",
+  "en": "120mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7516,9 +7516,9 @@
   "id": "RF/RFWEAPON.DAT:1281e",
   "box": "weapon",
   "jp": "227mmロケット弾",
-  "en": "",
+  "en": "227mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7555,9 +7555,9 @@
   "id": "RF/RFWEAPON.DAT:12a34",
   "box": "weapon",
   "jp": "130mmロケット弾",
-  "en": "",
+  "en": "130mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7574,9 +7574,9 @@
   "id": "RF/RFWEAPON.DAT:12b4b",
   "box": "weapon",
   "jp": "214mmロケット弾",
-  "en": "",
+  "en": "214mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7593,9 +7593,9 @@
   "id": "RF/RFWEAPON.DAT:12c5a",
   "box": "weapon",
   "jp": "32cmロケット弾",
-  "en": "",
+  "en": "32cm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7612,9 +7612,9 @@
   "id": "RF/RFWEAPON.DAT:12d5d",
   "box": "weapon",
   "jp": "18cmロケット弾",
-  "en": "",
+  "en": "18cm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7641,9 +7641,9 @@
   "id": "RF/RFWEAPON.DAT:12e8a",
   "box": "weapon",
   "jp": "12cmロケット弾",
-  "en": "",
+  "en": "12cm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7660,9 +7660,9 @@
   "id": "RF/RFWEAPON.DAT:12f8b",
   "box": "weapon",
   "jp": "122mmロケット弾",
-  "en": "",
+  "en": "122mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7689,9 +7689,9 @@
   "id": "RF/RFWEAPON.DAT:130b8",
   "box": "weapon",
   "jp": "220mmロケット弾",
-  "en": "",
+  "en": "220mm Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

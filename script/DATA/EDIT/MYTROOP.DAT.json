@@ -3,18 +3,18 @@
   "id": "DATA/EDIT/MYTROOP.DAT:3b9",
   "box": "unit",
   "jp": "大型補給車",
-  "en": "",
+  "en": "Large Supply Truck",
   "max": 18,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/MYTROOP.DAT:475",
   "box": "unit",
   "jp": "M-1A2 エイブラムス",
-  "en": "",
+  "en": "M-1A2 Abrams",
   "max": 18,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

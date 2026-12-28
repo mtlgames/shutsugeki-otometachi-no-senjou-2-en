@@ -3,81 +3,81 @@
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:4",
   "box": "production",
   "jp": "日本帝国連邦",
-  "en": "",
+  "en": "Imperial Japanese Federation",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:9ea",
   "box": "production",
   "jp": "ｱﾒﾘｶ大陸機構",
-  "en": "",
+  "en": "American Continental Org.",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:13d0",
   "box": "production",
   "jp": "ｲｷﾞﾘｽ連邦",
-  "en": "",
+  "en": "British Commonwealth",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:1db6",
   "box": "production",
   "jp": "NSEU",
-  "en": "",
+  "en": "NSEU",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:279c",
   "box": "production",
   "jp": "NSEUﾌﾗﾝｽ",
-  "en": "",
+  "en": "NSEU France",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:3182",
   "box": "production",
   "jp": "NSEUｲﾀﾘｱ",
-  "en": "",
+  "en": "NSEU Italy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:3b68",
   "box": "production",
   "jp": "華北軍閥",
-  "en": "",
+  "en": "North China Warlords",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:454e",
   "box": "production",
   "jp": "華南軍閥",
-  "en": "",
+  "en": "South China Warlords",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:4f34",
   "box": "production",
   "jp": "J機関",
-  "en": "",
+  "en": "J Agency",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,54 +93,54 @@
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:6300",
   "box": "production",
   "jp": "SAGE870",
-  "en": "",
+  "en": "SAGE870",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:6ce6",
   "box": "production",
   "jp": "日防",
-  "en": "",
+  "en": "JDF",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:76cc",
   "box": "production",
   "jp": "ﾎﾜｲﾄｳｫｰﾀｰ",
-  "en": "",
+  "en": "Whitewater",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:80b2",
   "box": "production",
   "jp": "SCC",
-  "en": "",
+  "en": "SCC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:8a98",
   "box": "production",
   "jp": "母国復興戦線",
-  "en": "",
+  "en": "Homeland Restoration Front",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/PRODUCTTYPE.DAT:947e",
   "box": "production",
   "jp": "武装勢力",
-  "en": "",
+  "en": "Armed Faction",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

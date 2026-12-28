@@ -13,18 +13,18 @@
   "id": "MAP/MAP907.OTM:4033",
   "box": "scenario",
   "jp": "凍てつくような寒さで、\r\n吐いた息さえも消えてしまいそう……。",
-  "en": "",
+  "en": "In cold so bitter it freezes you through,\\neven your breath seems about to vanish...",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP907.OTM:423d",
   "box": "map_title",
   "jp": "White Breath",
-  "en": "",
+  "en": "White Breath",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

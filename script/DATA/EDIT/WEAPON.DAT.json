@@ -3,9 +3,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:507",
   "box": "unit",
   "jp": "J50R",
-  "en": "",
+  "en": "J50R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,9 +52,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6b1",
   "box": "unit",
   "jp": "J35R",
-  "en": "",
+  "en": "J35R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:859",
   "box": "unit",
   "jp": "J27R",
-  "en": "",
+  "en": "J27R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:9eb",
   "box": "unit",
   "jp": "A44Y",
-  "en": "",
+  "en": "A44Y",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,9 +209,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:ba3",
   "box": "unit",
   "jp": "A33R",
-  "en": "",
+  "en": "A33R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,9 +268,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:d4e",
   "box": "unit",
   "jp": "F-22 ラプター",
-  "en": "",
+  "en": "F-22 Raptor",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,9 +317,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f0e",
   "box": "unit",
   "jp": "F-15 イーグル",
-  "en": "",
+  "en": "F-15 Eagle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -366,9 +366,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10c8",
   "box": "unit",
   "jp": "F-16 ファルコン",
-  "en": "",
+  "en": "F-16 Falcon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,9 +415,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1288",
   "box": "unit",
   "jp": "F-5 タイガーⅡ",
-  "en": "",
+  "en": "F-5 Tiger II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -454,9 +454,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:142d",
   "box": "unit",
   "jp": "F-35 ライトニングⅡ",
-  "en": "",
+  "en": "F-35 Lightning II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -503,9 +503,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15f1",
   "box": "unit",
   "jp": "F-14 トムキャット",
-  "en": "",
+  "en": "F-14 Tomcat",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -552,9 +552,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17b7",
   "box": "unit",
   "jp": "F-4 ファントムⅡ",
-  "en": "",
+  "en": "F-4 Phantom II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,9 +611,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1987",
   "box": "unit",
   "jp": "ストラマ",
-  "en": "",
+  "en": "Strama",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,9 +670,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b42",
   "box": "unit",
   "jp": "Ef2000 タイフン",
-  "en": "",
+  "en": "Ef2000 Taifun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,9 +729,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1d01",
   "box": "unit",
   "jp": "Sb39 グライフ",
-  "en": "",
+  "en": "Sb39 Greif",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,9 +788,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1ebb",
   "box": "unit",
   "jp": "Sb37J ドナシュラーク",
-  "en": "",
+  "en": "Sb37J Donnerschlag",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -837,9 +837,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2067",
   "box": "unit",
   "jp": "Mg29 シュワルベ",
-  "en": "",
+  "en": "Mg29 Schwalbe",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -896,9 +896,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2225",
   "box": "unit",
   "jp": "ラファール",
-  "en": "",
+  "en": "Rafale",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,9 +955,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:23de",
   "box": "unit",
   "jp": "ミラージュ2000",
-  "en": "",
+  "en": "Mirage 2000",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1014,9 +1014,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:259e",
   "box": "unit",
   "jp": "ミラージュF1",
-  "en": "",
+  "en": "Mirage F1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,9 +1073,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:275b",
   "box": "unit",
   "jp": "ラファールM",
-  "en": "",
+  "en": "Rafale M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1132,9 +1132,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:291d",
   "box": "unit",
   "jp": "トルナードADV",
-  "en": "",
+  "en": "Tornado ADV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,9 +1171,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2ab4",
   "box": "unit",
   "jp": "殲撃7型",
-  "en": "",
+  "en": "J-7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1220,9 +1220,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2c5a",
   "box": "unit",
   "jp": "殲撃6型",
-  "en": "",
+  "en": "J-6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1259,9 +1259,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2ded",
   "box": "unit",
   "jp": "F-16I スファ",
-  "en": "",
+  "en": "F-16I Sufa",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,9 +1308,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2f9a",
   "box": "unit",
   "jp": "クルナス2000",
-  "en": "",
+  "en": "Kurnass 2000",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,9 +1367,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:31e3",
   "box": "unit",
   "jp": "G2M",
-  "en": "",
+  "en": "G2M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1426,9 +1426,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:338e",
   "box": "unit",
   "jp": "G1M",
-  "en": "",
+  "en": "G1M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,9 +1485,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3541",
   "box": "unit",
   "jp": "P24R",
-  "en": "",
+  "en": "P24R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1544,9 +1544,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:36f1",
   "box": "unit",
   "jp": "P17R",
-  "en": "",
+  "en": "P17R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1593,9 +1593,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3893",
   "box": "unit",
   "jp": "B34R",
-  "en": "",
+  "en": "B34R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1652,9 +1652,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3a49",
   "box": "unit",
   "jp": "B25R",
-  "en": "",
+  "en": "B25R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,9 +1711,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3bfa",
   "box": "unit",
   "jp": "F-15E ストライクイーグル",
-  "en": "",
+  "en": "F-15E Strike Eagle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,9 +1770,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3dd4",
   "box": "unit",
   "jp": "F-117 ナイトホーク",
-  "en": "",
+  "en": "F-117 Nighthawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1789,9 +1789,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:3f60",
   "box": "unit",
   "jp": "A-10 サンダーボルトⅡ",
-  "en": "",
+  "en": "A-10 Thunderbolt II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1848,9 +1848,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4136",
   "box": "unit",
   "jp": "AC-130 スペクター",
-  "en": "",
+  "en": "AC-130 Spectre",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1877,9 +1877,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:42d7",
   "box": "unit",
   "jp": "A-18E スーパーホーネット",
-  "en": "",
+  "en": "A-18E Super Hornet",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1936,9 +1936,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:44ba",
   "box": "unit",
   "jp": "A-18 ホーネット",
-  "en": "",
+  "en": "A-18 Hornet",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1995,9 +1995,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4689",
   "box": "unit",
   "jp": "トルナードIDS",
-  "en": "",
+  "en": "Tornado IDS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2054,9 +2054,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4845",
   "box": "unit",
   "jp": "ギブリAMX",
-  "en": "",
+  "en": "AMX Ghibli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2103,9 +2103,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:49ec",
   "box": "unit",
   "jp": "Xa7 パンターブット",
-  "en": "",
+  "en": "Xa7 Pantherbutt",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2152,9 +2152,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4b9e",
   "box": "unit",
   "jp": "Sb37 ブリッツシュラーク",
-  "en": "",
+  "en": "Sb37 Blitzschlag",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2211,9 +2211,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4d66",
   "box": "unit",
   "jp": "ジャグワール",
-  "en": "",
+  "en": "Jaguar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2260,9 +2260,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:4f15",
   "box": "unit",
   "jp": "シュペルエタンダール",
-  "en": "",
+  "en": "Super Etendard",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2309,9 +2309,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:50d4",
   "box": "unit",
   "jp": "強撃5型",
-  "en": "",
+  "en": "Q-5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2368,9 +2368,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:5286",
   "box": "unit",
   "jp": "F-15I ラーム",
-  "en": "",
+  "en": "F-15I Ra'am",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2427,9 +2427,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:54d5",
   "box": "unit",
   "jp": "F-35B ライトニングⅡ",
-  "en": "",
+  "en": "F-35B Lightning II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2476,9 +2476,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:569b",
   "box": "unit",
   "jp": "AV-8B ハリアーⅡ",
-  "en": "",
+  "en": "AV-8B Harrier II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2525,9 +2525,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:585c",
   "box": "unit",
   "jp": "AV-8 ハリアー",
-  "en": "",
+  "en": "AV-8 Harrier",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2574,9 +2574,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:5a16",
   "box": "unit",
   "jp": "ハリアーGR",
-  "en": "",
+  "en": "Harrier GR",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2633,9 +2633,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:5c64",
   "box": "unit",
   "jp": "B-2 スピリット",
-  "en": "",
+  "en": "B-2 Spirit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2662,9 +2662,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:5e08",
   "box": "unit",
   "jp": "B-1 ランサー",
-  "en": "",
+  "en": "B-1 Lancer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2691,9 +2691,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:5fa9",
   "box": "unit",
   "jp": "B-52 ストラトフォートレス",
-  "en": "",
+  "en": "B-52 Stratofortress",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2730,9 +2730,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6161",
   "box": "unit",
   "jp": "Xa22",
-  "en": "",
+  "en": "Xa22",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,9 +2779,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:630e",
   "box": "unit",
   "jp": "Xa16",
-  "en": "",
+  "en": "Xa16",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2818,9 +2818,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6533",
   "box": "unit",
   "jp": "MX1M",
-  "en": "",
+  "en": "MX1M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2837,9 +2837,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:66b2",
   "box": "unit",
   "jp": "MX24R",
-  "en": "",
+  "en": "MX24R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2856,9 +2856,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6832",
   "box": "unit",
   "jp": "EA-18G グラウラー",
-  "en": "",
+  "en": "EA-18G Growler",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2885,9 +2885,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:69d3",
   "box": "unit",
   "jp": "EC-130",
-  "en": "",
+  "en": "EC-130",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2904,9 +2904,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6b53",
   "box": "unit",
   "jp": "ニムロッドR",
-  "en": "",
+  "en": "Nimrod R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,9 +2923,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6cd8",
   "box": "unit",
   "jp": "トルナードECR",
-  "en": "",
+  "en": "Tornado ECR",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2952,9 +2952,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:6e73",
   "box": "unit",
   "jp": "DC-8 SARIG",
-  "en": "",
+  "en": "DC-8 SARIG",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,72 +2971,72 @@
   "id": "DATA/EDIT/WEAPON.DAT:7080",
   "box": "unit",
   "jp": "W67B",
-  "en": "",
+  "en": "W67B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:71fa",
   "box": "unit",
   "jp": "E-8C JointSTARS",
-  "en": "",
+  "en": "E-8C Joint STARS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:737e",
   "box": "unit",
   "jp": "E-3 セントリー",
-  "en": "",
+  "en": "E-3 Sentry",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7502",
   "box": "unit",
   "jp": "E-2C ホークアイ",
-  "en": "",
+  "en": "E-2C Hawkeye",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7687",
   "box": "unit",
   "jp": "Br50A",
-  "en": "",
+  "en": "Br50A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7802",
   "box": "unit",
   "jp": "Sb340",
-  "en": "",
+  "en": "Sb340",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:797d",
   "box": "unit",
   "jp": "Phalcon707",
-  "en": "",
+  "en": "Phalcon707",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7b85",
   "box": "unit",
   "jp": "R24R",
-  "en": "",
+  "en": "R24R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3063,27 +3063,27 @@
   "id": "DATA/EDIT/WEAPON.DAT:7d0d",
   "box": "unit",
   "jp": "RF-5 タイガーアイ",
-  "en": "",
+  "en": "RF-5 Tigereye",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7e8b",
   "box": "unit",
   "jp": "U-2",
-  "en": "",
+  "en": "U-2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:7ffb",
   "box": "unit",
   "jp": "RA-18",
-  "en": "",
+  "en": "RA-18",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3100,18 +3100,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:8182",
   "box": "unit",
   "jp": "RF-4",
-  "en": "",
+  "en": "RF-4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:82f6",
   "box": "unit",
   "jp": "トルナードRECCE",
-  "en": "",
+  "en": "Tornado RECCE",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3138,9 +3138,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:8488",
   "box": "unit",
   "jp": "Sb37H ブリッツシュラーク",
-  "en": "",
+  "en": "Sb37H Blitzschlag",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3167,9 +3167,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:8623",
   "box": "unit",
   "jp": "ミラージュF1R",
-  "en": "",
+  "en": "Mirage F1R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3186,18 +3186,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:87aa",
   "box": "unit",
   "jp": "エタンダールⅣP",
-  "en": "",
+  "en": "Etendard IVP",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:8928",
   "box": "unit",
   "jp": "ギブリAMX-R",
-  "en": "",
+  "en": "AMX-R Ghibli",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3214,9 +3214,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:8aa8",
   "box": "unit",
   "jp": "殲偵6型",
-  "en": "",
+  "en": "JZ-6",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3233,18 +3233,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:8c28",
   "box": "unit",
   "jp": "RQ-4 グローバル・ホーク",
-  "en": "",
+  "en": "RQ-4 Global Hawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:8dab",
   "box": "unit",
   "jp": "RQ-1 プレデター",
-  "en": "",
+  "en": "RQ-1 Predator",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3261,9 +3261,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:8fc1",
   "box": "unit",
   "jp": "P-3 オライオン",
-  "en": "",
+  "en": "P-3 Orion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3290,9 +3290,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:9163",
   "box": "unit",
   "jp": "S-3 バイキング",
-  "en": "",
+  "en": "S-3 Viking",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3319,9 +3319,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:9304",
   "box": "unit",
   "jp": "ニムロッドMR",
-  "en": "",
+  "en": "Nimrod MR",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3348,9 +3348,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:94a1",
   "box": "unit",
   "jp": "アトランティック",
-  "en": "",
+  "en": "Atlantic",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,9 +3367,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:962b",
   "box": "unit",
   "jp": "水轟5型",
-  "en": "",
+  "en": "SH-5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3406,72 +3406,72 @@
   "id": "DATA/EDIT/WEAPON.DAT:984b",
   "box": "unit",
   "jp": "L1Y",
-  "en": "",
+  "en": "L1Y",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:99c0",
   "box": "unit",
   "jp": "C-17 グローブマスターⅢ",
-  "en": "",
+  "en": "C-17 Globemaster III",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:9b49",
   "box": "unit",
   "jp": "C-130 ハーキュリーズ",
-  "en": "",
+  "en": "C-130 Hercules",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:9cce",
   "box": "unit",
   "jp": "Il76 ",
-  "en": "",
+  "en": "Il76",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:9e45",
   "box": "unit",
   "jp": "C-160",
-  "en": "",
+  "en": "C-160",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:9fbb",
   "box": "unit",
   "jp": "G-222 アレニア",
-  "en": "",
+  "en": "G-222 Alenia",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:a13a",
   "box": "unit",
   "jp": "運輸8型",
-  "en": "",
+  "en": "Y-8",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:a33a",
   "box": "unit",
   "jp": "T67B",
-  "en": "",
+  "en": "T67B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3488,9 +3488,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:a4bd",
   "box": "unit",
   "jp": "KC-135 ストラトタンカー",
-  "en": "",
+  "en": "KC-135 Stratotanker",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3507,9 +3507,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:a653",
   "box": "unit",
   "jp": "Xa16T",
-  "en": "",
+  "en": "Xa16T",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3526,9 +3526,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:a85e",
   "box": "unit",
   "jp": "AH-64 ロングボウアパッチ",
-  "en": "",
+  "en": "AH-64 Longbow Apache",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3575,9 +3575,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:aa26",
   "box": "unit",
   "jp": "AH-64 アパッチ",
-  "en": "",
+  "en": "AH-64 Apache",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3624,9 +3624,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:abe2",
   "box": "unit",
   "jp": "AH-1W スーパーコブラ",
-  "en": "",
+  "en": "AH-1W Super Cobra",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3673,9 +3673,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:ada3",
   "box": "unit",
   "jp": "AH-1 コブラ",
-  "en": "",
+  "en": "AH-1 Cobra",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3712,9 +3712,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:af43",
   "box": "unit",
   "jp": "PAH-2 ティーガー",
-  "en": "",
+  "en": "PAH-2 Tiger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3761,9 +3761,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:b0f6",
   "box": "unit",
   "jp": "PAH-1 コリブリ",
-  "en": "",
+  "en": "PAH-1 Kolibri",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3790,9 +3790,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:b282",
   "box": "unit",
   "jp": "SA-342 ガゼル",
-  "en": "",
+  "en": "SA-342 Gazelle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3829,9 +3829,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:b41c",
   "box": "unit",
   "jp": "A-129 マングスタ",
-  "en": "",
+  "en": "A-129 Mangusta",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3868,9 +3868,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:b5b6",
   "box": "unit",
   "jp": "A-109 ヒルンド",
-  "en": "",
+  "en": "A-109 Hirundo",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3897,36 +3897,36 @@
   "id": "DATA/EDIT/WEAPON.DAT:b7cb",
   "box": "unit",
   "jp": "MV-22 オスプリ",
-  "en": "",
+  "en": "MV-22 Osprey",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:b94d",
   "box": "unit",
   "jp": "CH-53 スーパースタリオン",
-  "en": "",
+  "en": "CH-53 Super Stallion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:bad8",
   "box": "unit",
   "jp": "CH-47 チヌーク",
-  "en": "",
+  "en": "CH-47 Chinook",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:bc58",
   "box": "unit",
   "jp": "UH-60 ブラックホーク",
-  "en": "",
+  "en": "UH-60 Black Hawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3953,9 +3953,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:bdfe",
   "box": "unit",
   "jp": "UH-1 イロコイ",
-  "en": "",
+  "en": "UH-1 Iroquois",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3992,18 +3992,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:bfa7",
   "box": "unit",
   "jp": "EH-101 マーリン",
-  "en": "",
+  "en": "EH-101 Merlin",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:c128",
   "box": "unit",
   "jp": "リンクス Mk.9",
-  "en": "",
+  "en": "Lynx Mk.9",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4030,18 +4030,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:c2c4",
   "box": "unit",
   "jp": "NH-90",
-  "en": "",
+  "en": "NH-90",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:c43b",
   "box": "unit",
   "jp": "A-109A",
-  "en": "",
+  "en": "A-109A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4058,27 +4058,27 @@
   "id": "DATA/EDIT/WEAPON.DAT:c5c0",
   "box": "unit",
   "jp": "SA-532 クーガー",
-  "en": "",
+  "en": "SA-532 Cougar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:c741",
   "box": "unit",
   "jp": "SA-330 ピューマ",
-  "en": "",
+  "en": "SA-330 Puma",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:c949",
   "box": "unit",
   "jp": "OH-1",
-  "en": "",
+  "en": "OH-1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4095,9 +4095,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:cac1",
   "box": "unit",
   "jp": "OH-58 カイオワウォリアー",
-  "en": "",
+  "en": "OH-58 Kiowa Warrior",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4144,9 +4144,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:cc85",
   "box": "unit",
   "jp": "MD-500 ディフェンダー",
-  "en": "",
+  "en": "MD-500 Defender",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4173,36 +4173,36 @@
   "id": "DATA/EDIT/WEAPON.DAT:ce20",
   "box": "unit",
   "jp": "Bo-105M",
-  "en": "",
+  "en": "Bo-105M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:cf90",
   "box": "unit",
   "jp": "SA-341 ガゼル",
-  "en": "",
+  "en": "SA-341 Gazelle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:d106",
   "box": "unit",
   "jp": "SA-532 ホライゾン",
-  "en": "",
+  "en": "SA-532 Horizon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:d30a",
   "box": "unit",
   "jp": "SH-60 シーホーク",
-  "en": "",
+  "en": "SH-60 Seahawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4219,9 +4219,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:d493",
   "box": "unit",
   "jp": "シーキング",
-  "en": "",
+  "en": "Sea King",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4238,9 +4238,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:d617",
   "box": "unit",
   "jp": "SH-212",
-  "en": "",
+  "en": "SH-212",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4257,9 +4257,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:d796",
   "box": "unit",
   "jp": "スーパーリンクス",
-  "en": "",
+  "en": "Super Lynx",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4276,18 +4276,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:d91f",
   "box": "unit",
   "jp": "シーキングAEW",
-  "en": "",
+  "en": "Sea King AEW",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:da9c",
   "box": "unit",
   "jp": "NFH",
-  "en": "",
+  "en": "NFH",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4304,9 +4304,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:dc17",
   "box": "unit",
   "jp": "A-109B",
-  "en": "",
+  "en": "A-109B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4323,9 +4323,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:dd97",
   "box": "unit",
   "jp": "AS-565 パンテール",
-  "en": "",
+  "en": "AS-565 Panther",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4352,9 +4352,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:dfb7",
   "box": "unit",
   "jp": "一〇式戦車",
-  "en": "",
+  "en": "Type 10 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4381,9 +4381,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e156",
   "box": "unit",
   "jp": "九〇式戦車",
-  "en": "",
+  "en": "Type 90 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4410,9 +4410,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e2f5",
   "box": "unit",
   "jp": "七四式戦車",
-  "en": "",
+  "en": "Type 74 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4439,9 +4439,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e48e",
   "box": "unit",
   "jp": "五九式戦車",
-  "en": "",
+  "en": "Type 59 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4468,9 +4468,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e625",
   "box": "unit",
   "jp": "M1 エイブラムス",
-  "en": "",
+  "en": "M1 Abrams",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4497,9 +4497,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e7c8",
   "box": "unit",
   "jp": "M60 マーシャル",
-  "en": "",
+  "en": "M60 Marshall",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4526,9 +4526,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:e965",
   "box": "unit",
   "jp": "M48 パットン",
-  "en": "",
+  "en": "M48 Patton",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4555,9 +4555,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:eb00",
   "box": "unit",
   "jp": "チャレンジャー",
-  "en": "",
+  "en": "Challenger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4584,9 +4584,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:ec9d",
   "box": "unit",
   "jp": "コックニー",
-  "en": "",
+  "en": "Cockney",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4613,9 +4613,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:ee35",
   "box": "unit",
   "jp": "レーヴェ",
-  "en": "",
+  "en": "Loewe",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4642,9 +4642,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:efd0",
   "box": "unit",
   "jp": "レオパルト2F",
-  "en": "",
+  "en": "Leopard 2F",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4671,9 +4671,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f170",
   "box": "unit",
   "jp": "レオパルト2A",
-  "en": "",
+  "en": "Leopard 2A",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4700,9 +4700,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f30f",
   "box": "unit",
   "jp": "レオパルト1",
-  "en": "",
+  "en": "Leopard 1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4729,9 +4729,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f4a8",
   "box": "unit",
   "jp": "AMX ルクレール",
-  "en": "",
+  "en": "AMX Leclerc",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4758,9 +4758,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f64a",
   "box": "unit",
   "jp": "AMX-30",
-  "en": "",
+  "en": "AMX-30",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4797,9 +4797,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f7ed",
   "box": "unit",
   "jp": "C-1 アリエテ",
-  "en": "",
+  "en": "C-1 Ariete",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4826,9 +4826,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:f98d",
   "box": "unit",
   "jp": "チョールヌイ・オリョール",
-  "en": "",
+  "en": "Black Eagle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4855,9 +4855,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:fb3a",
   "box": "unit",
   "jp": "17式坦克",
-  "en": "",
+  "en": "Type 17 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4884,9 +4884,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:fcd6",
   "box": "unit",
   "jp": "96式坦克",
-  "en": "",
+  "en": "Type 96 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4913,9 +4913,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:fe71",
   "box": "unit",
   "jp": "88式坦克",
-  "en": "",
+  "en": "Type 88 Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4942,9 +4942,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10006",
   "box": "unit",
   "jp": "メルカバⅣ",
-  "en": "",
+  "en": "Merkava IV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4981,9 +4981,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:101b4",
   "box": "unit",
   "jp": "メルカバⅢ",
-  "en": "",
+  "en": "Merkava III",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5020,9 +5020,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10362",
   "box": "unit",
   "jp": "メルカバ",
-  "en": "",
+  "en": "Merkava",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5059,9 +5059,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10509",
   "box": "unit",
   "jp": "マガフ7",
-  "en": "",
+  "en": "Magach 7",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5098,9 +5098,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10737",
   "box": "unit",
   "jp": "九九式装甲戦闘車",
-  "en": "",
+  "en": "Type 99 IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5147,9 +5147,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:108f8",
   "box": "unit",
   "jp": "八九式装甲戦闘車",
-  "en": "",
+  "en": "Type 89 IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5186,9 +5186,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10aa7",
   "box": "unit",
   "jp": "八一式装甲戦闘車",
-  "en": "",
+  "en": "Type 81 IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5225,9 +5225,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10c56",
   "box": "unit",
   "jp": "M2 ブラッドリー",
-  "en": "",
+  "en": "M2 Bradley",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5264,9 +5264,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10e0a",
   "box": "unit",
   "jp": "M765",
-  "en": "",
+  "en": "M765",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5293,9 +5293,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:10fa3",
   "box": "unit",
   "jp": "LAV25",
-  "en": "",
+  "en": "LAV-25",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5322,9 +5322,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1113a",
   "box": "unit",
   "jp": "プーマ",
-  "en": "",
+  "en": "Puma IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5351,9 +5351,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:112d7",
   "box": "unit",
   "jp": "マルダー",
-  "en": "",
+  "en": "Marder",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5390,9 +5390,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1147b",
   "box": "unit",
   "jp": "AMX-10P",
-  "en": "",
+  "en": "AMX-10P",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5419,9 +5419,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:11616",
   "box": "unit",
   "jp": "VBCI",
-  "en": "",
+  "en": "VBCI",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5448,9 +5448,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:117a9",
   "box": "unit",
   "jp": "VCC-80 ダルド",
-  "en": "",
+  "en": "VCC-80 Dardo",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5487,9 +5487,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:11953",
   "box": "unit",
   "jp": "AB32 パンテーラ",
-  "en": "",
+  "en": "AB32 Pantera",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5516,9 +5516,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:11af1",
   "box": "unit",
   "jp": "92式歩兵戦車",
-  "en": "",
+  "en": "Type 92 IFV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5545,9 +5545,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:11d15",
   "box": "unit",
   "jp": "八〇式装甲車",
-  "en": "",
+  "en": "Type 80 APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5564,9 +5564,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:11ea6",
   "box": "unit",
   "jp": "七三式装甲車",
-  "en": "",
+  "en": "Type 73 APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5583,9 +5583,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12037",
   "box": "unit",
   "jp": "九六式装輪装甲車",
-  "en": "",
+  "en": "Type 96 Wheeled APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5602,9 +5602,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:121cc",
   "box": "unit",
   "jp": "M113",
-  "en": "",
+  "en": "M113",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5621,9 +5621,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12355",
   "box": "unit",
   "jp": "AAV7A1",
-  "en": "",
+  "en": "AAV7A1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5650,9 +5650,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:124f4",
   "box": "unit",
   "jp": "ストライカーICV",
-  "en": "",
+  "en": "Stryker ICV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5669,9 +5669,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1268b",
   "box": "unit",
   "jp": "M11 バイパー",
-  "en": "",
+  "en": "M11 Viper",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5688,9 +5688,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12819",
   "box": "unit",
   "jp": "AT-105 サクソン",
-  "en": "",
+  "en": "AT-105 Saxon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5707,9 +5707,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:129a9",
   "box": "unit",
   "jp": "TPz302",
-  "en": "",
+  "en": "TPz302",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5726,9 +5726,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12b37",
   "box": "unit",
   "jp": "TPz203 レインディアー",
-  "en": "",
+  "en": "TPz203 Reindeer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5745,9 +5745,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12cce",
   "box": "unit",
   "jp": "TPz1 フクス",
-  "en": "",
+  "en": "TPz1 Fuchs",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5764,9 +5764,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12e59",
   "box": "unit",
   "jp": "VAB",
-  "en": "",
+  "en": "VAB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5783,9 +5783,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:12fde",
   "box": "unit",
   "jp": "ピューマ",
-  "en": "",
+  "en": "Puma APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5802,9 +5802,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13167",
   "box": "unit",
   "jp": "AB6614",
-  "en": "",
+  "en": "AB6614",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5821,9 +5821,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:132ee",
   "box": "unit",
   "jp": "85式装甲運兵車",
-  "en": "",
+  "en": "Type 85 APC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5840,9 +5840,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13481",
   "box": "unit",
   "jp": "アチザリット",
-  "en": "",
+  "en": "Achzarit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5859,9 +5859,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13616",
   "box": "unit",
   "jp": "トラック",
-  "en": "",
+  "en": "Truck",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5878,9 +5878,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13828",
   "box": "unit",
   "jp": "八七式偵察警戒車",
-  "en": "",
+  "en": "Type 87 Recon Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5907,9 +5907,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:139bf",
   "box": "unit",
   "jp": "六六式偵察警戒車",
-  "en": "",
+  "en": "Type 66 Recon Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5926,9 +5926,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13b4b",
   "box": "unit",
   "jp": "軽装甲機動車",
-  "en": "",
+  "en": "Light Armored Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5945,9 +5945,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13cd1",
   "box": "unit",
   "jp": "M3 ブラッドリー",
-  "en": "",
+  "en": "M3 Bradley",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5984,9 +5984,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:13e7e",
   "box": "unit",
   "jp": "ストライカーMGS",
-  "en": "",
+  "en": "Stryker MGS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6003,9 +6003,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14007",
   "box": "unit",
   "jp": "M9 サイドワインダー",
-  "en": "",
+  "en": "M9 Sidewinder",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6032,9 +6032,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1419f",
   "box": "unit",
   "jp": "スコーピオン",
-  "en": "",
+  "en": "Scorpion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6061,9 +6061,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14335",
   "box": "unit",
   "jp": "SPz91",
-  "en": "",
+  "en": "SPz91",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6090,9 +6090,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:144c2",
   "box": "unit",
   "jp": "SPz ヴィーゼル",
-  "en": "",
+  "en": "SPz Wiesel",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6109,9 +6109,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14652",
   "box": "unit",
   "jp": "フェネク",
-  "en": "",
+  "en": "Fennek",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6128,9 +6128,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:147dd",
   "box": "unit",
   "jp": "SPz2 ルクス",
-  "en": "",
+  "en": "SPz2 Luchs",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6157,9 +6157,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14970",
   "box": "unit",
   "jp": "AMX-13",
-  "en": "",
+  "en": "AMX-13",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6186,9 +6186,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14aff",
   "box": "unit",
   "jp": "AMX-10RC",
-  "en": "",
+  "en": "AMX-10RC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6215,9 +6215,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14c8c",
   "box": "unit",
   "jp": "B-1 チェンタウロ",
-  "en": "",
+  "en": "B-1 Centauro",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6244,9 +6244,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14e22",
   "box": "unit",
   "jp": "AB25",
-  "en": "",
+  "en": "AB25",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6273,9 +6273,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:14fad",
   "box": "unit",
   "jp": "63式水陸坦克",
-  "en": "",
+  "en": "Type 63 Amphibious Tank",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6302,9 +6302,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15141",
   "box": "unit",
   "jp": "ナグマホン",
-  "en": "",
+  "en": "Nagmachon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6321,9 +6321,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:152cd",
   "box": "unit",
   "jp": "ラムタRBY",
-  "en": "",
+  "en": "Ramta RBY",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6340,9 +6340,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1544f",
   "box": "unit",
   "jp": "小型偵察車",
-  "en": "",
+  "en": "Small Recon Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6359,9 +6359,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:155d2",
   "box": "unit",
   "jp": "小型駆逐車",
-  "en": "",
+  "en": "Small Tank Destroyer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6378,9 +6378,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15753",
   "box": "unit",
   "jp": "軽車両",
-  "en": "",
+  "en": "Light Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6397,9 +6397,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:158d3",
   "box": "unit",
   "jp": "対戦車軽車両",
-  "en": "",
+  "en": "Light Anti-Tank Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6416,9 +6416,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15a55",
   "box": "unit",
   "jp": "火力支援軽車両",
-  "en": "",
+  "en": "Light Fire Support Vehicle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6435,9 +6435,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15c6b",
   "box": "unit",
   "jp": "九六式多目的誘導弾",
-  "en": "",
+  "en": "Type 96 MPMS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6454,9 +6454,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15dfc",
   "box": "unit",
   "jp": "七〇式戦車駆逐車",
-  "en": "",
+  "en": "Type 70 Tank Destroyer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6473,9 +6473,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:15f88",
   "box": "unit",
   "jp": "M901 ITV",
-  "en": "",
+  "en": "M901 ITV",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6502,9 +6502,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16121",
   "box": "unit",
   "jp": "M113TOW",
-  "en": "",
+  "en": "M113TOW",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6531,9 +6531,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:162b8",
   "box": "unit",
   "jp": "ストライカーATGM",
-  "en": "",
+  "en": "Stryker ATGM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6550,9 +6550,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1644b",
   "box": "unit",
   "jp": "LAV-AT",
-  "en": "",
+  "en": "LAV-AT",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6569,9 +6569,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:165d1",
   "box": "unit",
   "jp": "LOSAT",
-  "en": "",
+  "en": "LOSAT",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6588,9 +6588,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16751",
   "box": "unit",
   "jp": "ストライカー",
-  "en": "",
+  "en": "Stryker",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6617,9 +6617,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:168ee",
   "box": "unit",
   "jp": "StuG103 バルカン",
-  "en": "",
+  "en": "StuG103 Vulkan",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6646,9 +6646,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16a8d",
   "box": "unit",
   "jp": "RJPz ヤグアル",
-  "en": "",
+  "en": "RJPz Jaguar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6675,9 +6675,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16c25",
   "box": "unit",
   "jp": "RJPz シャカール",
-  "en": "",
+  "en": "RJPz Schakal",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6694,9 +6694,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16db1",
   "box": "unit",
   "jp": "RJPz ヴィーゼル",
-  "en": "",
+  "en": "RJPz Wiesel",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6713,9 +6713,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:16f3f",
   "box": "unit",
   "jp": "VCAC HOT メフィスト",
-  "en": "",
+  "en": "VCAC HOT Mephisto",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6732,9 +6732,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:170cc",
   "box": "unit",
   "jp": "AB600MCC",
-  "en": "",
+  "en": "AB600MCC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6751,9 +6751,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:172d4",
   "box": "unit",
   "jp": "七七式自走カノン砲",
-  "en": "",
+  "en": "Type 77 SP Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6770,9 +6770,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17466",
   "box": "unit",
   "jp": "九九式自走榴弾砲",
-  "en": "",
+  "en": "Type 99 SP Howitzer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6799,9 +6799,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17607",
   "box": "unit",
   "jp": "七五式自走榴弾砲",
-  "en": "",
+  "en": "Type 75 SP Howitzer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6828,9 +6828,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:177a4",
   "box": "unit",
   "jp": "M1203",
-  "en": "",
+  "en": "M1203",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6847,9 +6847,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1792c",
   "box": "unit",
   "jp": "M110",
-  "en": "",
+  "en": "M110",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6866,9 +6866,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17aae",
   "box": "unit",
   "jp": "M109A6 パラディン",
-  "en": "",
+  "en": "M109A6 Paladin",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6895,9 +6895,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17c50",
   "box": "unit",
   "jp": "M109",
-  "en": "",
+  "en": "M109",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6924,9 +6924,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17de1",
   "box": "unit",
   "jp": "カタパルト",
-  "en": "",
+  "en": "Catapult",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6953,9 +6953,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:17f78",
   "box": "unit",
   "jp": "PzH2000",
-  "en": "",
+  "en": "PzH2000",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6982,9 +6982,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1810f",
   "box": "unit",
   "jp": "PzH1C",
-  "en": "",
+  "en": "PzH1C",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7011,9 +7011,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:182a3",
   "box": "unit",
   "jp": "PzH77 ボーゲンシュッツェ",
-  "en": "",
+  "en": "PzH77 Bogenschuetze",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7030,9 +7030,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:18433",
   "box": "unit",
   "jp": "AMX-30GCT AU-F-1",
-  "en": "",
+  "en": "AMX-30GCT AU-F-1",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7059,9 +7059,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:185d1",
   "box": "unit",
   "jp": "83式自行炮",
-  "en": "",
+  "en": "Type 83 SP Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7088,9 +7088,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:187f1",
   "box": "unit",
   "jp": "155mm榴弾砲",
-  "en": "",
+  "en": "155mm Howitzer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7117,9 +7117,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:18af4",
   "box": "unit",
   "jp": "120mm榴弾砲",
-  "en": "",
+  "en": "120mm Howitzer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7146,9 +7146,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:18df8",
   "box": "unit",
   "jp": "15cm榴弾砲",
-  "en": "",
+  "en": "15cm Howitzer",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7175,9 +7175,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19180",
   "box": "unit",
   "jp": "八三式自走ロケット",
-  "en": "",
+  "en": "Type 83 MRL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7194,9 +7194,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19315",
   "box": "unit",
   "jp": "六三式自走ロケット",
-  "en": "",
+  "en": "Type 63 MRL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7213,9 +7213,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:194a7",
   "box": "unit",
   "jp": "七五式軽自走ロケット",
-  "en": "",
+  "en": "Type 75 Light MRL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7232,9 +7232,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1963d",
   "box": "unit",
   "jp": "MLRS",
-  "en": "",
+  "en": "MLRS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7251,9 +7251,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:197cb",
   "box": "unit",
   "jp": "HIMARS",
-  "en": "",
+  "en": "HIMARS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7270,9 +7270,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19953",
   "box": "unit",
   "jp": "M99 ドラゴン",
-  "en": "",
+  "en": "M99 Dragon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7289,9 +7289,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19ade",
   "box": "unit",
   "jp": "トライデント",
-  "en": "",
+  "en": "Trident",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7308,9 +7308,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19c6b",
   "box": "unit",
   "jp": "ARS1B",
-  "en": "",
+  "en": "ARS1B",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7327,9 +7327,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19df0",
   "box": "unit",
   "jp": "ARS2",
-  "en": "",
+  "en": "ARS2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7356,9 +7356,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:19f82",
   "box": "unit",
   "jp": "LAR12",
-  "en": "",
+  "en": "LAR12",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7375,9 +7375,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1a107",
   "box": "unit",
   "jp": "89式自行火箭炮",
-  "en": "",
+  "en": "Type 89 MRL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7404,9 +7404,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1a2ab",
   "box": "unit",
   "jp": "14式自行火箭炮",
-  "en": "",
+  "en": "Type 14 MRL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7423,9 +7423,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1a4c1",
   "box": "unit",
   "jp": "東風11",
-  "en": "",
+  "en": "DF-11",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7452,9 +7452,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1a7c9",
   "box": "unit",
   "jp": "ATACMS",
-  "en": "",
+  "en": "ATACMS",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7481,9 +7481,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1aadd",
   "box": "unit",
   "jp": "A21",
-  "en": "",
+  "en": "A21",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7510,9 +7510,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1adde",
   "box": "unit",
   "jp": "A17",
-  "en": "",
+  "en": "A17",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7539,9 +7539,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b167",
   "box": "unit",
   "jp": "八七式自走高射機関砲",
-  "en": "",
+  "en": "Type 87 SPAAG",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7558,9 +7558,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b301",
   "box": "unit",
   "jp": "M6 ラインバッカー",
-  "en": "",
+  "en": "M6 Linebacker",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7597,9 +7597,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b4b7",
   "box": "unit",
   "jp": "M42 ダスター",
-  "en": "",
+  "en": "M42 Duster",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7626,9 +7626,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b652",
   "box": "unit",
   "jp": "LAV-AD",
-  "en": "",
+  "en": "LAV-AD",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7665,9 +7665,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b7f9",
   "box": "unit",
   "jp": "ゲパルト",
-  "en": "",
+  "en": "Gepard",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7684,9 +7684,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1b989",
   "box": "unit",
   "jp": "SAA95",
-  "en": "",
+  "en": "SAA95",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7713,9 +7713,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1bb1d",
   "box": "unit",
   "jp": "88式自行高炮",
-  "en": "",
+  "en": "Type 88 SPAAG",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7732,9 +7732,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1bcae",
   "box": "unit",
   "jp": "マクベト",
-  "en": "",
+  "en": "Machbet",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7761,9 +7761,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1bed5",
   "box": "unit",
   "jp": "九三式近距離地対空誘導弾",
-  "en": "",
+  "en": "Type 93 SAM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7780,9 +7780,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c06b",
   "box": "unit",
   "jp": "アベンジャー",
-  "en": "",
+  "en": "Avenger",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7809,9 +7809,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c20b",
   "box": "unit",
   "jp": "チャパラル",
-  "en": "",
+  "en": "Chaparral",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7828,9 +7828,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c399",
   "box": "unit",
   "jp": "ローラント",
-  "en": "",
+  "en": "Roland",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7847,9 +7847,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c525",
   "box": "unit",
   "jp": "オツェロット",
-  "en": "",
+  "en": "Ozelot",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7866,9 +7866,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c6b6",
   "box": "unit",
   "jp": "ジラフ",
-  "en": "",
+  "en": "Giraffe",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7885,9 +7885,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1c83f",
   "box": "unit",
   "jp": "AMX-30R",
-  "en": "",
+  "en": "AMX-30R",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7904,9 +7904,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1ca52",
   "box": "unit",
   "jp": "40mm対空機関砲",
-  "en": "",
+  "en": "40mm AA Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7933,9 +7933,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1cd61",
   "box": "unit",
   "jp": "5.7cm対空機関砲",
-  "en": "",
+  "en": "5.7cm AA Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7962,9 +7962,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1d073",
   "box": "unit",
   "jp": "3.7cm対空機関砲",
-  "en": "",
+  "en": "3.7cm AA Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7991,9 +7991,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1d386",
   "box": "unit",
   "jp": "23mm対空機関砲",
-  "en": "",
+  "en": "23mm AA Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8020,9 +8020,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1d71e",
   "box": "unit",
   "jp": "ペイトリオット",
-  "en": "",
+  "en": "Patriot",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8049,9 +8049,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1da33",
   "box": "unit",
   "jp": "ホーク",
-  "en": "",
+  "en": "Hawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8078,9 +8078,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1dd35",
   "box": "unit",
   "jp": "レイピア",
-  "en": "",
+  "en": "Rapier",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8107,9 +8107,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1e039",
   "box": "unit",
   "jp": "ブレンホルツS300",
-  "en": "",
+  "en": "Brennholz S300",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8136,9 +8136,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1e352",
   "box": "unit",
   "jp": "ブーヒェンK37",
-  "en": "",
+  "en": "Buchen K37",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8165,9 +8165,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1e66e",
   "box": "unit",
   "jp": "ヴァッサーファルS125",
-  "en": "",
+  "en": "Wasserfall S125",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8194,9 +8194,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1e989",
   "box": "unit",
   "jp": "ライントホターS75",
-  "en": "",
+  "en": "Rheintochter S75",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8223,9 +8223,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1ec9f",
   "box": "unit",
   "jp": "ヴュルフェルK12",
-  "en": "",
+  "en": "Wuerfel K12",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8252,9 +8252,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1f047",
   "box": "unit",
   "jp": "八八式地対艦誘導弾",
-  "en": "",
+  "en": "Type 88 SSM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8281,9 +8281,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1f362",
   "box": "unit",
   "jp": "Rbs.80",
-  "en": "",
+  "en": "Rbs.80",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8310,9 +8310,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1f665",
   "box": "unit",
   "jp": "Rbs.2 ザイデンシュピナー",
-  "en": "",
+  "en": "Rbs.2 Seidenspinner",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8339,9 +8339,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1fa11",
   "box": "unit",
   "jp": "防空レーダー",
-  "en": "",
+  "en": "Air Defense Radar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8358,9 +8358,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1fd9b",
   "box": "unit",
   "jp": "補給車",
-  "en": "",
+  "en": "Supply Truck",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8387,9 +8387,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:1ffb3",
   "box": "unit",
   "jp": "歩兵",
-  "en": "",
+  "en": "Infantry",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8426,9 +8426,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2014b",
   "box": "unit",
   "jp": "民兵",
-  "en": "",
+  "en": "Militia",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8455,9 +8455,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:202d4",
   "box": "unit",
   "jp": "空挺部隊",
-  "en": "",
+  "en": "Airborne Troops",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8484,9 +8484,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:20464",
   "box": "unit",
   "jp": "山岳部隊",
-  "en": "",
+  "en": "Mountain Troops",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8513,9 +8513,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:205f2",
   "box": "unit",
   "jp": "海兵隊",
-  "en": "",
+  "en": "Marines",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8552,9 +8552,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2078c",
   "box": "unit",
   "jp": "特殊部隊",
-  "en": "",
+  "en": "Special Forces",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8591,9 +8591,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2092b",
   "box": "unit",
   "jp": "ゲリラ兵",
-  "en": "",
+  "en": "Guerrilla",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8630,9 +8630,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:20b4d",
   "box": "unit",
   "jp": "工作部隊",
-  "en": "",
+  "en": "Engineers",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8659,9 +8659,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:20d6f",
   "box": "unit",
   "jp": "司令部",
-  "en": "",
+  "en": "Headquarters",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8688,9 +8688,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21015",
   "box": "unit",
   "jp": "長門",
-  "en": "",
+  "en": "Nagato",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8737,9 +8737,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:211c5",
   "box": "unit",
   "jp": "金剛",
-  "en": "",
+  "en": "Kongo",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8786,9 +8786,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2136f",
   "box": "unit",
   "jp": "榛名",
-  "en": "",
+  "en": "Haruna",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8835,9 +8835,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21525",
   "box": "unit",
   "jp": "タイコンデロガ",
-  "en": "",
+  "en": "Ticonderoga",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8884,9 +8884,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:216e3",
   "box": "unit",
   "jp": "アトラス",
-  "en": "",
+  "en": "Atlas",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8933,9 +8933,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21891",
   "box": "unit",
   "jp": "ノイツァイト",
-  "en": "",
+  "en": "Neuzeit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8982,9 +8982,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21a47",
   "box": "unit",
   "jp": "プリンツ・オイゲン",
-  "en": "",
+  "en": "Prinz Eugen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9031,9 +9031,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21bf9",
   "box": "unit",
   "jp": "ヴィットリオ・ヴェネト",
-  "en": "",
+  "en": "Vittorio Veneto",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9080,9 +9080,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21e3c",
   "box": "unit",
   "jp": "高波",
-  "en": "",
+  "en": "Takanami",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9129,9 +9129,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:21fe5",
   "box": "unit",
   "jp": "村雨",
-  "en": "",
+  "en": "Murasame",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9178,9 +9178,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22195",
   "box": "unit",
   "jp": "旗風",
-  "en": "",
+  "en": "Hatakaze",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9227,9 +9227,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22340",
   "box": "unit",
   "jp": "アーレイバーク",
-  "en": "",
+  "en": "Arleigh Burke",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9276,9 +9276,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:224fd",
   "box": "unit",
   "jp": "キッド",
-  "en": "",
+  "en": "Kidd",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9325,9 +9325,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:226b3",
   "box": "unit",
   "jp": "テカムセ",
-  "en": "",
+  "en": "Tecumseh",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9374,9 +9374,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2286c",
   "box": "unit",
   "jp": "マンチェスター",
-  "en": "",
+  "en": "Manchester",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9413,9 +9413,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22a19",
   "box": "unit",
   "jp": "ザクセン",
-  "en": "",
+  "en": "Sachsen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9462,9 +9462,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22bd0",
   "box": "unit",
   "jp": "ブランデンブルグ",
-  "en": "",
+  "en": "Brandenburg",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9511,9 +9511,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22d88",
   "box": "unit",
   "jp": "フォルバン",
-  "en": "",
+  "en": "Forbin",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9560,9 +9560,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:22f41",
   "box": "unit",
   "jp": "カサール",
-  "en": "",
+  "en": "Cassard",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9609,9 +9609,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:230f1",
   "box": "unit",
   "jp": "アンドレア・ドリア",
-  "en": "",
+  "en": "Andrea Doria",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9658,9 +9658,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:232ae",
   "box": "unit",
   "jp": "アニモソ",
-  "en": "",
+  "en": "Animoso",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9707,9 +9707,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:234e2",
   "box": "unit",
   "jp": "朝霧",
-  "en": "",
+  "en": "Asagiri",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9756,9 +9756,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2368d",
   "box": "unit",
   "jp": "初雪",
-  "en": "",
+  "en": "Hatsuyuki",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9805,9 +9805,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:23840",
   "box": "unit",
   "jp": "ファラガット",
-  "en": "",
+  "en": "Farragut",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9854,9 +9854,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:239f8",
   "box": "unit",
   "jp": "オリバー・ハザード・ペリー",
-  "en": "",
+  "en": "Oliver Hazard Perry",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9903,9 +9903,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:23bb9",
   "box": "unit",
   "jp": "ノックス",
-  "en": "",
+  "en": "Knox",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9952,9 +9952,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:23d7a",
   "box": "unit",
   "jp": "ノーフォーク",
-  "en": "",
+  "en": "Norfolk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10001,9 +10001,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:23f38",
   "box": "unit",
   "jp": "ヒュドラ",
-  "en": "",
+  "en": "Hydra",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10050,9 +10050,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:240ea",
   "box": "unit",
   "jp": "ブレーメン",
-  "en": "",
+  "en": "Bremen",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10099,9 +10099,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2429b",
   "box": "unit",
   "jp": "ラファイエット",
-  "en": "",
+  "en": "La Fayette",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10138,9 +10138,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:24444",
   "box": "unit",
   "jp": "ジョルジュ・レイグ",
-  "en": "",
+  "en": "Georges Leygues",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10187,9 +10187,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:245fd",
   "box": "unit",
   "jp": "マエストラーレ",
-  "en": "",
+  "en": "Maestrale",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10236,9 +10236,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:247b1",
   "box": "unit",
   "jp": "上海",
-  "en": "",
+  "en": "Shanghai",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10285,9 +10285,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:249e2",
   "box": "unit",
   "jp": "八雲",
-  "en": "",
+  "en": "Yakumo",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10324,9 +10324,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:24b7b",
   "box": "unit",
   "jp": "フォート・フィッシャー",
-  "en": "",
+  "en": "Fort Fisher",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10373,9 +10373,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:24d41",
   "box": "unit",
   "jp": "ブラウンシュバイク",
-  "en": "",
+  "en": "Braunschweig",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10412,9 +10412,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:24ef2",
   "box": "unit",
   "jp": "ゴーテンブルグ",
-  "en": "",
+  "en": "Gothenburg",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10461,9 +10461,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:250ac",
   "box": "unit",
   "jp": "エイラート",
-  "en": "",
+  "en": "Eilat",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10510,9 +10510,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25261",
   "box": "unit",
   "jp": "河川砲艦",
-  "en": "",
+  "en": "River Gunboat",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10539,9 +10539,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25481",
   "box": "unit",
   "jp": "隼",
-  "en": "",
+  "en": "Hayabusa",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10568,9 +10568,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25611",
   "box": "unit",
   "jp": "鶚",
-  "en": "",
+  "en": "Misago",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10597,9 +10597,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:257a2",
   "box": "unit",
   "jp": "チェサピーク",
-  "en": "",
+  "en": "Chesapeake",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10626,9 +10626,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25945",
   "box": "unit",
   "jp": "143A型 ゲパルト",
-  "en": "",
+  "en": "Type 143A Gepard",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10665,9 +10665,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25af3",
   "box": "unit",
   "jp": "コンバタントⅡ",
-  "en": "",
+  "en": "Combattante II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10704,9 +10704,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25ca4",
   "box": "unit",
   "jp": "ガッビアーノ",
-  "en": "",
+  "en": "Gabbiano",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10743,9 +10743,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:25e51",
   "box": "unit",
   "jp": "レシェフ",
-  "en": "",
+  "en": "Reshef",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10782,9 +10782,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2607b",
   "box": "unit",
   "jp": "大鳳",
-  "en": "",
+  "en": "Taiho",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10831,9 +10831,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26221",
   "box": "unit",
   "jp": "ニミッツ",
-  "en": "",
+  "en": "Nimitz",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10870,9 +10870,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:263c5",
   "box": "unit",
   "jp": "ヴィクトリア・ルイーゼ",
-  "en": "",
+  "en": "Viktoria Luise",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10899,9 +10899,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2656a",
   "box": "unit",
   "jp": "ヘルメス",
-  "en": "",
+  "en": "Hermes",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10938,9 +10938,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26711",
   "box": "unit",
   "jp": "シャルル・ド・ゴール",
-  "en": "",
+  "en": "Charles de Gaulle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -10977,9 +10977,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26947",
   "box": "unit",
   "jp": "日向",
-  "en": "",
+  "en": "Hyuga",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11016,9 +11016,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26ae5",
   "box": "unit",
   "jp": "大隈",
-  "en": "",
+  "en": "Osumi",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11035,9 +11035,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26c6c",
   "box": "unit",
   "jp": "ワスプ",
-  "en": "",
+  "en": "Wasp",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11074,9 +11074,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26e11",
   "box": "unit",
   "jp": "ヴィルヘルム1世",
-  "en": "",
+  "en": "Wilhelm I",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11103,9 +11103,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:26fb2",
   "box": "unit",
   "jp": "ミストラル",
-  "en": "",
+  "en": "Mistral",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11132,9 +11132,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2714b",
   "box": "unit",
   "jp": "サン・ジョルジョ",
-  "en": "",
+  "en": "San Giorgio",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11151,9 +11151,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:27366",
   "box": "unit",
   "jp": "能登",
-  "en": "",
+  "en": "Noto",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11190,9 +11190,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2750e",
   "box": "unit",
   "jp": "サン･アントニオ",
-  "en": "",
+  "en": "San Antonio",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11229,9 +11229,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:276b4",
   "box": "unit",
   "jp": "トレントン",
-  "en": "",
+  "en": "Trenton",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11248,9 +11248,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:27841",
   "box": "unit",
   "jp": "ニューポート",
-  "en": "",
+  "en": "Newport",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11267,9 +11267,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:279d0",
   "box": "unit",
   "jp": "アルビオン",
-  "en": "",
+  "en": "Albion",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11296,9 +11296,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:27b6d",
   "box": "unit",
   "jp": "アイリッシュ",
-  "en": "",
+  "en": "Irish",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11335,9 +11335,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:27d1d",
   "box": "unit",
   "jp": "ヘクトル",
-  "en": "",
+  "en": "Hector",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11364,9 +11364,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:27eba",
   "box": "unit",
   "jp": "フードル",
-  "en": "",
+  "en": "Foudre",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11393,9 +11393,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:28051",
   "box": "unit",
   "jp": "ピエモンテ",
-  "en": "",
+  "en": "Piemonte",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11412,9 +11412,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:281de",
   "box": "unit",
   "jp": "玉庭",
-  "en": "",
+  "en": "Yuting",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11441,9 +11441,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:283fd",
   "box": "unit",
   "jp": "LCAC",
-  "en": "",
+  "en": "LCAC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11470,18 +11470,18 @@
   "id": "DATA/EDIT/WEAPON.DAT:28635",
   "box": "unit",
   "jp": "輸送艦",
-  "en": "",
+  "en": "Transport Ship",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/EDIT/WEAPON.DAT:287ae",
   "box": "unit",
   "jp": "補給艦",
-  "en": "",
+  "en": "Supply Ship",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11498,9 +11498,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:289bd",
   "box": "unit",
   "jp": "蒼龍",
-  "en": "",
+  "en": "Soryu",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11527,9 +11527,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:28b4e",
   "box": "unit",
   "jp": "親潮",
-  "en": "",
+  "en": "Oyashio",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11556,9 +11556,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:28cde",
   "box": "unit",
   "jp": "春潮",
-  "en": "",
+  "en": "Harushio",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11585,9 +11585,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:28e6e",
   "box": "unit",
   "jp": "ヴァージニア",
-  "en": "",
+  "en": "Virginia",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11624,9 +11624,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:29022",
   "box": "unit",
   "jp": "シーウルフ",
-  "en": "",
+  "en": "Seawolf",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11663,9 +11663,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:291cf",
   "box": "unit",
   "jp": "オハイオ",
-  "en": "",
+  "en": "Ohio",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11692,9 +11692,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2936a",
   "box": "unit",
   "jp": "ロスアンゼルス",
-  "en": "",
+  "en": "Los Angeles",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11731,9 +11731,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2951b",
   "box": "unit",
   "jp": "トラファルガー",
-  "en": "",
+  "en": "Trafalgar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11770,9 +11770,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:296d0",
   "box": "unit",
   "jp": "949型",
-  "en": "",
+  "en": "Type 949",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11809,9 +11809,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:29868",
   "box": "unit",
   "jp": "214型",
-  "en": "",
+  "en": "Type 214",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11838,9 +11838,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:299fc",
   "box": "unit",
   "jp": "212型",
-  "en": "",
+  "en": "Type 212",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11857,9 +11857,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:29b7f",
   "box": "unit",
   "jp": "209型",
-  "en": "",
+  "en": "Type 209",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11886,9 +11886,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:29d13",
   "box": "unit",
   "jp": "リュビ",
-  "en": "",
+  "en": "Rubis",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11925,9 +11925,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:29eb9",
   "box": "unit",
   "jp": "アゴスタ",
-  "en": "",
+  "en": "Agosta",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11954,9 +11954,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2a053",
   "box": "unit",
   "jp": "サルヴァトーレ・ペロシ",
-  "en": "",
+  "en": "Salvatore Pelosi",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11973,9 +11973,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2a1e7",
   "box": "unit",
   "jp": "鮫",
-  "en": "",
+  "en": "Shark",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -11992,9 +11992,9 @@
   "id": "DATA/EDIT/WEAPON.DAT:2a363",
   "box": "unit",
   "jp": "ドルフィン",
-  "en": "",
+  "en": "Dolphin",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -3,63 +3,63 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:2",
   "box": "part",
   "jp": "パーツ0",
-  "en": "",
+  "en": "Part 0",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:63",
   "box": "compatible",
   "jp": "あいうえお",
-  "en": "",
+  "en": "ABCDE",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e3",
   "box": "part_help",
   "jp": "あいうえお",
-  "en": "",
+  "en": "ABCDE",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:165",
   "box": "part",
   "jp": "新型航空エンジン+1",
-  "en": "",
+  "en": "New Aircraft Engine +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1c6",
   "box": "compatible",
   "jp": "全高空兵器",
-  "en": "",
+  "en": "All High Altitude units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:246",
   "box": "part_help",
   "jp": "通常移動+1 高速移動+1",
-  "en": "",
+  "en": "Normal Move +1 High-Speed Move +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2c8",
   "box": "part",
   "jp": "新型航空エンジン+2",
-  "en": "",
+  "en": "New Aircraft Engine +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -76,18 +76,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3a9",
   "box": "part_help",
   "jp": "通常移動+2 高速移動+2",
-  "en": "",
+  "en": "Normal Move +2 High-Speed Move +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:42b",
   "box": "part",
   "jp": "新型航空エンジン+3",
-  "en": "",
+  "en": "New Aircraft Engine +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,18 +104,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:50c",
   "box": "part_help",
   "jp": "通常移動+3 高速移動+3",
-  "en": "",
+  "en": "Normal Move +3 High-Speed Move +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:58e",
   "box": "part",
   "jp": "アフターバーナー+1",
-  "en": "",
+  "en": "Afterburner +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -132,18 +132,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:66f",
   "box": "part_help",
   "jp": "高速移動+1",
-  "en": "",
+  "en": "High-Speed Move +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6f1",
   "box": "part",
   "jp": "アフターバーナー+2",
-  "en": "",
+  "en": "Afterburner +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,18 +160,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7d2",
   "box": "part_help",
   "jp": "高速移動+2",
-  "en": "",
+  "en": "High-Speed Move +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:854",
   "box": "part",
   "jp": "アフターバーナー+3",
-  "en": "",
+  "en": "Afterburner +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,27 +188,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:935",
   "box": "part_help",
   "jp": "高速移動+3",
-  "en": "",
+  "en": "High-Speed Move +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9b7",
   "box": "part",
   "jp": "ヘリ用エンジン新型+1",
-  "en": "",
+  "en": "New Heli Engine +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a18",
   "box": "compatible",
   "jp": "全低空兵器",
-  "en": "",
+  "en": "All Low Altitude units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,9 +225,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b1a",
   "box": "part",
   "jp": "ヘリ用エンジン新型+2",
-  "en": "",
+  "en": "New Heli Engine +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,18 +254,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c7d",
   "box": "part",
   "jp": "車両エンジン改良+1",
-  "en": "",
+  "en": "Improved Veh. Engine +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cde",
   "box": "compatible",
   "jp": "全地上兵器（歩兵、工作部隊を除く）",
-  "en": "",
+  "en": "All ground units (not Infantry/Engineers)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

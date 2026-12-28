@@ -13,18 +13,18 @@
   "id": "MAP/MAP911.OTM:4033",
   "box": "scenario",
   "jp": "雪地に零れる一筋の涙",
-  "en": "",
+  "en": "A single tear falls upon the snow",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP911.OTM:423d",
   "box": "map_title",
   "jp": "snow tears",
-  "en": "",
+  "en": "snow tears",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

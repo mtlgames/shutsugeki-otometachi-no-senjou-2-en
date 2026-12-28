@@ -1,0 +1,112 @@
+"""Line breaking and pixel widths for the English, shared by the batch check and the build.
+
+Dialogue is stored as a plain paragraph. `pages` breaks it into message boxes of 3 rows x 38 columns (tools/advfont.py);
+text that needs a second box becomes a second message command (sd.rewrite). A translator may force the split with
+[page]. Everything else keeps its own line breaks and is measured with the PSP font's advances (tools/pgf.py) at the
+scale of its window, taken from the phase 5 shots.
+"""
+import json
+import re
+from pathlib import Path
+
+import layout
+
+ROOT = Path(__file__).resolve().parents[1]
+WIDTH = json.loads((ROOT / "tools/font_widths.json").read_text(encoding="utf-8"))
+COLUMNS, ROWS, PAGES = 38, 3, 2
+PAGE = "[page]"
+
+# group -> (marker text, its width in the shot named in docs/boxes.tsv). Groups without one use the 0.68 of the footers.
+PROBE = {
+    "choice": ("[GK4] The quick brown fox jumZ", 329), "gallery_title": ("[4N6] The quick broZ", 195),
+    "map_title": ("[1FKY] The quick brZ", 222), "objectives": ("[1FKW] The quick brown fox jumps overZ", 327),
+    "scenario": ("[1FKW] The quick brown fox jumps overZ", 327), "confirm": ("[1OQ9] The quick broZ", 235),
+    "pilot": ("[1] The quick browZ", 125), "part": ("[WR] The quick brZ", 99), "unit": ("[TW] TheZ", 49),
+    "weapon": ("[LY] TheZ", 58), "compatible": ("[WS] The quick brown fox jumpZ", 202),
+    "part_help": ("[WT] The quick brown fox jumps overZ", 263), "detail_format": ("[WT] The quick brown fox jumps overZ", 263),
+    "skill": ("[1NS] The quZ", 115), "map_marker": ("[1FDO] ThZ", 79), "reaction": ("[1P14] The quZ", 164),
+    "tutorial": ("[1OTF] The quiZ", 112), "config_header": ("[1OXC] The quZ", 166),
+    "config_label": ("[1OXJ] The Z", 109), "config_value": ("[1OYZ] ThZ", 90), "matrix_label": ("[1OWN] TZ", 73),
+    "menu_help": ("[1P27] The quick Z", 166), "unit_type": ("[1P5F]", 45), "ability": ("[1P4Z] Z", 58),
+    "army": ("[1FLO] The quZ", 99), "army_setting": ("[1P1Z]", 43), "short_name": ("[O16] TZ", 70),
+    "speaker": ("Christopher", 81), "title_menu": ("[M6] TheZ", 82),
+    "skill_help": ("[1NT] The quick brown fox jumps over the lazy dog. Z", 354), "stat": ("[LY] TheZ", 58),
+}
+BATTLE_QUOTE = 1.35  # b77fc squeezes a caption over 252px: allow a third more than the box, still readable
+
+
+def advance(text):
+    """Font pixels before the window's scale; a full-width glyph is 18 or less in jpn0."""
+    return sum(WIDTH.get(c, 18.0) for c in text)
+
+
+SCALE = {g: px / advance(s) for g, (s, px) in PROBE.items()}
+
+
+def limits():
+    rows = (line.split("\t") for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines()
+            if line and line[0] != "#")
+    return {r[0]: int(r[2]) * (BATTLE_QUOTE if r[0] == "battle_quote" else 1) for r in rows}
+
+
+LIMIT = limits() | {"speaker": 118}  # centred on x=60, so 118px still ends before the bevel at x=124
+
+
+def px(text, group):
+    return advance(layout.FMT.sub("00", text)) * SCALE.get(group, 0.68)
+
+
+def wrap(text, columns=COLUMNS):
+    """Greedy word wrap. A word longer than the row is an error: the grid has no hyphenation."""
+    out = [""]
+    for word in text.split():
+        if len(word) > columns:
+            raise ValueError(f"word over {columns} columns: {word!r}")
+        joined = f"{out[-1]} {word}".strip()
+        if len(joined) <= columns:
+            out[-1] = joined
+        else:
+            out.append(word)
+    return out
+
+
+def pages(text):
+    """-> [[row, ..], ..], at most PAGES boxes of ROWS rows. Without [page], breaks after a sentence, else a clause."""
+    if PAGE in text:
+        boxes = [wrap(part) for part in text.split(PAGE)]
+    else:
+        boxes = [wrap(text)]
+        if len(boxes[0]) > ROWS:
+            words = text.split()
+            best = None
+            for i in range(1, len(words)):
+                a, b = wrap(" ".join(words[:i])), wrap(" ".join(words[i:]))
+                if len(a) > ROWS or len(b) > ROWS:
+                    continue
+                end = words[i - 1].rstrip("\"')")
+                rank = 0 if end[-1:] in ".!?~" else 1 if end[-1:] in ",;:-" else 2
+                score = (rank, abs(len(" ".join(words[:i])) - len(" ".join(words[i:]))))
+                if best is None or score < best[0]:
+                    best = score, [a, b]
+            if best:
+                boxes = best[1]
+    if len(boxes) > PAGES or any(len(b) > ROWS for b in boxes) or any(b == [""] for b in boxes):
+        raise ValueError(f"needs {[len(b) for b in boxes]} rows, the limit is {PAGES} boxes of {ROWS} x {COLUMNS}")
+    return boxes
+
+
+if __name__ == "__main__":
+    assert pages("Hello.") == [["Hello."]]
+    long = "This is the first sentence, which goes on for quite a while before it stops. " \
+           "And this is another one that has to go into the next message box, I am afraid."
+    a, b = pages(long)
+    assert a[-1].endswith("stops.") and b[0].startswith("And") and " ".join(a + b) == long
+    assert pages("One.[page]Two.") == [["One."], ["Two."]]
+    for bad in ("x" * 39, "word " * 60, "[page]Two."):
+        try:
+            pages(bad)
+        except ValueError:
+            continue
+        raise AssertionError(bad)
+    for g in sorted(LIMIT):
+        print(f"{g:14} {LIMIT[g]:5.0f}px  scale {SCALE.get(g, 0.68):.2f}  ~{LIMIT[g] / SCALE.get(g, 0.68) / 11.3:.0f} characters")
