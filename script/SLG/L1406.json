@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/L1406:22",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   34
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ }
+]

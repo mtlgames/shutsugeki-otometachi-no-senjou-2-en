@@ -11,6 +11,7 @@ proven, so a later session doesn't build on a guess:
 Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 - `script.md`: `.SD` scripts (container, encoding, interpreter, text volume).
+- `extraction.md`: phase 4 source format, coverage and data exclusions.
 - `data.md`: EBOOT and data-file text, pointers, font, free space.
 - `graphics.md`: graphics-text survey.
 

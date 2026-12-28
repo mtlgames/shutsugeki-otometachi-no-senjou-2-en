@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/L82:22",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   34
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ }
+]

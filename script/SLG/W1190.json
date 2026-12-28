@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/W1190:1c",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   28
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ }
+]

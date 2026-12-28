@@ -1,0 +1,25 @@
+[
+ {
+  "id": "CUTIN/YUUKO01:788f",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "CUTIN/YUUKO01:789b",
+  "box": "dialogue",
+  "jp": "「わわ！　当たっちゃった！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\btcv\\yuuko_bt0007.wav",
+  "slots": [
+   30875
+  ]
+ }
+]

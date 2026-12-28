@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/W4530:1c",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   28
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ }
+]

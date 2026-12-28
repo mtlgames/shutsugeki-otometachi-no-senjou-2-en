@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/W784:1c",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   28
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ }
+]

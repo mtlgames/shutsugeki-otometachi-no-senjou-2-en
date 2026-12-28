@@ -1,0 +1,219 @@
+[
+ {
+  "id": "MAP/MAP000.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』5人の撃墜\r\n\r\n『敗北条件』アリアンロッドの撃沈",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:4033",
+  "box": "scenario",
+  "jp": "ＳＡＧＥ８７０支社に入って２日目。\r\n先輩たちから俺が指揮官としてふさわしいかの適性検査が始まった。\r\n見事彼女らを撃退し、彼女たちの信頼を勝ち取れ！",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:423d",
+  "box": "map_title",
+  "jp": "適性検査！！　民間軍事会社も楽じゃない",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:43b9",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1ad02",
+  "box": "unit",
+  "jp": "司令部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1ada4",
+  "box": "unit",
+  "jp": "RF-4",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1ae46",
+  "box": "unit",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1aee8",
+  "box": "unit",
+  "jp": "五九式戦車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1af8a",
+  "box": "unit",
+  "jp": "八〇式装甲車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b02c",
+  "box": "unit",
+  "jp": "小型偵察車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b0ce",
+  "box": "unit",
+  "jp": "120mm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b170",
+  "box": "unit",
+  "jp": "120mm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b0ce"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b212",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b2b4",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1b355",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1bd3b",
+  "box": "production",
+  "jp": "SAGE0",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:2a11c"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1c721",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP000.OTM:1d107",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1daed",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1e4d3",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1eeb9",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP000.OTM:1f89f",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ }
+]

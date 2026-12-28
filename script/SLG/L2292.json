@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/L2292:22",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   34
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ }
+]

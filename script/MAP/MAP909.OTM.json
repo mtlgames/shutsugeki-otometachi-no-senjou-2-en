@@ -1,0 +1,129 @@
+[
+ {
+  "id": "MAP/MAP909.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方の全滅",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP900.OTM:1a6"
+ },
+ {
+  "id": "MAP/MAP909.OTM:4033",
+  "box": "scenario",
+  "jp": "どこかの某大●略で見覚えのあるマップですね。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP909.OTM:423d",
+  "box": "map_title",
+  "jp": "アイランドキャンペーン",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP909.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP909.OTM:43b9",
+  "box": "army",
+  "jp": "アメリカ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP909.OTM:1ad01",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1b6e7",
+  "box": "production",
+  "jp": "ACO･PMC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:c5fc"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1c0cd",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1cab3",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1d499",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1de7f",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1e865",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP909.OTM:1f24b",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ }
+]

@@ -35,7 +35,7 @@ Known issues: see [Issues](../../issues).
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ and your own dump of the Japanese game. The extraction tests also use pytest and pyeboot.
 
 ```sh
 git clone https://github.com/mtlgames/shutsugeki-otometachi-no-senjou-2-en
@@ -43,6 +43,8 @@ cd shutsugeki-otometachi-no-senjou-2-en
 # copy your dump to: rom/Shutsugeki Otometachi no Senjou 2.iso
 #   (1637646336 bytes, SHA-1 d7567c7593ee3f4a3de59206da3d015898fcba6e; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/otometachi2_en.iso
+python -m pip install pytest pyeboot==0.3.0
+python -X utf8 tools/extract.py --out work/source      # optional fresh copy, see docs/re/extraction.md
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 

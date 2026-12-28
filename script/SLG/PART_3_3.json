@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SLG/PART_3_3:40",
+  "box": "dialogue",
+  "jp": "空戦支援システム+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:99",
+  "box": "dialogue",
+  "jp": "空力特性の向上+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   153
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:f0",
+  "box": "dialogue",
+  "jp": "小型特殊重機+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   240
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:145",
+  "box": "dialogue",
+  "jp": "早期探知システム を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   325
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:19c",
+  "box": "dialogue",
+  "jp": "装甲の強化+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   412
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:1ef",
+  "box": "dialogue",
+  "jp": "新型爆撃システム+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   495
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:248",
+  "box": "dialogue",
+  "jp": "新型爆弾+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   584
+  ]
+ },
+ {
+  "id": "SLG/PART_3_3:299",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   665
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "SLG/PART_3_3:2ea",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   746
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ }
+]

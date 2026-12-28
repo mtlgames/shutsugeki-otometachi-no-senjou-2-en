@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SLG/PART_3_2:40",
+  "box": "dialogue",
+  "jp": "オート照準装置+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:97",
+  "box": "dialogue",
+  "jp": "下部装甲版の増設+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   151
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:f0",
+  "box": "dialogue",
+  "jp": "可変ノズル+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   240
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:143",
+  "box": "dialogue",
+  "jp": "対空ECMの向上+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   323
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:199",
+  "box": "dialogue",
+  "jp": "ダメコンの強化+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   409
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:1f0",
+  "box": "dialogue",
+  "jp": "長砲身化+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   496
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:241",
+  "box": "dialogue",
+  "jp": "電子制御スロットル を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   577
+  ]
+ },
+ {
+  "id": "SLG/PART_3_2:29a",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   666
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "SLG/PART_3_2:2eb",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   747
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ }
+]

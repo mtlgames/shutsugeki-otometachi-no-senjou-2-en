@@ -2,5 +2,7 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `references/platform-psp.md` §EBOOT: ULJS00392 mixes UTF-8 save prompts with cp932 UI strings. Scan both, and decode at relocation targets even when the preceding byte is nonzero (e.g. 0x281264).
+- `references/pipeline.md` §Extract: some MoesenDX label offsets point directly to chapter text after opcode 6b. Validate those separately from executable jump targets.
 - `references/emulator-qa.md` §PPSSPP: a game call that reads a file yields, so a breakpoint in a per-frame routine hits before it returns; wait on the call's return address (`ra`) instead.
 - `references/emulator-qa.md` §PPSSPP: `psp.py` starts its `--timeout` clock before it waits for a machine-wide emulator slot (`t_start` is set before `Run()`), so a PSP run that queues longer than the timeout is killed with exit 124 after its first step, with no shots. The summary line still says "shots N" (the planned count). Pass a long `--timeout` (3600) on a busy machine; the fix is to start the clock once the slot is taken.

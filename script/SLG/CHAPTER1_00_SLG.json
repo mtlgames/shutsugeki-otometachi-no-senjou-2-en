@@ -1,0 +1,2497 @@
+[
+ {
+  "id": "SLG/CHAPTER1_00_SLG:424b7",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271543
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:424ef",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271599
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42524",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271652
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4255e",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271710
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42597",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271767
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:425c8",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271816
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:425fd",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271869
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42628",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271912
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42653",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   271955
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42689",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272009
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:426bf",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272063
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:426f4",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272116
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4271e",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272158
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42749",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272201
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42780",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272256
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:427b5",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272309
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:427ec",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272364
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42821",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272417
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4285c",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272476
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42890",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272528
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:428c5",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272581
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:428f0",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272624
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42928",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272680
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42959",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272729
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4298d",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272781
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:429be",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272830
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:429f4",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272884
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42a27",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272935
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42a5a",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   272986
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42a87",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273031
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42abe",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273086
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42ae9",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273129
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42b1f",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273183
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42b52",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273234
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42b89",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273289
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42bc5",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273349
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42bfb",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273403
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42c31",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273457
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42c5e",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273502
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42c95",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273557
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42cce",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273614
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42d0a",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273674
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42d35",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273717
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42d6e",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273774
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42da1",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273825
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42ddc",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273884
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42e08",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273928
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42e39",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   273977
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42e6c",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274028
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42ea2",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274082
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42edf",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274143
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42f14",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274196
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42f3f",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274239
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42f6a",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274282
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42f95",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274325
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42fc2",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274370
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:42ff1",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274417
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4301c",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274460
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43047",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274503
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43072",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274546
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4309d",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274589
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:430c9",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274633
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:430ff",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274687
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4313d",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274749
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4316c",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274796
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:431a0",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274848
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:431e4",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274916
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43216",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   274966
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43254",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275028
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43287",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275079
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:432ba",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275130
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:432ed",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275181
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43320",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275232
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43353",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275283
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43396",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275350
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:433d2",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275410
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43418",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275480
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4344b",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275531
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4348b",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275595
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:434c9",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275657
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:434fd",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275709
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4353b",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275771
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43578",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275832
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:435b6",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275894
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:435fc",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   275964
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43631",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276017
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43664",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276068
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43697",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276119
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:436ca",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276170
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43707",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276231
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4373f",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276287
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43776",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276342
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:437bb",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276411
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:437ff",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276479
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43839",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276537
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43876",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276598
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:438ab",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276651
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:438e4",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276708
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4391d",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276765
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:4395c",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276828
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:439a3",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276899
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:439e4",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   276964
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43a1b",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277019
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43a52",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277074
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43a85",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277125
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43ab8",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277176
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43aeb",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277227
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43b22",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277282
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43b61",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277345
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:43b92",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   277394
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:46e35",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:46e3d",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68852",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6885e",
+  "box": "dialogue",
+  "jp": "「隊長、一つ伝達事項があるわ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0005_a.wav",
+  "slots": [
+   428126
+  ],
+  "ref": "SLG/1_00_SLG:5cd3f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6888e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6889a",
+  "box": "dialogue",
+  "jp": "「ん？　どうした？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   428186
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:688dd",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:688e9",
+  "box": "dialogue",
+  "jp": "「隊長が乗ってる機体に積まれているＩＯＳユニット\n　なんだけど、高価な実験機だから慎重に扱ってね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0006_a.wav",
+  "slots": [
+   428265,
+   428315
+  ],
+  "ref": "SLG/1_00_SLG:5cdca"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6895d",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68969",
+  "box": "dialogue",
+  "jp": "「実験機？　確かにそう言えば軍が使っている\n　ＩＯＳユニットとデザインが違うな…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   428393,
+   428437
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:689e4",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:689f0",
+  "box": "dialogue",
+  "jp": "「ウチは優秀な子が多くてねぇ…、それはそれで嬉しいんだけど…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0016_a.wav",
+  "slots": [
+   428528
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68a57",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68a63",
+  "box": "dialogue",
+  "jp": "「ＩＯＳ適性のある人材は多いんだけど、\n　ほら、ＩＯＳユニットってそれなりの値段が\n　するから本社から支給されるユニットにも\n　数があるわけ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0017_a.wav",
+  "slots": [
+   428643,
+   428683,
+   428727,
+   428769
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68b03",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68b0f",
+  "box": "dialogue",
+  "jp": "「はぁ…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   428815
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68b48",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68b54",
+  "box": "dialogue",
+  "jp": "「で、ＩＯＳ技術ってどんどん新しい物が\n　開発されてるんだけど、開発を行うには\n　大量の実戦データが必要になる…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0007_a.wav",
+  "slots": [
+   428884,
+   428924,
+   428964
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68bd8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68be4",
+  "box": "dialogue",
+  "jp": "「まぁ、たしかに小規模演習ならともかく\n　大規模演習となるとそうそう行えるものじゃない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   429028,
+   429068
+  ],
+  "ref": "SLG/1_00_SLG:5d100"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68c65",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68c71",
+  "box": "dialogue",
+  "jp": "「でしょ！　そこで考えたのよ。　私たちは\n　ＩＯＳユニットが欲しい。そして、\n　各メーカーは実戦データが欲しい」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0018_a.wav",
+  "slots": [
+   429169,
+   429211,
+   429247
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68d0a",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68d16",
+  "box": "dialogue",
+  "jp": "「これって、利害が一致してるでしょ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0019_a.wav",
+  "slots": [
+   429334
+  ],
+  "ref": "SLG/1_00_SLG:5d244"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68d4e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68d5a",
+  "box": "dialogue",
+  "jp": "（あー、なんとなく分かった…。\n　しかし、抜け目が無いと言うかずるいというか…）\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   429402,
+   429434
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68dbc",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68dc8",
+  "box": "dialogue",
+  "jp": "「つまり、ＩＯＳの実戦データを取る代わりに無料で\n　ＩＯＳユニットを提供してもらってるわけですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   429512,
+   429562
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68e53",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68e5f",
+  "box": "dialogue",
+  "jp": "「そういう事！　ね？　経費削減にもなるし\n　最新装備をタダで使えるのよ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0020_a.wav",
+  "slots": [
+   429663,
+   429705
+  ],
+  "ref": "SLG/1_00_SLG:5d383"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68ed8",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68ee4",
+  "box": "dialogue",
+  "jp": "「一定の数値以上の適性レベルのパイロットには\n　その実験機に乗ってもらってるの」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0008_a.wav",
+  "slots": [
+   429796,
+   429842
+  ],
+  "ref": "SLG/1_00_SLG:5d41c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68f63",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68f6f",
+  "box": "dialogue",
+  "jp": "「まぁ、その半面少し面倒なこともあるけどね…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0009_a.wav",
+  "slots": [
+   429935
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68faf",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68fbb",
+  "box": "dialogue",
+  "jp": "「面倒？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   430011
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:68ff4",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69000",
+  "box": "dialogue",
+  "jp": "「通常のＩＯＳユニットよりも高いレベルで、\n　パイロットの思考を機体に反映させる事が\n　可能な半面」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0010_a.wav",
+  "slots": [
+   430080,
+   430124,
+   430166
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69093",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6909f",
+  "box": "dialogue",
+  "jp": "「機体の受けたダメージが直接パイロットに\n　フィードバックされる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0011_a.wav",
+  "slots": [
+   430239,
+   430281
+  ],
+  "ref": "SLG/1_00_SLG:5d5dd"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:690f3",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:690ff",
+  "box": "dialogue",
+  "jp": "「？？？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   430335
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69138",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69144",
+  "box": "dialogue",
+  "jp": "「要するに、機体が損傷するとパイロットが\n　ダメージを受けるの」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0012_a.wav",
+  "slots": [
+   430404,
+   430446
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69196",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:691a2",
+  "box": "dialogue",
+  "jp": "「そんな！　いくらなんでもそれは\n　危険すぎるでしょう！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   430498,
+   430532
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69205",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69211",
+  "box": "dialogue",
+  "jp": "「まぁ、ダメージとは言っても服が破れる\n　程度だから…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0021_a.wav",
+  "slots": [
+   430609,
+   430649
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6925b",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69267",
+  "box": "dialogue",
+  "jp": "「服？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   430695
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6929e",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:692aa",
+  "box": "dialogue",
+  "jp": "「まぁ実際にやってみれば分かると思う」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0013_a.wav",
+  "slots": [
+   430762
+  ],
+  "ref": "SLG/1_00_SLG:5d810"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:692e2",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:692ee",
+  "box": "dialogue",
+  "jp": "「？？？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   430830
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6932a",
+  "box": "speaker",
+  "jp": "　茜　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/AKANE01:788f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69336",
+  "box": "dialogue",
+  "jp": "「久しぶりの実戦ですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　茜　",
+  "voice": "voice\\akane\\akane0016_a.wav",
+  "slots": [
+   430902
+  ],
+  "ref": "SLG/1_00_SLG:5d8b0"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69379",
+  "box": "speaker",
+  "jp": "エステル",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_ESTEL:5b71c"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69387",
+  "box": "dialogue",
+  "jp": "「ああ、ここ最近は訓練ばっかりだったからな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "エステル",
+  "voice": "voice\\estl\\estl0015_a.wav",
+  "slots": [
+   430983
+  ],
+  "ref": "SLG/1_00_SLG:5d915"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:693e0",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:693ec",
+  "box": "dialogue",
+  "jp": "「だね、もう…、伊藤さんの訓練きついの\n　ばっかりだから…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0014_a.wav",
+  "slots": [
+   431084,
+   431124
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69453",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6945f",
+  "box": "dialogue",
+  "jp": "「てめぇーら！　聞こえてるぞ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0007_a.wav",
+  "slots": [
+   431199
+  ],
+  "ref": "SLG/1_00_SLG:5da17"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:694ac",
+  "box": "speaker",
+  "jp": "　茜　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/AKANE01:788f"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:694b8",
+  "box": "dialogue",
+  "jp": "「わ！　伊藤さん……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　茜　",
+  "voice": "voice\\akane\\akane0017_a.wav",
+  "slots": [
+   431288
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:694f9",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69505",
+  "box": "dialogue",
+  "jp": "「どいつもこいつも……少しはリーリアを\n　見習えってんだ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0008_a.wav",
+  "slots": [
+   431365,
+   431405
+  ]
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:69572",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/CHAPTER1_00_SLG:6957e",
+  "box": "dialogue",
+  "jp": "「いや、あの子を基準に考えられても……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0014_a.wav",
+  "slots": [
+   431486
+  ]
+ }
+]

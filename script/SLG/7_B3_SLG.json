@@ -1,0 +1,4943 @@
+[
+ {
+  "id": "SLG/7_B3_SLG:2f282",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193154
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f2ba",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193210
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f2ef",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193263
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f329",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193321
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f362",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193378
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f393",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193427
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f3c8",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193480
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f3f3",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193523
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f41e",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193566
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f454",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193620
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f48a",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193674
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f4bf",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193727
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f4e9",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193769
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f514",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193812
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f54b",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193867
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f580",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193920
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f5b7",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193975
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f5ec",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194028
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f627",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194087
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f65b",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194139
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f690",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194192
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f6bb",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194235
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f6f3",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194291
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f724",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194340
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f758",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194392
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f789",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194441
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f7bf",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194495
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f7f2",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194546
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f825",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194597
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f852",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194642
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f889",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194697
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f8b4",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194740
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f8ea",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194794
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f91d",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194845
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f954",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194900
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f990",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194960
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f9c6",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195014
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2f9fc",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195068
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fa29",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195113
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fa60",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195168
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fa99",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195225
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fad5",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195285
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fb00",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195328
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fb39",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195385
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fb6c",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195436
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fba7",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195495
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fbd3",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195539
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fc04",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195588
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fc37",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195639
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fc6d",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195693
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fcaa",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195754
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fcdf",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195807
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fd0a",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195850
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fd35",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195893
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fd60",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195936
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fd8d",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195981
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fdbc",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196028
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fde7",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196071
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fe12",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196114
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fe3d",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196157
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fe68",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196200
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2fe94",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196244
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2feca",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196298
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2ff08",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196360
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2ff37",
+  "box": "dialogue",
+  "jp": "大和を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196407
+  ],
+  "ref": "INTER/0_00_AKANE:2ff44"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2ff88",
+  "box": "dialogue",
+  "jp": "J50Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196488
+  ],
+  "ref": "INTER/0_00_AKANE:2ff95"
+ },
+ {
+  "id": "SLG/7_B3_SLG:2ffdb",
+  "box": "dialogue",
+  "jp": "東風11を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196571
+  ],
+  "ref": "INTER/0_00_AKANE:2ffe8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30030",
+  "box": "dialogue",
+  "jp": "G2Mを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196656
+  ],
+  "ref": "INTER/0_00_AKANE:3003d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30082",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196738
+  ],
+  "ref": "INTER/0_00_AKANE:3008f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:300e3",
+  "box": "dialogue",
+  "jp": "一〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196835
+  ],
+  "ref": "INTER/0_00_AKANE:300f0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3013c",
+  "box": "dialogue",
+  "jp": "MX24Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196924
+  ],
+  "ref": "INTER/0_00_AKANE:30149"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30190",
+  "box": "dialogue",
+  "jp": "J35Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197008
+  ],
+  "ref": "INTER/0_00_AKANE:3019d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:301e3",
+  "box": "dialogue",
+  "jp": "高波を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197091
+  ],
+  "ref": "INTER/0_00_AKANE:301f0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30236",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197174
+  ],
+  "ref": "INTER/0_00_AKANE:30243"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30294",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197268
+  ],
+  "ref": "INTER/0_00_AKANE:302a1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:302f3",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197363
+  ],
+  "ref": "INTER/0_00_AKANE:30300"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30350",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197456
+  ],
+  "ref": "INTER/0_00_AKANE:3035d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:303b7",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197559
+  ],
+  "ref": "INTER/0_00_AKANE:303c4"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30418",
+  "box": "dialogue",
+  "jp": "B25Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197656
+  ],
+  "ref": "INTER/0_00_AKANE:30425"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3046b",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197739
+  ],
+  "ref": "INTER/0_00_AKANE:30478"
+ },
+ {
+  "id": "SLG/7_B3_SLG:304c4",
+  "box": "dialogue",
+  "jp": "八八式地対艦誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197828
+  ],
+  "ref": "INTER/0_00_AKANE:304d1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30525",
+  "box": "dialogue",
+  "jp": "ペイトリオットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197925
+  ],
+  "ref": "INTER/0_00_AKANE:30532"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30582",
+  "box": "dialogue",
+  "jp": "朝霧を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198018
+  ],
+  "ref": "INTER/0_00_AKANE:3058f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:305d5",
+  "box": "dialogue",
+  "jp": "LCACを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198101
+  ],
+  "ref": "INTER/0_00_AKANE:305e2"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30628",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198184
+  ],
+  "ref": "INTER/0_00_AKANE:30635"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30666",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198246
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3069a",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198298
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:306de",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198366
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30710",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198416
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3074e",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198478
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30781",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198529
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:307b4",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198580
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:307e7",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198631
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3081a",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198682
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3084d",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198733
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30890",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198800
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:308cc",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198860
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30912",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198930
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30945",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198981
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30985",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199045
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "SLG/7_B3_SLG:309c3",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199107
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:309f7",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199159
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30a35",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199221
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30a72",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199282
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30ab0",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199344
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30af6",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199414
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30b2b",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199467
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30b5e",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199518
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30b91",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199569
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30bc4",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199620
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30c01",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199681
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30c39",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199737
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30c70",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199792
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30cb5",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199861
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30cf9",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199929
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30d33",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199987
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30d70",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200048
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30da5",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200101
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30dde",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200158
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30e17",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200215
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30e56",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200278
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30e9d",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200349
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30ede",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200414
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30f15",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200469
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30f4c",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200524
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30f7f",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200575
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30fb2",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200626
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "SLG/7_B3_SLG:30fe5",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200677
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3101c",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200732
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3105b",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200795
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3108c",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200844
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "SLG/7_B3_SLG:310cd",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200909
+  ],
+  "ref": "INTER/0_00_AKANE:310da"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3110a",
+  "box": "dialogue",
+  "jp": "マクベト の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200970
+  ],
+  "ref": "INTER/0_00_AKANE:31117"
+ },
+ {
+  "id": "SLG/7_B3_SLG:3380c",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "SLG/7_B3_SLG:33814",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "SLG/7_B3_SLG:33cfb",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212219
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "SLG/7_B3_SLG:33d5b",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212315
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "SLG/7_B3_SLG:33dbb",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212411
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:59e1f",
+  "box": "dialogue",
+  "jp": "神埼　夏海 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368159
+  ],
+  "ref": "INTER/0_00_AKANE:59e2c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:59ea8",
+  "box": "dialogue",
+  "jp": "神埼　真雪 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368296
+  ],
+  "ref": "INTER/0_00_AKANE:59eb5"
+ },
+ {
+  "id": "SLG/7_B3_SLG:59f31",
+  "box": "dialogue",
+  "jp": "亀梨　琥珀 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368433
+  ],
+  "ref": "INTER/0_00_AKANE:59f3e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:59fd4",
+  "box": "dialogue",
+  "jp": "ラース が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368596
+  ],
+  "ref": "INTER/0_00_AKANE:59fe1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a059",
+  "box": "dialogue",
+  "jp": "グラトニー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368729
+  ],
+  "ref": "INTER/0_00_AKANE:5a066"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a0e2",
+  "box": "dialogue",
+  "jp": "グリード が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368866
+  ],
+  "ref": "INTER/0_00_AKANE:5a0ef"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a183",
+  "box": "dialogue",
+  "jp": "喜虎　琴美 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369027
+  ],
+  "ref": "INTER/0_00_AKANE:5a190"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a20c",
+  "box": "dialogue",
+  "jp": "プライド が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369164
+  ],
+  "ref": "INTER/0_00_AKANE:5a219"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a293",
+  "box": "dialogue",
+  "jp": "エンヴィー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369299
+  ],
+  "ref": "INTER/0_00_AKANE:5a2a0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a336",
+  "box": "dialogue",
+  "jp": "鳳凰院　あやめ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369462
+  ],
+  "ref": "INTER/0_00_AKANE:5a343"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a3c3",
+  "box": "dialogue",
+  "jp": "スロウス が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369603
+  ],
+  "ref": "INTER/0_00_AKANE:5a3d0"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a44a",
+  "box": "dialogue",
+  "jp": "七瀬　静香 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369738
+  ],
+  "ref": "INTER/0_00_AKANE:5a457"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a4ed",
+  "box": "dialogue",
+  "jp": "友永　ジュン が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369901
+  ],
+  "ref": "INTER/0_00_AKANE:5a4fa"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a578",
+  "box": "dialogue",
+  "jp": "内村　知佳 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370040
+  ],
+  "ref": "INTER/0_00_AKANE:5a585"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a601",
+  "box": "dialogue",
+  "jp": "樋口　洋子 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370177
+  ],
+  "ref": "INTER/0_00_AKANE:5a60e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a6a4",
+  "box": "dialogue",
+  "jp": "伊東　美緒 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370340
+  ],
+  "ref": "INTER/0_00_AKANE:5a6b1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a72d",
+  "box": "dialogue",
+  "jp": "飛鳥　南 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370477
+  ],
+  "ref": "INTER/0_00_AKANE:5a73a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a7b4",
+  "box": "dialogue",
+  "jp": "美星　葵 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370612
+  ],
+  "ref": "INTER/0_00_AKANE:5a7c1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a850",
+  "box": "dialogue",
+  "jp": "芹沢　コウ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370768
+  ],
+  "ref": "INTER/0_00_AKANE:5a85d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a8ca",
+  "box": "dialogue",
+  "jp": "山　三十郎 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370890
+  ],
+  "ref": "INTER/0_00_AKANE:5a8d7"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a944",
+  "box": "dialogue",
+  "jp": "大石　さくら が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371012
+  ],
+  "ref": "INTER/0_00_AKANE:5a951"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5a9c0",
+  "box": "dialogue",
+  "jp": "長倉　新八 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371136
+  ],
+  "ref": "INTER/0_00_AKANE:5a9cd"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5aa3a",
+  "box": "dialogue",
+  "jp": "藤堂　平治 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371258
+  ],
+  "ref": "INTER/0_00_AKANE:5aa47"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5aab4",
+  "box": "dialogue",
+  "jp": "武田　勘吉 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371380
+  ],
+  "ref": "INTER/0_00_AKANE:5aac1"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ab2e",
+  "box": "dialogue",
+  "jp": "鈴木 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371502
+  ],
+  "ref": "INTER/0_00_AKANE:5ab3b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5aba2",
+  "box": "dialogue",
+  "jp": "ロキ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371618
+  ],
+  "ref": "INTER/0_00_AKANE:5abaf"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ad00",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ad0c",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   371980
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5af07",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5af13",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   372499
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b10e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b11a",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   373018
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b315",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b321",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   373537
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b585",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b591",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374161
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b78c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b798",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374680
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5b9fc",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ba08",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375304
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5bc6c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5bc78",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375928
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5be73",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5be7f",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376447
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c0e3",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c0ef",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377071
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c2ea",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c2f6",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377590
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c4f1",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c4fd",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   378109
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c6f8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c704",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   378628
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c8ff",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5c90b",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   379147
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cb06",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cb12",
+  "box": "dialogue",
+  "jp": "「今日は、部屋で休もうかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   379666
+  ],
+  "ref": "MAIN/MAIN:5ad0c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cf97",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cfa3",
+  "box": "dialogue",
+  "jp": "「敵機確認、全員油断するなよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   380835
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cfea",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5cffa",
+  "box": "dialogue",
+  "jp": "「はははっ、たまんねぇなぁっ！\n　思った通りに事が運ぶってのはよっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0052.wav",
+  "slots": [
+   380922,
+   380954
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d069",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d079",
+  "box": "dialogue",
+  "jp": "「全部俺の思い通りだぜっ！！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0053.wav",
+  "slots": [
+   381049
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d0cd",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d0d9",
+  "box": "dialogue",
+  "jp": "「思い通り？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0971.wav",
+  "slots": [
+   381145
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d11d",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d129",
+  "box": "dialogue",
+  "jp": "「そうか……そういうことだったのね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0972.wav",
+  "slots": [
+   381225
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d15f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d16b",
+  "box": "dialogue",
+  "jp": "「何がです？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381291
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d1a0",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d1ac",
+  "box": "dialogue",
+  "jp": "「一連の反ＡＣＯ運動……あれは、\n　全てＪ機関が仕組んだものだったのよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0973.wav",
+  "slots": [
+   381356,
+   381390
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d21b",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d227",
+  "box": "dialogue",
+  "jp": "「自分達の戦う場所でも求めて、\n　戦争の火種を撒き散らしたのね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0974.wav",
+  "slots": [
+   381479,
+   381511
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d290",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d2a0",
+  "box": "dialogue",
+  "jp": "「ちょっと違うな、\n　こいつはとある国からの正式な依頼でな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0054.wav",
+  "slots": [
+   381600,
+   381620
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d305",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d315",
+  "box": "dialogue",
+  "jp": "「国内にある独立運動を利用して、\n　ＡＣＯを疲弊させるって言う正式な依頼だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0055.wav",
+  "slots": [
+   381717,
+   381751
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d38a",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d39a",
+  "box": "dialogue",
+  "jp": "「まぁ、ここまで大ごとにしたのは」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0056.wav",
+  "slots": [
+   381850
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d3e5",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d3f5",
+  "box": "dialogue",
+  "jp": "「単に俺の趣味だ。\n　俺は、何をするにも大きい方が好みでね…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0057.wav",
+  "slots": [
+   381941,
+   381961
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d445",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d451",
+  "box": "dialogue",
+  "jp": "「なんてヤツだ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382033
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d4b1",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d4bd",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0172.wav",
+  "slots": [
+   382141
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d4fa",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d50a",
+  "box": "dialogue",
+  "jp": "「なんだ？　何か言いたいことでもあるのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0058.wav",
+  "slots": [
+   382218
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d55f",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d56b",
+  "box": "dialogue",
+  "jp": "「これがお前達のやり方か。\n　罪のない人々を巻き込んで、国を混乱させて、\n　そこに自分達の居場所を作ったか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0173.wav",
+  "slots": [
+   382315,
+   382343,
+   382389
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d600",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d610",
+  "box": "dialogue",
+  "jp": "「だとしたらどうする？　この作戦は、\n　もともとはお前らのボスも納得済みだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0059.wav",
+  "slots": [
+   382480,
+   382518
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d685",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d695",
+  "box": "dialogue",
+  "jp": "「自分の組織のやり方が気に食わねぇなら、\n　ＳＡＧＥにでも行っちまいな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0060.wav",
+  "slots": [
+   382613,
+   382655
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d715",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d721",
+  "box": "dialogue",
+  "jp": "「貴様……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0174.wav",
+  "slots": [
+   382753
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d785",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d791",
+  "box": "dialogue",
+  "jp": "「そこまでよ。ウィリアムに手出しはさせない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0023.wav",
+  "slots": [
+   382865
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d7e8",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d7f4",
+  "box": "dialogue",
+  "jp": "「手出しするなら……誰であっても敵よ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0024.wav",
+  "slots": [
+   382964
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d843",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d84f",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0175.wav",
+  "slots": [
+   383055
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d891",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d8a1",
+  "box": "dialogue",
+  "jp": "「ククッ、おっかねぇおっかねぇ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0061.wav",
+  "slots": [
+   383137
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d907",
+  "box": "speaker",
+  "jp": "ユーリー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:a8bda"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d915",
+  "box": "dialogue",
+  "jp": "「酷い話もあったものだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリー",
+  "voice": "voice\\yuuriy\\yuuriy0008.wav",
+  "slots": [
+   383253
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d978",
+  "box": "speaker",
+  "jp": "アレク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/4_B0_SYOKO:5b85e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d984",
+  "box": "dialogue",
+  "jp": "「ユーリー殿っ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アレク",
+  "voice": "voice\\areku\\areku0260.wav",
+  "slots": [
+   383364
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d9c3",
+  "box": "speaker",
+  "jp": "ユーリー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:a8bda"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5d9d1",
+  "box": "dialogue",
+  "jp": "「もう我々の敵は同じだ。アレク、抜かるなよ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリー",
+  "voice": "voice\\yuuriy\\yuuriy0009.wav",
+  "slots": [
+   383441
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5da2a",
+  "box": "speaker",
+  "jp": "アレク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/4_B0_SYOKO:5b85e"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5da36",
+  "box": "dialogue",
+  "jp": "「了解でありますっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アレク",
+  "voice": "voice\\areku\\areku0261.wav",
+  "slots": [
+   383542
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5da91",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5da9d",
+  "box": "dialogue",
+  "jp": "「数の上では有利だったけど、\n　あまり余裕のある状況じゃないわね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0975.wav",
+  "slots": [
+   383645,
+   383675
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5db06",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5db12",
+  "box": "dialogue",
+  "jp": "「このまま総力戦をしていても、\n　被害が拡大していくだけ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0976.wav",
+  "slots": [
+   383762,
+   383794
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5db62",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5db6e",
+  "box": "dialogue",
+  "jp": "「どうします？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383854
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dba5",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dbb1",
+  "box": "dialogue",
+  "jp": "「敵の主力機の撃破に切り替えて。\n　リーダー格を倒せば、敵の足並みも乱れるはずよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0977.wav",
+  "slots": [
+   383921,
+   383955
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dc15",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dc21",
+  "box": "dialogue",
+  "jp": "「了解」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384033
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dc6b",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dc77",
+  "box": "dialogue",
+  "jp": "「くっ……我々は……何のために……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0176.wav",
+  "slots": [
+   384119
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dcdd",
+  "box": "speaker",
+  "jp": "リ　ナ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c9611"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dce9",
+  "box": "dialogue",
+  "jp": "「ああっ、もうダメ？　動かないのっ！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "リ　ナ",
+  "voice": "voice\\rina\\rina0059.wav",
+  "slots": [
+   384233
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dd55",
+  "box": "speaker",
+  "jp": "アンネリーゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c96d3"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dd67",
+  "box": "dialogue",
+  "jp": "「きゃあぁっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネリーゼ",
+  "voice": "voice\\reize\\reize0105.wav",
+  "slots": [
+   384359
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ddc0",
+  "box": "speaker",
+  "jp": "アンネローゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c9686"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ddd2",
+  "box": "dialogue",
+  "jp": "「リーゼ！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネローゼ",
+  "voice": "voice\\rouze\\rouze0090.wav",
+  "slots": [
+   384466
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5de1a",
+  "box": "speaker",
+  "jp": "アンネリーゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c96d3"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5de2c",
+  "box": "dialogue",
+  "jp": "「ごめん。ここまでみたい。脱出するね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネリーゼ",
+  "voice": "voice\\reize\\reize0106.wav",
+  "slots": [
+   384556
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5de9b",
+  "box": "speaker",
+  "jp": "アンネローゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c9686"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dead",
+  "box": "dialogue",
+  "jp": "「きゃんっ！！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネローゼ",
+  "voice": "voice\\rouze\\rouze0091.wav",
+  "slots": [
+   384685
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5df06",
+  "box": "speaker",
+  "jp": "アンネリーゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c96d3"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5df18",
+  "box": "dialogue",
+  "jp": "「脱出して、ローゼ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネリーゼ",
+  "voice": "voice\\reize\\reize0107.wav",
+  "slots": [
+   384792
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5df68",
+  "box": "speaker",
+  "jp": "アンネローゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:c9686"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5df7a",
+  "box": "dialogue",
+  "jp": "「ううっ、ごめん～」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "アンネローゼ",
+  "voice": "voice\\rouze\\rouze0092.wav",
+  "slots": [
+   384890
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dfd9",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5dfe5",
+  "box": "dialogue",
+  "jp": "「うおぉぉっ！　まさか、この俺が……ッ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0263.wav",
+  "slots": [
+   384997
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e02b",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e037",
+  "box": "dialogue",
+  "jp": "「俺は……お前ほど悪意に満ちた人間を\n　見たことがない……ッ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385079,
+   385117
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e0a0",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e0b0",
+  "box": "dialogue",
+  "jp": "「そりゃあ世間知らず過ぎるな。\n　俺程度ならゴマンといるさ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0062.wav",
+  "slots": [
+   385200,
+   385232
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e115",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e125",
+  "box": "dialogue",
+  "jp": "「そういう人間がいなきゃ……\n　こんな馬鹿みてぇな戦争起こってるわけ\n　ねーだろがっ！！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0063.wav",
+  "slots": [
+   385317,
+   385347,
+   385387
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e1c0",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e1cc",
+  "box": "dialogue",
+  "jp": "「どこまでも……どれだけの人を悲しませれば……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0802.wav",
+  "slots": [
+   385484
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e225",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e235",
+  "box": "dialogue",
+  "jp": "「気なんか済むかよ。人殺しなんざ俺達の日常だろ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0064.wav",
+  "slots": [
+   385589
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e28e",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e29e",
+  "box": "dialogue",
+  "jp": "「どんなに意味を持たせたところで、\n　殺した奴は殺した奴で、\n　死んだ奴は死んだ奴なんだよっ！！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0065.wav",
+  "slots": [
+   385694,
+   385730,
+   385756
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e344",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e350",
+  "box": "dialogue",
+  "jp": "「ウィリアムの邪魔はさせないっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0025.wav",
+  "slots": [
+   385872
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e384",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e390",
+  "box": "dialogue",
+  "jp": "「くっ、なんて無茶な操縦だ。\n　奴のためなら死ぬこともできるのか！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385936,
+   385966
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e401",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e40d",
+  "box": "dialogue",
+  "jp": "「私は……そのために生きているっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0026.wav",
+  "slots": [
+   386061
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e475",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e481",
+  "box": "dialogue",
+  "jp": "「殺す……殺してやる……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0027.wav",
+  "slots": [
+   386177
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e4c8",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e4d4",
+  "box": "dialogue",
+  "jp": "「なに、この気配……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0803.wav",
+  "slots": [
+   386260
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e515",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e521",
+  "box": "dialogue",
+  "jp": "「ウィリアムの意識が少しでも向く女は、\n　私が殺してやる……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0028.wav",
+  "slots": [
+   386337,
+   386377
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e58c",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e598",
+  "box": "dialogue",
+  "jp": "「そんなにまで、あの男のことを……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0804.wav",
+  "slots": [
+   386456
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e5fe",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e60e",
+  "box": "dialogue",
+  "jp": "「チッ、ここまでか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0066.wav",
+  "slots": [
+   386574
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e66b",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e677",
+  "box": "dialogue",
+  "jp": "「ウィリアム」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0029.wav",
+  "slots": [
+   386679
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e6bd",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e6cd",
+  "box": "dialogue",
+  "jp": "「心配するな。予定のポイントには降りられる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0067.wav",
+  "slots": [
+   386765
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e722",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e732",
+  "box": "dialogue",
+  "jp": "「お前も適当なところで本部に戻ってな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0068.wav",
+  "slots": [
+   386866
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e783",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e78f",
+  "box": "dialogue",
+  "jp": "「……気をつけてね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0030.wav",
+  "slots": [
+   386959
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e7c4",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e7d0",
+  "box": "dialogue",
+  "jp": "「くっ……！　当たったか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387024
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e826",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e832",
+  "box": "dialogue",
+  "jp": "「庄一ッ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0805.wav",
+  "slots": [
+   387122
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e850",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e85c",
+  "box": "dialogue",
+  "jp": "「大丈夫だ。まだやれる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387164
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e886",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e892",
+  "box": "dialogue",
+  "jp": "「この戦いは……この戦いだけは、\n　負けるわけにはいかないからな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387218,
+   387252
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e8f0",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e8fc",
+  "box": "dialogue",
+  "jp": "「うおぉっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387324
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e946",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e952",
+  "box": "dialogue",
+  "jp": "「庄一、退いてっ！　無理しないでっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0806.wav",
+  "slots": [
+   387410
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e98a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e996",
+  "box": "dialogue",
+  "jp": "「気持ちはありがたいが、まだ退くわけにはいかん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387478
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e9d8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5e9e4",
+  "box": "dialogue",
+  "jp": "「この戦い……絶対に勝つ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387556
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ea46",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ea52",
+  "box": "dialogue",
+  "jp": "「んっ……！　被弾したっ！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0807.wav",
+  "slots": [
+   387666
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ea82",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ea8e",
+  "box": "dialogue",
+  "jp": "「危険を感じたら下がれ。\n　自分が死んだら意味はないぞ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387726,
+   387752
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eb02",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eb0e",
+  "box": "dialogue",
+  "jp": "「わかってる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0808.wav",
+  "slots": [
+   387854
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eb62",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eb6e",
+  "box": "dialogue",
+  "jp": "「ううっ、このままだと……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0809.wav",
+  "slots": [
+   387950
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eb9c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eba8",
+  "box": "dialogue",
+  "jp": "「ミサキ、無理はするな。後は俺達に任せるんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388008
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ec12",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ec1e",
+  "box": "dialogue",
+  "jp": "「ありがとう。でも、私もこの戦いは\n　簡単に退くわけにはいかない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0810.wav",
+  "slots": [
+   388126,
+   388162
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ec8d",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ec99",
+  "box": "dialogue",
+  "jp": "「この戦争を引き起こしたのがウィリアムなら、\n　私は彼の目的を打ち砕く」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0811.wav",
+  "slots": [
+   388249,
+   388295
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ecf3",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ecff",
+  "box": "dialogue",
+  "jp": "「……わかった。だが、絶対に死ぬな。\n　これは命令だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388351,
+   388389
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ed62",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ed6e",
+  "box": "dialogue",
+  "jp": "「了解ッ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0812.wav",
+  "slots": [
+   388462
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5edbe",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5edca",
+  "box": "dialogue",
+  "jp": "「くっ……！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0031.wav",
+  "slots": [
+   388554
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ee1f",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ee2f",
+  "box": "dialogue",
+  "jp": "「無理すんな。退け」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0069.wav",
+  "slots": [
+   388655
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ee6c",
+  "box": "speaker",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:173a25"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ee7c",
+  "box": "dialogue",
+  "jp": "「この戦いが本命ってわけじゃないんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ウィリアム",
+  "voice": "voice\\wiru\\wiru0070.wav",
+  "slots": [
+   388732
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eecd",
+  "box": "speaker",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "MAIN/MAIN:18065a"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5eed9",
+  "box": "dialogue",
+  "jp": "「……り、了解」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "シオリ",
+  "voice": "voice\\siori\\siori0032.wav",
+  "slots": [
+   388825
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ef34",
+  "box": "speaker",
+  "jp": "紅　葉",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_RIIRIA:5babb"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ef40",
+  "box": "dialogue",
+  "jp": "「ＳＣＣ、Ｊ機関の撤退を確認」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "紅　葉",
+  "voice": "voice\\momiji\\momiji0200.wav",
+  "slots": [
+   388928
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5ef99",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5efa5",
+  "box": "dialogue",
+  "jp": "「くっ、それでも戦いは終わらないの？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0978.wav",
+  "slots": [
+   389029
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5efdd",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5efe9",
+  "box": "dialogue",
+  "jp": "「ここまでやっては、\n　どちらも後には退けんということか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   389097,
+   389119
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f064",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f070",
+  "box": "dialogue",
+  "jp": "「戦いが……大きくなり過ぎたということ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0813.wav",
+  "slots": [
+   389232
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f0ac",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f0b8",
+  "box": "dialogue",
+  "jp": "「どうします？　このままでは、\n　延々と殺し合いが続くだけです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   389304,
+   389336
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f133",
+  "box": "speaker",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/1_00_MISAKI:5b7a8"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f13f",
+  "box": "dialogue",
+  "jp": "「くっ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　優　",
+  "voice": "voice\\yuu\\yuu0979.wav",
+  "slots": [
+   389439
+  ]
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f18c",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "SLG/7_B3_SLG:5f198",
+  "box": "dialogue",
+  "jp": "「これがウィリアム……Ｊ機関のやり方なの……？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0814.wav",
+  "slots": [
+   389528
+  ]
+ }
+]

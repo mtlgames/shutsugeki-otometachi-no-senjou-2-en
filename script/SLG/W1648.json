@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/W1648:1c",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   28
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ }
+]

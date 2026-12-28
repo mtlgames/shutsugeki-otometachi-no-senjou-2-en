@@ -1,0 +1,2625 @@
+[
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f282",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193154
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f2ba",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193210
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f2ef",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193263
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f329",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193321
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f362",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193378
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f393",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193427
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f3c8",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193480
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f3f3",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193523
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f41e",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193566
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f454",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193620
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f48a",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193674
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f4bf",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193727
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f4e9",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193769
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f514",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193812
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f54b",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193867
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f580",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193920
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f5b7",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193975
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f5ec",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194028
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f627",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194087
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f65b",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194139
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f690",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194192
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f6bb",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194235
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f6f3",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194291
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f724",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194340
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f758",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194392
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f789",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194441
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f7bf",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194495
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f7f2",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194546
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f825",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194597
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f852",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194642
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f889",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194697
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f8b4",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194740
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f8ea",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194794
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f91d",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194845
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f954",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194900
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f990",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194960
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f9c6",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195014
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2f9fc",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195068
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fa29",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195113
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fa60",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195168
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fa99",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195225
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fad5",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195285
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fb00",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195328
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fb39",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195385
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fb6c",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195436
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fba7",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195495
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fbd3",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195539
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fc04",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195588
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fc37",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195639
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fc6d",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195693
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fcaa",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195754
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fcdf",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195807
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fd0a",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195850
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fd35",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195893
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fd60",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195936
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fd8d",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195981
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fdbc",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196028
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fde7",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196071
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fe12",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196114
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fe3d",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196157
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fe68",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196200
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2fe94",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196244
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2feca",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196298
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2ff08",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196360
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2ff37",
+  "box": "dialogue",
+  "jp": "大和を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196407
+  ],
+  "ref": "INTER/0_00_AKANE:2ff44"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2ff88",
+  "box": "dialogue",
+  "jp": "J50Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196488
+  ],
+  "ref": "INTER/0_00_AKANE:2ff95"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:2ffdb",
+  "box": "dialogue",
+  "jp": "東風11を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196571
+  ],
+  "ref": "INTER/0_00_AKANE:2ffe8"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30030",
+  "box": "dialogue",
+  "jp": "G2Mを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196656
+  ],
+  "ref": "INTER/0_00_AKANE:3003d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30082",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196738
+  ],
+  "ref": "INTER/0_00_AKANE:3008f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:300e3",
+  "box": "dialogue",
+  "jp": "一〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196835
+  ],
+  "ref": "INTER/0_00_AKANE:300f0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3013c",
+  "box": "dialogue",
+  "jp": "MX24Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196924
+  ],
+  "ref": "INTER/0_00_AKANE:30149"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30190",
+  "box": "dialogue",
+  "jp": "J35Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197008
+  ],
+  "ref": "INTER/0_00_AKANE:3019d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:301e3",
+  "box": "dialogue",
+  "jp": "高波を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197091
+  ],
+  "ref": "INTER/0_00_AKANE:301f0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30236",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197174
+  ],
+  "ref": "INTER/0_00_AKANE:30243"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30294",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197268
+  ],
+  "ref": "INTER/0_00_AKANE:302a1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:302f3",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197363
+  ],
+  "ref": "INTER/0_00_AKANE:30300"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30350",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197456
+  ],
+  "ref": "INTER/0_00_AKANE:3035d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:303b7",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197559
+  ],
+  "ref": "INTER/0_00_AKANE:303c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30418",
+  "box": "dialogue",
+  "jp": "B25Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197656
+  ],
+  "ref": "INTER/0_00_AKANE:30425"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3046b",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197739
+  ],
+  "ref": "INTER/0_00_AKANE:30478"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:304c4",
+  "box": "dialogue",
+  "jp": "八八式地対艦誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197828
+  ],
+  "ref": "INTER/0_00_AKANE:304d1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30525",
+  "box": "dialogue",
+  "jp": "ペイトリオットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197925
+  ],
+  "ref": "INTER/0_00_AKANE:30532"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30582",
+  "box": "dialogue",
+  "jp": "朝霧を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198018
+  ],
+  "ref": "INTER/0_00_AKANE:3058f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:305d5",
+  "box": "dialogue",
+  "jp": "LCACを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198101
+  ],
+  "ref": "INTER/0_00_AKANE:305e2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30628",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198184
+  ],
+  "ref": "INTER/0_00_AKANE:30635"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30666",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198246
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3069a",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198298
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:306de",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198366
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30710",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198416
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3074e",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198478
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30781",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198529
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:307b4",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198580
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:307e7",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198631
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3081a",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198682
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3084d",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198733
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30890",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198800
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:308cc",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198860
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30912",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198930
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30945",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198981
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30985",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199045
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:309c3",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199107
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:309f7",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199159
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30a35",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199221
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30a72",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199282
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30ab0",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199344
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30af6",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199414
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30b2b",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199467
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30b5e",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199518
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30b91",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199569
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30bc4",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199620
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30c01",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199681
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30c39",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199737
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30c70",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199792
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30cb5",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199861
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30cf9",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199929
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30d33",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199987
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30d70",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200048
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30da5",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200101
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30dde",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200158
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30e17",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200215
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30e56",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200278
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30e9d",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200349
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30ede",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200414
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30f15",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200469
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30f4c",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200524
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30f7f",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200575
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30fb2",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200626
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:30fe5",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200677
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3101c",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200732
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3105b",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200795
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3108c",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200844
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:310cd",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200909
+  ],
+  "ref": "INTER/0_00_AKANE:310da"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3110a",
+  "box": "dialogue",
+  "jp": "マクベト の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200970
+  ],
+  "ref": "INTER/0_00_AKANE:31117"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:3380c",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:33814",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:33cfb",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212219
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:33d5b",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212315
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:33dbb",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212411
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:59e1f",
+  "box": "dialogue",
+  "jp": "神埼　夏海 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368159
+  ],
+  "ref": "INTER/0_00_AKANE:59e2c"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:59ea8",
+  "box": "dialogue",
+  "jp": "神埼　真雪 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368296
+  ],
+  "ref": "INTER/0_00_AKANE:59eb5"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:59f31",
+  "box": "dialogue",
+  "jp": "亀梨　琥珀 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368433
+  ],
+  "ref": "INTER/0_00_AKANE:59f3e"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:59fd4",
+  "box": "dialogue",
+  "jp": "ラース が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368596
+  ],
+  "ref": "INTER/0_00_AKANE:59fe1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a059",
+  "box": "dialogue",
+  "jp": "グラトニー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368729
+  ],
+  "ref": "INTER/0_00_AKANE:5a066"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a0e2",
+  "box": "dialogue",
+  "jp": "グリード が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368866
+  ],
+  "ref": "INTER/0_00_AKANE:5a0ef"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a183",
+  "box": "dialogue",
+  "jp": "喜虎　琴美 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369027
+  ],
+  "ref": "INTER/0_00_AKANE:5a190"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a20c",
+  "box": "dialogue",
+  "jp": "プライド が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369164
+  ],
+  "ref": "INTER/0_00_AKANE:5a219"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a293",
+  "box": "dialogue",
+  "jp": "エンヴィー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369299
+  ],
+  "ref": "INTER/0_00_AKANE:5a2a0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a336",
+  "box": "dialogue",
+  "jp": "鳳凰院　あやめ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369462
+  ],
+  "ref": "INTER/0_00_AKANE:5a343"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a3c3",
+  "box": "dialogue",
+  "jp": "スロウス が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369603
+  ],
+  "ref": "INTER/0_00_AKANE:5a3d0"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a44a",
+  "box": "dialogue",
+  "jp": "七瀬　静香 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369738
+  ],
+  "ref": "INTER/0_00_AKANE:5a457"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a4ed",
+  "box": "dialogue",
+  "jp": "友永　ジュン が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369901
+  ],
+  "ref": "INTER/0_00_AKANE:5a4fa"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a578",
+  "box": "dialogue",
+  "jp": "内村　知佳 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370040
+  ],
+  "ref": "INTER/0_00_AKANE:5a585"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a601",
+  "box": "dialogue",
+  "jp": "樋口　洋子 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370177
+  ],
+  "ref": "INTER/0_00_AKANE:5a60e"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a6a4",
+  "box": "dialogue",
+  "jp": "伊東　美緒 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370340
+  ],
+  "ref": "INTER/0_00_AKANE:5a6b1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a72d",
+  "box": "dialogue",
+  "jp": "飛鳥　南 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370477
+  ],
+  "ref": "INTER/0_00_AKANE:5a73a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a7b4",
+  "box": "dialogue",
+  "jp": "美星　葵 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370612
+  ],
+  "ref": "INTER/0_00_AKANE:5a7c1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a850",
+  "box": "dialogue",
+  "jp": "芹沢　コウ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370768
+  ],
+  "ref": "INTER/0_00_AKANE:5a85d"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a8ca",
+  "box": "dialogue",
+  "jp": "山　三十郎 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370890
+  ],
+  "ref": "INTER/0_00_AKANE:5a8d7"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a944",
+  "box": "dialogue",
+  "jp": "大石　さくら が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371012
+  ],
+  "ref": "INTER/0_00_AKANE:5a951"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5a9c0",
+  "box": "dialogue",
+  "jp": "長倉　新八 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371136
+  ],
+  "ref": "INTER/0_00_AKANE:5a9cd"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5aa3a",
+  "box": "dialogue",
+  "jp": "藤堂　平治 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371258
+  ],
+  "ref": "INTER/0_00_AKANE:5aa47"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5aab4",
+  "box": "dialogue",
+  "jp": "武田　勘吉 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371380
+  ],
+  "ref": "INTER/0_00_AKANE:5aac1"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5ab2e",
+  "box": "dialogue",
+  "jp": "鈴木 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371502
+  ],
+  "ref": "INTER/0_00_AKANE:5ab3b"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5aba2",
+  "box": "dialogue",
+  "jp": "ロキ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371618
+  ],
+  "ref": "INTER/0_00_AKANE:5abaf"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b4e5",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り２回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373989
+  ],
+  "ref": "INTER/0_00_AKANE:5b4f2"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b539",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り１回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374073
+  ],
+  "ref": "INTER/0_00_AKANE:5b546"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b58d",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り０回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374157
+  ],
+  "ref": "INTER/0_00_AKANE:5b59a"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b645",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b651",
+  "box": "dialogue",
+  "jp": "「ようこそ隊長。それじゃあ、さくさく説明する。\n　これが兵器詳細情報。読んでその名の通り、\n　兵器の詳細な情報が表示されてる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi_tu0000.wav",
+  "slots": [
+   374353,
+   374401,
+   374445
+  ]
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b704",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b710",
+  "box": "dialogue",
+  "jp": "「まず機体としての情報を見て。ここが装備している\n　武器の能力で、火力、射程、命中率と性能、弾数と\n　攻撃回数もここでわかる。作戦中は弾数に注意」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi_tu0001.wav",
+  "slots": [
+   374544,
+   374594,
+   374644
+  ]
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b7d7",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b7e3",
+  "box": "dialogue",
+  "jp": "「それから、ここに注目して。\n　部隊の能力が表示されてる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi_tu0002.wav",
+  "slots": [
+   374755,
+   374785
+  ]
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b84d",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b859",
+  "box": "dialogue",
+  "jp": "「部隊の能力は、部隊の運用に大きく関わってくる\n　から、機体がどういう能力なのかはきちんと把握\n　するのが大事」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi_tu0003.wav",
+  "slots": [
+   374873,
+   374921,
+   374969
+  ]
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b8f9",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "TUTORIAL/TUTORIAL20:5b905",
+  "box": "dialogue",
+  "jp": "「説明するところは、これくらいかな。\n　後は教えなくても分かる…よね？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi_tu0004.wav",
+  "slots": [
+   375045,
+   375083
+  ]
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SLG/PART_3_4:40",
+  "box": "dialogue",
+  "jp": "車体の装甲化+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:95",
+  "box": "dialogue",
+  "jp": "新型航空エンジン+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   149
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:ee",
+  "box": "dialogue",
+  "jp": "新型スクリュー+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   238
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:145",
+  "box": "dialogue",
+  "jp": "新素材船体外板 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   325
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:19a",
+  "box": "dialogue",
+  "jp": "荷台の大型化+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   410
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:1ef",
+  "box": "dialogue",
+  "jp": "反応装甲+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   495
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:240",
+  "box": "dialogue",
+  "jp": "新型対空用ECM+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   576
+  ]
+ },
+ {
+  "id": "SLG/PART_3_4:296",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   662
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "SLG/PART_3_4:2e7",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   743
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ }
+]

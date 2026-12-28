@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/L3149:22",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   34
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ }
+]

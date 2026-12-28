@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SLG/PART_3_1:40",
+  "box": "dialogue",
+  "jp": "機上レーダー強化型+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:9b",
+  "box": "dialogue",
+  "jp": "アフターバーナー+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   155
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:f4",
+  "box": "dialogue",
+  "jp": "車両エンジン改良+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   244
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:14d",
+  "box": "dialogue",
+  "jp": "燃料タンクの拡張 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   333
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:1a4",
+  "box": "dialogue",
+  "jp": "新型集積回路 光ＬＳＩ+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   420
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:202",
+  "box": "dialogue",
+  "jp": "強化型ECM を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   514
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:252",
+  "box": "dialogue",
+  "jp": "車両エンジン改良+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   594
+  ]
+ },
+ {
+  "id": "SLG/PART_3_1:2ab",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   683
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "SLG/PART_3_1:2fc",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   764
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ }
+]

@@ -1,0 +1,308 @@
+[
+ {
+  "id": "MAP/MAP900.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方の全滅",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP900.OTM:4033",
+  "box": "scenario",
+  "jp": "敵は装甲車と歩兵を中心とした\r\n小規模ゲリラだが総戦力は不明。\r\n油断は出来ない。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP900.OTM:423d",
+  "box": "map_title",
+  "jp": "いざ出撃！！ ８７０部隊",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP900.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP900.OTM:43b9",
+  "box": "army",
+  "jp": "ゲリラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP900.OTM:4505",
+  "box": "army",
+  "jp": "GREEN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4505"
+ },
+ {
+  "id": "MAP/MAP900.OTM:4651",
+  "box": "army",
+  "jp": "YELLOW",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP900.OTM:479d",
+  "box": "army",
+  "jp": "PURPLE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:479d"
+ },
+ {
+  "id": "MAP/MAP900.OTM:48e9",
+  "box": "army",
+  "jp": "CYAN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:48e9"
+ },
+ {
+  "id": "MAP/MAP900.OTM:4a35",
+  "box": "army",
+  "jp": "ORANGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4a35"
+ },
+ {
+  "id": "MAP/MAP900.OTM:4b81",
+  "box": "army",
+  "jp": "MAGENTA",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4b81"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1ad02",
+  "box": "unit",
+  "jp": "司令部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1ada4",
+  "box": "unit",
+  "jp": "レオパルト1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1ae6b"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1ae46",
+  "box": "unit",
+  "jp": "レオパルト1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1ae6b"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1aee8",
+  "box": "unit",
+  "jp": "AMX-13",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1cdea"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1af8a",
+  "box": "unit",
+  "jp": "RJPz シャカール",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1b3a0"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b02c",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b0ce",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b170",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b212",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b2b4",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b356",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b3f8",
+  "box": "unit",
+  "jp": "民兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1b499",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1be7f",
+  "box": "production",
+  "jp": "現地勢力",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:11f12"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1c865",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1d24b",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1dc31",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1e617",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1effd",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP900.OTM:1f9e3",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ }
+]

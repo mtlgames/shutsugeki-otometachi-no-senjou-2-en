@@ -1,0 +1,342 @@
+[
+ {
+  "id": "SLG/PART_1_1:40",
+  "box": "dialogue",
+  "jp": "新型レーダー を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:93",
+  "box": "dialogue",
+  "jp": "ECCM強化 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   147
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:e2",
+  "box": "dialogue",
+  "jp": "アフターバーナー+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   226
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:13b",
+  "box": "dialogue",
+  "jp": "車両エンジン改良+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   315
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:194",
+  "box": "dialogue",
+  "jp": "オート照準装置+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   404
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:1eb",
+  "box": "dialogue",
+  "jp": "コンフォーマルタンク を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   491
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:246",
+  "box": "dialogue",
+  "jp": "ダメコンの強化+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   582
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:29d",
+  "box": "dialogue",
+  "jp": "車載暗視装置の改良+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   669
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:2f8",
+  "box": "dialogue",
+  "jp": "下部装甲版の増設+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   760
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:351",
+  "box": "dialogue",
+  "jp": "新型航空FCS+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   849
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:3a5",
+  "box": "dialogue",
+  "jp": "ヘリ用新型内臓ECM を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   933
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:3fd",
+  "box": "dialogue",
+  "jp": "新型爆弾+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1021
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:44e",
+  "box": "dialogue",
+  "jp": "生産効率の向上+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1102
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:4a5",
+  "box": "dialogue",
+  "jp": "対空システムの向上+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1189
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:500",
+  "box": "dialogue",
+  "jp": "対空機関砲の増設+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1280
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:559",
+  "box": "dialogue",
+  "jp": "対空機関砲の増設+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1369
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:5b2",
+  "box": "dialogue",
+  "jp": "対潜ヘリの搭載 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1458
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:607",
+  "box": "dialogue",
+  "jp": "対地攻撃支援機構+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1543
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:660",
+  "box": "dialogue",
+  "jp": "対地用ECMの強化+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1632
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:6b8",
+  "box": "dialogue",
+  "jp": "弾薬の改良+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1720
+  ]
+ },
+ {
+  "id": "SLG/PART_1_1:70b",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1803
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "SLG/PART_1_1:75c",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1884
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "SLG/PART_1_1:7ad",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1965
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "SLG/PART_1_1:7fe",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   2046
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ }
+]

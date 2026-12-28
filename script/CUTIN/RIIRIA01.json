@@ -1,0 +1,25 @@
+[
+ {
+  "id": "CUTIN/RIIRIA01:7890",
+  "box": "speaker",
+  "jp": "リーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "CUTIN/RIIRIA01:789e",
+  "box": "dialogue",
+  "jp": "「損害報告を確認…。大丈夫問題ありません」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "リーリア",
+  "voice": "voice\\btcv\\riiria_bt0007.wav",
+  "slots": [
+   30878
+  ]
+ }
+]

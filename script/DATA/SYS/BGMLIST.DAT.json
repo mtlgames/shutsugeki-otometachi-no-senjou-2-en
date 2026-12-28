@@ -1,0 +1,209 @@
+[
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:0",
+  "box": "track",
+  "jp": "BELIEVE ME!!-Instrumental-",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:140",
+  "box": "track",
+  "jp": "陽だまりの中で",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:280",
+  "box": "track",
+  "jp": "ちょっと待ってよ!",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:3c0",
+  "box": "track",
+  "jp": "火花散る、戦い",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:500",
+  "box": "track",
+  "jp": "Private Time",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:640",
+  "box": "track",
+  "jp": "Phantom",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:780",
+  "box": "track",
+  "jp": "In The Dark",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:8c0",
+  "box": "track",
+  "jp": "Hysteric Moon",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:a00",
+  "box": "track",
+  "jp": "一緒にいようよ",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:b40",
+  "box": "track",
+  "jp": "激動",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:c80",
+  "box": "track",
+  "jp": "Change for Future",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:dc0",
+  "box": "track",
+  "jp": "裁きの始まり",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:f00",
+  "box": "track",
+  "jp": "新たなる戦い",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1040",
+  "box": "track",
+  "jp": "Last Battle",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1180",
+  "box": "track",
+  "jp": "強敵出現",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:12c0",
+  "box": "track",
+  "jp": "インターミッション",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1400",
+  "box": "track",
+  "jp": "Operation Success",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1540",
+  "box": "track",
+  "jp": "Operation Failure ",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1680",
+  "box": "track",
+  "jp": "真夜中のお楽しみ",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:17c0",
+  "box": "track",
+  "jp": "あなたのために…",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1900",
+  "box": "track",
+  "jp": "大切な人",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1a40",
+  "box": "track",
+  "jp": "Ending",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BGMLIST.DAT:1b80",
+  "box": "track",
+  "jp": "Mirage",
+  "en": "",
+  "max": 63,
+  "status": "new",
+  "notes": ""
+ }
+]

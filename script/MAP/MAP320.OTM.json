@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "MAP/MAP320.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』SCCとアームテック軍司令部の撃破\r\n\r\n『敗北条件』アリアンロッドの撃沈",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:4033",
+  "box": "scenario",
+  "jp": "ＳＣＣの輸送船団らしき一団を確認その追跡をするためには、\r\nまず敵の迎撃部隊を排除しなければならない。一刻も早く\r\n敵を排除し、追跡を再開しましょう。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:423d",
+  "box": "map_title",
+  "jp": "急転直下！！　輸送船団を追跡せよ！",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:43b9",
+  "box": "army",
+  "jp": "SCC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:479d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:4505",
+  "box": "army",
+  "jp": "ACO",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:4651",
+  "box": "army",
+  "jp": "アームテック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:479d",
+  "box": "army",
+  "jp": "ACO所属PMC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:48e9",
+  "box": "army",
+  "jp": "日本海軍",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP320.OTM:4a35",
+  "box": "army",
+  "jp": "ORANGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4a35"
+ },
+ {
+  "id": "MAP/MAP320.OTM:4b81",
+  "box": "army",
+  "jp": "MAGENTA",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4b81"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ad02",
+  "box": "unit",
+  "jp": "司令部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ada4",
+  "box": "unit",
+  "jp": "ギブリAMX",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1de5e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ae46",
+  "box": "unit",
+  "jp": "Sb37 ブリッツシュラーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1aee8",
+  "box": "unit",
+  "jp": "SA-342 ガゼル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1adc9"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1af8a",
+  "box": "unit",
+  "jp": "SA-342 ガゼル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1adc9"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b02c",
+  "box": "unit",
+  "jp": "RJPz ヴィーゼル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b0ce",
+  "box": "unit",
+  "jp": "15cm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1afaf"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b170",
+  "box": "unit",
+  "jp": "ゲパルト",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e188"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b212",
+  "box": "unit",
+  "jp": "Rbs.2 ザイデンシュピナー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1c677"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b2b4",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b356",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b3f8",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b49a",
+  "box": "unit",
+  "jp": "勝利目標",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1dbd6"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b53c",
+  "box": "unit",
+  "jp": "カサール",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b5de",
+  "box": "unit",
+  "jp": "ヒュドラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1af0d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b680",
+  "box": "unit",
+  "jp": "レシェフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b722",
+  "box": "unit",
+  "jp": "レシェフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b7c4",
+  "box": "unit",
+  "jp": "補給艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b866",
+  "box": "unit",
+  "jp": "F-14 トムキャット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b908",
+  "box": "unit",
+  "jp": "A-18 ホーネット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1b9aa",
+  "box": "unit",
+  "jp": "B-52 ストラトフォートレス",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ba4c",
+  "box": "unit",
+  "jp": "E-2C ホークアイ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1baee",
+  "box": "unit",
+  "jp": "AH-64 アパッチ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bb90",
+  "box": "unit",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ae46"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bc32",
+  "box": "unit",
+  "jp": "CH-47 チヌーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bcd4",
+  "box": "unit",
+  "jp": "CH-47 チヌーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1bc32"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bd76",
+  "box": "unit",
+  "jp": "OH-58 カイオワウォリアー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1be18",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1beba",
+  "box": "unit",
+  "jp": "トラック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1c3ef"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bf5c",
+  "box": "unit",
+  "jp": "M42 ダスター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1bf5c"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1bffe",
+  "box": "unit",
+  "jp": "M42 ダスター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1bf5c"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c0a0",
+  "box": "unit",
+  "jp": "40mm対空機関砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c142",
+  "box": "unit",
+  "jp": "ホーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b6a5"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c1e4",
+  "box": "unit",
+  "jp": "防空レーダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e554"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c286",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c328",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c3ca",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c46c",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c50e",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c5b0",
+  "box": "unit",
+  "jp": "空挺部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c652",
+  "box": "unit",
+  "jp": "F-14 トムキャット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1b866"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c6f4",
+  "box": "unit",
+  "jp": "A-18 ホーネット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1b908"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c796",
+  "box": "unit",
+  "jp": "A-18 ホーネット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1b908"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c838",
+  "box": "unit",
+  "jp": "P24R",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c8da",
+  "box": "unit",
+  "jp": "UH-60 ブラックホーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1c97c",
+  "box": "unit",
+  "jp": "UH-60 ブラックホーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1c8da"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ca1e",
+  "box": "unit",
+  "jp": "TPz203 レインディアー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cac0",
+  "box": "unit",
+  "jp": "155mm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cb62",
+  "box": "unit",
+  "jp": "155mm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1cac0"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cc04",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cca6",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cd48",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cdea",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ce8c",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cf2e",
+  "box": "unit",
+  "jp": "空挺部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1c5b0"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1cfd0",
+  "box": "unit",
+  "jp": "空挺部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1c5b0"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d072",
+  "box": "unit",
+  "jp": "勝利目標",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1dbd6"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d114",
+  "box": "unit",
+  "jp": "鶚",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c7bb"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d1b6",
+  "box": "unit",
+  "jp": "143A型 ゲパルト",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d258",
+  "box": "unit",
+  "jp": "輸送艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d2fa",
+  "box": "unit",
+  "jp": "春潮",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1d78d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d39c",
+  "box": "unit",
+  "jp": "F-16 ファルコン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d43e",
+  "box": "unit",
+  "jp": "F-15SE サイレントイーグル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d4e0",
+  "box": "unit",
+  "jp": "A-10 サンダーボルトⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d582",
+  "box": "unit",
+  "jp": "A-10 サンダーボルトⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d4e0"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d624",
+  "box": "unit",
+  "jp": "RQ-1 プレデター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d6c6",
+  "box": "unit",
+  "jp": "RQ-1 プレデター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d624"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d768",
+  "box": "unit",
+  "jp": "C-130 ハーキュリーズ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d80a",
+  "box": "unit",
+  "jp": "OH-58 カイオワウォリアー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1bd76"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d8ac",
+  "box": "unit",
+  "jp": "OH-58 カイオワウォリアー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1bd76"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d94e",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1d9f0",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1da92",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1db34",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1dbd6",
+  "box": "unit",
+  "jp": "ストライカーICV",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1dc78",
+  "box": "unit",
+  "jp": "ストライカーICV",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1dbd6"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1dd1a",
+  "box": "unit",
+  "jp": "ストライカーICV",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1dbd6"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ddbc",
+  "box": "unit",
+  "jp": "ストライカーICV",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1dbd6"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1de5e",
+  "box": "unit",
+  "jp": "ペイトリオット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1df00",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1dfa2",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e044",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e0e6",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e188",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e22a",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e2cc",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e36e",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e410",
+  "box": "unit",
+  "jp": "工作部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1b680"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e4b2",
+  "box": "unit",
+  "jp": "司令部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e554",
+  "box": "unit",
+  "jp": "オリバー・ハザード・ペリー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e5f6",
+  "box": "unit",
+  "jp": "チェサピーク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e698",
+  "box": "unit",
+  "jp": "ワスプ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e73a",
+  "box": "unit",
+  "jp": "LCAC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e7dc",
+  "box": "unit",
+  "jp": "LCAC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1e73a"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e87e",
+  "box": "unit",
+  "jp": "補給艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e920",
+  "box": "unit",
+  "jp": "補給艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1e9c2",
+  "box": "unit",
+  "jp": "P-3 オライオン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ea64",
+  "box": "unit",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ae46"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1eb06",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1eba8",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ec4a",
+  "box": "unit",
+  "jp": "SH-212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d94e"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ecec",
+  "box": "unit",
+  "jp": "七四式戦車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bedf"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ed8e",
+  "box": "unit",
+  "jp": "七四式戦車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bedf"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ee30",
+  "box": "unit",
+  "jp": "七四式戦車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bedf"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1eed2",
+  "box": "unit",
+  "jp": "八〇式装甲車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1ef74",
+  "box": "unit",
+  "jp": "八〇式装甲車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f016",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f0b8",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f15a",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f1fc",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f29e",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f340",
+  "box": "unit",
+  "jp": "旗風",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f3e2",
+  "box": "unit",
+  "jp": "朝霧",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f484",
+  "box": "unit",
+  "jp": "初雪",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c533"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f526",
+  "box": "unit",
+  "jp": "鶚",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c7bb"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f5c8",
+  "box": "unit",
+  "jp": "鶚",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c7bb"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f66a",
+  "box": "unit",
+  "jp": "大隈",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f70c",
+  "box": "unit",
+  "jp": "輸送艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d258"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f7ae",
+  "box": "unit",
+  "jp": "春潮",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1d78d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f850",
+  "box": "unit",
+  "jp": "春潮",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1d78d"
+ },
+ {
+  "id": "MAP/MAP320.OTM:1f8f1",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP320.OTM:202d7",
+  "box": "production",
+  "jp": "SCC3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:15a76"
+ },
+ {
+  "id": "MAP/MAP320.OTM:20cbd",
+  "box": "production",
+  "jp": "ACO3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:16e42"
+ },
+ {
+  "id": "MAP/MAP320.OTM:216a3",
+  "box": "production",
+  "jp": "ｱｰﾑﾃｯｸ3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:1645c"
+ },
+ {
+  "id": "MAP/MAP320.OTM:22089",
+  "box": "production",
+  "jp": "ACO･PMC5",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:17828"
+ },
+ {
+  "id": "MAP/MAP320.OTM:22a6f",
+  "box": "production",
+  "jp": "日本海軍",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:13d0"
+ },
+ {
+  "id": "MAP/MAP320.OTM:23455",
+  "box": "production",
+  "jp": "日本帝国連邦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:4"
+ },
+ {
+  "id": "MAP/MAP320.OTM:23e3b",
+  "box": "production",
+  "jp": "日本帝国連邦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:4"
+ }
+]

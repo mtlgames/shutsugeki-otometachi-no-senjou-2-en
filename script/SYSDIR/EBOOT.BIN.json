@@ -1,0 +1,12420 @@
+[
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e7c4",
+  "box": "system",
+  "jp": "出撃！！乙女たちの戦場２",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e7ec",
+  "box": "system",
+  "jp": "システムデータ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706760
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e804",
+  "box": "system",
+  "jp": "共通のシステムデータです。\n削除すると解放されたＣＧの閲覧が出来なくなりますのでご注意ください。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706764
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e894",
+  "box": "system",
+  "jp": "システムデータがありません。\n新しく作成しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706768
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e8e0",
+  "box": "system",
+  "jp": "セーブデータ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706772,
+   2706780,
+   2706788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e8f4",
+  "box": "system",
+  "jp": "モード名：ＡＤＶ\nシーン名：%s\n地名：%s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706776
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e92c",
+  "box": "system",
+  "jp": "モード名：ＳＬＧ\nマップ名：%s\n地名：%s\n陣営名：%s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e974",
+  "box": "system",
+  "jp": "モード名：ＳＩＮＧＬＥ\nマップ名：%s\n陣営名：%s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706792
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e9b8",
+  "box": "system",
+  "jp": "マップデータ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706796
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23e9cc",
+  "box": "system",
+  "jp": "“プレイステーション ３”で作成したマップデータ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ea14",
+  "box": "system",
+  "jp": "新規データ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706804
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ea24",
+  "box": "system",
+  "jp": "本ゲームはオートセーブ機能に対応しています。\n“メモリースティック デュオ”アクセスランプが\n点滅している間は、記録メディアを抜いたり、\n本体の電源を切ったりしないでください。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23eb28",
+  "box": "system",
+  "jp": "記録メディアにアクセス中です。\n記録メディアを抜いたり、\n本体の電源を切ったりしないでください。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706812
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ebb8",
+  "box": "system",
+  "jp": "記録メディアが差し込まれていません。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量がある\n記録メディアが必要です。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706816
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ed10",
+  "box": "system",
+  "jp": "記録メディアが抜かれました。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量がある\n記録メディアが必要です。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706820
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ee5c",
+  "box": "system",
+  "jp": "記録メディアの空き容量が不足しています。\nシステムデータと、\nこのゲームのデータをセーブするには、\n３３９２ＫＢ 以上の空き容量が必要です。\n不要なデータを削除しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706824
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23ef54",
+  "box": "system",
+  "jp": "システムデータが存在しません。\nシステムデータはゲーム中にセーブを\n行うと作成されます。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706828
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f04c",
+  "box": "system",
+  "jp": "システムデータのロードに失敗しました。\n記録メディアが差し込まれていません。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706832
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f134",
+  "box": "system",
+  "jp": "システムデータのロードに失敗しました。\n記録メディアが抜かれました。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706836
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f210",
+  "box": "system",
+  "jp": "システムデータのロードに失敗しました。\nシステムデータが壊れています。\nこのままゲームを開始しますか？\n※システムデータはゲーム起動時にロードされます※",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706840
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f2f0",
+  "box": "system",
+  "jp": "システムデータが存在しません。\nセーブしたシステムデータは、\nゲーム起動時にロードされます。\n新規に作成しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706844
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f398",
+  "box": "system",
+  "jp": "システムデータのセーブに失敗しました。\n記録メディアが差し込まれていません。\nセーブを中止しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706848
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f42c",
+  "box": "system",
+  "jp": "システムデータのセーブに失敗しました。\n記録メディアが抜かれました。\nセーブを中止しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706852
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f4b4",
+  "box": "system",
+  "jp": "システムデータのセーブに失敗しました。\n記録メディアの空き容量が不足しています。\nシステムデータをセーブするには、\n３２０ＫＢ 以上の空き容量が必要です。\n不要なデータを削除しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706856
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f5c0",
+  "box": "system",
+  "jp": "不要なデータを削除しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f5ec",
+  "box": "system",
+  "jp": "システムデータをセーブしました。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706864
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f620",
+  "box": "system",
+  "jp": "システムデータをロードしました。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706868
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:23f654",
+  "box": "system",
+  "jp": "ダウンロードに失敗しました。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "codec": "utf-8",
+  "ptr": [
+   2706872
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:27fd74",
+  "box": "interface",
+  "jp": "%sが\n開けません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   107756,
+   2092540
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:27fdf8",
+  "box": "interface",
+  "jp": "出撃！！乙女たちの戦場～闇を切り裂く、にび色の徹甲弾～",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   109168
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28035c",
+  "box": "interface",
+  "jp": "ゲームを終了します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709180
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280370",
+  "box": "interface",
+  "jp": "ロードします",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709184
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280380",
+  "box": "interface",
+  "jp": "セーブします",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709188
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280390",
+  "box": "interface",
+  "jp": "タイトルに戻ります",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709192
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2803a4",
+  "box": "interface",
+  "jp": "生産タイプにSAGE870がありませんがよろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709196
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2803d8",
+  "box": "interface",
+  "jp": "生産を委任しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709200
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2803f0",
+  "box": "interface",
+  "jp": "このマップをやり直しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709204
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280410",
+  "box": "interface",
+  "jp": "クリアデータを保存しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709208
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280430",
+  "box": "interface",
+  "jp": "ターンを更新しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709212
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280448",
+  "box": "interface",
+  "jp": "最後の部隊ですが、解散しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709216
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28046c",
+  "box": "interface",
+  "jp": "締結している全ての同盟が破棄されます。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709220
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2804a4",
+  "box": "interface",
+  "jp": "勝敗条件が設定されていますが解散しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709224
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2804d0",
+  "box": "interface",
+  "jp": "部隊を解散します。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709228
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2804f4",
+  "box": "interface",
+  "jp": "設定の変更を確定しコンフィグを終了しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709236
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280524",
+  "box": "interface",
+  "jp": "設定の変更を破棄しコンフィグを終了しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709240
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280554",
+  "box": "interface",
+  "jp": "生産しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709244
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280564",
+  "box": "interface",
+  "jp": "設定の変更を確定し終了しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709248
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280588",
+  "box": "interface",
+  "jp": "設定の変更を破棄し終了しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709252
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2805ac",
+  "box": "interface",
+  "jp": "パーツを装備しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709256
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2805c4",
+  "box": "interface",
+  "jp": "パーツを解除しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709260
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2805dc",
+  "box": "interface",
+  "jp": "ブリーフィングへ戻りますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709264
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2805fc",
+  "box": "interface",
+  "jp": "ここへ移動しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709268
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280614",
+  "box": "interface",
+  "jp": "セーブデータから\n軍団データを読み込みますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709272
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280644",
+  "box": "interface",
+  "jp": "マップを開始します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709276
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280658",
+  "box": "interface",
+  "jp": "出撃します。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709280
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280678",
+  "box": "interface",
+  "jp": "現在搭乗しているキャラクターと入れ替えますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2709284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280d98",
+  "box": "interface",
+  "jp": "マップのセーブを中止しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   205732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280ecc",
+  "box": "interface",
+  "jp": "ニューゲーム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   212976
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280edc",
+  "box": "interface",
+  "jp": "ロードゲーム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   212988
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280eec",
+  "box": "interface",
+  "jp": "ギャラリー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280ef8",
+  "box": "interface",
+  "jp": "シングルモード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213012
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280f08",
+  "box": "interface",
+  "jp": "シングルモード(DL)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213024
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280f1c",
+  "box": "interface",
+  "jp": "チュートリアル",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213036
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280f2c",
+  "box": "interface",
+  "jp": "コンフィグ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213048
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:280f38",
+  "box": "interface",
+  "jp": "ダウンロード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   213060
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281264",
+  "box": "interface",
+  "jp": "このマップを選択しますか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   225892
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281354",
+  "box": "interface",
+  "jp": "◯：決定　×：タイトルへ戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   237572
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2814b0",
+  "box": "interface",
+  "jp": "%d％",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   240652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2814b8",
+  "box": "interface",
+  "jp": "○ : 次へ × : 戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   241676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2814cc",
+  "box": "interface",
+  "jp": "○× : 戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   241700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2814d8",
+  "box": "interface",
+  "jp": "○ : 選択 × : ギャラリー選択へ戻る LR : キャラクター切り替え  ページ%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   241744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281668",
+  "box": "interface",
+  "jp": "◯：選択　×：キャンセル",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   250788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28178c",
+  "box": "interface",
+  "jp": "？？？？？？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   253756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2817a0",
+  "box": "interface",
+  "jp": "○ : 選択   × : ギャラリー選択へ戻る   ページ%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   254148
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28187c",
+  "box": "interface",
+  "jp": "　僕らの旅 ～Endless World～",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713612
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28189c",
+  "box": "interface",
+  "jp": "　陽だまりの中で",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713616
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2818b0",
+  "box": "interface",
+  "jp": "　ちょっと待ってよ!",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713620
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2818c4",
+  "box": "interface",
+  "jp": "　火花散る、戦い",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2818d8",
+  "box": "interface",
+  "jp": "　Private Time",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2818e8",
+  "box": "interface",
+  "jp": "　Phantom",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2818f4",
+  "box": "interface",
+  "jp": "　In The Dark",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281904",
+  "box": "interface",
+  "jp": "　Hysteric Moon",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713640
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281914",
+  "box": "interface",
+  "jp": "　一緒にいようよ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281928",
+  "box": "interface",
+  "jp": "　激動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281930",
+  "box": "interface",
+  "jp": "　Change for Future",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281944",
+  "box": "interface",
+  "jp": "　裁きの始まり",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281954",
+  "box": "interface",
+  "jp": "　新たなる戦い",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281964",
+  "box": "interface",
+  "jp": "　Last Battle",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281974",
+  "box": "interface",
+  "jp": "　強敵出現",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281980",
+  "box": "interface",
+  "jp": "　インターミッション",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281998",
+  "box": "interface",
+  "jp": "　Operation Success",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2819ac",
+  "box": "interface",
+  "jp": "　Operation Failure ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2819c4",
+  "box": "interface",
+  "jp": "　真夜中のお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2819d8",
+  "box": "interface",
+  "jp": "　あなたのために…",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2819ec",
+  "box": "interface",
+  "jp": "　大切な人",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2713692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281a08",
+  "box": "interface",
+  "jp": "◯：再生　×：ギャラリーへ戻る　%s　ページ%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   264200
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281a38",
+  "box": "interface",
+  "jp": "□：ＢＧＭの停止　　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   264212
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281a50",
+  "box": "interface",
+  "jp": "□：停止位置から再生",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   264220
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c04",
+  "box": "interface",
+  "jp": "ターン開始時",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c14",
+  "box": "interface",
+  "jp": "ターン終了時",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c24",
+  "box": "interface",
+  "jp": "キャラが移動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c34",
+  "box": "interface",
+  "jp": "キャラがキャラに攻撃直前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c50",
+  "box": "interface",
+  "jp": "キャラがキャラに攻撃後",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c68",
+  "box": "interface",
+  "jp": "キャラがキャラを撃破",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c80",
+  "box": "interface",
+  "jp": "キャラとキャラが隣接",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281c98",
+  "box": "interface",
+  "jp": "キャラが死亡",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281ca8",
+  "box": "interface",
+  "jp": "部隊の全滅",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281cb4",
+  "box": "interface",
+  "jp": "部隊を一定数撃破",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281cc8",
+  "box": "interface",
+  "jp": "キャラが指定施設を占拠",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714724
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281ce0",
+  "box": "interface",
+  "jp": "キャラが指定施設を任意に占拠",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d00",
+  "box": "interface",
+  "jp": "キャラが指定施設を全て占拠",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d1c",
+  "box": "interface",
+  "jp": "キャラのＨＰが指定数以下",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714736
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d38",
+  "box": "interface",
+  "jp": "キャラのＨＰが指定範囲以内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714740
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d54",
+  "box": "interface",
+  "jp": "コマンドを実行",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d64",
+  "box": "interface",
+  "jp": "輸送成功",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714748
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d70",
+  "box": "interface",
+  "jp": "レベルアップした",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714752
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d84",
+  "box": "interface",
+  "jp": "SLGが終了した",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d94",
+  "box": "interface",
+  "jp": "全て",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714760
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281d9c",
+  "box": "interface",
+  "jp": "移動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714764
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281da4",
+  "box": "interface",
+  "jp": "攻撃1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714768
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dac",
+  "box": "interface",
+  "jp": "射撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714772
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281db4",
+  "box": "interface",
+  "jp": "占領",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714776
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dbc",
+  "box": "interface",
+  "jp": "変形",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dc4",
+  "box": "interface",
+  "jp": "破壊/爆撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dd0",
+  "box": "interface",
+  "jp": "妨害",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dd8",
+  "box": "interface",
+  "jp": "修復",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714792
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281de0",
+  "box": "interface",
+  "jp": "収納/着陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714796
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dec",
+  "box": "interface",
+  "jp": "搭乗",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281df4",
+  "box": "interface",
+  "jp": "空挺",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714804
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281dfc",
+  "box": "interface",
+  "jp": "武装交換",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e08",
+  "box": "interface",
+  "jp": "架橋",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714812
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e10",
+  "box": "interface",
+  "jp": "トーチカ設営",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714816
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e20",
+  "box": "interface",
+  "jp": "道路施設",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714820
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e2c",
+  "box": "interface",
+  "jp": "補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311736,
+   2714824
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e34",
+  "box": "interface",
+  "jp": "解散",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714828
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e3c",
+  "box": "interface",
+  "jp": "自爆攻撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714832
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e48",
+  "box": "interface",
+  "jp": "地雷除去",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714836
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e54",
+  "box": "interface",
+  "jp": "機雷除去",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714840
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e60",
+  "box": "interface",
+  "jp": "行動終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714844
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e6c",
+  "box": "interface",
+  "jp": "キャラクター選択",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2714848
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e80",
+  "box": "interface",
+  "jp": "の鹵獲を行いました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   310752
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281e94",
+  "box": "interface",
+  "jp": "◯：選択　×：キャンセル　△：情報切替　□：メニュー　L/R：簡易部隊表",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311616
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281edc",
+  "box": "interface",
+  "jp": "◯：選択　×：キャンセル　□：行動メニュー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311536
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f08",
+  "box": "interface",
+  "jp": "昼",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f0c",
+  "box": "interface",
+  "jp": "夜",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f10",
+  "box": "interface",
+  "jp": "開始",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f18",
+  "box": "interface",
+  "jp": "収入",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311724
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f20",
+  "box": "interface",
+  "jp": "補充",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311748
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f28",
+  "box": "interface",
+  "jp": "行動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311760
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f30",
+  "box": "interface",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311772
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f38",
+  "box": "interface",
+  "jp": "終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f40",
+  "box": "interface",
+  "jp": "ターン：%03d/%03d %s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311876
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f58",
+  "box": "interface",
+  "jp": "ターン：%03d/%03d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   311952
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f6c",
+  "box": "interface",
+  "jp": "　フェイズ：%s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   312000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f7c",
+  "box": "interface",
+  "jp": "　軍資金：%u",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   312032
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f8c",
+  "box": "interface",
+  "jp": "　相場：%d%%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   312084
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281f9c",
+  "box": "interface",
+  "jp": "　収入：%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   312448,
+   312448,
+   312448
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281fa8",
+  "box": "interface",
+  "jp": "　地形回避率：%d%%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   312632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281fbc",
+  "box": "interface",
+  "jp": "　視界：%d/%d/%d/%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313040
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281fd4",
+  "box": "interface",
+  "jp": "　視界：-/-/-/-/-",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313076,
+   313076
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281fe8",
+  "box": "interface",
+  "jp": "　占領：%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313152
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:281ff8",
+  "box": "interface",
+  "jp": "　占領：1/1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313180,
+   313180
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282004",
+  "box": "interface",
+  "jp": "　建物：%d/%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313436
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282014",
+  "box": "interface",
+  "jp": "　建物：1/1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   313464,
+   313464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2825cc",
+  "box": "interface",
+  "jp": "ゲーム説明",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2825d8",
+  "box": "interface",
+  "jp": "画面説明",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2825e4",
+  "box": "interface",
+  "jp": "ユニットコマンドの流れ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2825fc",
+  "box": "interface",
+  "jp": "視界",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282604",
+  "box": "interface",
+  "jp": "移動（陸、単純移動）",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28261c",
+  "box": "interface",
+  "jp": "攻撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282624",
+  "box": "interface",
+  "jp": "移動（空、単純移動）",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28263c",
+  "box": "interface",
+  "jp": "部隊の配置",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28264c",
+  "box": "interface",
+  "jp": "搭載＆降車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282658",
+  "box": "interface",
+  "jp": "占領",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715808
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281db4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282660",
+  "box": "interface",
+  "jp": "補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715816
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e2c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282668",
+  "box": "interface",
+  "jp": "破壊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715824
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282670",
+  "box": "interface",
+  "jp": "変形",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715832
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dbc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282678",
+  "box": "interface",
+  "jp": "妨害",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715840
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dd0"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282680",
+  "box": "interface",
+  "jp": "修復",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715848
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dd8"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282688",
+  "box": "interface",
+  "jp": "収納",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715856
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282690",
+  "box": "interface",
+  "jp": "空挺",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715928
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281df4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282698",
+  "box": "interface",
+  "jp": "トーチカ設営",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715936
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e10"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2826a8",
+  "box": "interface",
+  "jp": "武装交換",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715944
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dfc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2826b4",
+  "box": "interface",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715952
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f30"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2826bc",
+  "box": "interface",
+  "jp": "兵器詳細情報",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715960
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2826cc",
+  "box": "interface",
+  "jp": "高度などの説明",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715968
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2826dc",
+  "box": "interface",
+  "jp": "シングルマップ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2715976
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282774",
+  "box": "interface",
+  "jp": "◯：選択　×：キャンセル　←/→：大項目　↑/↓：小項目",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   328808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282818",
+  "box": "interface",
+  "jp": "(中立)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337148
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282844",
+  "box": "interface",
+  "jp": "河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28284c",
+  "box": "interface",
+  "jp": "深河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337552
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282854",
+  "box": "interface",
+  "jp": "凍結河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337588
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282860",
+  "box": "interface",
+  "jp": " (道路)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337696,
+   337732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:282868",
+  "box": "interface",
+  "jp": "線路",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   337712,
+   337712,
+   337712,
+   337712,
+   337712,
+   337712,
+   337712,
+   337712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2829b8",
+  "box": "interface",
+  "jp": "★%s★",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   351048
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:283af8",
+  "box": "interface",
+  "jp": "スクリプト実行エラー\nレイヤー番号が不正です。\nlayer_no=%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   479216
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:283b34",
+  "box": "interface",
+  "jp": "スクリプト実行エラー\nパーツ番号が不正です。\nparts_no=%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   479284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:283b6c",
+  "box": "interface",
+  "jp": "スクリプト実行エラー\n表情番号が不正です。\nexpression_no=%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   479344
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284244",
+  "box": "interface",
+  "jp": "ＸＸＸ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28424c",
+  "box": "interface",
+  "jp": "　茜　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284254",
+  "box": "interface",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28425c",
+  "box": "interface",
+  "jp": "リーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284268",
+  "box": "interface",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723640
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284270",
+  "box": "interface",
+  "jp": "エステル",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28427c",
+  "box": "interface",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284284",
+  "box": "interface",
+  "jp": "ツカサ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28428c",
+  "box": "interface",
+  "jp": "　優　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284294",
+  "box": "interface",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842a0",
+  "box": "interface",
+  "jp": "昌　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842a8",
+  "box": "interface",
+  "jp": "アリス",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842b0",
+  "box": "interface",
+  "jp": "マリナ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842b8",
+  "box": "interface",
+  "jp": "アンネリーゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842c8",
+  "box": "interface",
+  "jp": "アンネローゼ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842d8",
+  "box": "interface",
+  "jp": "リリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842e0",
+  "box": "interface",
+  "jp": "メリッサ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842ec",
+  "box": "interface",
+  "jp": "ラルフ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842f4",
+  "box": "interface",
+  "jp": "リ　ナ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2842fc",
+  "box": "interface",
+  "jp": "シオリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284304",
+  "box": "interface",
+  "jp": "エリナ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28430c",
+  "box": "interface",
+  "jp": "エレーナ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284318",
+  "box": "interface",
+  "jp": "エシュロン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284324",
+  "box": "interface",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28432c",
+  "box": "interface",
+  "jp": "ツバサ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284334",
+  "box": "interface",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723724
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28433c",
+  "box": "interface",
+  "jp": "紅　葉",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284344",
+  "box": "interface",
+  "jp": "本　多",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28434c",
+  "box": "interface",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723736
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284354",
+  "box": "interface",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723740
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28435c",
+  "box": "interface",
+  "jp": "ヘルモード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284368",
+  "box": "interface",
+  "jp": "ヴォルト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723748
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284374",
+  "box": "interface",
+  "jp": "カエデ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723752
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28437c",
+  "box": "interface",
+  "jp": "シモン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284384",
+  "box": "interface",
+  "jp": "斉　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723760
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28438c",
+  "box": "interface",
+  "jp": "ケイタ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723764
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284394",
+  "box": "interface",
+  "jp": "アレク",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723768
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28439c",
+  "box": "interface",
+  "jp": "ミハイル",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723772
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2843a8",
+  "box": "interface",
+  "jp": "ユーリー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723776
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2843b4",
+  "box": "interface",
+  "jp": "ウィリアム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2723780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284418",
+  "box": "interface",
+  "jp": "↑/↓：移動　◯：音声再生　×：戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   551588
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284548",
+  "box": "interface",
+  "jp": "ＭＳ　ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   561524,
+   561808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284610",
+  "box": "interface",
+  "jp": "不参戦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   565160
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284678",
+  "box": "interface",
+  "jp": "◯：切り替え　×：戻る　START：確定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   566500
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2846d4",
+  "box": "interface",
+  "jp": "地形情報",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724616
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2846e0",
+  "box": "interface",
+  "jp": "移動表",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724620
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2846e8",
+  "box": "interface",
+  "jp": "地形回避",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2846f4",
+  "box": "interface",
+  "jp": "輸送可能地形",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284704",
+  "box": "interface",
+  "jp": "０",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284708",
+  "box": "interface",
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28470c",
+  "box": "interface",
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724640
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284710",
+  "box": "interface",
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284714",
+  "box": "interface",
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284718",
+  "box": "interface",
+  "jp": "５",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28471c",
+  "box": "interface",
+  "jp": "６",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284720",
+  "box": "interface",
+  "jp": "７",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284724",
+  "box": "interface",
+  "jp": "８",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284728",
+  "box": "interface",
+  "jp": "９",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28472c",
+  "box": "interface",
+  "jp": "━",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284730",
+  "box": "interface",
+  "jp": "×",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284734",
+  "box": "interface",
+  "jp": "○",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284738",
+  "box": "interface",
+  "jp": "自",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28473c",
+  "box": "interface",
+  "jp": "味",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284740",
+  "box": "interface",
+  "jp": "収入",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724692
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f18"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284748",
+  "box": "interface",
+  "jp": "視界(高空)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284754",
+  "box": "interface",
+  "jp": "視界(低空)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284760",
+  "box": "interface",
+  "jp": "視界(地上)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28476c",
+  "box": "interface",
+  "jp": "視界(海上)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284778",
+  "box": "interface",
+  "jp": "視界(海中)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284784",
+  "box": "interface",
+  "jp": "占領耐久度",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284790",
+  "box": "interface",
+  "jp": "破壊耐久度",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28479c",
+  "box": "interface",
+  "jp": "収納",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724724
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282688"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847a4",
+  "box": "interface",
+  "jp": "補充",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724728
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f20"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847ac",
+  "box": "interface",
+  "jp": "修理",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847b4",
+  "box": "interface",
+  "jp": "弾薬補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724736
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847c0",
+  "box": "interface",
+  "jp": "燃料補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724740
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847cc",
+  "box": "interface",
+  "jp": "隠蔽",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847d4",
+  "box": "interface",
+  "jp": "空挺",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724748
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281df4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847dc",
+  "box": "interface",
+  "jp": "ヘリ着陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724752
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847e8",
+  "box": "interface",
+  "jp": "VTOL着陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847f4",
+  "box": "interface",
+  "jp": "架橋",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724760
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e08"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2847fc",
+  "box": "interface",
+  "jp": "トーチカ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724764
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284808",
+  "box": "interface",
+  "jp": "道路",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724768
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284810",
+  "box": "interface",
+  "jp": "高空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724772
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284818",
+  "box": "interface",
+  "jp": "低空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724776
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284820",
+  "box": "interface",
+  "jp": "キャタピラＡ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284830",
+  "box": "interface",
+  "jp": "キャタピラＢ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284840",
+  "box": "interface",
+  "jp": "キャタピラＣ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284850",
+  "box": "interface",
+  "jp": "車両Ａ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724792
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284858",
+  "box": "interface",
+  "jp": "車両Ｂ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724796
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284860",
+  "box": "interface",
+  "jp": "車両Ｃ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284868",
+  "box": "interface",
+  "jp": "歩兵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724804
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284870",
+  "box": "interface",
+  "jp": "山岳歩兵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28487c",
+  "box": "interface",
+  "jp": "海兵隊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724812
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284884",
+  "box": "interface",
+  "jp": "ホバークラフト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724816,
+   2724876
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284894",
+  "box": "interface",
+  "jp": "海上Ａ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724820
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28489c",
+  "box": "interface",
+  "jp": "海上Ｂ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724824
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848a4",
+  "box": "interface",
+  "jp": "海上Ｃ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724828
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848ac",
+  "box": "interface",
+  "jp": "海中Ａ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724832
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848b4",
+  "box": "interface",
+  "jp": "海中Ｂ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724836
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848bc",
+  "box": "interface",
+  "jp": "輸送機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724840
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848c4",
+  "box": "interface",
+  "jp": "輸送ヘリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724844
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848d0",
+  "box": "interface",
+  "jp": "歩兵戦闘車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724848
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848dc",
+  "box": "interface",
+  "jp": "兵員輸送車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724852
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848e8",
+  "box": "interface",
+  "jp": "空母",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724856
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2848f0",
+  "box": "interface",
+  "jp": "ヘリ空母／空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284900",
+  "box": "interface",
+  "jp": "ヘリ空母／陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724864
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284910",
+  "box": "interface",
+  "jp": "揚陸艦／空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724868
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28491c",
+  "box": "interface",
+  "jp": "揚陸艦／陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724872
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284928",
+  "box": "interface",
+  "jp": "輸送艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2724880
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ac4",
+  "box": "interface",
+  "jp": "ウィンドウ設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725432
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ad4",
+  "box": "interface",
+  "jp": "サウンド設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725436,
+   2725452
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ae4",
+  "box": "interface",
+  "jp": "マップ表示設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725440
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284af4",
+  "box": "interface",
+  "jp": "確認ウィンドウ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725444
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b04",
+  "box": "interface",
+  "jp": "戦闘表示設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725448
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b14",
+  "box": "interface",
+  "jp": "その他の表示設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725456
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b28",
+  "box": "interface",
+  "jp": "ルール設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725460
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b34",
+  "box": "interface",
+  "jp": "画面エフェクト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b44",
+  "box": "interface",
+  "jp": "スキップモード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725468
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b58",
+  "box": "interface",
+  "jp": "メッセージウィンドウ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725476
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b70",
+  "box": "interface",
+  "jp": "オートモードスピード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725480
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284b88",
+  "box": "interface",
+  "jp": "メッセージスピード",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725484
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ba4",
+  "box": "interface",
+  "jp": "効果音",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725492
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284bac",
+  "box": "interface",
+  "jp": "音声",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725496
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284bb4",
+  "box": "interface",
+  "jp": "その他女性ボイス",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725500
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284bc8",
+  "box": "interface",
+  "jp": "その他男性ボイス",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725504
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284bdc",
+  "box": "interface",
+  "jp": "機数の表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725508
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284be8",
+  "box": "interface",
+  "jp": "地形ラベルの表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725512
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284bfc",
+  "box": "interface",
+  "jp": "勝利条件ラベルの表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c14",
+  "box": "interface",
+  "jp": "戦闘地点へ移動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725520
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c24",
+  "box": "interface",
+  "jp": "HEX枠の表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725524
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c30",
+  "box": "interface",
+  "jp": "思考中マップ描画",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725528
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c44",
+  "box": "interface",
+  "jp": "移動確認を行う",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725532
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c54",
+  "box": "interface",
+  "jp": "収入報告を表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725536
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c64",
+  "box": "interface",
+  "jp": "建物状態を表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725540
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c74",
+  "box": "interface",
+  "jp": "誤射情報を表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725544
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c84",
+  "box": "interface",
+  "jp": "補給確認を行う",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725548
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284c94",
+  "box": "interface",
+  "jp": "戦闘シーンの表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725552
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ca8",
+  "box": "interface",
+  "jp": "戦闘表示条件",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725556
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284cb8",
+  "box": "interface",
+  "jp": "迎撃確認を行う",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725560
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284cc8",
+  "box": "interface",
+  "jp": "資金警告音の再生",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725564
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284cdc",
+  "box": "interface",
+  "jp": "カットイン演出",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725572
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284cec",
+  "box": "interface",
+  "jp": "部隊移動描画",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725576
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284cfc",
+  "box": "interface",
+  "jp": "ルール",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725580
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d04",
+  "box": "interface",
+  "jp": "[同盟陣営建物行動]",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725584
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d18",
+  "box": "interface",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725588
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f30"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d20",
+  "box": "interface",
+  "jp": "補充/修理",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725592
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d2c",
+  "box": "interface",
+  "jp": "弾薬補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725596
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2847b4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d38",
+  "box": "interface",
+  "jp": "[建物関連]",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725600
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d44",
+  "box": "interface",
+  "jp": "占領耐久度",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725604
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284784"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d50",
+  "box": "interface",
+  "jp": "建物の破壊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725608
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d5c",
+  "box": "interface",
+  "jp": "首都の破壊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725612
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d68",
+  "box": "interface",
+  "jp": "建物の補強",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725616
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d74",
+  "box": "interface",
+  "jp": "[部隊関連]",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725620
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d80",
+  "box": "interface",
+  "jp": "補給フェイズ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284d90",
+  "box": "interface",
+  "jp": "スタック",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284da0",
+  "box": "interface",
+  "jp": "ZOC発生に武器",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284db0",
+  "box": "interface",
+  "jp": "索敵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725640
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284db8",
+  "box": "interface",
+  "jp": "索敵の階層化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284dc8",
+  "box": "interface",
+  "jp": "隠蔽",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725648
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2847cc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284dd0",
+  "box": "interface",
+  "jp": "疲労度",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284dd8",
+  "box": "interface",
+  "jp": "最低燃料消費",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284de8",
+  "box": "interface",
+  "jp": "迎撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284df0",
+  "box": "interface",
+  "jp": "誤射",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284df8",
+  "box": "interface",
+  "jp": "味方命中時の損害",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e0c",
+  "box": "interface",
+  "jp": "包囲効果",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e18",
+  "box": "interface",
+  "jp": "先制間接攻撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e28",
+  "box": "interface",
+  "jp": "地上指定攻撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e44",
+  "box": "interface",
+  "jp": "押下中",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e4c",
+  "box": "interface",
+  "jp": "再入力まで",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e58",
+  "box": "interface",
+  "jp": "既読",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   93880,
+   93892,
+   93900,
+   93912,
+   2725700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e60",
+  "box": "interface",
+  "jp": "全て",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725704
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281d94"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e68",
+  "box": "interface",
+  "jp": "大",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e6c",
+  "box": "interface",
+  "jp": "中",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e70",
+  "box": "interface",
+  "jp": "簡易表示",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e7c",
+  "box": "interface",
+  "jp": "リアルファイト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e8c",
+  "box": "interface",
+  "jp": "自国戦闘のみ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725724
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284e9c",
+  "box": "interface",
+  "jp": "全ての戦闘",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ea8",
+  "box": "interface",
+  "jp": "通常",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725732,
+   2725748
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284eb0",
+  "box": "interface",
+  "jp": "高速",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725736
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284eb8",
+  "box": "interface",
+  "jp": "カスタム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725740
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ec4",
+  "box": "interface",
+  "jp": "簡易",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ecc",
+  "box": "interface",
+  "jp": "上級",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725752
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284ed4",
+  "box": "interface",
+  "jp": "あり",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725756
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:284edc",
+  "box": "interface",
+  "jp": "なし",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2725760
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:285354",
+  "box": "interface",
+  "jp": "×：戻る　START：確定　L/R：項目の切り替え",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   592648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286468",
+  "box": "interface",
+  "jp": "全ての兵器からパーツを解除します。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2728396
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28648c",
+  "box": "interface",
+  "jp": "兵器の売却を行うことができます。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2728400
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2864b0",
+  "box": "interface",
+  "jp": "パーツの売却を行うことができます。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2728404
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2864d4",
+  "box": "interface",
+  "jp": "搭乗員の解雇を行うことができます。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2728408
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2865b4",
+  "box": "interface",
+  "jp": "要出撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   622000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2865c0",
+  "box": "interface",
+  "jp": "給与",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   622064
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2865c8",
+  "box": "interface",
+  "jp": "費用",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   622096
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2865d0",
+  "box": "interface",
+  "jp": "個数",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   622128
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2865d8",
+  "box": "interface",
+  "jp": "価格",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   622160
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286668",
+  "box": "interface",
+  "jp": "\n解雇します。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   631360
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286688",
+  "box": "interface",
+  "jp": "\n売却します。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   632576,
+   633968
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2866a8",
+  "box": "interface",
+  "jp": "\n破棄します。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   632856
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286708",
+  "box": "interface",
+  "jp": "○：決定　×：戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653240
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28671c",
+  "box": "interface",
+  "jp": "←→：高度変更　○：選択　×：戻る　△：詳細情報　L/R：パック変更",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653348,
+   653412,
+   653564
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286760",
+  "box": "interface",
+  "jp": "○：選択　×：戻る　△：詳細情報　L/R：サブ情報",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653508,
+   653904
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286790",
+  "box": "interface",
+  "jp": "○：選択　×：戻る　L/R：サブ情報",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653468
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2867b4",
+  "box": "interface",
+  "jp": "○：選択　×：降車　△：詳細情報　□：メニュー　L/R：サブ情報　START：出撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286800",
+  "box": "interface",
+  "jp": "○：パーツ装着　×：戻る　△：詳細情報　L/R：サブ情報",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653684,
+   653960
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286838",
+  "box": "interface",
+  "jp": "○：パーツ解除　×：戻る　△：詳細情報　L/R：サブ情報　START：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653748
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28687c",
+  "box": "interface",
+  "jp": "○：パーツ選択　×：戻る　△：詳細情報　L/R：サブ情報　START：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2868c0",
+  "box": "interface",
+  "jp": "←→：高度変更　○：兵器購入　×：戻る　△：詳細情報　L/R：パック変更",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   653840
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286908",
+  "box": "interface",
+  "jp": "○：パーツ解除　△：詳細情報　L/R：サブ情報　START：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   654024
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286944",
+  "box": "interface",
+  "jp": "○：パーツ選択　△：詳細情報　L/R：サブ情報　START：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   654056
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286b2c",
+  "box": "interface",
+  "jp": "収入",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   660084
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f18"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286b34",
+  "box": "interface",
+  "jp": "運営費",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   660104
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286b3c",
+  "box": "interface",
+  "jp": "軍資金",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   660124
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286b44",
+  "box": "interface",
+  "jp": "相場",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   660144
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286b50",
+  "box": "interface",
+  "jp": "%5d％",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   660416
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:286c98",
+  "box": "interface",
+  "jp": "○：決定　×：キャンセル　△：最大　□：最小",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   667804
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287020",
+  "box": "interface",
+  "jp": "ＭＳ　ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   696176
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284548"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28714c",
+  "box": "interface",
+  "jp": "首都",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287154",
+  "box": "interface",
+  "jp": "大都市",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731288
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28715c",
+  "box": "interface",
+  "jp": "中都市",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731292
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287164",
+  "box": "interface",
+  "jp": "小都市",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731296
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28716c",
+  "box": "interface",
+  "jp": "空軍基地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731300
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287178",
+  "box": "interface",
+  "jp": "空港",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731304
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287180",
+  "box": "interface",
+  "jp": "陸軍基地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731308
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28718c",
+  "box": "interface",
+  "jp": "工場",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731312
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287194",
+  "box": "interface",
+  "jp": "海軍基地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731316
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871a0",
+  "box": "interface",
+  "jp": "港",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731320
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871a4",
+  "box": "interface",
+  "jp": "レーダー基地",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731324
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871b4",
+  "box": "interface",
+  "jp": "要塞",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731328
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871bc",
+  "box": "interface",
+  "jp": "研究施設",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731332
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871c8",
+  "box": "interface",
+  "jp": "発電所",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731336
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871d0",
+  "box": "interface",
+  "jp": "油田",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731340
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871d8",
+  "box": "interface",
+  "jp": "ダム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731344
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871e0",
+  "box": "interface",
+  "jp": "退避壕",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731348
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2871e8",
+  "box": "interface",
+  "jp": "橋",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731352
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287224",
+  "box": "interface",
+  "jp": "０",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731360
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284704"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287228",
+  "box": "interface",
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731364
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284708"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28722c",
+  "box": "interface",
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731368
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28470c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287230",
+  "box": "interface",
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731372
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284710"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287234",
+  "box": "interface",
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731376
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284714"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287238",
+  "box": "interface",
+  "jp": "５",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731380
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284718"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28723c",
+  "box": "interface",
+  "jp": "６",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731384
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28471c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287240",
+  "box": "interface",
+  "jp": "７",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731388
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284720"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287244",
+  "box": "interface",
+  "jp": "８",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731392
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284724"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287248",
+  "box": "interface",
+  "jp": "９",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2731396
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284728"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2873a0",
+  "box": "interface",
+  "jp": "なし",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   757040
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284edc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2876ec",
+  "box": "interface",
+  "jp": "○×：閉じる",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   759476
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2876fc",
+  "box": "interface",
+  "jp": "　□ : 部隊破棄(%d/%d)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   759540
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287a9c",
+  "box": "interface",
+  "jp": "さすが『紅き曙光』\nです～～～っ☆",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2733352
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287ac0",
+  "box": "interface",
+  "jp": "やりましたね！\n隊長っ☆",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2733356
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287ad8",
+  "box": "interface",
+  "jp": "さすが隊長っ！\n頼りにしてます☆",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2733360
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287af8",
+  "box": "interface",
+  "jp": "帰ったらちゃんと\n休んでくださいねっ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2733364
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287b1c",
+  "box": "interface",
+  "jp": "たぁいちょーぅ～～\nもう私だめですぅ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2733368
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287cc0",
+  "box": "interface",
+  "jp": "◯：決定　←→：キャラ選択　↑↓：階層移動　□：メニュー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   808112
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287cfc",
+  "box": "interface",
+  "jp": "◯：進む　×：ウィンドウ消去　△：オート　R：スキップ　↑：ログ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   808208
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287d3c",
+  "box": "interface",
+  "jp": "◯：進む　×：ウィンドウ消去　△：オート　□：メニュー　R：スキップ　↑：ログ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   808240
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287d8c",
+  "box": "interface",
+  "jp": "◯：進む　×：ウィンドウ消去　△：オート　R：スキップ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   808276
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287e38",
+  "box": "interface",
+  "jp": "ＭＳ　ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   809364
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284548"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287e48",
+  "box": "interface",
+  "jp": "コマンド: %s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   809624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:287e58",
+  "box": "interface",
+  "jp": "使用VRAM: %3d M",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   809796
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28809c",
+  "box": "interface",
+  "jp": "◯：選択中の陣営の設定　×：マップ選択画面に戻る　START：マップ開始",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734512
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2880e0",
+  "box": "interface",
+  "jp": "◯：設定　×：キャンセル　□：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288104",
+  "box": "interface",
+  "jp": "不参戦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734520
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284610"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288118",
+  "box": "interface",
+  "jp": "Map既定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734532
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288120",
+  "box": "interface",
+  "jp": "バランス",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734536
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28812c",
+  "box": "interface",
+  "jp": "空戦重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734540
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288138",
+  "box": "interface",
+  "jp": "陸戦重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734544
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288144",
+  "box": "interface",
+  "jp": "海戦重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734548
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28816c",
+  "box": "interface",
+  "jp": "陽だまりの中で",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734556
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28817c",
+  "box": "interface",
+  "jp": "ちょっと待ってよ!",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734560
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288190",
+  "box": "interface",
+  "jp": "火花散る、戦い",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734564
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2881d4",
+  "box": "interface",
+  "jp": "一緒にいようよ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734584
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2881e4",
+  "box": "interface",
+  "jp": "激動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734588
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288200",
+  "box": "interface",
+  "jp": "裁きの始まり",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734596
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288210",
+  "box": "interface",
+  "jp": "新たなる戦い",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734600
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28822c",
+  "box": "interface",
+  "jp": "強敵出現",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734608
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288238",
+  "box": "interface",
+  "jp": "インターミッション",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734612
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288274",
+  "box": "interface",
+  "jp": "真夜中のお楽しみ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288288",
+  "box": "interface",
+  "jp": "あなたのために…",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28829c",
+  "box": "interface",
+  "jp": "大切な人",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2882b8",
+  "box": "interface",
+  "jp": "侵攻重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2882c4",
+  "box": "interface",
+  "jp": "防御重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2882d0",
+  "box": "interface",
+  "jp": "攻防均等",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2734652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288334",
+  "box": "interface",
+  "jp": "資金",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   835516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28833c",
+  "box": "interface",
+  "jp": "同盟設定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   835548
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288514",
+  "box": "interface",
+  "jp": "ＭＳ　明朝",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   847088
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2885b0",
+  "box": "interface",
+  "jp": "＜",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   855188
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2885b4",
+  "box": "interface",
+  "jp": "＞",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   855220
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288794",
+  "box": "interface",
+  "jp": "セーブを行ないます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736312
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2887a8",
+  "box": "interface",
+  "jp": "ロードを行ないます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736316
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2887bc",
+  "box": "interface",
+  "jp": "設定の変更を行ないます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736320
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2887d4",
+  "box": "interface",
+  "jp": "全登場兵器の能力を確認できます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736324
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2887f4",
+  "box": "interface",
+  "jp": "情報の確認を行なえます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736328
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28880c",
+  "box": "interface",
+  "jp": "タイトル画面へ戻ります",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2736332
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a24",
+  "box": "interface",
+  "jp": "０",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737056
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284704"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a28",
+  "box": "interface",
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737060
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284708"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a2c",
+  "box": "interface",
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737064
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28470c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a30",
+  "box": "interface",
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737068
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284710"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a34",
+  "box": "interface",
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737072
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284714"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a38",
+  "box": "interface",
+  "jp": "５",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737076
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284718"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a3c",
+  "box": "interface",
+  "jp": "６",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737080
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28471c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a40",
+  "box": "interface",
+  "jp": "７",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737084
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284720"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a44",
+  "box": "interface",
+  "jp": "８",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737088
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284724"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a48",
+  "box": "interface",
+  "jp": "９",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737092
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284728"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288a4c",
+  "box": "interface",
+  "jp": "━",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2737096
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28472c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288ae0",
+  "box": "interface",
+  "jp": "　━━━━━　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   898420
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288af0",
+  "box": "interface",
+  "jp": "◯：次へ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   904432
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288ba0",
+  "box": "interface",
+  "jp": "L/R：武器変更　Ｘ：なし　◯：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   905952
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288bc4",
+  "box": "interface",
+  "jp": "L/R：武器変更　◯：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   905988,
+   908984,
+   919896
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c30",
+  "box": "interface",
+  "jp": "０",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   915868,
+   920912
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284704"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c34",
+  "box": "interface",
+  "jp": "１",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   915880,
+   920924
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284708"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c38",
+  "box": "interface",
+  "jp": "２",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   915892,
+   920936
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28470c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c3c",
+  "box": "interface",
+  "jp": "３",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   915904,
+   920948
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284710"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c40",
+  "box": "interface",
+  "jp": "４",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   915916,
+   920960
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284714"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c4c",
+  "box": "interface",
+  "jp": "  残り%d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   917748,
+   918728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288c58",
+  "box": "interface",
+  "jp": "L/R：武器変更　×：なし　◯：決定",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   919860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:288f80",
+  "box": "interface",
+  "jp": "ＭＳ ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   949100
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289048",
+  "box": "interface",
+  "jp": "(中立)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   951912
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282818"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289078",
+  "box": "interface",
+  "jp": "河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   952456
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282844"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289080",
+  "box": "interface",
+  "jp": "深河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   952480
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28284c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289088",
+  "box": "interface",
+  "jp": "凍結河川",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   952500
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282854"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289094",
+  "box": "interface",
+  "jp": " (道路)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   952600
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282860"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28909c",
+  "box": "interface",
+  "jp": "収入%5d",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   952784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289264",
+  "box": "interface",
+  "jp": "ＭＳ ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   962208
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:288f80"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289274",
+  "box": "interface",
+  "jp": "昼",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963000
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f08"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289278",
+  "box": "interface",
+  "jp": "夜",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963012
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f0c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28927c",
+  "box": "interface",
+  "jp": "開始",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963024
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f10"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289284",
+  "box": "interface",
+  "jp": "収入",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963040
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f18"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28928c",
+  "box": "interface",
+  "jp": "補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963052
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e2c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289294",
+  "box": "interface",
+  "jp": "補充",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963064
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f20"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28929c",
+  "box": "interface",
+  "jp": "行動",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963076
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f28"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2892a4",
+  "box": "interface",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963088
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f30"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2892ac",
+  "box": "interface",
+  "jp": "終了",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   963100
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281f38"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894ac",
+  "box": "interface",
+  "jp": "夜間10%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740396
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894b4",
+  "box": "interface",
+  "jp": "夜間20%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740400
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894bc",
+  "box": "interface",
+  "jp": "夜間30%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740404
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894c4",
+  "box": "interface",
+  "jp": "夜間40%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740408
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894cc",
+  "box": "interface",
+  "jp": "夜間50%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740412
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894d4",
+  "box": "interface",
+  "jp": "夜間60%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740416
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894dc",
+  "box": "interface",
+  "jp": "夜間70%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740420
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894e4",
+  "box": "interface",
+  "jp": "夜間80%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740424
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894ec",
+  "box": "interface",
+  "jp": "夜間90%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740428
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2894f4",
+  "box": "interface",
+  "jp": "夜間100%",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740432
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289500",
+  "box": "interface",
+  "jp": "ステルス1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740436
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28950c",
+  "box": "interface",
+  "jp": "ステルス2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740440
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289518",
+  "box": "interface",
+  "jp": "ステルス3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740444
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289524",
+  "box": "interface",
+  "jp": "ステルス4",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740448
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289530",
+  "box": "interface",
+  "jp": "ステルス5",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740452
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28953c",
+  "box": "interface",
+  "jp": "ステルス6",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740456
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289548",
+  "box": "interface",
+  "jp": "ステルス7",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740460
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289554",
+  "box": "interface",
+  "jp": "ステルス8",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289560",
+  "box": "interface",
+  "jp": "ステルス9",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740468
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28956c",
+  "box": "interface",
+  "jp": "隠蔽1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740472
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289574",
+  "box": "interface",
+  "jp": "隠蔽2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740476
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28957c",
+  "box": "interface",
+  "jp": "隠蔽3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740480
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289584",
+  "box": "interface",
+  "jp": "隠蔽4",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740484
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28958c",
+  "box": "interface",
+  "jp": "隠蔽5",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740488
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289594",
+  "box": "interface",
+  "jp": "隠蔽6",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740492
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28959c",
+  "box": "interface",
+  "jp": "隠蔽7",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740496
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895a4",
+  "box": "interface",
+  "jp": "隠蔽8",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740500
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895ac",
+  "box": "interface",
+  "jp": "隠蔽9",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740504
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895b4",
+  "box": "interface",
+  "jp": "潜水1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740508
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895bc",
+  "box": "interface",
+  "jp": "潜水2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740512
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895c4",
+  "box": "interface",
+  "jp": "潜水3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895cc",
+  "box": "interface",
+  "jp": "潜水4",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740520
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895d4",
+  "box": "interface",
+  "jp": "潜水5",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740524
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895dc",
+  "box": "interface",
+  "jp": "潜水6",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740528
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895e4",
+  "box": "interface",
+  "jp": "潜水7",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740532
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895ec",
+  "box": "interface",
+  "jp": "潜水8",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740536
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895f4",
+  "box": "interface",
+  "jp": "潜水9",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740540
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2895fc",
+  "box": "interface",
+  "jp": "装甲(硬)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740544
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289608",
+  "box": "interface",
+  "jp": "装甲(軟)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740548
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289614",
+  "box": "interface",
+  "jp": "搭載",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740552
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28961c",
+  "box": "interface",
+  "jp": "揚陸",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740556
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289624",
+  "box": "interface",
+  "jp": "迎撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740560
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284de8"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289674",
+  "box": "interface",
+  "jp": "妨害",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740600
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dd0"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28967c",
+  "box": "interface",
+  "jp": "射撃",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740604
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dac"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289684",
+  "box": "interface",
+  "jp": "自爆",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740608
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28968c",
+  "box": "interface",
+  "jp": "変形",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740612
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dbc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289694",
+  "box": "interface",
+  "jp": "空挺",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740616
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281df4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28969c",
+  "box": "interface",
+  "jp": "補給",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740620
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e2c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896a4",
+  "box": "interface",
+  "jp": "占領",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740624
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281db4"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896ac",
+  "box": "interface",
+  "jp": "修復",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740628
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281dd8"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896b4",
+  "box": "interface",
+  "jp": "破壊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740632
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:282668"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896bc",
+  "box": "interface",
+  "jp": "補強",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896c4",
+  "box": "interface",
+  "jp": "架橋",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740640
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:281e08"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896cc",
+  "box": "interface",
+  "jp": "設営",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896d4",
+  "box": "interface",
+  "jp": "道路",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740648,
+   2741356
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284808"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896dc",
+  "box": "interface",
+  "jp": "地雷撤去",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896e8",
+  "box": "interface",
+  "jp": "掃海",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896f0",
+  "box": "interface",
+  "jp": "被補給(機)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2896fc",
+  "box": "interface",
+  "jp": "被補給(車)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289708",
+  "box": "interface",
+  "jp": "被補給(艦)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289714",
+  "box": "interface",
+  "jp": "搭載：航空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289720",
+  "box": "interface",
+  "jp": "搭載：ＶＴ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28972c",
+  "box": "interface",
+  "jp": "搭載：ヘリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289738",
+  "box": "interface",
+  "jp": "搭載：重車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289744",
+  "box": "interface",
+  "jp": "搭載：車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289750",
+  "box": "interface",
+  "jp": "搭載：軽車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28975c",
+  "box": "interface",
+  "jp": "搭載：歩兵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289768",
+  "box": "interface",
+  "jp": "搭載：ＬＣ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2740700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2897ec",
+  "box": "interface",
+  "jp": "◯：特殊効果　×：戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   978556
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289804",
+  "box": "interface",
+  "jp": "　L/R：pack切り替え",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   978564
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289818",
+  "box": "interface",
+  "jp": "　△：変形",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   978576
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289824",
+  "box": "interface",
+  "jp": "　↑↓：兵器切り替え",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   978588
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899ac",
+  "box": "interface",
+  "jp": "要撃機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741016
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899b4",
+  "box": "interface",
+  "jp": "戦闘機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741020
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899bc",
+  "box": "interface",
+  "jp": "戦闘攻撃機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741024
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899c8",
+  "box": "interface",
+  "jp": "攻撃機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741028
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899d8",
+  "box": "interface",
+  "jp": "爆撃機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741036
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899e0",
+  "box": "interface",
+  "jp": "電子戦機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741040
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899ec",
+  "box": "interface",
+  "jp": "早期警戒機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741044
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:2899f8",
+  "box": "interface",
+  "jp": "偵察機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741048
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a00",
+  "box": "interface",
+  "jp": "対潜哨戒機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741052
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a0c",
+  "box": "interface",
+  "jp": "輸送機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741056
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2848bc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a14",
+  "box": "interface",
+  "jp": "給油機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741060
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a1c",
+  "box": "interface",
+  "jp": "弾道弾迎撃機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741064
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a2c",
+  "box": "interface",
+  "jp": "攻撃ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741068
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a34",
+  "box": "interface",
+  "jp": "兵員輸送ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741072
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a40",
+  "box": "interface",
+  "jp": "大型輸送ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741076
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a4c",
+  "box": "interface",
+  "jp": "偵察ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741080
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a54",
+  "box": "interface",
+  "jp": "対潜哨戒ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741084,
+   2741088
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a60",
+  "box": "interface",
+  "jp": "主力戦車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741092
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a6c",
+  "box": "interface",
+  "jp": "歩兵戦闘車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741096
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2848d0"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a78",
+  "box": "interface",
+  "jp": "兵員輸送車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741100
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2848dc"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a84",
+  "box": "interface",
+  "jp": "偵察車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741104
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a8c",
+  "box": "interface",
+  "jp": "戦車駆逐車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741108
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289a98",
+  "box": "interface",
+  "jp": "自走砲",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741112
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289aa0",
+  "box": "interface",
+  "jp": "牽引野砲",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741116
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289aac",
+  "box": "interface",
+  "jp": "自走ﾛｹｯﾄ砲",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741120
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ab8",
+  "box": "interface",
+  "jp": "対地ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741124
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ac8",
+  "box": "interface",
+  "jp": "対空車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741128
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ad4",
+  "box": "interface",
+  "jp": "牽引対空砲",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741132
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ae0",
+  "box": "interface",
+  "jp": "自走対空ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741136
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289af0",
+  "box": "interface",
+  "jp": "対空ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741140
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b00",
+  "box": "interface",
+  "jp": "対艦ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741144
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b10",
+  "box": "interface",
+  "jp": "弾道ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741148
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b20",
+  "box": "interface",
+  "jp": "弾頭",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741152
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b28",
+  "box": "interface",
+  "jp": "ﾚｰﾀﾞｰ車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741156
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b34",
+  "box": "interface",
+  "jp": "補給車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741160
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b3c",
+  "box": "interface",
+  "jp": "歩兵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986884,
+   2741164
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284868"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b44",
+  "box": "interface",
+  "jp": "工作部隊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741168
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b50",
+  "box": "interface",
+  "jp": "司令部",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741172
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b58",
+  "box": "interface",
+  "jp": "戦艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741176
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b60",
+  "box": "interface",
+  "jp": "ｲｰｼﾞｽ巡洋艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741180
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b6c",
+  "box": "interface",
+  "jp": "巡洋艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741184
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b74",
+  "box": "interface",
+  "jp": "ｲｰｼﾞｽ駆逐艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741188
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b80",
+  "box": "interface",
+  "jp": "駆逐艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741192
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b88",
+  "box": "interface",
+  "jp": "ﾌﾘｹﾞｰﾄ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741196
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b90",
+  "box": "interface",
+  "jp": "ｺﾙﾍﾞｯﾄ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741200
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289b98",
+  "box": "interface",
+  "jp": "高速ﾐｻｲﾙ艇",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741204
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ba4",
+  "box": "interface",
+  "jp": "空母",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741208
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2848e8"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bac",
+  "box": "interface",
+  "jp": "ﾍﾘ空母",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741212
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bb4",
+  "box": "interface",
+  "jp": "揚陸艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741216
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bbc",
+  "box": "interface",
+  "jp": "ﾎﾊﾞｰｸﾗﾌﾄ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986900,
+   2741220
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bc8",
+  "box": "interface",
+  "jp": "輸送艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741224
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284928"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bd0",
+  "box": "interface",
+  "jp": "補給艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741228
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bd8",
+  "box": "interface",
+  "jp": "潜水艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987120,
+   2741232
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289be0",
+  "box": "interface",
+  "jp": "戦略型潜水艦",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741236
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bf0",
+  "box": "interface",
+  "jp": "特殊潜航艇",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741240
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289bfc",
+  "box": "interface",
+  "jp": "超高空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986740,
+   2741260
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c04",
+  "box": "interface",
+  "jp": "高空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986752,
+   2741264
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284810"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c0c",
+  "box": "interface",
+  "jp": "低空",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986764,
+   2741268
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284818"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c14",
+  "box": "interface",
+  "jp": "キャタピラA",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741272
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c20",
+  "box": "interface",
+  "jp": "キャタピラB",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741276
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c2c",
+  "box": "interface",
+  "jp": "キャタピラC",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741280
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c38",
+  "box": "interface",
+  "jp": "キャタピラD",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c44",
+  "box": "interface",
+  "jp": "キャタピラE",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741288
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c50",
+  "box": "interface",
+  "jp": "キャタピラF",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741292
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c5c",
+  "box": "interface",
+  "jp": "車両A",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741296
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c64",
+  "box": "interface",
+  "jp": "車両B",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741300
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c6c",
+  "box": "interface",
+  "jp": "車両C",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741304
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c74",
+  "box": "interface",
+  "jp": "列車",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741308
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c7c",
+  "box": "interface",
+  "jp": "車両E",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741312
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c84",
+  "box": "interface",
+  "jp": "歩兵A",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741316
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c8c",
+  "box": "interface",
+  "jp": "歩兵B",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741320
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c94",
+  "box": "interface",
+  "jp": "歩兵C",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741324
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289c9c",
+  "box": "interface",
+  "jp": "海上A",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741328
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ca4",
+  "box": "interface",
+  "jp": "海上B",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741332
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cac",
+  "box": "interface",
+  "jp": "海上C",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741336
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cb4",
+  "box": "interface",
+  "jp": "海中A",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741340
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cbc",
+  "box": "interface",
+  "jp": "海中B",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741344
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cc4",
+  "box": "interface",
+  "jp": "ホバークラフト",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741348
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284884"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cd4",
+  "box": "interface",
+  "jp": "ホバークラフトB",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741352
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ce4",
+  "box": "interface",
+  "jp": "特殊",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741360
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cec",
+  "box": "interface",
+  "jp": "地上",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986776
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cf4",
+  "box": "interface",
+  "jp": "海上",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289cfc",
+  "box": "interface",
+  "jp": "海中",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d04",
+  "box": "interface",
+  "jp": "艦載機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986812
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d0c",
+  "box": "interface",
+  "jp": "ヘリ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986836
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d14",
+  "box": "interface",
+  "jp": "重車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986848
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d1c",
+  "box": "interface",
+  "jp": "車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d24",
+  "box": "interface",
+  "jp": "軽車両",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   986872
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d2c",
+  "box": "interface",
+  "jp": "航空機",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987080
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d34",
+  "box": "interface",
+  "jp": "装甲硬",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987096
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d3c",
+  "box": "interface",
+  "jp": "艦船",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987108
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d44",
+  "box": "interface",
+  "jp": "装甲軟",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987132
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d4c",
+  "box": "interface",
+  "jp": "弾道ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987144
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d58",
+  "box": "interface",
+  "jp": "巡航ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   987156
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d68",
+  "box": "interface",
+  "jp": "Ｅ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   988932
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d6c",
+  "box": "interface",
+  "jp": "間",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   988944
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d74",
+  "box": "interface",
+  "jp": "◯ %s\n%s\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   990428
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289d80",
+  "box": "interface",
+  "jp": "● %s\n%s\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   991392
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289e00",
+  "box": "interface",
+  "jp": "↑↓：上下移動　←→：ページアップ/ダウン　◯：選択　×：戻る",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   994176
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289f54",
+  "box": "interface",
+  "jp": "このルールはストーリーモード中には変更できません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741880
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289f88",
+  "box": "interface",
+  "jp": "シナリオが変更されたため、開始位置を巻き戻します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741884
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289fbc",
+  "box": "interface",
+  "jp": "同盟中の国は不参戦にできません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741888
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289fdc",
+  "box": "interface",
+  "jp": "その設定は平和すぎます",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741892
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:289ff4",
+  "box": "interface",
+  "jp": "出撃しなければならないキャラクターが編制されていません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741896
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a02c",
+  "box": "interface",
+  "jp": "オート移動で移動できませんでした",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741900
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a050",
+  "box": "interface",
+  "jp": "オート追尾目標部隊を見失いました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741904
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a074",
+  "box": "interface",
+  "jp": "機雷原に進入しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741908
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a08c",
+  "box": "interface",
+  "jp": "機雷を除去しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741912
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a0a0",
+  "box": "interface",
+  "jp": "敵部隊の迎撃に遭いました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741916
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a0bc",
+  "box": "interface",
+  "jp": "誤射が発生しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741920
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a0d0",
+  "box": "interface",
+  "jp": "敵部隊に遭遇しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741924
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a0e8",
+  "box": "interface",
+  "jp": "増援部隊が到着しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741928
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a100",
+  "box": "interface",
+  "jp": "地雷原に進入しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741932
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a118",
+  "box": "interface",
+  "jp": "地雷を除去しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741936
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a12c",
+  "box": "interface",
+  "jp": "ミサイルが同盟領に着弾しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741940
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a14c",
+  "box": "interface",
+  "jp": "燃料切れで墜落しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741944
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a164",
+  "box": "interface",
+  "jp": "輸送目標地点に到着しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741948
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a180",
+  "box": "interface",
+  "jp": "現在のマップ設定では、このルールの変更はできません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741952
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a1b4",
+  "box": "interface",
+  "jp": "生産タイプ「SAGE」は\n一陣営しか設定ができない生産タイプです",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741956
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a1f0",
+  "box": "interface",
+  "jp": "部隊数が多すぎます。SAGEに加入できません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741960
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a21c",
+  "box": "interface",
+  "jp": "要出撃隊員用の部隊が不足します",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741964
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a23c",
+  "box": "interface",
+  "jp": "クイックセーブを行いました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741968
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a258",
+  "box": "interface",
+  "jp": "クイックロードを行いました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741972
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a274",
+  "box": "interface",
+  "jp": "軍資金が不足しています",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741976
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a28c",
+  "box": "interface",
+  "jp": "キャプスロックキーされているさいのもの。CS版では不要です",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741980
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a2c8",
+  "box": "interface",
+  "jp": "SLG中にはルールの変更を行えません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741984
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a2ec",
+  "box": "interface",
+  "jp": "配置部隊以下の設定は行えません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741988
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a30c",
+  "box": "interface",
+  "jp": "総陣営部隊数は最大５００です",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741992
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a32c",
+  "box": "interface",
+  "jp": "部隊数が上限の99を超えるため降車できません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2741996
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a358",
+  "box": "interface",
+  "jp": "部隊数が80を超えるため出撃できません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2742000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a380",
+  "box": "interface",
+  "jp": "生産上限に達しています",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2742004
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a398",
+  "box": "interface",
+  "jp": "部隊数上限に達しています",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2742008
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a3b4",
+  "box": "interface",
+  "jp": "収納数が最大で生産が行えません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2742012
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a47c",
+  "box": "interface",
+  "jp": "L/R：生産タイプの変更(%s)　SELECT：ソート(%s)",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007496
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a4ac",
+  "box": "interface",
+  "jp": "兵器タイプ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007504
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a4b8",
+  "box": "interface",
+  "jp": "兵器名称",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a4c4",
+  "box": "interface",
+  "jp": "機数",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007528
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a4cc",
+  "box": "interface",
+  "jp": "価格",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007544
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:2865d8"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a7d4",
+  "box": "interface",
+  "jp": "%sが\n開けません",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1025016
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:27fd74"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28a7e4",
+  "box": "interface",
+  "jp": "マップデータの読み込みに\n失敗しました。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1025284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ae84",
+  "box": "interface",
+  "jp": "エラー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1047436
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ae8c",
+  "box": "interface",
+  "jp": "クリアデータ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1047780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b304",
+  "box": "parser",
+  "jp": "基本地形",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746176
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b310",
+  "box": "parser",
+  "jp": "河川",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746180
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b318",
+  "box": "parser",
+  "jp": "深い河",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746184
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b320",
+  "box": "parser",
+  "jp": "凍結河川",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746188
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b32c",
+  "box": "parser",
+  "jp": "雪原",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746192
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b334",
+  "box": "parser",
+  "jp": "浅瀬",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746196
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b33c",
+  "box": "parser",
+  "jp": "海",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746200
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b340",
+  "box": "parser",
+  "jp": "トーチカ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746204
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b34c",
+  "box": "parser",
+  "jp": "荒地",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746208
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b354",
+  "box": "parser",
+  "jp": "道路",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746212,
+   2746652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b35c",
+  "box": "parser",
+  "jp": "仮設橋",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746216
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b364",
+  "box": "parser",
+  "jp": "建物",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746220
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b36c",
+  "box": "parser",
+  "jp": "首都",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746224
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b374",
+  "box": "parser",
+  "jp": "大都市",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746228
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b37c",
+  "box": "parser",
+  "jp": "中都市",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746232
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b384",
+  "box": "parser",
+  "jp": "小都市",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746236
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b38c",
+  "box": "parser",
+  "jp": "空港",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746240
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b394",
+  "box": "parser",
+  "jp": "港",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746244
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b398",
+  "box": "parser",
+  "jp": "工場",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746248
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3a0",
+  "box": "parser",
+  "jp": "基地",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746252
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3a8",
+  "box": "parser",
+  "jp": "橋",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746256
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3ac",
+  "box": "parser",
+  "jp": "油田",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746260
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3b4",
+  "box": "parser",
+  "jp": "発電所",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746264
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3bc",
+  "box": "parser",
+  "jp": "SAGE車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746268
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3c8",
+  "box": "parser",
+  "jp": "兵器工場",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746272
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3d4",
+  "box": "parser",
+  "jp": "ダム",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746276
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3dc",
+  "box": "parser",
+  "jp": "トンネル",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746280
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3e8",
+  "box": "parser",
+  "jp": "要塞",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3f0",
+  "box": "parser",
+  "jp": "超高空",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746288,
+   2746556
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b3f8",
+  "box": "parser",
+  "jp": "高空",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746292,
+   2746560
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b400",
+  "box": "parser",
+  "jp": "低空",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746296,
+   2746564
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b408",
+  "box": "parser",
+  "jp": "地上",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746300
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b410",
+  "box": "parser",
+  "jp": "海上",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746304
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b418",
+  "box": "parser",
+  "jp": "海中",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746308
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b420",
+  "box": "parser",
+  "jp": "要撃機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746312
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b428",
+  "box": "parser",
+  "jp": "戦闘機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746316
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b430",
+  "box": "parser",
+  "jp": "戦闘攻撃機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746320
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b43c",
+  "box": "parser",
+  "jp": "攻撃機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746324
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b44c",
+  "box": "parser",
+  "jp": "爆撃機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746332
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b454",
+  "box": "parser",
+  "jp": "電子戦機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746336
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b460",
+  "box": "parser",
+  "jp": "早期警戒機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746340
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b46c",
+  "box": "parser",
+  "jp": "偵察機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746344
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b474",
+  "box": "parser",
+  "jp": "対潜哨戒機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746348
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b480",
+  "box": "parser",
+  "jp": "輸送機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746352
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b488",
+  "box": "parser",
+  "jp": "給油機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746356
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b490",
+  "box": "parser",
+  "jp": "弾道弾迎撃機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746360
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4a0",
+  "box": "parser",
+  "jp": "攻撃ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746364
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4a8",
+  "box": "parser",
+  "jp": "兵員輸送ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746368
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4b4",
+  "box": "parser",
+  "jp": "大型輸送ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746372
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4c0",
+  "box": "parser",
+  "jp": "偵察ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746376
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4c8",
+  "box": "parser",
+  "jp": "対潜哨戒ﾍﾘ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746380,
+   2746384
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4d4",
+  "box": "parser",
+  "jp": "主力戦車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746388
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4e0",
+  "box": "parser",
+  "jp": "歩兵戦闘車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746392
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4ec",
+  "box": "parser",
+  "jp": "兵員輸送車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746396
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b4f8",
+  "box": "parser",
+  "jp": "偵察車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746400
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b500",
+  "box": "parser",
+  "jp": "戦車駆逐車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746404
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b50c",
+  "box": "parser",
+  "jp": "自走砲",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746408
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b514",
+  "box": "parser",
+  "jp": "牽引野砲",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746412
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b520",
+  "box": "parser",
+  "jp": "自走ﾛｹｯﾄ砲",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746416
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b52c",
+  "box": "parser",
+  "jp": "対地ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746420
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b53c",
+  "box": "parser",
+  "jp": "対空車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746424
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b548",
+  "box": "parser",
+  "jp": "牽引対空砲",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746428
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b554",
+  "box": "parser",
+  "jp": "自走対空ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746432
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b564",
+  "box": "parser",
+  "jp": "対空ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746436
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b574",
+  "box": "parser",
+  "jp": "対艦ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746440
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b584",
+  "box": "parser",
+  "jp": "弾道ﾐｻｲﾙ車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746444
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b594",
+  "box": "parser",
+  "jp": "弾頭",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746448,
+   2746732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b59c",
+  "box": "parser",
+  "jp": "ﾚｰﾀﾞｰ車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746452
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5a8",
+  "box": "parser",
+  "jp": "補給車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746456
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5b0",
+  "box": "parser",
+  "jp": "歩兵",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746460,
+   2746688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5b8",
+  "box": "parser",
+  "jp": "工作部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5c4",
+  "box": "parser",
+  "jp": "司令部",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746468
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5cc",
+  "box": "parser",
+  "jp": "戦艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746472
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5d4",
+  "box": "parser",
+  "jp": "ｲｰｼﾞｽ巡洋艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746476
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5e0",
+  "box": "parser",
+  "jp": "巡洋艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746480
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5e8",
+  "box": "parser",
+  "jp": "ｲｰｼﾞｽ駆逐艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746484
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5f4",
+  "box": "parser",
+  "jp": "駆逐艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746488
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b5fc",
+  "box": "parser",
+  "jp": "ﾌﾘｹﾞｰﾄ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746492
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b604",
+  "box": "parser",
+  "jp": "ｺﾙﾍﾞｯﾄ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746496
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b60c",
+  "box": "parser",
+  "jp": "高速ﾐｻｲﾙ艇",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746500
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b618",
+  "box": "parser",
+  "jp": "空母",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746504
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b620",
+  "box": "parser",
+  "jp": "ﾍﾘ空母",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746508
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b628",
+  "box": "parser",
+  "jp": "揚陸艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   1144536,
+   2746512
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b630",
+  "box": "parser",
+  "jp": "ﾎﾊﾞｰｸﾗﾌﾄ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746516
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b63c",
+  "box": "parser",
+  "jp": "輸送艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746520
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b644",
+  "box": "parser",
+  "jp": "補給艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746524
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b64c",
+  "box": "parser",
+  "jp": "潜水艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746528
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b654",
+  "box": "parser",
+  "jp": "戦略型潜水艦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746532
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b664",
+  "box": "parser",
+  "jp": "特殊潜航艇",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746536
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b674",
+  "box": "parser",
+  "jp": "列車",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746548,
+   2746604
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b67c",
+  "box": "parser",
+  "jp": "艦船",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746552
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b684",
+  "box": "parser",
+  "jp": "キャタピラA",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746568
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b690",
+  "box": "parser",
+  "jp": "キャタピラB",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746572
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b69c",
+  "box": "parser",
+  "jp": "キャタピラC",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746576
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6a8",
+  "box": "parser",
+  "jp": "キャタピラD",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746580
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6b4",
+  "box": "parser",
+  "jp": "キャタピラE",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746584
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6c0",
+  "box": "parser",
+  "jp": "キャタピラF",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746588
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6cc",
+  "box": "parser",
+  "jp": "車両A",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746592
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6d4",
+  "box": "parser",
+  "jp": "車両B",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746596
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6dc",
+  "box": "parser",
+  "jp": "車両C",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746600
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6e4",
+  "box": "parser",
+  "jp": "車両E",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746608
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6ec",
+  "box": "parser",
+  "jp": "歩兵A",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746612
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6f4",
+  "box": "parser",
+  "jp": "歩兵B",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746616
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b6fc",
+  "box": "parser",
+  "jp": "歩兵C",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746620
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b704",
+  "box": "parser",
+  "jp": "海上A",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746624
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b70c",
+  "box": "parser",
+  "jp": "海上B",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746628
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b714",
+  "box": "parser",
+  "jp": "海上C",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746632
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b71c",
+  "box": "parser",
+  "jp": "海中A",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746636
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b724",
+  "box": "parser",
+  "jp": "海中B",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746640
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b72c",
+  "box": "parser",
+  "jp": "ホバークラフト",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746644,
+   2746692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b73c",
+  "box": "parser",
+  "jp": "ホバークラフトB",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746648
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b74c",
+  "box": "parser",
+  "jp": "特殊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746656
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b754",
+  "box": "parser",
+  "jp": "なし",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b75c",
+  "box": "parser",
+  "jp": "艦載機",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746664
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b764",
+  "box": "parser",
+  "jp": "ヘリ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b76c",
+  "box": "parser",
+  "jp": "重車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746676
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b774",
+  "box": "parser",
+  "jp": "車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746680
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b77c",
+  "box": "parser",
+  "jp": "軽車両",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b784",
+  "box": "parser",
+  "jp": "通常",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746696
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b78c",
+  "box": "parser",
+  "jp": "ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746700
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b794",
+  "box": "parser",
+  "jp": "巡航ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7a0",
+  "box": "parser",
+  "jp": "弾道ﾐｻｲﾙ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746708
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7ac",
+  "box": "parser",
+  "jp": "対空",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7b4",
+  "box": "parser",
+  "jp": "魚雷",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7bc",
+  "box": "parser",
+  "jp": "補給",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746720
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7c4",
+  "box": "parser",
+  "jp": "大砲",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746724
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7cc",
+  "box": "parser",
+  "jp": "爆弾",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746728
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7d8",
+  "box": "parser",
+  "jp": "工作",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746740
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b7e0",
+  "box": "parser",
+  "jp": "自爆",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746744
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b800",
+  "box": "parser",
+  "jp": "陣営情報公開",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b810",
+  "box": "parser",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746784
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b818",
+  "box": "parser",
+  "jp": "生産可能建物の首都から距離",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746788
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b834",
+  "box": "parser",
+  "jp": "相場",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746792
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b83c",
+  "box": "parser",
+  "jp": "生産カウント",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746796
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b84c",
+  "box": "parser",
+  "jp": "初期生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746800
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b858",
+  "box": "parser",
+  "jp": "生産数制限",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746804
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b864",
+  "box": "parser",
+  "jp": "補給軍事費消費",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746808
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b874",
+  "box": "parser",
+  "jp": "補給線",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746812
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b87c",
+  "box": "parser",
+  "jp": "陣営フェーズランダム",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746816
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b894",
+  "box": "parser",
+  "jp": "同一陣営フェイズの連続",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746820
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b8ac",
+  "box": "parser",
+  "jp": "同盟国での生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746824
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b8bc",
+  "box": "parser",
+  "jp": "同盟国での補充",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746828
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b8cc",
+  "box": "parser",
+  "jp": "同盟国での修理",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746832
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b8dc",
+  "box": "parser",
+  "jp": "同盟国での弾薬補給",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746836
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b8f0",
+  "box": "parser",
+  "jp": "同盟国への攻撃占領",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746840
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b904",
+  "box": "parser",
+  "jp": "昼夜区別",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746844
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b910",
+  "box": "parser",
+  "jp": "収納",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746848
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b918",
+  "box": "parser",
+  "jp": "首都隣接ヘックスでの生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746852
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b934",
+  "box": "parser",
+  "jp": "搭載可能となる建物所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746856
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b94c",
+  "box": "parser",
+  "jp": "占領耐久度",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b958",
+  "box": "parser",
+  "jp": "爆撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746864
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b960",
+  "box": "parser",
+  "jp": "首都破壊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746868
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b96c",
+  "box": "parser",
+  "jp": "壊滅建物の所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746872
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b97c",
+  "box": "parser",
+  "jp": "補強",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746876
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b984",
+  "box": "parser",
+  "jp": "首都占領時の建物所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746880
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b99c",
+  "box": "parser",
+  "jp": "ミサイルフェイズ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746884
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9b0",
+  "box": "parser",
+  "jp": "補給フェイズ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746888
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9c0",
+  "box": "parser",
+  "jp": "スタック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746892
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9d0",
+  "box": "parser",
+  "jp": "ZOC攻撃武器必要",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746900
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9e0",
+  "box": "parser",
+  "jp": "索敵",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746904
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9e8",
+  "box": "parser",
+  "jp": "索敵階層化",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746908
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9f4",
+  "box": "parser",
+  "jp": "隠蔽",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746912
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28b9fc",
+  "box": "parser",
+  "jp": "搭載機数制限",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746916
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba0c",
+  "box": "parser",
+  "jp": "補充",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746920
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba14",
+  "box": "parser",
+  "jp": "修理",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746924
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba1c",
+  "box": "parser",
+  "jp": "疲労度",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746928
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba24",
+  "box": "parser",
+  "jp": "経験値",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746932
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba2c",
+  "box": "parser",
+  "jp": "最低移動消費の有無",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746936
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba40",
+  "box": "parser",
+  "jp": "高速移動",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   203992,
+   204208,
+   2746940
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba4c",
+  "box": "parser",
+  "jp": "迎撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746944
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba54",
+  "box": "parser",
+  "jp": "クリティカルヒット",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746948
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba68",
+  "box": "parser",
+  "jp": "誤射",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746952
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba70",
+  "box": "parser",
+  "jp": "誤射による味方ダメージ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746956
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba88",
+  "box": "parser",
+  "jp": "包囲効果",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746960
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ba94",
+  "box": "parser",
+  "jp": "先制攻撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746964
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28baa0",
+  "box": "parser",
+  "jp": "間接地上攻撃地点目標",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746968
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bab8",
+  "box": "parser",
+  "jp": "分散",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746972
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bac0",
+  "box": "parser",
+  "jp": "合流",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746976
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bac8",
+  "box": "parser",
+  "jp": "最低燃料消費",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746980
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bad8",
+  "box": "parser",
+  "jp": "部隊行動設定時",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2746984
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bae8",
+  "box": "parser",
+  "jp": "航空部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2747000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28baf4",
+  "box": "parser",
+  "jp": "陸上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2747004
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bb00",
+  "box": "parser",
+  "jp": "海上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   2747008
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bba0",
+  "box": "interface",
+  "jp": "民間人",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2747044
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bba8",
+  "box": "interface",
+  "jp": "　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1107448
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc14",
+  "box": "interface",
+  "jp": "車体の装甲化+1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122088
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc24",
+  "box": "interface",
+  "jp": "車体の装甲化+2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122100
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc34",
+  "box": "interface",
+  "jp": "車体の装甲化+3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122112
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc44",
+  "box": "interface",
+  "jp": "自動回避システム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122232
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc58",
+  "box": "interface",
+  "jp": "限定ステルス機能",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122244
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc6c",
+  "box": "interface",
+  "jp": "強化型ECM",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122256
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc78",
+  "box": "interface",
+  "jp": "特殊塗料",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122268
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc84",
+  "box": "interface",
+  "jp": "光学迷彩服",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122280
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bc90",
+  "box": "interface",
+  "jp": "可変ノズル+1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122292
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bca0",
+  "box": "interface",
+  "jp": "可変ノズル+2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122304
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bcb0",
+  "box": "interface",
+  "jp": "着陸装置の強化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1122316
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28bdfc",
+  "box": "interface",
+  "jp": "○",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1139896,
+   1142428,
+   1144524
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:284734"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28be28",
+  "box": "interface",
+  "jp": "一致する武装がみつかりませんでした。\n%s %s",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1144452
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cae4",
+  "box": "interface",
+  "jp": "大戦略パーフェクト2.0DX",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2749972
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cb4c",
+  "box": "interface",
+  "jp": "メール対戦",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cb58",
+  "box": "interface",
+  "jp": "新規ゲーム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1217944
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ce08",
+  "box": "interface",
+  "jp": "%s との国境を越えます。\n不戦協定が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1243044
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ce4c",
+  "box": "interface",
+  "jp": "確認",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1243048,
+   1250984,
+   1251236,
+   1251392,
+   1251600,
+   1251728,
+   1261288
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ce54",
+  "box": "interface",
+  "jp": "オート移動では移動経由地点は８地点までしか設定できません。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1243644
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ce90",
+  "box": "interface",
+  "jp": "注意",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1243652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cea0",
+  "box": "interface",
+  "jp": "%s陣営領へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1250940
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cee8",
+  "box": "interface",
+  "jp": "同盟国の建物があります。\n射撃をおこなうと同盟が破棄されますがよろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1251228
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cf38",
+  "box": "interface",
+  "jp": "%s の建物へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1251348
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cf80",
+  "box": "interface",
+  "jp": "同盟国の部隊へ攻撃を行います。\n締結している全ての同盟が破棄されます。よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1251592
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28cfd8",
+  "box": "interface",
+  "jp": "%s の部隊へ攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1251688
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d020",
+  "box": "interface",
+  "jp": "%s の部隊へ自爆攻撃を行います。\n不戦協定が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1253296
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d06c",
+  "box": "interface",
+  "jp": "攻撃確認",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1253340,
+   1253464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d078",
+  "box": "interface",
+  "jp": "%s の部隊へ自爆攻撃を行います。\n締結している全ての同盟が破棄されますが、よろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1253420
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d0d4",
+  "box": "interface",
+  "jp": "自爆攻撃を行います。\n最後の部隊ですがよろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1261204
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d10c",
+  "box": "interface",
+  "jp": "自爆攻撃を行います。\n勝敗条件が設定されていますがよろしいですか？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1261248
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d150",
+  "box": "interface",
+  "jp": "射撃可能まで、後 %d ターン必要です。",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1262292
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d178",
+  "box": "interface",
+  "jp": "報告",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1262332
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d648",
+  "box": "interface",
+  "jp": "掃海艇",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1331668
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d660",
+  "box": "interface",
+  "jp": "優先順位０\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1334364
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d66c",
+  "box": "interface",
+  "jp": "優先順位１\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1334392
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d678",
+  "box": "interface",
+  "jp": "優先順位２\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1334464,
+   1334464
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d684",
+  "box": "interface",
+  "jp": "優先順位３\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1334492
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28d690",
+  "box": "interface",
+  "jp": "乗せる歩兵がいません\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1338296
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28df04",
+  "box": "interface",
+  "jp": "部隊表",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2765256
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28df34",
+  "box": "interface",
+  "jp": "部隊配置",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2765264
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28dfc8",
+  "box": "interface",
+  "jp": "兵器一覧",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   2765428
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e03b",
+  "box": "interface",
+  "jp": "ＭＳ ゴシック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "ptr": [
+   1542552
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:288f80"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e1d0",
+  "box": "interface",
+  "jp": "車体の装甲化+1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1666692
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc14"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e1e0",
+  "box": "interface",
+  "jp": "車体の装甲化+2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1666696
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc24"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e1f0",
+  "box": "interface",
+  "jp": "車体の装甲化+3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1666700
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc34"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e200",
+  "box": "interface",
+  "jp": "自動回避システム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667152
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc44"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e214",
+  "box": "interface",
+  "jp": "限定ステルス機能",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667160
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc58"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e228",
+  "box": "interface",
+  "jp": "強化型ECM",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667176
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc6c"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e234",
+  "box": "interface",
+  "jp": "特殊塗料",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667184
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc78"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e240",
+  "box": "interface",
+  "jp": "光学迷彩服",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667200
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc84"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e24c",
+  "box": "interface",
+  "jp": "可変ノズル+1",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667208
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bc90"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e25c",
+  "box": "interface",
+  "jp": "可変ノズル+2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667244
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bca0"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e26c",
+  "box": "interface",
+  "jp": "着陸装置の強化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667248
+  ],
+  "ref": "SYSDIR/EBOOT.BIN:28bcb0"
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e27c",
+  "box": "interface",
+  "jp": "高精度照準装置",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1667860
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e28c",
+  "box": "interface",
+  "jp": "被クリティカル率アップ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668104
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e2a4",
+  "box": "interface",
+  "jp": "パーツのモジュール化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668336
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e2bc",
+  "box": "interface",
+  "jp": "整備性の向上",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668348
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e2cc",
+  "box": "interface",
+  "jp": "整備の簡略化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668360
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e2dc",
+  "box": "interface",
+  "jp": "ベテラン整備兵",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668376
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e2ec",
+  "box": "interface",
+  "jp": "フェイルセイフの強化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668704
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e304",
+  "box": "interface",
+  "jp": "整備システムの向上",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668716
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e318",
+  "box": "interface",
+  "jp": "補充機材の搭載",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668852
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e328",
+  "box": "interface",
+  "jp": "小型警戒システム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1668988
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e33c",
+  "box": "interface",
+  "jp": "携帯型警戒システム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669000
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e350",
+  "box": "interface",
+  "jp": "ヘルメスの目",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669136
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e360",
+  "box": "interface",
+  "jp": "分光波動レーダー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669272,
+   1669456
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e374",
+  "box": "interface",
+  "jp": "レーダー強化",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669284
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e384",
+  "box": "interface",
+  "jp": "新型レーダー",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669296,
+   1669604
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e394",
+  "box": "interface",
+  "jp": "新型集積回路 光ＬＳＩ+2",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669432
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e3ac",
+  "box": "interface",
+  "jp": "新型集積回路 光ＬＳＩ+3",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669444
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e3c4",
+  "box": "interface",
+  "jp": "超強力懐中電灯",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1669468
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e3d4",
+  "box": "interface",
+  "jp": "日防",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1682780
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e488",
+  "box": "interface",
+  "jp": "兵士",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1810684
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e760",
+  "box": "interface",
+  "jp": "swCFile::READ_ONLY以外！！！\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1824660
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28e780",
+  "box": "interface",
+  "jp": "swCFile::READ_ONLY以外！！！ write\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825088
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ea9b",
+  "box": "interface",
+  "jp": "ファイルのオープンに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825652
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eabc",
+  "box": "interface",
+  "jp": "ファイルの読み込みに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825672
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eadd",
+  "box": "interface",
+  "jp": "ファイルの書き込みに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825692
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eafe",
+  "box": "interface",
+  "jp": "ファイルのシークに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825712
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eb1d",
+  "box": "interface",
+  "jp": "ファイルのクローズに失敗しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825732
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eb3e",
+  "box": "interface",
+  "jp": "ファイルエラーが発生しました",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1825736
+  ]
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eb5b",
+  "box": "interface",
+  "jp": "ビットマップの作成に失敗しました",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eb7c",
+  "box": "interface",
+  "jp": "ビットマップの保存に失敗しました",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28eb9d",
+  "box": "interface",
+  "jp": "メモリが足りません。\nいくつかのアプリケーションを終了するか、\nこのプログラムの実行をキャンセルしてください。",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ec0a",
+  "box": "interface",
+  "jp": "マルチメディアデバイスをオープンできませんでした",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ec3b",
+  "box": "interface",
+  "jp": "マルチメディアデバイスにエラーが発生しました",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ec68",
+  "box": "interface",
+  "jp": "イメージリストにエラーが発生しました",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ecec",
+  "box": "interface",
+  "jp": "DirectSoundでエラーが発生しました",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ed0e",
+  "box": "interface",
+  "jp": "DirectSoundの初期化に失敗しました\nサウンドデバイスは使用できません",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ed51",
+  "box": "interface",
+  "jp": "以下のファイルの読み込みに失敗しました。\n",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:28ed7b",
+  "box": "interface",
+  "jp": "\n再度ファイルの読み込みを試みるか、\nこのプログラムの実行をキャンセルしてください。",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "SYSDIR/EBOOT.BIN:29d7a0",
+  "box": "interface",
+  "jp": "全兵器",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ptr": [
+   1007084,
+   1007580
+  ]
+ }
+]

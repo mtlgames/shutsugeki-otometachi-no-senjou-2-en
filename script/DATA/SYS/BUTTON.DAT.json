@@ -1,0 +1,4783 @@
+[
+ {
+  "id": "DATA/SYS/BUTTON.DAT:10",
+  "box": "button_id",
+  "jp": "ボタン０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:60",
+  "box": "button_id",
+  "jp": "ボタン１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:b0",
+  "box": "button_id",
+  "jp": "ボタン２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:100",
+  "box": "button_id",
+  "jp": "ボタン３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:150",
+  "box": "button_id",
+  "jp": "ボタン４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1a0",
+  "box": "button_id",
+  "jp": "ボタン５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1f0",
+  "box": "button_id",
+  "jp": "ボタン６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:240",
+  "box": "button_id",
+  "jp": "ボタン７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:290",
+  "box": "button_id",
+  "jp": "ボタン８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2e0",
+  "box": "button_id",
+  "jp": "ボタン９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:330",
+  "box": "button_id",
+  "jp": "ボタン１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:380",
+  "box": "button_id",
+  "jp": "ボタン１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3d0",
+  "box": "button_id",
+  "jp": "ボタン１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:420",
+  "box": "button_id",
+  "jp": "ボタン１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:470",
+  "box": "button_id",
+  "jp": "ボタン１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4c0",
+  "box": "button_id",
+  "jp": "ボタン１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:510",
+  "box": "button_id",
+  "jp": "ボタン１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:560",
+  "box": "button_id",
+  "jp": "ボタン１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5b0",
+  "box": "button_id",
+  "jp": "ボタン１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:600",
+  "box": "button_id",
+  "jp": "ボタン１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:650",
+  "box": "button_id",
+  "jp": "ボタン２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6a0",
+  "box": "button_id",
+  "jp": "ボタン２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6f0",
+  "box": "button_id",
+  "jp": "ボタン２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:740",
+  "box": "button_id",
+  "jp": "ボタン２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:790",
+  "box": "button_id",
+  "jp": "ボタン２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7e0",
+  "box": "button_id",
+  "jp": "ボタン２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:830",
+  "box": "button_id",
+  "jp": "ボタン２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:880",
+  "box": "button_id",
+  "jp": "ボタン２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/BUTTON.DAT:7e0"
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8d0",
+  "box": "button_id",
+  "jp": "ボタン２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/BUTTON.DAT:830"
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:920",
+  "box": "button_id",
+  "jp": "ボタン２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:970",
+  "box": "button_id",
+  "jp": "ボタン３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9c0",
+  "box": "button_id",
+  "jp": "ボタン３１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a10",
+  "box": "button_id",
+  "jp": "ボタン３２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a60",
+  "box": "button_id",
+  "jp": "ボタン３３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:ab0",
+  "box": "button_id",
+  "jp": "ボタン３４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:b00",
+  "box": "button_id",
+  "jp": "ボタン３５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:b50",
+  "box": "button_id",
+  "jp": "ボタン３６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:ba0",
+  "box": "button_id",
+  "jp": "ボタン３７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:bf0",
+  "box": "button_id",
+  "jp": "ボタン３８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:c40",
+  "box": "button_id",
+  "jp": "ボタン３９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:c90",
+  "box": "button_id",
+  "jp": "ボタン４０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:ce0",
+  "box": "button_id",
+  "jp": "ボタン４１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:d30",
+  "box": "button_id",
+  "jp": "ボタン４２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:d80",
+  "box": "button_id",
+  "jp": "ボタン４３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:dd0",
+  "box": "button_id",
+  "jp": "ボタン４４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:e20",
+  "box": "button_id",
+  "jp": "ボタン４５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:e70",
+  "box": "button_id",
+  "jp": "ボタン４６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:ec0",
+  "box": "button_id",
+  "jp": "ボタン４７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:f10",
+  "box": "button_id",
+  "jp": "ボタン４８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:f60",
+  "box": "button_id",
+  "jp": "ボタン４９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:fb0",
+  "box": "button_id",
+  "jp": "ボタン５０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1000",
+  "box": "button_id",
+  "jp": "ボタン５１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1050",
+  "box": "button_id",
+  "jp": "ボタン５２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:10a0",
+  "box": "button_id",
+  "jp": "ボタン５３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:10f0",
+  "box": "button_id",
+  "jp": "ボタン５４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1140",
+  "box": "button_id",
+  "jp": "ボタン５５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1190",
+  "box": "button_id",
+  "jp": "ボタン５６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:11e0",
+  "box": "button_id",
+  "jp": "ボタン５７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1230",
+  "box": "button_id",
+  "jp": "ボタン５８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1280",
+  "box": "button_id",
+  "jp": "ボタン５９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:12d0",
+  "box": "button_id",
+  "jp": "ボタン６０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1320",
+  "box": "button_id",
+  "jp": "ボタン６１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1370",
+  "box": "button_id",
+  "jp": "ボタン６２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:13c0",
+  "box": "button_id",
+  "jp": "ボタン６３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1410",
+  "box": "button_id",
+  "jp": "ボタン６４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1460",
+  "box": "button_id",
+  "jp": "ボタン６５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:14b0",
+  "box": "button_id",
+  "jp": "ボタン６６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1500",
+  "box": "button_id",
+  "jp": "ボタン６７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1550",
+  "box": "button_id",
+  "jp": "ボタン６８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:15a0",
+  "box": "button_id",
+  "jp": "ボタン６９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:15f0",
+  "box": "button_id",
+  "jp": "ボタン７０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1640",
+  "box": "button_id",
+  "jp": "ボタン７１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1690",
+  "box": "button_id",
+  "jp": "ボタン７２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:16e0",
+  "box": "button_id",
+  "jp": "ボタン７３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1730",
+  "box": "button_id",
+  "jp": "ボタン７４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1780",
+  "box": "button_id",
+  "jp": "ボタン７５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:17d0",
+  "box": "button_id",
+  "jp": "ボタン７６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1820",
+  "box": "button_id",
+  "jp": "ボタン７７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1870",
+  "box": "button_id",
+  "jp": "ボタン７８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:18c0",
+  "box": "button_id",
+  "jp": "ボタン７９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1910",
+  "box": "button_id",
+  "jp": "ボタン８０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1960",
+  "box": "button_id",
+  "jp": "ボタン８１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:19b0",
+  "box": "button_id",
+  "jp": "ボタン８２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1a00",
+  "box": "button_id",
+  "jp": "ボタン８３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1a50",
+  "box": "button_id",
+  "jp": "ボタン８４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1aa0",
+  "box": "button_id",
+  "jp": "ボタン８５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1af0",
+  "box": "button_id",
+  "jp": "ボタン８６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1b40",
+  "box": "button_id",
+  "jp": "ボタン８７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1b90",
+  "box": "button_id",
+  "jp": "ボタン８８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1be0",
+  "box": "button_id",
+  "jp": "ボタン８９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1c30",
+  "box": "button_id",
+  "jp": "ボタン９０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1c80",
+  "box": "button_id",
+  "jp": "ボタン９１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1cd0",
+  "box": "button_id",
+  "jp": "ボタン９２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1d20",
+  "box": "button_id",
+  "jp": "ボタン９３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1d70",
+  "box": "button_id",
+  "jp": "ボタン９４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1dc0",
+  "box": "button_id",
+  "jp": "ボタン９５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1e10",
+  "box": "button_id",
+  "jp": "ボタン９６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1e60",
+  "box": "button_id",
+  "jp": "ボタン９７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1eb0",
+  "box": "button_id",
+  "jp": "ボタン９８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1f00",
+  "box": "button_id",
+  "jp": "ボタン９９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1f50",
+  "box": "button_id",
+  "jp": "ボタン１００",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1fa0",
+  "box": "button_id",
+  "jp": "ボタン１０１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:1ff0",
+  "box": "button_id",
+  "jp": "ボタン１０２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2040",
+  "box": "button_id",
+  "jp": "ボタン１０３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2090",
+  "box": "button_id",
+  "jp": "ボタン１０４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:20e0",
+  "box": "button_id",
+  "jp": "ボタン１０５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2130",
+  "box": "button_id",
+  "jp": "ボタン１０６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2180",
+  "box": "button_id",
+  "jp": "ボタン１０７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:21d0",
+  "box": "button_id",
+  "jp": "ボタン１０８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2220",
+  "box": "button_id",
+  "jp": "ボタン１０９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2270",
+  "box": "button_id",
+  "jp": "ボタン１１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:22c0",
+  "box": "button_id",
+  "jp": "ボタン１１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2310",
+  "box": "button_id",
+  "jp": "ボタン１１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2360",
+  "box": "button_id",
+  "jp": "ボタン１１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:23b0",
+  "box": "button_id",
+  "jp": "ボタン１１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2400",
+  "box": "button_id",
+  "jp": "ボタン１１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2450",
+  "box": "button_id",
+  "jp": "ボタン１１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:24a0",
+  "box": "button_id",
+  "jp": "ボタン１１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:24f0",
+  "box": "button_id",
+  "jp": "ボタン１１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2540",
+  "box": "button_id",
+  "jp": "ボタン１１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2590",
+  "box": "button_id",
+  "jp": "ボタン１２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:25e0",
+  "box": "button_id",
+  "jp": "ボタン１２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2630",
+  "box": "button_id",
+  "jp": "ボタン１２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2680",
+  "box": "button_id",
+  "jp": "ボタン１２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:26d0",
+  "box": "button_id",
+  "jp": "ボタン１２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2720",
+  "box": "button_id",
+  "jp": "ボタン１２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2770",
+  "box": "button_id",
+  "jp": "ボタン１２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:27c0",
+  "box": "button_id",
+  "jp": "ボタン１２７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2810",
+  "box": "button_id",
+  "jp": "ボタン１２８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2860",
+  "box": "button_id",
+  "jp": "ボタン１２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:28b0",
+  "box": "button_id",
+  "jp": "ボタン１３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2900",
+  "box": "button_id",
+  "jp": "ボタン１３１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2950",
+  "box": "button_id",
+  "jp": "ボタン１３２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:29a0",
+  "box": "button_id",
+  "jp": "ボタン１３３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:29f0",
+  "box": "button_id",
+  "jp": "ボタン１３４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2a40",
+  "box": "button_id",
+  "jp": "ボタン１３５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2a90",
+  "box": "button_id",
+  "jp": "ボタン１３６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2ae0",
+  "box": "button_id",
+  "jp": "ボタン１３７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2b30",
+  "box": "button_id",
+  "jp": "ボタン１３８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2b80",
+  "box": "button_id",
+  "jp": "ボタン１３９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2bd0",
+  "box": "button_id",
+  "jp": "ボタン１４０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2c20",
+  "box": "button_id",
+  "jp": "ボタン１４１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2c70",
+  "box": "button_id",
+  "jp": "ボタン１４２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2cc0",
+  "box": "button_id",
+  "jp": "ボタン１４３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2d10",
+  "box": "button_id",
+  "jp": "ボタン１４４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2d60",
+  "box": "button_id",
+  "jp": "ボタン１４５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2db0",
+  "box": "button_id",
+  "jp": "ボタン１４６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2e00",
+  "box": "button_id",
+  "jp": "ボタン１４７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2e50",
+  "box": "button_id",
+  "jp": "ボタン１４８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2ea0",
+  "box": "button_id",
+  "jp": "ボタン１４９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2ef0",
+  "box": "button_id",
+  "jp": "ボタン１５０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2f40",
+  "box": "button_id",
+  "jp": "ボタン１５１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2f90",
+  "box": "button_id",
+  "jp": "ボタン１５２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:2fe0",
+  "box": "button_id",
+  "jp": "ボタン１５３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3030",
+  "box": "button_id",
+  "jp": "ボタン１５４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3080",
+  "box": "button_id",
+  "jp": "ボタン１５５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:30d0",
+  "box": "button_id",
+  "jp": "ボタン１５６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3120",
+  "box": "button_id",
+  "jp": "ボタン１５７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3170",
+  "box": "button_id",
+  "jp": "ボタン１５８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:31c0",
+  "box": "button_id",
+  "jp": "ボタン１５９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3210",
+  "box": "button_id",
+  "jp": "ボタン１６０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3260",
+  "box": "button_id",
+  "jp": "ボタン１６１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:32b0",
+  "box": "button_id",
+  "jp": "ボタン１６２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3300",
+  "box": "button_id",
+  "jp": "ボタン１６３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3350",
+  "box": "button_id",
+  "jp": "ボタン１６４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:33a0",
+  "box": "button_id",
+  "jp": "ボタン１６５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:33f0",
+  "box": "button_id",
+  "jp": "ボタン１６６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3440",
+  "box": "button_id",
+  "jp": "ボタン１６７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3490",
+  "box": "button_id",
+  "jp": "ボタン１６８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:34e0",
+  "box": "button_id",
+  "jp": "ボタン１６９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3530",
+  "box": "button_id",
+  "jp": "ボタン１７０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3580",
+  "box": "button_id",
+  "jp": "ボタン１７１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:35d0",
+  "box": "button_id",
+  "jp": "ボタン１７２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3620",
+  "box": "button_id",
+  "jp": "ボタン１７３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3670",
+  "box": "button_id",
+  "jp": "ボタン１７４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:36c0",
+  "box": "button_id",
+  "jp": "ボタン１７５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3710",
+  "box": "button_id",
+  "jp": "ボタン１７６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3760",
+  "box": "button_id",
+  "jp": "ボタン１７７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:37b0",
+  "box": "button_id",
+  "jp": "ボタン１７８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3800",
+  "box": "button_id",
+  "jp": "ボタン１７９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3850",
+  "box": "button_id",
+  "jp": "ボタン１８０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:38a0",
+  "box": "button_id",
+  "jp": "ボタン１８１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:38f0",
+  "box": "button_id",
+  "jp": "ボタン１８２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3940",
+  "box": "button_id",
+  "jp": "ボタン１８３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3990",
+  "box": "button_id",
+  "jp": "ボタン１８４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:39e0",
+  "box": "button_id",
+  "jp": "ボタン１８５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3a30",
+  "box": "button_id",
+  "jp": "ボタン１８６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3a80",
+  "box": "button_id",
+  "jp": "ボタン１８７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3ad0",
+  "box": "button_id",
+  "jp": "ボタン１８８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3b20",
+  "box": "button_id",
+  "jp": "ボタン１８９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3b70",
+  "box": "button_id",
+  "jp": "ボタン１９０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3bc0",
+  "box": "button_id",
+  "jp": "ボタン１９１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3c10",
+  "box": "button_id",
+  "jp": "ボタン１９２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3c60",
+  "box": "button_id",
+  "jp": "ボタン１９３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3cb0",
+  "box": "button_id",
+  "jp": "ボタン１９４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3d00",
+  "box": "button_id",
+  "jp": "ボタン１９５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3d50",
+  "box": "button_id",
+  "jp": "ボタン１９６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3da0",
+  "box": "button_id",
+  "jp": "ボタン１９７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3df0",
+  "box": "button_id",
+  "jp": "ボタン１９８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3e40",
+  "box": "button_id",
+  "jp": "ボタン１９９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3e90",
+  "box": "button_id",
+  "jp": "ボタン２００",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3ee0",
+  "box": "button_id",
+  "jp": "ボタン２０１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3f30",
+  "box": "button_id",
+  "jp": "ボタン２０２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3f80",
+  "box": "button_id",
+  "jp": "ボタン２０３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:3fd0",
+  "box": "button_id",
+  "jp": "ボタン２０４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4020",
+  "box": "button_id",
+  "jp": "ボタン２０５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4070",
+  "box": "button_id",
+  "jp": "ボタン２０６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:40c0",
+  "box": "button_id",
+  "jp": "ボタン２０７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4110",
+  "box": "button_id",
+  "jp": "ボタン２０８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4160",
+  "box": "button_id",
+  "jp": "ボタン２０９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:41b0",
+  "box": "button_id",
+  "jp": "ボタン２１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4200",
+  "box": "button_id",
+  "jp": "ボタン２１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4250",
+  "box": "button_id",
+  "jp": "ボタン２１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:42a0",
+  "box": "button_id",
+  "jp": "ボタン２１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:42f0",
+  "box": "button_id",
+  "jp": "ボタン２１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4340",
+  "box": "button_id",
+  "jp": "ボタン２１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4390",
+  "box": "button_id",
+  "jp": "ボタン２１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:43e0",
+  "box": "button_id",
+  "jp": "ボタン２１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4430",
+  "box": "button_id",
+  "jp": "ボタン２１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4480",
+  "box": "button_id",
+  "jp": "ボタン２１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:44d0",
+  "box": "button_id",
+  "jp": "ボタン２２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4520",
+  "box": "button_id",
+  "jp": "ボタン２２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4570",
+  "box": "button_id",
+  "jp": "ボタン２２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:45c0",
+  "box": "button_id",
+  "jp": "ボタン２２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4610",
+  "box": "button_id",
+  "jp": "ボタン２２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4660",
+  "box": "button_id",
+  "jp": "ボタン２２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:46b0",
+  "box": "button_id",
+  "jp": "ボタン２２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4700",
+  "box": "button_id",
+  "jp": "ボタン２２７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4750",
+  "box": "button_id",
+  "jp": "ボタン２２８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:47a0",
+  "box": "button_id",
+  "jp": "ボタン２２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:47f0",
+  "box": "button_id",
+  "jp": "ボタン２３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4840",
+  "box": "button_id",
+  "jp": "ボタン２３１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4890",
+  "box": "button_id",
+  "jp": "ボタン２３２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:48e0",
+  "box": "button_id",
+  "jp": "ボタン２３３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4930",
+  "box": "button_id",
+  "jp": "ボタン２３４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4980",
+  "box": "button_id",
+  "jp": "ボタン２３５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:49d0",
+  "box": "button_id",
+  "jp": "ボタン２３６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4a20",
+  "box": "button_id",
+  "jp": "ボタン２３７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4a70",
+  "box": "button_id",
+  "jp": "ボタン２３８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4ac0",
+  "box": "button_id",
+  "jp": "ボタン２３９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4b10",
+  "box": "button_id",
+  "jp": "ボタン２４０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4b60",
+  "box": "button_id",
+  "jp": "ボタン２４１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4bb0",
+  "box": "button_id",
+  "jp": "ボタン２４２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4c00",
+  "box": "button_id",
+  "jp": "ボタン２４３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4c50",
+  "box": "button_id",
+  "jp": "ボタン２４４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4ca0",
+  "box": "button_id",
+  "jp": "ボタン２４５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4cf0",
+  "box": "button_id",
+  "jp": "ボタン２４６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4d40",
+  "box": "button_id",
+  "jp": "ボタン２４７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4d90",
+  "box": "button_id",
+  "jp": "ボタン２４８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4de0",
+  "box": "button_id",
+  "jp": "ボタン２４９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4e30",
+  "box": "button_id",
+  "jp": "ボタン２５０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4e80",
+  "box": "button_id",
+  "jp": "ボタン２５１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4ed0",
+  "box": "button_id",
+  "jp": "ボタン２５２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4f20",
+  "box": "button_id",
+  "jp": "ボタン２５３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4f70",
+  "box": "button_id",
+  "jp": "ボタン２５４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:4fc0",
+  "box": "button_id",
+  "jp": "ボタン２５５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5010",
+  "box": "button_id",
+  "jp": "ボタン２５６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5060",
+  "box": "button_id",
+  "jp": "ボタン２５７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:50b0",
+  "box": "button_id",
+  "jp": "ボタン２５８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5100",
+  "box": "button_id",
+  "jp": "ボタン２５９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5150",
+  "box": "button_id",
+  "jp": "ボタン２６０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:51a0",
+  "box": "button_id",
+  "jp": "ボタン２６１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:51f0",
+  "box": "button_id",
+  "jp": "ボタン２６２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5240",
+  "box": "button_id",
+  "jp": "ボタン２６３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5290",
+  "box": "button_id",
+  "jp": "ボタン２６４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:52e0",
+  "box": "button_id",
+  "jp": "ボタン２６５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5330",
+  "box": "button_id",
+  "jp": "ボタン２６６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5380",
+  "box": "button_id",
+  "jp": "ボタン２６７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:53d0",
+  "box": "button_id",
+  "jp": "ボタン２６８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5420",
+  "box": "button_id",
+  "jp": "ボタン２６９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5470",
+  "box": "button_id",
+  "jp": "ボタン２７０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:54c0",
+  "box": "button_id",
+  "jp": "ボタン２７１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5510",
+  "box": "button_id",
+  "jp": "ボタン２７２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5560",
+  "box": "button_id",
+  "jp": "ボタン２７３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:55b0",
+  "box": "button_id",
+  "jp": "ボタン２７４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5600",
+  "box": "button_id",
+  "jp": "ボタン２７５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5650",
+  "box": "button_id",
+  "jp": "ボタン２７６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:56a0",
+  "box": "button_id",
+  "jp": "ボタン２７７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:56f0",
+  "box": "button_id",
+  "jp": "ボタン２７８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5740",
+  "box": "button_id",
+  "jp": "ボタン２７９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5790",
+  "box": "button_id",
+  "jp": "ボタン２８０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:57e0",
+  "box": "button_id",
+  "jp": "ボタン２８１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5830",
+  "box": "button_id",
+  "jp": "ボタン２８２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5880",
+  "box": "button_id",
+  "jp": "ボタン２８３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:58d0",
+  "box": "button_id",
+  "jp": "ボタン２８４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5920",
+  "box": "button_id",
+  "jp": "ボタン２８５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5970",
+  "box": "button_id",
+  "jp": "ボタン２８６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:59c0",
+  "box": "button_id",
+  "jp": "ボタン２８７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5a10",
+  "box": "button_id",
+  "jp": "ボタン２８８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5a60",
+  "box": "button_id",
+  "jp": "ボタン２８９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5ab0",
+  "box": "button_id",
+  "jp": "ボタン２９０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5b00",
+  "box": "button_id",
+  "jp": "ボタン２９１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5b50",
+  "box": "button_id",
+  "jp": "ボタン２９２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5ba0",
+  "box": "button_id",
+  "jp": "ボタン２９３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5bf0",
+  "box": "button_id",
+  "jp": "ボタン２９４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5c40",
+  "box": "button_id",
+  "jp": "ボタン２９５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5c90",
+  "box": "button_id",
+  "jp": "ボタン２９６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5ce0",
+  "box": "button_id",
+  "jp": "ボタン２９７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5d30",
+  "box": "button_id",
+  "jp": "ボタン２９８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5d80",
+  "box": "button_id",
+  "jp": "ボタン２９９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5dd0",
+  "box": "button_id",
+  "jp": "ボタン３００",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5e20",
+  "box": "button_id",
+  "jp": "ボタン３０１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5e70",
+  "box": "button_id",
+  "jp": "ボタン３０２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5ec0",
+  "box": "button_id",
+  "jp": "ボタン３０３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5f10",
+  "box": "button_id",
+  "jp": "ボタン３０４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5f60",
+  "box": "button_id",
+  "jp": "ボタン３０５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:5fb0",
+  "box": "button_id",
+  "jp": "ボタン３０６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6000",
+  "box": "button_id",
+  "jp": "ボタン３０７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6050",
+  "box": "button_id",
+  "jp": "ボタン３０８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:60a0",
+  "box": "button_id",
+  "jp": "ボタン３０９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:60f0",
+  "box": "button_id",
+  "jp": "ボタン３１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6140",
+  "box": "button_id",
+  "jp": "ボタン３１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6190",
+  "box": "button_id",
+  "jp": "ボタン３１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:61e0",
+  "box": "button_id",
+  "jp": "ボタン３１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6230",
+  "box": "button_id",
+  "jp": "ボタン３１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6280",
+  "box": "button_id",
+  "jp": "ボタン３１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:62d0",
+  "box": "button_id",
+  "jp": "ボタン３１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6320",
+  "box": "button_id",
+  "jp": "ボタン３１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6370",
+  "box": "button_id",
+  "jp": "ボタン３１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:63c0",
+  "box": "button_id",
+  "jp": "ボタン３１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6410",
+  "box": "button_id",
+  "jp": "ボタン３２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6460",
+  "box": "button_id",
+  "jp": "ボタン３２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:64b0",
+  "box": "button_id",
+  "jp": "ボタン３２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6500",
+  "box": "button_id",
+  "jp": "ボタン３２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6550",
+  "box": "button_id",
+  "jp": "ボタン３２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:65a0",
+  "box": "button_id",
+  "jp": "ボタン３２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:65f0",
+  "box": "button_id",
+  "jp": "ボタン３２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6640",
+  "box": "button_id",
+  "jp": "ボタン３２７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6690",
+  "box": "button_id",
+  "jp": "ボタン３２８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:66e0",
+  "box": "button_id",
+  "jp": "ボタン３２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6730",
+  "box": "button_id",
+  "jp": "ボタン３３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6780",
+  "box": "button_id",
+  "jp": "ボタン３３１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:67d0",
+  "box": "button_id",
+  "jp": "ボタン３３２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6820",
+  "box": "button_id",
+  "jp": "ボタン３３３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6870",
+  "box": "button_id",
+  "jp": "ボタン３３４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:68c0",
+  "box": "button_id",
+  "jp": "ボタン３３５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6910",
+  "box": "button_id",
+  "jp": "ボタン３３６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6960",
+  "box": "button_id",
+  "jp": "ボタン３３７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:69b0",
+  "box": "button_id",
+  "jp": "ボタン３３８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6a00",
+  "box": "button_id",
+  "jp": "ボタン３３９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6a50",
+  "box": "button_id",
+  "jp": "ボタン３４０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6aa0",
+  "box": "button_id",
+  "jp": "ボタン３４１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6af0",
+  "box": "button_id",
+  "jp": "ボタン３４２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6b40",
+  "box": "button_id",
+  "jp": "ボタン３４３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6b90",
+  "box": "button_id",
+  "jp": "ボタン３４４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6be0",
+  "box": "button_id",
+  "jp": "ボタン３４５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6c30",
+  "box": "button_id",
+  "jp": "ボタン３４６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6c80",
+  "box": "button_id",
+  "jp": "ボタン３４７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6cd0",
+  "box": "button_id",
+  "jp": "ボタン３４８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6d20",
+  "box": "button_id",
+  "jp": "ボタン３４９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6d70",
+  "box": "button_id",
+  "jp": "ボタン３５０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6dc0",
+  "box": "button_id",
+  "jp": "ボタン３５１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6e10",
+  "box": "button_id",
+  "jp": "ボタン３５２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6e60",
+  "box": "button_id",
+  "jp": "ボタン３５３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6eb0",
+  "box": "button_id",
+  "jp": "ボタン３５４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6f00",
+  "box": "button_id",
+  "jp": "ボタン３５５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6f50",
+  "box": "button_id",
+  "jp": "ボタン３５６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6fa0",
+  "box": "button_id",
+  "jp": "ボタン３５７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:6ff0",
+  "box": "button_id",
+  "jp": "ボタン３５８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7040",
+  "box": "button_id",
+  "jp": "ボタン３５９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7090",
+  "box": "button_id",
+  "jp": "ボタン３６０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:70e0",
+  "box": "button_id",
+  "jp": "ボタン３６１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7130",
+  "box": "button_id",
+  "jp": "ボタン３６２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7180",
+  "box": "button_id",
+  "jp": "ボタン３６３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:71d0",
+  "box": "button_id",
+  "jp": "ボタン３６４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7220",
+  "box": "button_id",
+  "jp": "ボタン３６５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7270",
+  "box": "button_id",
+  "jp": "ボタン３６６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:72c0",
+  "box": "button_id",
+  "jp": "ボタン３６７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7310",
+  "box": "button_id",
+  "jp": "ボタン３６８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7360",
+  "box": "button_id",
+  "jp": "ボタン３６９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:73b0",
+  "box": "button_id",
+  "jp": "ボタン３７０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7400",
+  "box": "button_id",
+  "jp": "ボタン３７１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7450",
+  "box": "button_id",
+  "jp": "ボタン３７２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:74a0",
+  "box": "button_id",
+  "jp": "ボタン３７３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:74f0",
+  "box": "button_id",
+  "jp": "ボタン３７４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7540",
+  "box": "button_id",
+  "jp": "ボタン３７５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7590",
+  "box": "button_id",
+  "jp": "ボタン３７６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:75e0",
+  "box": "button_id",
+  "jp": "ボタン３７７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7630",
+  "box": "button_id",
+  "jp": "ボタン３７８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7680",
+  "box": "button_id",
+  "jp": "ボタン３７９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:76d0",
+  "box": "button_id",
+  "jp": "ボタン３８０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7720",
+  "box": "button_id",
+  "jp": "ボタン３８１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7770",
+  "box": "button_id",
+  "jp": "ボタン３８２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:77c0",
+  "box": "button_id",
+  "jp": "ボタン３８３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7810",
+  "box": "button_id",
+  "jp": "ボタン３８４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7860",
+  "box": "button_id",
+  "jp": "ボタン３８５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:78b0",
+  "box": "button_id",
+  "jp": "ボタン３８６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7900",
+  "box": "button_id",
+  "jp": "ボタン３８７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7950",
+  "box": "button_id",
+  "jp": "ボタン３８８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:79a0",
+  "box": "button_id",
+  "jp": "ボタン３８９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:79f0",
+  "box": "button_id",
+  "jp": "ボタン３９０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7a40",
+  "box": "button_id",
+  "jp": "ボタン３９１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7a90",
+  "box": "button_id",
+  "jp": "ボタン３９２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7ae0",
+  "box": "button_id",
+  "jp": "ボタン３９３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7b30",
+  "box": "button_id",
+  "jp": "ボタン３９４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7b80",
+  "box": "button_id",
+  "jp": "ボタン３９５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7bd0",
+  "box": "button_id",
+  "jp": "ボタン３９６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7c20",
+  "box": "button_id",
+  "jp": "ボタン３９７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7c70",
+  "box": "button_id",
+  "jp": "ボタン３９８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7cc0",
+  "box": "button_id",
+  "jp": "ボタン３９９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7d10",
+  "box": "button_id",
+  "jp": "ボタン４００",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7d60",
+  "box": "button_id",
+  "jp": "ボタン４０１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7db0",
+  "box": "button_id",
+  "jp": "ボタン４０２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7e00",
+  "box": "button_id",
+  "jp": "ボタン４０３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7e50",
+  "box": "button_id",
+  "jp": "ボタン４０４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7ea0",
+  "box": "button_id",
+  "jp": "ボタン４０５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7ef0",
+  "box": "button_id",
+  "jp": "ボタン４０６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7f40",
+  "box": "button_id",
+  "jp": "ボタン４０７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7f90",
+  "box": "button_id",
+  "jp": "ボタン４０８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:7fe0",
+  "box": "button_id",
+  "jp": "ボタン４０９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8030",
+  "box": "button_id",
+  "jp": "ボタン４１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8080",
+  "box": "button_id",
+  "jp": "ボタン４１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:80d0",
+  "box": "button_id",
+  "jp": "ボタン４１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8120",
+  "box": "button_id",
+  "jp": "ボタン４１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8170",
+  "box": "button_id",
+  "jp": "ボタン４１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:81c0",
+  "box": "button_id",
+  "jp": "ボタン４１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8210",
+  "box": "button_id",
+  "jp": "ボタン４１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8260",
+  "box": "button_id",
+  "jp": "ボタン４１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:82b0",
+  "box": "button_id",
+  "jp": "ボタン４１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8300",
+  "box": "button_id",
+  "jp": "ボタン４１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8350",
+  "box": "button_id",
+  "jp": "ボタン４２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:83a0",
+  "box": "button_id",
+  "jp": "ボタン４２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:83f0",
+  "box": "button_id",
+  "jp": "ボタン４２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8440",
+  "box": "button_id",
+  "jp": "ボタン４２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8490",
+  "box": "button_id",
+  "jp": "ボタン４２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:84e0",
+  "box": "button_id",
+  "jp": "ボタン４２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8530",
+  "box": "button_id",
+  "jp": "ボタン４２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8580",
+  "box": "button_id",
+  "jp": "ボタン４２７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:85d0",
+  "box": "button_id",
+  "jp": "ボタン４２８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8620",
+  "box": "button_id",
+  "jp": "ボタン４２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8670",
+  "box": "button_id",
+  "jp": "ボタン４３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:86c0",
+  "box": "button_id",
+  "jp": "ボタン４３１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8710",
+  "box": "button_id",
+  "jp": "ボタン４３２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8760",
+  "box": "button_id",
+  "jp": "ボタン４３３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:87b0",
+  "box": "button_id",
+  "jp": "ボタン４３４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8800",
+  "box": "button_id",
+  "jp": "ボタン４３５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8850",
+  "box": "button_id",
+  "jp": "ボタン４３６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:88a0",
+  "box": "button_id",
+  "jp": "ボタン４３７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:88f0",
+  "box": "button_id",
+  "jp": "ボタン４３８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8940",
+  "box": "button_id",
+  "jp": "ボタン４３９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8990",
+  "box": "button_id",
+  "jp": "ボタン４４０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:89e0",
+  "box": "button_id",
+  "jp": "ボタン４４１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8a30",
+  "box": "button_id",
+  "jp": "ボタン４４２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8a80",
+  "box": "button_id",
+  "jp": "ボタン４４３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8ad0",
+  "box": "button_id",
+  "jp": "ボタン４４４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8b20",
+  "box": "button_id",
+  "jp": "ボタン４４５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8b70",
+  "box": "button_id",
+  "jp": "ボタン４４６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8bc0",
+  "box": "button_id",
+  "jp": "ボタン４４７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8c10",
+  "box": "button_id",
+  "jp": "ボタン４４８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8c60",
+  "box": "button_id",
+  "jp": "ボタン４４９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8cb0",
+  "box": "button_id",
+  "jp": "ボタン４５０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8d00",
+  "box": "button_id",
+  "jp": "ボタン４５１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8d50",
+  "box": "button_id",
+  "jp": "ボタン４５２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8da0",
+  "box": "button_id",
+  "jp": "ボタン４５３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8df0",
+  "box": "button_id",
+  "jp": "ボタン４５４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8e40",
+  "box": "button_id",
+  "jp": "ボタン４５５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8e90",
+  "box": "button_id",
+  "jp": "ボタン４５６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8ee0",
+  "box": "button_id",
+  "jp": "ボタン４５７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8f30",
+  "box": "button_id",
+  "jp": "ボタン４５８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8f80",
+  "box": "button_id",
+  "jp": "ボタン４５９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:8fd0",
+  "box": "button_id",
+  "jp": "ボタン４６０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9020",
+  "box": "button_id",
+  "jp": "ボタン４６１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9070",
+  "box": "button_id",
+  "jp": "ボタン４６２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:90c0",
+  "box": "button_id",
+  "jp": "ボタン４６３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9110",
+  "box": "button_id",
+  "jp": "ボタン４６４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9160",
+  "box": "button_id",
+  "jp": "ボタン４６５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:91b0",
+  "box": "button_id",
+  "jp": "ボタン４６６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9200",
+  "box": "button_id",
+  "jp": "ボタン４６７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9250",
+  "box": "button_id",
+  "jp": "ボタン４６８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:92a0",
+  "box": "button_id",
+  "jp": "ボタン４６９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:92f0",
+  "box": "button_id",
+  "jp": "ボタン４７０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9340",
+  "box": "button_id",
+  "jp": "ボタン４７１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9390",
+  "box": "button_id",
+  "jp": "ボタン４７２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:93e0",
+  "box": "button_id",
+  "jp": "ボタン４７３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9430",
+  "box": "button_id",
+  "jp": "ボタン４７４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9480",
+  "box": "button_id",
+  "jp": "ボタン４７５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:94d0",
+  "box": "button_id",
+  "jp": "ボタン４７６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9520",
+  "box": "button_id",
+  "jp": "ボタン４７７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9570",
+  "box": "button_id",
+  "jp": "ボタン４７８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:95c0",
+  "box": "button_id",
+  "jp": "ボタン４７９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9610",
+  "box": "button_id",
+  "jp": "ボタン４８０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9660",
+  "box": "button_id",
+  "jp": "ボタン４８１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:96b0",
+  "box": "button_id",
+  "jp": "ボタン４８２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9700",
+  "box": "button_id",
+  "jp": "ボタン４８３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9750",
+  "box": "button_id",
+  "jp": "ボタン４８４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:97a0",
+  "box": "button_id",
+  "jp": "ボタン４８５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:97f0",
+  "box": "button_id",
+  "jp": "ボタン４８６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9840",
+  "box": "button_id",
+  "jp": "ボタン４８７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9890",
+  "box": "button_id",
+  "jp": "ボタン４８８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:98e0",
+  "box": "button_id",
+  "jp": "ボタン４８９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9930",
+  "box": "button_id",
+  "jp": "ボタン４９０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9980",
+  "box": "button_id",
+  "jp": "ボタン４９１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:99d0",
+  "box": "button_id",
+  "jp": "ボタン４９２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9a20",
+  "box": "button_id",
+  "jp": "ボタン４９３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9a70",
+  "box": "button_id",
+  "jp": "ボタン４９４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9ac0",
+  "box": "button_id",
+  "jp": "ボタン４９５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9b10",
+  "box": "button_id",
+  "jp": "ボタン４９６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9b60",
+  "box": "button_id",
+  "jp": "ボタン４９７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9bb0",
+  "box": "button_id",
+  "jp": "ボタン４９８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9c00",
+  "box": "button_id",
+  "jp": "ボタン４９９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9c50",
+  "box": "button_id",
+  "jp": "ボタン５００",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9ca0",
+  "box": "button_id",
+  "jp": "ボタン５０１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9cf0",
+  "box": "button_id",
+  "jp": "ボタン５０２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9d40",
+  "box": "button_id",
+  "jp": "ボタン５０３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9d90",
+  "box": "button_id",
+  "jp": "ボタン５０４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9de0",
+  "box": "button_id",
+  "jp": "ボタン５０５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9e30",
+  "box": "button_id",
+  "jp": "ボタン５０６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9e80",
+  "box": "button_id",
+  "jp": "ボタン５０７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9ed0",
+  "box": "button_id",
+  "jp": "ボタン５０８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9f20",
+  "box": "button_id",
+  "jp": "ボタン５０９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9f70",
+  "box": "button_id",
+  "jp": "ボタン５１０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:9fc0",
+  "box": "button_id",
+  "jp": "ボタン５１１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a010",
+  "box": "button_id",
+  "jp": "ボタン５１２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a060",
+  "box": "button_id",
+  "jp": "ボタン５１３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a0b0",
+  "box": "button_id",
+  "jp": "ボタン５１４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a100",
+  "box": "button_id",
+  "jp": "ボタン５１５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a150",
+  "box": "button_id",
+  "jp": "ボタン５１６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a1a0",
+  "box": "button_id",
+  "jp": "ボタン５１７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a1f0",
+  "box": "button_id",
+  "jp": "ボタン５１８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a240",
+  "box": "button_id",
+  "jp": "ボタン５１９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a290",
+  "box": "button_id",
+  "jp": "ボタン５２０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a2e0",
+  "box": "button_id",
+  "jp": "ボタン５２１",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a330",
+  "box": "button_id",
+  "jp": "ボタン５２２",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a380",
+  "box": "button_id",
+  "jp": "ボタン５２３",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a3d0",
+  "box": "button_id",
+  "jp": "ボタン５２４",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a420",
+  "box": "button_id",
+  "jp": "ボタン５２５",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a470",
+  "box": "button_id",
+  "jp": "ボタン５２６",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a4c0",
+  "box": "button_id",
+  "jp": "ボタン５２７",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a510",
+  "box": "button_id",
+  "jp": "ボタン５２８",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a560",
+  "box": "button_id",
+  "jp": "ボタン５２９",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/BUTTON.DAT:a5b0",
+  "box": "button_id",
+  "jp": "ボタン５３０",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ }
+]

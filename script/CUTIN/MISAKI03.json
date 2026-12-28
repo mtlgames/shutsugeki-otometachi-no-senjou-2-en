@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CUTIN/MISAKI03:7890",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "CUTIN/MISAKI03:789c",
+  "box": "dialogue",
+  "jp": "「ちょ、ちょっと、なんで私ばっかり！？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\btcv\\misaki_bt0009.wav",
+  "slots": [
+   30876
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "SLG/DEBUG:40",
+  "box": "dialogue",
+  "jp": "デバッグデータ実行。\nお金がぐーんと増えると、\n最強兵器生産出来る……かな？\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64,
+   86,
+   112
+  ]
+ }
+]

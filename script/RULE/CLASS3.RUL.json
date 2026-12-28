@@ -1,0 +1,611 @@
+[
+ {
+  "id": "RULE/CLASS3.RUL:5",
+  "box": "preset",
+  "jp": "aaaa",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2b",
+  "box": "key",
+  "jp": "最低燃料消費",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   43
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:42",
+  "box": "key",
+  "jp": "ZOC攻撃武器必要",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   66
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:55",
+  "box": "key",
+  "jp": "索敵",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   85
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:5d",
+  "box": "key",
+  "jp": "索敵階層化",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   93
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:6b",
+  "box": "key",
+  "jp": "占領耐久度",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   107
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:79",
+  "box": "key",
+  "jp": "収納",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   121
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:81",
+  "box": "key",
+  "jp": "補給フェイズ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   129
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:91",
+  "box": "key",
+  "jp": "補給軍事費消費",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   145
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:a3",
+  "box": "key",
+  "jp": "相場",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   163
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:ab",
+  "box": "key",
+  "jp": "隠蔽",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   171
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:b3",
+  "box": "key",
+  "jp": "疲労度",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   179
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:bd",
+  "box": "key",
+  "jp": "経験値",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   189
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:c7",
+  "box": "key",
+  "jp": "生産可能建物の首都から距離",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   199
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:e5",
+  "box": "key",
+  "jp": "首都隣接ヘックスでの生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   229
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:101",
+  "box": "key",
+  "jp": "爆撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   257
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:109",
+  "box": "key",
+  "jp": "ミサイルフェイズ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   265
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:11d",
+  "box": "key",
+  "jp": "スタック",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   285
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:129",
+  "box": "key",
+  "jp": "合流",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   297
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:131",
+  "box": "key",
+  "jp": "高速移動",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   305
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:13d",
+  "box": "key",
+  "jp": "誤射",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   317
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:145",
+  "box": "key",
+  "jp": "包囲効果",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   325
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:151",
+  "box": "key",
+  "jp": "クリティカルヒット",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   337
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:167",
+  "box": "key",
+  "jp": "同盟国への攻撃占領",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   359
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:17d",
+  "box": "key",
+  "jp": "壊滅建物の所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   381
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:18f",
+  "box": "key",
+  "jp": "首都占領時の建物所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   399
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1a7",
+  "box": "key",
+  "jp": "搭載可能となる建物所属",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   423
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1c1",
+  "box": "key",
+  "jp": "搭載機数制限",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   449
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1d1",
+  "box": "key",
+  "jp": "分散",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   465
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1d9",
+  "box": "key",
+  "jp": "補充",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   473
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1e1",
+  "box": "key",
+  "jp": "誤射による味方ダメージ",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   481
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:1fb",
+  "box": "key",
+  "jp": "迎撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   507
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:203",
+  "box": "key",
+  "jp": "陣営情報公開",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   515
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:213",
+  "box": "key",
+  "jp": "生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   531
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:21b",
+  "box": "key",
+  "jp": "首都破壊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   539
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:227",
+  "box": "key",
+  "jp": "昼夜区別",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   551
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:233",
+  "box": "key",
+  "jp": "部隊行動設定時",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   563
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:245",
+  "box": "key",
+  "jp": "初期生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   581
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:251",
+  "box": "key",
+  "jp": "補給線",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   593
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:25b",
+  "box": "key",
+  "jp": "同盟国での生産",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   603
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:26d",
+  "box": "key",
+  "jp": "同盟国での補充",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   621
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:27f",
+  "box": "key",
+  "jp": "同盟国での修理",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   639
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:291",
+  "box": "key",
+  "jp": "同盟国での弾薬補給",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   657
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2a7",
+  "box": "key",
+  "jp": "陣営フェーズランダム",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   679
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2bf",
+  "box": "key",
+  "jp": "先制攻撃",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   703
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2cb",
+  "box": "key",
+  "jp": "生産カウント",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   715
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2db",
+  "box": "key",
+  "jp": "間接地上攻撃地点目標",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   731
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2f3",
+  "box": "key",
+  "jp": "補強",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   755
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:2fb",
+  "box": "key",
+  "jp": "修理",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   763
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:303",
+  "box": "key",
+  "jp": "同一陣営フェイズの連続",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   771
+  ]
+ },
+ {
+  "id": "RULE/CLASS3.RUL:31d",
+  "box": "key",
+  "jp": "生産数制限",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   797
+  ]
+ }
+]

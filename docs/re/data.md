@@ -3,24 +3,36 @@
 ## EBOOT - verified (`tools/elfx.py`)
 
 - `PSP_GAME/SYSDIR/EBOOT.BIN` is `~PSP` encrypted; `pyeboot.decrypt(in, work/elf/EBOOT.ELF)` gives the ELF.
-  Code segment vaddr 0 = file offset 0xC0. Relocations (type 0x700000A0) give every string xref (`elfx.py str|xref`).
-- cp932 NUL-terminated strings in the data segment (0x23d000-0x2bd6d8): about 1,000 unique Japanese (title menu,
-  confirmations, unit and weapon type names, help). The count includes some non-text bytes that decode as cp932;
-  the extractor keeps only the referenced, readable ones.
-- Pointers: 32-bit words and `lui`/`addiu` pairs, all listed in the relocations. A longer string can be moved and
-  repointed (platform-psp.md §EBOOT).
+  Code segment vaddr 0 = file offset 0xC0. Relocations (type 0x700000A0) identify direct xrefs (`elfx.py xref`).
+- The save and utility dialogs at 0x23e7c4 through 0x23f654 are **UTF-8**, including format strings.
+  The 28 prompts round-trip separately. The 993 cp932 entries are in 0x27fd00..0x28ee00 plus 全兵器
+  at 0x29d7a0. The first two pools are interleaved with non-string data. A NUL-split misses 0x281264 and
+  0x286668, both of which have direct references. The byte A2 at 0x288694 is part of a table of integers.
+- Pointers: 32-bit words and `lui`/`addiu` pairs. For code references the exported address is the low
+  instruction. Resolve the high relocation too before repointing. Check for a shared high word. Never
+  overwrite bytes after NUL based on alignment alone. Unreferenced library errors are recorded as data.
+- Parser tables 0x29e740..0x29ea84 include terrain, altitude, movement and weapon categories, and keys
+  for rule and production settings. Example: 0x1164c4 loads the terrain table, then 0x116538 compares
+  a cell to each entry with strcmp (0x1c6794). Preserve matching literals. Check for reuse on screen in
+  the marker build, particularly 0x28b628 and 0x28ba40 which also have direct code references.
 
-## Data files (`USRDIR/DATA`, `RF`, `CHARA`, `RULE`) - verified by reading the bytes, formats not yet mapped
+## Data files - verified by extraction and byte comparison in tests/test_extract.py
 
 | File(s) | Kind | Japanese |
 |---|---|---|
-| `DATA/SLG/*.DAT` (57), `DATA/SYS/*.DAT` (12), `DATA/CHAR/*.DAT`, `DATA/INTER/*.DAT` | binary records, fixed-width cp932 name fields; some CSV tables | SLG and SYS: names, descriptions, map data |
-| `DATA/EDIT/*.DAT, *.LST`, `RF/RFWEAPON.DAT` | CSV (cp932, CRLF) | weapon and unit names (column headers too: check which are shown) |
-| `DATA/RULE/*.RUL`, `RULE/*.RUL` | `key=value` text | rule names; keys are probably parsed by name (guess): translate only what is drawn |
-| `CHARA/*.BIN` | offset table + records and GIMs | ~170 strings (quotes, profiles) |
-| `DATA/EDIT`, `SAVEDATA/*.BIN` | edit data, save icons | none seen in SAVEDATA |
+| `DATA/SLG`, `DATA/EDIT` | 355-byte ITEMPARTS, 205-byte SKILL, 2534-byte PRODUCTTYPE, 188-byte MYTROOP | names, compatibility and descriptions |
+| `DATA/SYS` | BGMLIST 320, SCGAL 84, MAPINFO 848 | tracks, gallery and 512 briefings with 7 title/condition fields and 5 lines each |
+| `DATA/{SLG,EDIT}`, `RF/RFWEAPON.DAT` | cp932 CSV, original CRLF | LAND and WARM col 0, WEAPON cols 1 and 74..90 step 4, RF cols 1 and 3..75 step 18, ANTHEM col 0 (zero-based) |
+| `DATA/RULE`, `RULE`, `DATA/SLG/PRO{DEF,USR}*` | key=value text | preset names in Name=, preserve keys |
+| `CHARA/CHARADAT.BIN` | 130 u32 offsets, aliases and end sentinels, 120 records of 676 bytes | full and short names, 3 quote slots each. FACE64 and PILOT_INFO point to GIM images |
+| `MAP/*.OTM` | OTSENSCENARI0005, 28 triples (base, stride, count) starting at 20 | objectives, scenario, title, armies, markers, deployed units and production names |
+| `PSP_GAME/PARAM.SFO` | TITLE in UTF-8, storage 128 bytes | update length including NUL at 0xc8 when editing |
 
-Fixed-width fields are the tight limit (field width to be measured in phase 4); CSV and script text can grow.
+See `tools/fields.py` for field offsets and storage widths. Widths inferred from record boundaries and
+padding are upper bounds. The runtime buffers and visible box widths still need testing. ITEMPARTS
+record 202 fills the entire 128-byte description without a NUL. Some map objectives and production names
+have stale bytes after the terminator, including a completely empty second objective in MAP908.
+Retain these bytes on a no-op rebuild. Cross-check WARM, WEAPON and RF names together before editing.
 
 ## Font
 

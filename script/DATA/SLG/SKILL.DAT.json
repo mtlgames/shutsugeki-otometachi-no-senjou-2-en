@@ -1,0 +1,1552 @@
+[
+ {
+  "id": "DATA/SLG/SKILL.DAT:2",
+  "box": "skill",
+  "jp": "経験値＋10%",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4d",
+  "box": "skill_help",
+  "jp": "経験値取得10%UP",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:cf",
+  "box": "skill",
+  "jp": "経験値＋15%",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:11a",
+  "box": "skill_help",
+  "jp": "経験値取得15%UP",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:19c",
+  "box": "skill",
+  "jp": "経験値＋20%",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1e7",
+  "box": "skill_help",
+  "jp": "経験値取得20%UP",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:269",
+  "box": "skill",
+  "jp": "対空回避＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2b4",
+  "box": "skill_help",
+  "jp": "[避]高空+3 低空+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:336",
+  "box": "skill",
+  "jp": "対空回避＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:381",
+  "box": "skill_help",
+  "jp": "[避]高空+6 低空+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:403",
+  "box": "skill",
+  "jp": "対空回避＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:44e",
+  "box": "skill_help",
+  "jp": "[避]高空+9 低空+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4d0",
+  "box": "skill",
+  "jp": "対地回避＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:51b",
+  "box": "skill_help",
+  "jp": "[避]装甲+3 非装甲+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:59d",
+  "box": "skill",
+  "jp": "対地回避＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:5e8",
+  "box": "skill_help",
+  "jp": "[避]装甲+6 非装甲+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:66a",
+  "box": "skill",
+  "jp": "対地回避＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:6b5",
+  "box": "skill_help",
+  "jp": "[避]装甲+9 非装甲+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:737",
+  "box": "skill",
+  "jp": "対海回避＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:782",
+  "box": "skill_help",
+  "jp": "[避]海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:804",
+  "box": "skill",
+  "jp": "対海回避＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:84f",
+  "box": "skill_help",
+  "jp": "[避]海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:8d1",
+  "box": "skill",
+  "jp": "対海回避＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:91c",
+  "box": "skill_help",
+  "jp": "[避]海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:99e",
+  "box": "skill",
+  "jp": "スティンガー＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:9e9",
+  "box": "skill_help",
+  "jp": "[命]高空+5 低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:a6b",
+  "box": "skill",
+  "jp": "スティンガー＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:ab6",
+  "box": "skill_help",
+  "jp": "火力+1 [命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:b38",
+  "box": "skill",
+  "jp": "スティンガー＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:b83",
+  "box": "skill_help",
+  "jp": "火力+1 攻回+1 [命]高空+15 低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:c05",
+  "box": "skill",
+  "jp": "マーベリック＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:c50",
+  "box": "skill_help",
+  "jp": "[命]装甲+5 非装甲+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:cd2",
+  "box": "skill",
+  "jp": "マーベリック＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:d1d",
+  "box": "skill_help",
+  "jp": "火力+1 [命]装甲+10 非装甲+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:d9f",
+  "box": "skill",
+  "jp": "マーベリック＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:dea",
+  "box": "skill_help",
+  "jp": "火力+1 攻回+1 [命]装甲+15 非装甲+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:e6c",
+  "box": "skill",
+  "jp": "ハープーン＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:eb7",
+  "box": "skill_help",
+  "jp": "[命]海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:f39",
+  "box": "skill",
+  "jp": "ハープーン＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:f84",
+  "box": "skill_help",
+  "jp": "火力+1 [命]海上+10 海中+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1006",
+  "box": "skill",
+  "jp": "ハープーン＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1051",
+  "box": "skill_help",
+  "jp": "火力+1 攻回+1 [命]海上+15 海中+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:10d3",
+  "box": "skill",
+  "jp": "操縦技能＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:111e",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:11a0",
+  "box": "skill",
+  "jp": "操縦技能＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:11eb",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:126d",
+  "box": "skill",
+  "jp": "操縦技能＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:12b8",
+  "box": "skill_help",
+  "jp": "通常移動+3 高速移動+3 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:133a",
+  "box": "skill",
+  "jp": "航空索敵＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1385",
+  "box": "skill_help",
+  "jp": "[索]高空+1 低空+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1407",
+  "box": "skill",
+  "jp": "航空索敵＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1452",
+  "box": "skill_help",
+  "jp": "[索]高空+2 低空+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:14d4",
+  "box": "skill",
+  "jp": "航空索敵＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:151f",
+  "box": "skill_help",
+  "jp": "[索]高空+3 低空+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:15a1",
+  "box": "skill",
+  "jp": "地上索敵＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:15ec",
+  "box": "skill_help",
+  "jp": "[索]地上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:166e",
+  "box": "skill",
+  "jp": "地上索敵＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:16b9",
+  "box": "skill_help",
+  "jp": "[索]地上+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:173b",
+  "box": "skill",
+  "jp": "地上索敵＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1786",
+  "box": "skill_help",
+  "jp": "[索]地上+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1808",
+  "box": "skill",
+  "jp": "対海索敵＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1853",
+  "box": "skill_help",
+  "jp": "[索]海上+1 海中+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:18d5",
+  "box": "skill",
+  "jp": "対海索敵＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1920",
+  "box": "skill_help",
+  "jp": "[索]海上+2 海中+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:19a2",
+  "box": "skill",
+  "jp": "対海索敵＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:19ed",
+  "box": "skill_help",
+  "jp": "[索]海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1a6f",
+  "box": "skill",
+  "jp": "アタック＋1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1aba",
+  "box": "skill_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1b3c",
+  "box": "skill",
+  "jp": "アタック＋2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1b87",
+  "box": "skill_help",
+  "jp": "火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1c09",
+  "box": "skill",
+  "jp": "アタック＋3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1c54",
+  "box": "skill_help",
+  "jp": "火力+3 攻回+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1cd6",
+  "box": "skill",
+  "jp": "クリティカル率アップ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1d21",
+  "box": "skill_help",
+  "jp": "Cri率+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1da3",
+  "box": "skill",
+  "jp": "被クリティカル率アップ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1dee",
+  "box": "skill_help",
+  "jp": "被Cri率+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1e70",
+  "box": "skill",
+  "jp": "精密射撃（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1ebb",
+  "box": "skill_help",
+  "jp": "[命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1f3d",
+  "box": "skill",
+  "jp": "精密射撃（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:1f88",
+  "box": "skill_help",
+  "jp": "[命]高空+15 低空+15 装甲+15 非装甲+15 海上+15 海中+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:20d7",
+  "box": "skill",
+  "jp": "疲労回復（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2122",
+  "box": "skill_help",
+  "jp": "疲労回復+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:21a4",
+  "box": "skill",
+  "jp": "疲労回復（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:21ef",
+  "box": "skill_help",
+  "jp": "疲労回復+20",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:273f",
+  "box": "skill",
+  "jp": "ブースデッド（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:278a",
+  "box": "skill_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1 海中+1 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:280c",
+  "box": "skill",
+  "jp": "ブーステッド（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2857",
+  "box": "skill_help",
+  "jp": "[索]高空+2 低空+2 地上+2 海上+2 海中+2 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:28d9",
+  "box": "skill",
+  "jp": "ブースデッド（劣）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2924",
+  "box": "skill_help",
+  "jp": "攻回+1 [命]高空+10 低空+10 装甲+10 非装甲+10 海上+10 海中+10 [避]高空-6 低空-6 装甲-6 非装甲-6 海上-6 海中-6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:29a6",
+  "box": "skill",
+  "jp": "ヘルメスの目",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:29f1",
+  "box": "skill_help",
+  "jp": "ECM範囲+3 [索]高空+2 低空+2 地上+2 海上+2 海中+2 [特]ステルス効果無効",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2a73",
+  "box": "skill",
+  "jp": "システムL",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2abe",
+  "box": "skill_help",
+  "jp": "火力+3 ECM範囲+3 ECM回避+15 [索]高空+3 低空+3 地上+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2b40",
+  "box": "skill",
+  "jp": "ギフト（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2b8b",
+  "box": "skill_help",
+  "jp": "[命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2c0d",
+  "box": "skill",
+  "jp": "ギフト（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2c58",
+  "box": "skill_help",
+  "jp": "[命]高空+10 低空+10 装甲+10 非装甲+10 海上+10 海中+10 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2cda",
+  "box": "skill",
+  "jp": "経験則",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2d25",
+  "box": "skill_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1 海中+1 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/SKILL.DAT:278a"
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2da7",
+  "box": "skill",
+  "jp": "サムライハート",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2df2",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2e74",
+  "box": "skill",
+  "jp": "ライオンハート",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2ebf",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 火力+2 疲労回復+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2f41",
+  "box": "skill",
+  "jp": "メカニック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:2f8c",
+  "box": "skill_help",
+  "jp": "高速移動+1 火力+1 [命]装甲+5 非装甲+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:300e",
+  "box": "skill",
+  "jp": "プロフェッショナル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3059",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 火力+2 [命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:30db",
+  "box": "skill",
+  "jp": "愛国心",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3126",
+  "box": "skill_help",
+  "jp": "火力+2 疲労回復+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:31a8",
+  "box": "skill",
+  "jp": "ラウンドナイツ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:31f3",
+  "box": "skill_help",
+  "jp": "火力+3 疲労回復+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3275",
+  "box": "skill",
+  "jp": "盗賊魂",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:32c0",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3342",
+  "box": "skill",
+  "jp": "システムAi",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:338d",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 [索]高空+2 低空+2 地上+2 海上+2 海中+2 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:340f",
+  "box": "skill",
+  "jp": "システムXai",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:345a",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 ECM範囲+3 [索]高空+4 低空+4 地上+4 海上+4 海中+4 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:34dc",
+  "box": "skill",
+  "jp": "システムAr",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3527",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 攻回+1 [命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:35a9",
+  "box": "skill",
+  "jp": "システムXar",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:35f4",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 攻回+1 Cri率+15 [命]高空+10 低空+10 装甲+10 非装甲+10 海上+10 海中+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3676",
+  "box": "skill",
+  "jp": "システムAp",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:36c1",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 Cri率+30 [索]高空+1 低空+1 地上+1 海上+1 海中+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3743",
+  "box": "skill",
+  "jp": "システムXap",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:378e",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 Cri率+30 [索]高空+2 低空+2 地上+2 海上+2 海中+2 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3810",
+  "box": "skill",
+  "jp": "ギフテッド（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:385b",
+  "box": "skill_help",
+  "jp": "[命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/SKILL.DAT:2b8b"
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:38dd",
+  "box": "skill",
+  "jp": "ギフテッド（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3928",
+  "box": "skill_help",
+  "jp": "[命]高空+10 低空+10 装甲+10 非装甲+10 海上+10 海中+10 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:39aa",
+  "box": "skill",
+  "jp": "インファイト",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:39f5",
+  "box": "skill_help",
+  "jp": "Cri率+15 疲労回復+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3a77",
+  "box": "skill",
+  "jp": "アサルト",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3ac2",
+  "box": "skill_help",
+  "jp": "Cri率+30 疲労回復+20",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3b44",
+  "box": "skill",
+  "jp": "戦闘狂",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3b8f",
+  "box": "skill_help",
+  "jp": "高速移動+2 攻回+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3c11",
+  "box": "skill",
+  "jp": "ベルセルク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3c5c",
+  "box": "skill_help",
+  "jp": "高速移動+3 攻回+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3cde",
+  "box": "skill",
+  "jp": "コンダクター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3d29",
+  "box": "skill_help",
+  "jp": "ECM範囲+1 ECM回避+5 [索]高空+2 低空+2 地上+2 海上+2 海中+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3dab",
+  "box": "skill",
+  "jp": "ガーディアン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3df6",
+  "box": "skill_help",
+  "jp": "ECM範囲+2 ECM回避+10 [索]高空+3 低空+3 地上+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3e78",
+  "box": "skill",
+  "jp": "ジャックナイフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3ec3",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 [索]高空+2 低空+2 地上+2 海上+2 海中+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3f45",
+  "box": "skill",
+  "jp": "スイーパー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:3f90",
+  "box": "skill_help",
+  "jp": "通常移動+2 高速移動+2 [索]高空+3 低空+3 地上+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4012",
+  "box": "skill",
+  "jp": "リーダーシップ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:405d",
+  "box": "skill_help",
+  "jp": "占領度+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:40df",
+  "box": "skill",
+  "jp": "戦略家",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:412a",
+  "box": "skill_help",
+  "jp": "占領度+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:41ac",
+  "box": "skill",
+  "jp": "メンター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:41f7",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4279",
+  "box": "skill",
+  "jp": "ラッキースター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:42c4",
+  "box": "skill_help",
+  "jp": "通常移動+1 高速移動+1 [索]高空+2 低空+2 地上+2 海上+2 海中+2 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4346",
+  "box": "skill",
+  "jp": "スターター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4391",
+  "box": "skill_help",
+  "jp": "高速移動+2 Cri率+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4413",
+  "box": "skill",
+  "jp": "ストライカー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:445e",
+  "box": "skill_help",
+  "jp": "高速移動+3 火力+2 Cri率+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:44e0",
+  "box": "skill",
+  "jp": "テクニック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:452b",
+  "box": "skill_help",
+  "jp": "Cri率+10 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:45ad",
+  "box": "skill",
+  "jp": "トリックマスター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:45f8",
+  "box": "skill_help",
+  "jp": "ECM回避+15 Cri率+30 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:467a",
+  "box": "skill",
+  "jp": "シューター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:46c5",
+  "box": "skill_help",
+  "jp": "Cri率+15 [命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4747",
+  "box": "skill",
+  "jp": "シャープシューター",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4792",
+  "box": "skill_help",
+  "jp": "火力+1 Cri率+30 [命]高空+15 低空+15 装甲+15 非装甲+15 海上+15 海中+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:4814",
+  "box": "skill",
+  "jp": "トリガー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:485f",
+  "box": "skill_help",
+  "jp": "火力+1 攻回+1 ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:48e1",
+  "box": "skill",
+  "jp": "ハッピートリガー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:492c",
+  "box": "skill_help",
+  "jp": "高速移動+2 火力+2 攻回+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:49ae",
+  "box": "skill",
+  "jp": "ウィザード",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/SKILL.DAT:49f9",
+  "box": "skill_help",
+  "jp": "ECM範囲+3 ECM回避+15 [索]高空+4 低空+4 地上+4 海上+4 海中+4",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ }
+]

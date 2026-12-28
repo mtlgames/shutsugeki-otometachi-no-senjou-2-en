@@ -1,0 +1,47 @@
+[
+ {
+  "id": "DATA/SLG/PRODEF01.DAT:5",
+  "box": "preset",
+  "jp": "空戦重視",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/PRODEF01.DAT:2f",
+  "box": "key",
+  "jp": "航空部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   47
+  ]
+ },
+ {
+  "id": "DATA/SLG/PRODEF01.DAT:3c",
+  "box": "key",
+  "jp": "陸上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   60
+  ]
+ },
+ {
+  "id": "DATA/SLG/PRODEF01.DAT:49",
+  "box": "key",
+  "jp": "海上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   73
+  ]
+ }
+]

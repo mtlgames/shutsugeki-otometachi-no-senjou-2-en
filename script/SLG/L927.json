@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/L927:22",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   34
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ }
+]

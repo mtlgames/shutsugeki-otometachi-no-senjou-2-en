@@ -1,0 +1,6818 @@
+[
+ {
+  "id": "SLG/ARMTEC_03_SLG:30a72",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199282
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30aaa",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199338
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30adf",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199391
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30b19",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199449
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30b52",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199506
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30b83",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199555
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30bb8",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199608
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30be3",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199651
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30c0e",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199694
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30c44",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199748
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30c7a",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199802
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30caf",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199855
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30cd9",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199897
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30d04",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199940
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30d3b",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199995
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30d70",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200048
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30da7",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200103
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30ddc",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200156
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30e17",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200215
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30e4b",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200267
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30e80",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200320
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30eab",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200363
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30ee3",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200419
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30f14",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200468
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30f48",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200520
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30f79",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200569
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30faf",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200623
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:30fe2",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200674
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31015",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200725
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31042",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200770
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31079",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200825
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:310a4",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200868
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:310da",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200922
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3110d",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200973
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31144",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201028
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31180",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201088
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:311b6",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201142
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:311ec",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201196
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31219",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201241
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31250",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201296
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31289",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201353
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:312c5",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201413
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:312f0",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201456
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31329",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201513
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3135c",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201564
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31397",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201623
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:313c3",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201667
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:313f4",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201716
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31427",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201767
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3145d",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201821
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3149a",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201882
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:314cf",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201935
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:314fa",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   201978
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31525",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202021
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31550",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202064
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3157d",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202109
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:315ac",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202156
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:315d7",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202199
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31602",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202242
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3162d",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202285
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31658",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202328
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31684",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202372
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:316ba",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202426
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:316f8",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202488
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3174d",
+  "box": "dialogue",
+  "jp": "J50Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202573
+  ],
+  "ref": "INTER/0_00_AKANE:2ff95"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:317a0",
+  "box": "dialogue",
+  "jp": "東風11を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202656
+  ],
+  "ref": "INTER/0_00_AKANE:2ffe8"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:317f5",
+  "box": "dialogue",
+  "jp": "G2Mを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202741
+  ],
+  "ref": "INTER/0_00_AKANE:3003d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31847",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202823
+  ],
+  "ref": "INTER/0_00_AKANE:3008f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:318a8",
+  "box": "dialogue",
+  "jp": "一〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   202920
+  ],
+  "ref": "INTER/0_00_AKANE:300f0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31901",
+  "box": "dialogue",
+  "jp": "MX24Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203009
+  ],
+  "ref": "INTER/0_00_AKANE:30149"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31955",
+  "box": "dialogue",
+  "jp": "J35Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203093
+  ],
+  "ref": "INTER/0_00_AKANE:3019d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:319a8",
+  "box": "dialogue",
+  "jp": "高波を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203176
+  ],
+  "ref": "INTER/0_00_AKANE:301f0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:319fb",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203259
+  ],
+  "ref": "INTER/0_00_AKANE:30243"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31a59",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203353
+  ],
+  "ref": "INTER/0_00_AKANE:302a1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31ab8",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203448
+  ],
+  "ref": "INTER/0_00_AKANE:30300"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31b15",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203541
+  ],
+  "ref": "INTER/0_00_AKANE:3035d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31b7c",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203644
+  ],
+  "ref": "INTER/0_00_AKANE:303c4"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31bdd",
+  "box": "dialogue",
+  "jp": "B25Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203741
+  ],
+  "ref": "INTER/0_00_AKANE:30425"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31c30",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203824
+  ],
+  "ref": "INTER/0_00_AKANE:30478"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31c89",
+  "box": "dialogue",
+  "jp": "八八式地対艦誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   203913
+  ],
+  "ref": "INTER/0_00_AKANE:304d1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31cea",
+  "box": "dialogue",
+  "jp": "ペイトリオットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204010
+  ],
+  "ref": "INTER/0_00_AKANE:30532"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31d47",
+  "box": "dialogue",
+  "jp": "朝霧を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204103
+  ],
+  "ref": "INTER/0_00_AKANE:3058f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31d9a",
+  "box": "dialogue",
+  "jp": "LCACを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204186
+  ],
+  "ref": "INTER/0_00_AKANE:305e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31ded",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204269
+  ],
+  "ref": "INTER/0_00_AKANE:30635"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31e2b",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204331
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31e5f",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204383
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31ea3",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204451
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31ed5",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204501
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31f13",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204563
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31f46",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204614
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31f79",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204665
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31fac",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204716
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:31fdf",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204767
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32012",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204818
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32055",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204885
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32091",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   204945
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:320d7",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205015
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3210a",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205066
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3214a",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205130
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32188",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205192
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:321bc",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205244
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:321fa",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205306
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32237",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205367
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32275",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205429
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:322bb",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205499
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:322f0",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205552
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32323",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205603
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32356",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205654
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32389",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205705
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:323c6",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205766
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:323fe",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205822
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32435",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205877
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3247a",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   205946
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:324be",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206014
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:324f8",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206072
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32535",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206133
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3256a",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206186
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:325a3",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206243
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:325dc",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206300
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:3261b",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206363
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32662",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206434
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:326a3",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206499
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:326da",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206554
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32711",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206609
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32744",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206660
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32777",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206711
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:327aa",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206762
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:327e1",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206817
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32820",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206880
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:32851",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   206929
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:348e2",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:348ea",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5a977",
+  "box": "dialogue",
+  "jp": "神埼　夏海 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371063
+  ],
+  "ref": "INTER/0_00_AKANE:59e2c"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5aa00",
+  "box": "dialogue",
+  "jp": "神埼　真雪 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371200
+  ],
+  "ref": "INTER/0_00_AKANE:59eb5"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5aa89",
+  "box": "dialogue",
+  "jp": "亀梨　琥珀 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371337
+  ],
+  "ref": "INTER/0_00_AKANE:59f3e"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ab2c",
+  "box": "dialogue",
+  "jp": "ラース が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371500
+  ],
+  "ref": "INTER/0_00_AKANE:59fe1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5abb1",
+  "box": "dialogue",
+  "jp": "グラトニー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371633
+  ],
+  "ref": "INTER/0_00_AKANE:5a066"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ac3a",
+  "box": "dialogue",
+  "jp": "グリード が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371770
+  ],
+  "ref": "INTER/0_00_AKANE:5a0ef"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5acdb",
+  "box": "dialogue",
+  "jp": "喜虎　琴美 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371931
+  ],
+  "ref": "INTER/0_00_AKANE:5a190"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ad64",
+  "box": "dialogue",
+  "jp": "プライド が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372068
+  ],
+  "ref": "INTER/0_00_AKANE:5a219"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5adeb",
+  "box": "dialogue",
+  "jp": "エンヴィー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372203
+  ],
+  "ref": "INTER/0_00_AKANE:5a2a0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ae8e",
+  "box": "dialogue",
+  "jp": "鳳凰院　あやめ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372366
+  ],
+  "ref": "INTER/0_00_AKANE:5a343"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5af1b",
+  "box": "dialogue",
+  "jp": "スロウス が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372507
+  ],
+  "ref": "INTER/0_00_AKANE:5a3d0"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5afa2",
+  "box": "dialogue",
+  "jp": "七瀬　静香 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372642
+  ],
+  "ref": "INTER/0_00_AKANE:5a457"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b045",
+  "box": "dialogue",
+  "jp": "友永　ジュン が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372805
+  ],
+  "ref": "INTER/0_00_AKANE:5a4fa"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b0d0",
+  "box": "dialogue",
+  "jp": "内村　知佳 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   372944
+  ],
+  "ref": "INTER/0_00_AKANE:5a585"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b159",
+  "box": "dialogue",
+  "jp": "樋口　洋子 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373081
+  ],
+  "ref": "INTER/0_00_AKANE:5a60e"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b1fc",
+  "box": "dialogue",
+  "jp": "伊東　美緒 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373244
+  ],
+  "ref": "INTER/0_00_AKANE:5a6b1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b285",
+  "box": "dialogue",
+  "jp": "飛鳥　南 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373381
+  ],
+  "ref": "INTER/0_00_AKANE:5a73a"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b30c",
+  "box": "dialogue",
+  "jp": "美星　葵 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373516
+  ],
+  "ref": "INTER/0_00_AKANE:5a7c1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b3a3",
+  "box": "dialogue",
+  "jp": "芹沢　コウ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373667
+  ],
+  "ref": "INTER/0_00_AKANE:5a85d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b418",
+  "box": "dialogue",
+  "jp": "山　三十郎 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373784
+  ],
+  "ref": "INTER/0_00_AKANE:5a8d7"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b48d",
+  "box": "dialogue",
+  "jp": "大石　さくら が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   373901
+  ],
+  "ref": "INTER/0_00_AKANE:5a951"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b504",
+  "box": "dialogue",
+  "jp": "長倉　新八 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374020
+  ],
+  "ref": "INTER/0_00_AKANE:5a9cd"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b579",
+  "box": "dialogue",
+  "jp": "藤堂　平治 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374137
+  ],
+  "ref": "INTER/0_00_AKANE:5aa47"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b5ee",
+  "box": "dialogue",
+  "jp": "武田　勘吉 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374254
+  ],
+  "ref": "INTER/0_00_AKANE:5aac1"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b663",
+  "box": "dialogue",
+  "jp": "鈴木 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374371
+  ],
+  "ref": "INTER/0_00_AKANE:5ab3b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5b6d2",
+  "box": "dialogue",
+  "jp": "ロキ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374482
+  ],
+  "ref": "INTER/0_00_AKANE:5abaf"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c471",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c47f",
+  "box": "dialogue",
+  "jp": "「アームテックの牟田口君だな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0070.wav",
+  "slots": [
+   377983
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c4db",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c4e7",
+  "box": "dialogue",
+  "jp": "「はい。ただ今より麾下部隊として参戦いたします」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0549.wav",
+  "slots": [
+   378087
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c542",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c550",
+  "box": "dialogue",
+  "jp": "「了解した。これを見たまえ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0071.wav",
+  "slots": [
+   378192
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c584",
+  "box": "dialogue",
+  "jp": "転送データに映るのは予想より遙かに多い敵艦隊。\nどこにこれほどの勢力を隠し持っていたというのか。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378244,
+   378292
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c613",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c61f",
+  "box": "dialogue",
+  "jp": "「これは、反乱軍とは思えない規模ですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0550.wav",
+  "slots": [
+   378399
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c672",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c680",
+  "box": "dialogue",
+  "jp": "「船籍照合の結果、大部分の艦艇が公式には\n　存在していないことが確認された」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0072.wav",
+  "slots": [
+   378496,
+   378538
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c6fb",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c707",
+  "box": "dialogue",
+  "jp": "「密造艦はありえないですからね。\n　退役した艦を密かに運び込んだか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0551.wav",
+  "slots": [
+   378631,
+   378665
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c776",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c784",
+  "box": "dialogue",
+  "jp": "「もしくは公表されていない秘匿戦力の\n　横流しを受けているか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0073.wav",
+  "slots": [
+   378756,
+   378794
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c7da",
+  "box": "dialogue",
+  "jp": "軍拡競争の中で、どの勢力もＰＭＣに供給したり\n傘下の国に送り込むための正体不明の艦船を\n保有していることは公然の秘密なのだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378842,
+   378888,
+   378930
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c885",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c891",
+  "box": "dialogue",
+  "jp": "「我々の敵はまさに幽霊艦隊というわけですか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0552.wav",
+  "slots": [
+   379025
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c8e8",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c8f6",
+  "box": "dialogue",
+  "jp": "「ロシアとバイキングの亡霊に殺されてしまっては\n　洒落ではすまんがな……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0074.wav",
+  "slots": [
+   379126,
+   379174
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c97e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c98a",
+  "box": "dialogue",
+  "jp": "「何事だ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0553.wav",
+  "slots": [
+   379274
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c9e1",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5c9ef",
+  "box": "dialogue",
+  "jp": "「先行しているＡＣＯ海軍旗艦ニミッツ級空母。\n　大破です！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0345.wav",
+  "slots": [
+   379375,
+   379421
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ca5a",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ca66",
+  "box": "dialogue",
+  "jp": "「どうなっている。敵の攻撃はどこから来た。\n　ミサイルなら発射時点で判別できるだろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0554.wav",
+  "slots": [
+   379494,
+   379538
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cae9",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5caf7",
+  "box": "dialogue",
+  "jp": "「敵の攻撃は、砲撃による物と思われます。\n　防衛線の向こう側からの砲撃です」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0346.wav",
+  "slots": [
+   379639,
+   379681
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cb72",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cb7e",
+  "box": "dialogue",
+  "jp": "「ここは海上だぞ。どこにそんな砲がある？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0555.wav",
+  "slots": [
+   379774
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cbd3",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cbe1",
+  "box": "dialogue",
+  "jp": "「まさか！　いや、しかし……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0075.wav",
+  "slots": [
+   379873
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cc2e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cc3a",
+  "box": "dialogue",
+  "jp": "「提督。お心当たりがお有りですか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0556.wav",
+  "slots": [
+   379962
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cc89",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cc97",
+  "box": "dialogue",
+  "jp": "「戦艦の主砲ならば、あるいは可能かもしれん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0076.wav",
+  "slots": [
+   380055
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ccf2",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ccfe",
+  "box": "dialogue",
+  "jp": "「ユーリア。戦艦のデータを照会してくれ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0557.wav",
+  "slots": [
+   380158
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cd55",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cd63",
+  "box": "dialogue",
+  "jp": "「はい。お待ちください……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0347.wav",
+  "slots": [
+   380259
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cdae",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cdba",
+  "box": "dialogue",
+  "jp": "「まさに海上要塞というわけか。\n　どうだ、ユーリア？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0558.wav",
+  "slots": [
+   380346,
+   380378
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ce1d",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ce2b",
+  "box": "dialogue",
+  "jp": "「解析できました。予想される敵艦は\n　『大和型』！！！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0348.wav",
+  "slots": [
+   380459,
+   380495
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ce8e",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ce9c",
+  "box": "dialogue",
+  "jp": "「大和だと！　間違いではないのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0077.wav",
+  "slots": [
+   380572
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ceed",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cefb",
+  "box": "dialogue",
+  "jp": "「間違いありません。防衛線の向こうにいる\n　敵は大和型戦艦です。他ビスマルク級戦艦も\n　確認できます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0349.wav",
+  "slots": [
+   380667,
+   380709,
+   380753
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cf90",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5cf9c",
+  "box": "dialogue",
+  "jp": "「まさに亡霊艦隊だな。おそらく何らかの改装を施し\n　海上砲台として利用しているのでしょう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0559.wav",
+  "slots": [
+   380828,
+   380878
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d021",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d02f",
+  "box": "dialogue",
+  "jp": "「時代遅れの兵器とはいえ、こちらは散開を\n　強いられるというわけか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0078.wav",
+  "slots": [
+   380975,
+   381017
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d0a2",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d0ae",
+  "box": "dialogue",
+  "jp": "「我々が戦艦に向かいます。その間に防衛線を\n　突破してください」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0560.wav",
+  "slots": [
+   381102,
+   381146
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d12b",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d137",
+  "box": "dialogue",
+  "jp": "「話は聞かせてもらったぞ。牟田口」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0291.wav",
+  "slots": [
+   381239
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d188",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d194",
+  "box": "dialogue",
+  "jp": "「その声。ハインか！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0561.wav",
+  "slots": [
+   381332
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d1d3",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d1df",
+  "box": "dialogue",
+  "jp": "「私も反乱軍追討の任を受けたのでな。\n　そちらと共に防衛戦突破作戦に志願しよう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0292.wav",
+  "slots": [
+   381407,
+   381445
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d25e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d26a",
+  "box": "dialogue",
+  "jp": "「それはありがたいことだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0562.wav",
+  "slots": [
+   381546
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d2af",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d2bb",
+  "box": "dialogue",
+  "jp": "「礼には及ばん。\n　たまには恩返しも悪くはないだろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0293.wav",
+  "slots": [
+   381627,
+   381645
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d31c",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d32a",
+  "box": "dialogue",
+  "jp": "「わかった。ＡＣＯとＮＳＥＵには\n　こちらからも伝えておこう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0079.wav",
+  "slots": [
+   381738,
+   381772
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d391",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d39d",
+  "box": "dialogue",
+  "jp": "「よろしく頼む」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0294.wav",
+  "slots": [
+   381853
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d3ee",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d3fc",
+  "box": "dialogue",
+  "jp": "「敵部隊。進軍を開始しました」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0350.wav",
+  "slots": [
+   381948
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d457",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d463",
+  "box": "dialogue",
+  "jp": "「ボヤボヤしている暇はないようだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0295.wav",
+  "slots": [
+   382051
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d4b6",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d4c2",
+  "box": "dialogue",
+  "jp": "「一気に防衛戦を抜くしかないな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0563.wav",
+  "slots": [
+   382146
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d535",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d541",
+  "box": "dialogue",
+  "jp": "「防衛線を抜けたか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0564.wav",
+  "slots": [
+   382273
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d5a0",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d5ae",
+  "box": "dialogue",
+  "jp": "「そのようです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0351.wav",
+  "slots": [
+   382382
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d5ed",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d5f9",
+  "box": "dialogue",
+  "jp": "「なんだ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0565.wav",
+  "slots": [
+   382457
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d632",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d640",
+  "box": "dialogue",
+  "jp": "「オープンチャネルでの通信のようです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0352.wav",
+  "slots": [
+   382528
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d68f",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d69b",
+  "box": "dialogue",
+  "jp": "「世界に圧政を敷く帝国主義者どもに告ぐ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0105.wav",
+  "slots": [
+   382619
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d6f2",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d700",
+  "box": "dialogue",
+  "jp": "「敵からの通信のようです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0353.wav",
+  "slots": [
+   382720
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d749",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d755",
+  "box": "dialogue",
+  "jp": "「ついに姿を現したのか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0566.wav",
+  "slots": [
+   382805
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d796",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d7a2",
+  "box": "dialogue",
+  "jp": "「諸君らが虐げてきた民族。\n　そして国家の怒りの声は天を揺るがした。\n　我々が立ち上がる時が来たのだ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0106.wav",
+  "slots": [
+   382882,
+   382910,
+   382952
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d833",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d83f",
+  "box": "dialogue",
+  "jp": "「間もなく諸君らの頭上に、今まで流された\n　血と涙に相応しい裁きの鉄槌が下ることになる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0107.wav",
+  "slots": [
+   383039,
+   383081
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d8c6",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d8d2",
+  "box": "dialogue",
+  "jp": "「言ってくれる！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0567.wav",
+  "slots": [
+   383186
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d8fc",
+  "box": "dialogue",
+  "jp": "吐き捨てるように呟く牟田口。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383228
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d941",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d94d",
+  "box": "dialogue",
+  "jp": "「さあ。裁きの時だ。地獄に堕ちるその時まで、\n　許しを請い祈るがいい！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0108.wav",
+  "slots": [
+   383309,
+   383355
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d9e6",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5d9f4",
+  "box": "dialogue",
+  "jp": "「海上に潜水艦の浮上を確認」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0354.wav",
+  "slots": [
+   383476
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5da5d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5da69",
+  "box": "dialogue",
+  "jp": "「狙いは潜水艦によるミサイル攻撃か。\n　本当に我々は誘き出されたようだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0568.wav",
+  "slots": [
+   383593,
+   383631
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dae0",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5daee",
+  "box": "dialogue",
+  "jp": "「ではあの戦艦は？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0355.wav",
+  "slots": [
+   383726
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5db31",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5db3d",
+  "box": "dialogue",
+  "jp": "「潜水艦が到着するまでの足止めだ。\n　連中はここで三大勢力の主力艦隊を\n　全滅させる腹づもりのようだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0569.wav",
+  "slots": [
+   383805,
+   383841,
+   383877
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dbd0",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dbde",
+  "box": "dialogue",
+  "jp": "「そんな事をされれば、\n　世界の海は無法地帯になってしまいます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0356.wav",
+  "slots": [
+   383966,
+   383990
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dc4d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dc59",
+  "box": "dialogue",
+  "jp": "「そう。世界は奴らの望む\n　無秩序な紛争状態になるわけだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0570.wav",
+  "slots": [
+   384089,
+   384115
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dcc0",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dcce",
+  "box": "dialogue",
+  "jp": "「それだけは絶対に止めなければ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0357.wav",
+  "slots": [
+   384206
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dd1d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dd29",
+  "box": "dialogue",
+  "jp": "「そうだ。必ず俺達で食い止める。行くぞ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0571.wav",
+  "slots": [
+   384297
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dd80",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dd8e",
+  "box": "dialogue",
+  "jp": "「はい。共に参ります」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0358.wav",
+  "slots": [
+   384398
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dde4",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ddf2",
+  "box": "dialogue",
+  "jp": "「牟田口君。よくやってくれた」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0080.wav",
+  "slots": [
+   384498
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5de4e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5de5a",
+  "box": "dialogue",
+  "jp": "「いえ。まだです。反乱軍を指揮する\n　あの戦艦を止めなければこの戦争は\n　終わりではありません」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0572.wav",
+  "slots": [
+   384602,
+   384638,
+   384674
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5df05",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5df13",
+  "box": "dialogue",
+  "jp": "「行きましょう。牟田口さん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0359.wav",
+  "slots": [
+   384787
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5df5e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5df6a",
+  "box": "dialogue",
+  "jp": "「我々はこれより敵旗艦への攻撃を開始します。\n　援護を頼みます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0573.wav",
+  "slots": [
+   384874,
+   384920
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dfd5",
+  "box": "speaker",
+  "jp": "日連提督",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "SLG/ARMTEC_03_SLG:5c471"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5dfe3",
+  "box": "dialogue",
+  "jp": "「わかった。健闘を祈る！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "日連提督",
+  "voice": "voice\\men_b\\men_b0081.wav",
+  "slots": [
+   384995
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e035",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e041",
+  "box": "dialogue",
+  "jp": "「我々も引き続き、そちらを援護する。\n　ブラム、全部隊を前へ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0296.wav",
+  "slots": [
+   385089,
+   385127
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e0bd",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e0c9",
+  "box": "dialogue",
+  "jp": "「はい。全軍突撃準備。\n　敵旗艦を沈めるまで撤退は許可しません」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0345.wav",
+  "slots": [
+   385225,
+   385249
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e141",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e14d",
+  "box": "dialogue",
+  "jp": "「生き残れよ。牟田口」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0297.wav",
+  "slots": [
+   385357
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e192",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e19e",
+  "box": "dialogue",
+  "jp": "「君こそこんなところで死ぬなよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0574.wav",
+  "slots": [
+   385438
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e1e7",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e1f3",
+  "box": "dialogue",
+  "jp": "「私が敗れるなど天地が覆ろうと有りえんよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0298.wav",
+  "slots": [
+   385523
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e24c",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e258",
+  "box": "dialogue",
+  "jp": "「ハハハ。君らしい答えだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0575.wav",
+  "slots": [
+   385624
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e29d",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e2a9",
+  "box": "dialogue",
+  "jp": "「そこは笑うところではない！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0299.wav",
+  "slots": [
+   385705
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e318",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e326",
+  "box": "dialogue",
+  "jp": "「でも、敵も、少なくとも北欧艦隊や\n　ロシア太平洋艦隊の人達は……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0360.wav",
+  "slots": [
+   385830,
+   385866
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e3b7",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e3c3",
+  "box": "dialogue",
+  "jp": "「どうした？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0576.wav",
+  "slots": [
+   385987
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e3fe",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e40c",
+  "box": "dialogue",
+  "jp": "「彼らも自分たちの祖国のために\n　戦っているんですよね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0361.wav",
+  "slots": [
+   386060,
+   386092
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e473",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e47f",
+  "box": "dialogue",
+  "jp": "「否定はしない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0577.wav",
+  "slots": [
+   386175
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e4bc",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e4ca",
+  "box": "dialogue",
+  "jp": "「…………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0362.wav",
+  "slots": [
+   386250
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e505",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e511",
+  "box": "dialogue",
+  "jp": "「だが、俺は肯定することもできない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0578.wav",
+  "slots": [
+   386321
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e562",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e570",
+  "box": "dialogue",
+  "jp": "「どうしてです？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0363.wav",
+  "slots": [
+   386416
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e5b1",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e5bd",
+  "box": "dialogue",
+  "jp": "「もしかすれば、今の彼らの立場に\n　俺がなっていたかもしれないからな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0579.wav",
+  "slots": [
+   386493,
+   386527
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e630",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e63e",
+  "box": "dialogue",
+  "jp": "「クーデター未遂事件ですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0364.wav",
+  "slots": [
+   386622
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e689",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e695",
+  "box": "dialogue",
+  "jp": "「そうだ。もしもあの時、奴らが\n　俺を援助してくれるといったなら、\n　俺は迷わず飛びついただろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0580.wav",
+  "slots": [
+   386709,
+   386741,
+   386777
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e724",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e732",
+  "box": "dialogue",
+  "jp": "「私にはわかりません。でも……\n　それは当事者にとっては\n　とても魅力的なのでしょう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0365.wav",
+  "slots": [
+   386866,
+   386898,
+   386924
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e7b7",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e7c3",
+  "box": "dialogue",
+  "jp": "「まさに悪魔の誘惑だな。\n　純粋な理想を持つ者ほど利用されることになる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0581.wav",
+  "slots": [
+   387011,
+   387037
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e838",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e846",
+  "box": "dialogue",
+  "jp": "「だから私達が止めなければいけないのですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0366.wav",
+  "slots": [
+   387142
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e8a1",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e8ad",
+  "box": "dialogue",
+  "jp": "「裏で糸を引く連中が何者かは分からない。\n　もしかしたら連中にも、崇高な理念とやらが\n　あるのかもしれない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0582.wav",
+  "slots": [
+   387245,
+   387287,
+   387331
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e948",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e954",
+  "box": "dialogue",
+  "jp": "「だが、それによって人々に憎しみと\n　苦しみを撒くというなら。\n　俺は絶対に奴らを許さない！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0583.wav",
+  "slots": [
+   387412,
+   387448,
+   387476
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e9ee",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5e9fc",
+  "box": "dialogue",
+  "jp": "（何？　この音は）\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0367.wav",
+  "slots": [
+   387580
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ea3d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ea49",
+  "box": "dialogue",
+  "jp": "「どうした。ユーリア」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0584.wav",
+  "slots": [
+   387657
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ea9b",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eaa9",
+  "box": "dialogue",
+  "jp": "「いえ。何でもありません。\n　それよりも早く戦艦を！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0368.wav",
+  "slots": [
+   387753,
+   387781
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eb0e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eb1a",
+  "box": "dialogue",
+  "jp": "「無理はするな。約束だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0585.wav",
+  "slots": [
+   387866
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eb5f",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eb6d",
+  "box": "dialogue",
+  "jp": "「はい。約束します」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0369.wav",
+  "slots": [
+   387949
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ebbf",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ebcb",
+  "box": "dialogue",
+  "jp": "「ようや……酷い状況………無……通じ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0300.wav",
+  "slots": [
+   388043
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ec33",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ec3f",
+  "box": "dialogue",
+  "jp": "「ハイン。そちらの状況はどうだ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0586.wav",
+  "slots": [
+   388159
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ec8a",
+  "box": "speaker",
+  "jp": "ハイン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b750b"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ec96",
+  "box": "dialogue",
+  "jp": "「何……。うまく……ない…………だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ハイン",
+  "voice": "voice\\hain\\hain0301.wav",
+  "slots": [
+   388246
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ed05",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ed13",
+  "box": "dialogue",
+  "jp": "「どうやら、戦艦が沈んだことで\n　反乱軍勢力の指揮系統が混乱しているようです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0370.wav",
+  "slots": [
+   388371,
+   388403
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ed90",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ed9c",
+  "box": "dialogue",
+  "jp": "「敵の残存兵力の様子を知りたいが、\n　それもかなわんか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0587.wav",
+  "slots": [
+   388508,
+   388544
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ee01",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ee0f",
+  "box": "dialogue",
+  "jp": "「主よ。あれを！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0371.wav",
+  "slots": [
+   388623
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ee74",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ee80",
+  "box": "dialogue",
+  "jp": "「君がこの反乱の首謀者か！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0588.wav",
+  "slots": [
+   388736
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eec5",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5eed1",
+  "box": "dialogue",
+  "jp": "「反乱？　違うな。これは革命だ。牟田口」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0109.wav",
+  "slots": [
+   388817
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ef28",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ef34",
+  "box": "dialogue",
+  "jp": "「革命だと？　それに何故俺の名を知っている？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0589.wav",
+  "slots": [
+   388916
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ef8b",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ef97",
+  "box": "dialogue",
+  "jp": "「見せかけの秩序なんかに意味はねぇよ、\n　それにだ、人間って生き物は\n　常に戦争を欲してるんだよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0110.wav",
+  "slots": [
+   389015,
+   389055,
+   389085
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f028",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f034",
+  "box": "dialogue",
+  "jp": "「そんなものはただのテロリズムだ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0590.wav",
+  "slots": [
+   389172
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f081",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f08d",
+  "box": "dialogue",
+  "jp": "「フハハ。テロリズム……。最高じゃあないか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0111.wav",
+  "slots": [
+   389261
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f0e8",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f0f4",
+  "box": "dialogue",
+  "jp": "「そんなものが最高であるはずは無い！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0591.wav",
+  "slots": [
+   389364
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f143",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f14f",
+  "box": "dialogue",
+  "jp": "「もうすぐテメェも知ることになる。\n　この世界の脆さをよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0112.wav",
+  "slots": [
+   389455,
+   389491
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f1c7",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f1d3",
+  "box": "dialogue",
+  "jp": "「どういうことだ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0592.wav",
+  "slots": [
+   389587
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f210",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f21c",
+  "box": "dialogue",
+  "jp": "「教えてなんかやんねーよ、だが俺たちは\n　最高の恐怖をまだまだ用意してあるんだぜ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0113.wav",
+  "slots": [
+   389660,
+   389700
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f29d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f2a9",
+  "box": "dialogue",
+  "jp": "「核兵器だな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0593.wav",
+  "slots": [
+   389801
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f2e0",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f2ec",
+  "box": "dialogue",
+  "jp": "「ハハハ。どうだろうなぁ？\n　だがたとえ知っていても止められんさ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0114.wav",
+  "slots": [
+   389868,
+   389896
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f35f",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f36b",
+  "box": "dialogue",
+  "jp": "「君達の陰謀は俺が止めてみせる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0594.wav",
+  "slots": [
+   389995
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f3b4",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f3c0",
+  "box": "dialogue",
+  "jp": "「だから、無理だって言ってるだろう。\n　まぁ、いいか、色々頑張ったテメェに\n　最高のプレゼントだ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0115.wav",
+  "slots": [
+   390080,
+   390118,
+   390156
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f453",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f45f",
+  "box": "dialogue",
+  "jp": "「プレゼント……だと？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0595.wav",
+  "slots": [
+   390239
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f4b5",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f4c1",
+  "box": "dialogue",
+  "jp": "「何？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0596.wav",
+  "slots": [
+   390337
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f4f6",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f504",
+  "box": "dialogue",
+  "jp": "「うっ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0372.wav",
+  "slots": [
+   390404
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f528",
+  "box": "dialogue",
+  "jp": "通信機越しにユーリアのうめき声が聞こえてくる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   390440
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f585",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f591",
+  "box": "dialogue",
+  "jp": "「ッ！　ユーリア！　どうした！　返事をしろ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0597.wav",
+  "slots": [
+   390545
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f5ea",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f5f8",
+  "box": "dialogue",
+  "jp": "「あ、るじ…。ッ！！！　いやぁ！\n　何かが私の中に……入って…こない…んぅ…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0373.wav",
+  "slots": [
+   390648,
+   390682
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f673",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f681",
+  "box": "dialogue",
+  "jp": "「………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0374.wav",
+  "slots": [
+   390785
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f6ba",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f6c6",
+  "box": "dialogue",
+  "jp": "「ユーリア！　何を言っている！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0598.wav",
+  "slots": [
+   390854
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f6fe",
+  "box": "dialogue",
+  "jp": "先程から聞こえてきたユーリアのうめき声が\nぴたりと止まる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   390910,
+   390952
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f765",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f773",
+  "box": "dialogue",
+  "jp": "「敵旗艦の破壊を確認。これより最優先目標を\n　牟田口機の破壊に切り替えます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0375.wav",
+  "slots": [
+   391027,
+   391071
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f7ee",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f7fa",
+  "box": "dialogue",
+  "jp": "「ユーリア。どうしたんだ。ユーリア！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0599.wav",
+  "slots": [
+   391162
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f84d",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f85b",
+  "box": "dialogue",
+  "jp": "「わかりません。命令の優先順位が変更されました。\n　ですから私はあなたを殺すしかない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0376.wav",
+  "slots": [
+   391259,
+   391309
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f8fc",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f908",
+  "box": "dialogue",
+  "jp": "「さて。これは面白い見世物が見られそうですねぇ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0346.wav",
+  "slots": [
+   391432
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f967",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f973",
+  "box": "dialogue",
+  "jp": "「ブラム！　どうやって？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0600.wav",
+  "slots": [
+   391539
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5f9a5",
+  "box": "dialogue",
+  "jp": "日連の専用回線を用いてブラムは通信を行っている。\nこれはあり得ないことだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391589,
+   391639
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fa1c",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fa28",
+  "box": "dialogue",
+  "jp": "「はい。私です。今からユーリアさんには\n　貴方を始末していただきます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0347.wav",
+  "slots": [
+   391720,
+   391760
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fa9d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5faa9",
+  "box": "dialogue",
+  "jp": "「敵への内通者は君か。ベネズエラの件も君が？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0601.wav",
+  "slots": [
+   391849
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fb04",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fb10",
+  "box": "dialogue",
+  "jp": "「おしゃべりしていて良いのですか？\n　そのアンドロイドはあなたを狙っていますよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0348.wav",
+  "slots": [
+   391952,
+   391988
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fb8f",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fb9b",
+  "box": "dialogue",
+  "jp": "「何。この程度。かわしながらでも話せるさ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0602.wav",
+  "slots": [
+   392091
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fbf2",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fbfe",
+  "box": "dialogue",
+  "jp": "「その余裕がいつまで続きますかね……。\n　しかし、ベネズエラの件は本当に残念でしたよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0349.wav",
+  "slots": [
+   392190,
+   392230
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fc83",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fc8f",
+  "box": "dialogue",
+  "jp": "「あの紛争はお前が仕組んだのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0603.wav",
+  "slots": [
+   392335
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fcde",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fcea",
+  "box": "dialogue",
+  "jp": "「いいえ。アレは違います。私はあくまでも\n　ＳＣＣの一員ですからね。\n　補給を進言はしましたが」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0350.wav",
+  "slots": [
+   392426,
+   392468,
+   392496
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fd62",
+  "box": "dialogue",
+  "jp": "お膳立てを整える準備はしていたということか。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   392546
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fdbd",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fdc9",
+  "box": "dialogue",
+  "jp": "「ユーリアはどうなっている？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0604.wav",
+  "slots": [
+   392649
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fe14",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fe20",
+  "box": "dialogue",
+  "jp": "「私の指令を最優先に動いていますよ。\n　人間らしく振る舞っても所詮は人形と\n　言うことですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0351.wav",
+  "slots": [
+   392736,
+   392774,
+   392812
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5febc",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fec8",
+  "box": "dialogue",
+  "jp": "「黙れ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0605.wav",
+  "slots": [
+   392904
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ff10",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ff1c",
+  "box": "dialogue",
+  "jp": "「ユーリア。俺の声が聞こえているか。\n　攻撃をやめるんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0606.wav",
+  "slots": [
+   392988,
+   393026
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ff83",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5ff91",
+  "box": "dialogue",
+  "jp": "「はい。でも……身体が言うことを聞いて……\n　くぅぅ。やめて！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0377.wav",
+  "slots": [
+   393105,
+   393149
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:5fffa",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60006",
+  "box": "dialogue",
+  "jp": "「てめぇは、もう少し切れ者かと思ったが、\n　とんだ甘ちゃんだったようだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0116.wav",
+  "slots": [
+   393222,
+   393264
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6007d",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60089",
+  "box": "dialogue",
+  "jp": "「そのようですね。目的のためなら人形の\n　一体や二体破壊すればいいのに」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0352.wav",
+  "slots": [
+   393353,
+   393393
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6010f",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6011b",
+  "box": "dialogue",
+  "jp": "「馬鹿を言うな。彼女は人間だ！\n　簡単に殺すことなどできるものか！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0607.wav",
+  "slots": [
+   393499,
+   393531
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60188",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b78f"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60194",
+  "box": "dialogue",
+  "jp": "「ブラム。あとの始末は任せたぜ。\n　牟田口。生きていればまた会おうぜ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "？？？",
+  "voice": "voice\\wiru\\wiru0117.wav",
+  "slots": [
+   393620,
+   393654
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60209",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60215",
+  "box": "dialogue",
+  "jp": "「待て！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0608.wav",
+  "slots": [
+   393749
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6024e",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6025a",
+  "box": "dialogue",
+  "jp": "「ユーリア！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0609.wav",
+  "slots": [
+   393818
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60295",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:602a3",
+  "box": "dialogue",
+  "jp": "「駄目なんです！　構わず撃墜してください！\n　私は貴方を撃ちたくなんかない！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0378.wav",
+  "slots": [
+   393891,
+   393935
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60320",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6032c",
+  "box": "dialogue",
+  "jp": "「ユーリア。俺は二度とは約束を破らない男だぞ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0610.wav",
+  "slots": [
+   394028
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60387",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60395",
+  "box": "dialogue",
+  "jp": "「でも。私を殺さなければ、\n　私が貴方を殺してしまいます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0379.wav",
+  "slots": [
+   394133,
+   394161
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6040b",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60417",
+  "box": "dialogue",
+  "jp": "「何を手こずっているんです？\n　早く殺してしまいなさいっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0353.wav",
+  "slots": [
+   394263,
+   394293
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60480",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6048e",
+  "box": "dialogue",
+  "jp": "「ダメです。それだけは絶対に……嫌です！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0380.wav",
+  "slots": [
+   394382
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:604e5",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:604f1",
+  "box": "dialogue",
+  "jp": "「使えない人形め！　私がやれと言えば、\n　やるんですよぉおお！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0354.wav",
+  "slots": [
+   394481,
+   394521
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60549",
+  "box": "dialogue",
+  "jp": "通信の向こう側からかすかに響くキーボードの音。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   394569
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6058f",
+  "box": "dialogue",
+  "jp": "激高したブラムの叫びにかき消されそうになるが、\nそれでも、牟田口が真実を知るには\n十分すぎる情報だ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   394639,
+   394687,
+   394721
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60622",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6062e",
+  "box": "dialogue",
+  "jp": "（これは！　ＩＯＳを利用したハッキングか。\n　ＩＯＳとユーリアを切り離せば或いは……）\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0611.wav",
+  "slots": [
+   394798,
+   394842
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6069c",
+  "box": "dialogue",
+  "jp": "だが、それで元に戻らなければどうする。\nユーリアの性能は側にいた俺が一番理解している。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   394908,
+   394948
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6070a",
+  "box": "dialogue",
+  "jp": "せっかく敵の目的を突き止めたというのに、\nこのままここで死ぬわけにはいかない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   395018,
+   395060
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60770",
+  "box": "dialogue",
+  "jp": "俺を守ると誓ったユーリア。\nそのユーリアを俺は殺せるのか？\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   395120,
+   395148
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:607e6",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:607f2",
+  "box": "dialogue",
+  "jp": "「まあ。安心してください。\n　あなたの大切なお人形の面倒は\n　私が見て差し上げます」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0355.wav",
+  "slots": [
+   395250,
+   395278,
+   395310
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60873",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6087f",
+  "box": "dialogue",
+  "jp": "「まあ、私はもう少し柔順な犬の方が好きですから、\n　いちから躾けてあげましょうかね、ククク！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0356.wav",
+  "slots": [
+   395391,
+   395441
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6090c",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60918",
+  "box": "dialogue",
+  "jp": "「残念だな。何があろうとユーリアを渡すなど\n　できるものか。取り返させてもらうぞ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0612.wav",
+  "slots": [
+   395544,
+   395588
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60997",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:609a3",
+  "box": "dialogue",
+  "jp": "「その強がりがいつまで続くか……。\n　見物ですね。ククク」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0357.wav",
+  "slots": [
+   395683,
+   395719
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:609f5",
+  "box": "dialogue",
+  "jp": "だが、解法さえわかれば、\nどんな難しい数式でも解けるように……。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   395765,
+   395791
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60a64",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60a70",
+  "box": "dialogue",
+  "jp": "「ブラム。俺からも三下のお前に\n　一つ教えてやれることがある」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0613.wav",
+  "slots": [
+   395888,
+   395920
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60ac6",
+  "box": "dialogue",
+  "jp": "仕掛けがわかった以上、\n俺になら解けない難問など無いということを\n教えてやらねばなるまい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   395974,
+   395998,
+   396040
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60b5c",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60b68",
+  "box": "dialogue",
+  "jp": "「私が……三下ぁ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0358.wav",
+  "slots": [
+   396136
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60bab",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60bb7",
+  "box": "dialogue",
+  "jp": "「そうだ。囚われのお姫様を救うのは\n　いつでも王子様の役目だからな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0614.wav",
+  "slots": [
+   396215,
+   396251
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60c28",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60c34",
+  "box": "dialogue",
+  "jp": "「はぁ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0359.wav",
+  "slots": [
+   396340
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60c6d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60c79",
+  "box": "dialogue",
+  "jp": "「君に王子様は似合わんよ。\n　せいぜいが地べたを這うヒキガエルと\n　言ったところだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0615.wav",
+  "slots": [
+   396409,
+   396437,
+   396475
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60cfc",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60d08",
+  "box": "dialogue",
+  "jp": "「黙れ！　黙れ！　畜生！\n　貴様もハインも絶対に殺してやりますよ。\n　残酷にね！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0360.wav",
+  "slots": [
+   396552,
+   396578,
+   396620
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60d72",
+  "box": "dialogue",
+  "jp": "ブラムが俺の言葉に気を取られている隙に、\n全通信データをＳＡＧＥ本社に送信する。\nこれで自分が死んでも情報は残る。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   396658,
+   396700,
+   396740
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60e11",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60e1f",
+  "box": "dialogue",
+  "jp": "「嫌だ……。撃ちたくなんてない！\n　撃ちたくなんて……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0381.wav",
+  "slots": [
+   396831,
+   396865
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60e86",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60e92",
+  "box": "dialogue",
+  "jp": "「ユーリア。待っていろ。今助けてやる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0616.wav",
+  "slots": [
+   396946
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60f18",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60f26",
+  "box": "dialogue",
+  "jp": "「牟田口さん。逃げてください！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0382.wav",
+  "slots": [
+   397094
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60f75",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60f81",
+  "box": "dialogue",
+  "jp": "「気がついたのか！　ユーリア？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0617.wav",
+  "slots": [
+   397185
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60fce",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:60fdc",
+  "box": "dialogue",
+  "jp": "「はい。でも私の中からあなたを殺せと言う声が\n　聞こえるんです！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0383.wav",
+  "slots": [
+   397276,
+   397322
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6104d",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61059",
+  "box": "dialogue",
+  "jp": "「大丈夫だ。何とかできる手を思いついた」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0618.wav",
+  "slots": [
+   397401
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:610ae",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:610ba",
+  "box": "dialogue",
+  "jp": "「ククク。無理ですよ。\n　彼女がアンドロイドである以上命令には\n　逆らえない。王子様気取りもここまでですよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0361.wav",
+  "slots": [
+   397498,
+   397522,
+   397562
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61153",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61161",
+  "box": "dialogue",
+  "jp": "「お願いです。逃げてください！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0384.wav",
+  "slots": [
+   397665
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61199",
+  "box": "dialogue",
+  "jp": "俺が逃げたとして、このまま意に沿わぬことを\n押しつけられるユーリアは納得するだろうか？\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   397721,
+   397765
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61207",
+  "box": "dialogue",
+  "jp": "彼女のことだ。そんなことは望むまい。ならば。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   397831
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61262",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6126e",
+  "box": "dialogue",
+  "jp": "「今からこの機体を君の機体にぶつける！\n　それでＩＯＳは機能を停止するはずだ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0619.wav",
+  "slots": [
+   397934,
+   397974
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:612eb",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:612f7",
+  "box": "dialogue",
+  "jp": "「やれやれ。万策尽きて相打ちとは。ガッカリです。\n　本当につまらない死に様ですね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0362.wav",
+  "slots": [
+   398071,
+   398121
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61378",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61384",
+  "box": "dialogue",
+  "jp": "「ブラム。朝毎に懈怠なく死して置くべし。だよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0620.wav",
+  "slots": [
+   398212
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:613df",
+  "box": "speaker",
+  "jp": "ブラム",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b847d"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:613eb",
+  "box": "dialogue",
+  "jp": "「何ですか。それは？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ブラム",
+  "voice": "voice\\buramu\\buramu0363.wav",
+  "slots": [
+   398315
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61430",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6143c",
+  "box": "dialogue",
+  "jp": "「俺は死ぬかもしれん。\n　それでも後悔だけはしたくない。それが武士道だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0621.wav",
+  "slots": [
+   398396,
+   398420
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6149c",
+  "box": "dialogue",
+  "jp": "おそらく自分は死ぬだろう。だが、\nアンドロイドであるユーリアは\n生き残る可能性がある。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   398492,
+   398526,
+   398556
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:61521",
+  "box": "speaker",
+  "jp": "牟田口",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b52e2"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6152d",
+  "box": "dialogue",
+  "jp": "「ユーリア。せめて君だけでも生きてくれ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "牟田口",
+  "voice": "voice\\mutagti\\mutagti0622.wav",
+  "slots": [
+   398637
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:6156f",
+  "box": "dialogue",
+  "jp": "両者が交差し相打ちになった二人の乗機が\n海へと落下する。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   398703,
+   398743
+  ]
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:615d4",
+  "box": "speaker",
+  "jp": "ユーリア",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/SUBEV:b5270"
+ },
+ {
+  "id": "SLG/ARMTEC_03_SLG:615e2",
+  "box": "dialogue",
+  "jp": "「牟田口さん！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ユーリア",
+  "voice": "voice\\youria\\youria0385.wav",
+  "slots": [
+   398818
+  ]
+ }
+]

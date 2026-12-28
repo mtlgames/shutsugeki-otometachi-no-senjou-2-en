@@ -1,0 +1,20 @@
+[
+ {
+  "id": "DATA/EDIT/MYTROOP.DAT:3b9",
+  "box": "unit",
+  "jp": "大型補給車",
+  "en": "",
+  "max": 18,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/EDIT/MYTROOP.DAT:475",
+  "box": "unit",
+  "jp": "M-1A2 エイブラムス",
+  "en": "",
+  "max": 18,
+  "status": "new",
+  "notes": ""
+ }
+]

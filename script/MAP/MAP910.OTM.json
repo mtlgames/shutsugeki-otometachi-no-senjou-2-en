@@ -1,0 +1,145 @@
+[
+ {
+  "id": "MAP/MAP910.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方の全滅",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP900.OTM:1a6"
+ },
+ {
+  "id": "MAP/MAP910.OTM:4033",
+  "box": "scenario",
+  "jp": "システムソフト・アルファーの本拠地である\r\n某福●県を、モチーフに作ってみました。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:423d",
+  "box": "map_title",
+  "jp": "福岡県うぉーず☆",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP910.OTM:43b9",
+  "box": "army",
+  "jp": "RED",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP901.OTM:43b9"
+ },
+ {
+  "id": "MAP/MAP910.OTM:4505",
+  "box": "army",
+  "jp": "YELLOW",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP910.OTM:4651",
+  "box": "army",
+  "jp": "GREEN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4505"
+ },
+ {
+  "id": "MAP/MAP910.OTM:1ad01",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP910.OTM:1b6e7",
+  "box": "production",
+  "jp": "現地勢力",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:11f12"
+ },
+ {
+  "id": "MAP/MAP910.OTM:1c0cd",
+  "box": "production",
+  "jp": "母国復興戦線",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:8a98"
+ },
+ {
+  "id": "MAP/MAP910.OTM:1cab3",
+  "box": "production",
+  "jp": "スウェーデン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:1d499",
+  "box": "production",
+  "jp": "イギリス",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:1de7f",
+  "box": "production",
+  "jp": "フランス",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:1e865",
+  "box": "production",
+  "jp": "イタリア",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP910.OTM:1f24b",
+  "box": "production",
+  "jp": "イスラエル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "SLG/W1712:1c",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   28
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ }
+]

@@ -1,0 +1,215 @@
+[
+ {
+  "id": "SLG/PART_2_1:40",
+  "box": "dialogue",
+  "jp": "新型航空エンジン+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:99",
+  "box": "dialogue",
+  "jp": "アフターバーナー+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   153
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:f2",
+  "box": "dialogue",
+  "jp": "可変ノズル+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   242
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:145",
+  "box": "dialogue",
+  "jp": "荷台の大型化+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   325
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:19a",
+  "box": "dialogue",
+  "jp": "ヘリ用エンジン新型+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   410
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:1f5",
+  "box": "dialogue",
+  "jp": "機銃の増設+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   501
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:248",
+  "box": "dialogue",
+  "jp": "機上レーダー強化型+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   584
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:2a3",
+  "box": "dialogue",
+  "jp": "偵察ポッド を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   675
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:2f4",
+  "box": "dialogue",
+  "jp": "歩兵の心得 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   756
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:345",
+  "box": "dialogue",
+  "jp": "誘導システムの向上 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   837
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:39e",
+  "box": "dialogue",
+  "jp": "対空FCS改良型+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   926
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:3f4",
+  "box": "dialogue",
+  "jp": "小型ATM+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1012
+  ]
+ },
+ {
+  "id": "SLG/PART_2_1:444",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1092
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "SLG/PART_2_1:495",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1173
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "SLG/PART_2_1:4e6",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1254
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ }
+]

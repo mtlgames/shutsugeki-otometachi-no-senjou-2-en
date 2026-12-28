@@ -1,0 +1,2439 @@
+[
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:10a",
+  "box": "snapshot",
+  "jp": "第１話：８７０部隊の乙女たち！！",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:14a",
+  "box": "snapshot",
+  "jp": "クラスノヤルスク",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:44c",
+  "box": "snapshot",
+  "jp": "───線路は続くよ、どこまでも。",
+  "en": "",
+  "max": 35,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:e704",
+  "box": "snapshot",
+  "jp": "まじめ",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:e748",
+  "box": "snapshot",
+  "jp": "通常",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:e78c",
+  "box": "snapshot",
+  "jp": "悲しみ",
+  "en": "",
+  "max": 63,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22b38",
+  "box": "snapshot",
+  "jp": "───線路は続くよ、どこまでも。\n",
+  "en": "",
+  "max": 35,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:235500",
+  "box": "snapshot",
+  "jp": "SAGE870",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2150c0",
+  "box": "snapshot",
+  "jp": "F-4 ファントムⅡ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21511a",
+  "box": "snapshot",
+  "jp": "RF-4",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215174",
+  "box": "snapshot",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2151ce",
+  "box": "snapshot",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215174"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215228",
+  "box": "snapshot",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215174"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215282",
+  "box": "snapshot",
+  "jp": "UH-1 イロコイ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2152dc",
+  "box": "snapshot",
+  "jp": "UH-1 イロコイ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215282"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215336",
+  "box": "snapshot",
+  "jp": "七四式戦車",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215390",
+  "box": "snapshot",
+  "jp": "五九式戦車",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2153ea",
+  "box": "snapshot",
+  "jp": "五九式戦車",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215390"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215444",
+  "box": "snapshot",
+  "jp": "トラック",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21549e",
+  "box": "snapshot",
+  "jp": "小型偵察車",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2154f8",
+  "box": "snapshot",
+  "jp": "火力支援軽車両",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215552",
+  "box": "snapshot",
+  "jp": "火力支援軽車両",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2154f8"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2155ac",
+  "box": "snapshot",
+  "jp": "120mm榴弾砲",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215606",
+  "box": "snapshot",
+  "jp": "M42 ダスター",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215660",
+  "box": "snapshot",
+  "jp": "ホーク",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2156ba",
+  "box": "snapshot",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215714",
+  "box": "snapshot",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21576e",
+  "box": "snapshot",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215714"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2157c8",
+  "box": "snapshot",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215714"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:215822",
+  "box": "snapshot",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:215714"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2173e5",
+  "box": "snapshot",
+  "jp": "乃木　庄一",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217405",
+  "box": "snapshot",
+  "jp": "乃木庄一",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2175c6",
+  "box": "snapshot",
+  "jp": "西澤　朝陽",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2175e6",
+  "box": "snapshot",
+  "jp": "西澤朝陽",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2177a7",
+  "box": "snapshot",
+  "jp": "和泉・Ｋ・東郷",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2177c7",
+  "box": "snapshot",
+  "jp": "和泉･K･東郷",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217988",
+  "box": "snapshot",
+  "jp": "リディア・マレンコフ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2179a8",
+  "box": "snapshot",
+  "jp": "リディア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217b69",
+  "box": "snapshot",
+  "jp": "米内　忍",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217b89",
+  "box": "snapshot",
+  "jp": "米内忍",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217d4a",
+  "box": "snapshot",
+  "jp": "荻谷　学美",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217d6a",
+  "box": "snapshot",
+  "jp": "荻谷学美",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217f2b",
+  "box": "snapshot",
+  "jp": "武藤　ツカサ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:217f4b",
+  "box": "snapshot",
+  "jp": "武藤ツカサ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21810c",
+  "box": "snapshot",
+  "jp": "エレーナ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21812c",
+  "box": "snapshot",
+  "jp": "エレーナ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2182ed",
+  "box": "snapshot",
+  "jp": "楠瀬　優",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21830d",
+  "box": "snapshot",
+  "jp": "楠瀬優",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2184ce",
+  "box": "snapshot",
+  "jp": "神崎　夏海",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2184ee",
+  "box": "snapshot",
+  "jp": "神崎夏海",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2186af",
+  "box": "snapshot",
+  "jp": "神崎　真雪",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2186cf",
+  "box": "snapshot",
+  "jp": "神崎真雪",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218890",
+  "box": "snapshot",
+  "jp": "綺堂　ユーリヤ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2188b0",
+  "box": "snapshot",
+  "jp": "綺堂ユーリヤ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218a71",
+  "box": "snapshot",
+  "jp": "龍野　晶子",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218a91",
+  "box": "snapshot",
+  "jp": "龍野晶子",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218c52",
+  "box": "snapshot",
+  "jp": "喜虎　琴美",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218c72",
+  "box": "snapshot",
+  "jp": "喜虎琴美",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218e33",
+  "box": "snapshot",
+  "jp": "鳳凰院　あやめ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:218e53",
+  "box": "snapshot",
+  "jp": "鳳凰院あやめ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219014",
+  "box": "snapshot",
+  "jp": "亀梨　琥珀",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219034",
+  "box": "snapshot",
+  "jp": "亀梨琥珀",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2191f5",
+  "box": "snapshot",
+  "jp": "ラース",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219215",
+  "box": "snapshot",
+  "jp": "ラース",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2193d6",
+  "box": "snapshot",
+  "jp": "グラトニー ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2193f6",
+  "box": "snapshot",
+  "jp": "グラトニー ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2195b7",
+  "box": "snapshot",
+  "jp": "エンヴィー ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2195d7",
+  "box": "snapshot",
+  "jp": "エンヴィー ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219798",
+  "box": "snapshot",
+  "jp": "スロウス",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2197b8",
+  "box": "snapshot",
+  "jp": "スロウス",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219979",
+  "box": "snapshot",
+  "jp": "早乙女　登紀子",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219999",
+  "box": "snapshot",
+  "jp": "早乙女登紀子",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219b5a",
+  "box": "snapshot",
+  "jp": "早乙女　有希",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219b7a",
+  "box": "snapshot",
+  "jp": "早乙女有希",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219d3b",
+  "box": "snapshot",
+  "jp": "早乙女　愛",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219d5b",
+  "box": "snapshot",
+  "jp": "早乙女愛",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219f1c",
+  "box": "snapshot",
+  "jp": "おとぎ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:219f3c",
+  "box": "snapshot",
+  "jp": "おとぎ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a0fd",
+  "box": "snapshot",
+  "jp": "遊戯",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a11d",
+  "box": "snapshot",
+  "jp": "遊戯",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a2de",
+  "box": "snapshot",
+  "jp": "アレクの部下11号（マリア）",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a2fe",
+  "box": "snapshot",
+  "jp": "マリア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a4bf",
+  "box": "snapshot",
+  "jp": "アレクの部下12号（リリア）",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a4df",
+  "box": "snapshot",
+  "jp": "リリア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a6a0",
+  "box": "snapshot",
+  "jp": "アレクの部下13号（アリア）",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a6c0",
+  "box": "snapshot",
+  "jp": "アリア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a881",
+  "box": "snapshot",
+  "jp": "グリード",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21a8a1",
+  "box": "snapshot",
+  "jp": "グリード",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21aa62",
+  "box": "snapshot",
+  "jp": "プライド",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21aa82",
+  "box": "snapshot",
+  "jp": "プライド",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ac43",
+  "box": "snapshot",
+  "jp": "ラスト",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ac63",
+  "box": "snapshot",
+  "jp": "ラスト",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ae24",
+  "box": "snapshot",
+  "jp": "樋口　洋子",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ae44",
+  "box": "snapshot",
+  "jp": "樋口洋子",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b005",
+  "box": "snapshot",
+  "jp": "舞野　あみ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b025",
+  "box": "snapshot",
+  "jp": "舞野あみ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b1e6",
+  "box": "snapshot",
+  "jp": "七瀬　静香",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b206",
+  "box": "snapshot",
+  "jp": "七瀬静香",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b3c7",
+  "box": "snapshot",
+  "jp": "飛鳥　南",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b3e7",
+  "box": "snapshot",
+  "jp": "飛鳥南",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b5a8",
+  "box": "snapshot",
+  "jp": "友永　ジュン",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b5c8",
+  "box": "snapshot",
+  "jp": "友永ジュン",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b789",
+  "box": "snapshot",
+  "jp": "塩塚　有梨栖",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b7a9",
+  "box": "snapshot",
+  "jp": "塩塚有梨栖",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b96a",
+  "box": "snapshot",
+  "jp": "後藤　理奈",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21b98a",
+  "box": "snapshot",
+  "jp": "後藤理奈",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bb4b",
+  "box": "snapshot",
+  "jp": "咲　詩織",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bb6b",
+  "box": "snapshot",
+  "jp": "咲詩織",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bd2c",
+  "box": "snapshot",
+  "jp": "内村　知佳",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bd4c",
+  "box": "snapshot",
+  "jp": "内村知佳",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bf0d",
+  "box": "snapshot",
+  "jp": "美星　葵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21bf2d",
+  "box": "snapshot",
+  "jp": "美星葵",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c0ee",
+  "box": "snapshot",
+  "jp": "アレクサンドル・バグラチオン",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c10e",
+  "box": "snapshot",
+  "jp": "アレク",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c2cf",
+  "box": "snapshot",
+  "jp": "エシュロン",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c2ef",
+  "box": "snapshot",
+  "jp": "エシュロン",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c4b0",
+  "box": "snapshot",
+  "jp": "ヘルモード",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c4d0",
+  "box": "snapshot",
+  "jp": "ヘルモード",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c691",
+  "box": "snapshot",
+  "jp": "ロキ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c6b1",
+  "box": "snapshot",
+  "jp": "ロキ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c872",
+  "box": "snapshot",
+  "jp": "石井　直也",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21c892",
+  "box": "snapshot",
+  "jp": "石井直也",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ca53",
+  "box": "snapshot",
+  "jp": "太田　博",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ca73",
+  "box": "snapshot",
+  "jp": "太田博",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21cc34",
+  "box": "snapshot",
+  "jp": "土方　歳雪",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21cc54",
+  "box": "snapshot",
+  "jp": "土方歳雪",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ce15",
+  "box": "snapshot",
+  "jp": "沖田　総二",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ce35",
+  "box": "snapshot",
+  "jp": "沖田総二",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21cff6",
+  "box": "snapshot",
+  "jp": "グリ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d016",
+  "box": "snapshot",
+  "jp": "グリ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d1d7",
+  "box": "snapshot",
+  "jp": "グラ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d1f7",
+  "box": "snapshot",
+  "jp": "グラ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d3b8",
+  "box": "snapshot",
+  "jp": "アレクの部下1号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d3d8",
+  "box": "snapshot",
+  "jp": "アレクの部下1号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d599",
+  "box": "snapshot",
+  "jp": "アレクの部下2号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d5b9",
+  "box": "snapshot",
+  "jp": "アレクの部下2号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d77a",
+  "box": "snapshot",
+  "jp": "アレクの部下3号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d79a",
+  "box": "snapshot",
+  "jp": "アレクの部下3号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d95b",
+  "box": "snapshot",
+  "jp": "アレクの部下4号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21d97b",
+  "box": "snapshot",
+  "jp": "アレクの部下4号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21db3c",
+  "box": "snapshot",
+  "jp": "アレクの部下5号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21db5c",
+  "box": "snapshot",
+  "jp": "アレクの部下5号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21dd1d",
+  "box": "snapshot",
+  "jp": "アレクの部下6号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21dd3d",
+  "box": "snapshot",
+  "jp": "アレクの部下6号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21defe",
+  "box": "snapshot",
+  "jp": "アレクの部下7号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21df1e",
+  "box": "snapshot",
+  "jp": "アレクの部下7号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e0df",
+  "box": "snapshot",
+  "jp": "アレクの部下8号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e0ff",
+  "box": "snapshot",
+  "jp": "アレクの部下8号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e2c0",
+  "box": "snapshot",
+  "jp": "アレクの部下9号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e2e0",
+  "box": "snapshot",
+  "jp": "アレクの部下9号",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e4a1",
+  "box": "snapshot",
+  "jp": "アレクの部下10号",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e4c1",
+  "box": "snapshot",
+  "jp": "アレクの部下10号",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e682",
+  "box": "snapshot",
+  "jp": "さとう",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e6a2",
+  "box": "snapshot",
+  "jp": "さとう",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e863",
+  "box": "snapshot",
+  "jp": "たなか",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21e883",
+  "box": "snapshot",
+  "jp": "たなか",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ea44",
+  "box": "snapshot",
+  "jp": "鈴木",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ea64",
+  "box": "snapshot",
+  "jp": "鈴木",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ec25",
+  "box": "snapshot",
+  "jp": "近藤　巌",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ec45",
+  "box": "snapshot",
+  "jp": "近藤巌",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ee06",
+  "box": "snapshot",
+  "jp": "芹沢　コウ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ee26",
+  "box": "snapshot",
+  "jp": "芹沢コウ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21efe7",
+  "box": "snapshot",
+  "jp": "長倉　新八",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f007",
+  "box": "snapshot",
+  "jp": "長倉新八",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f1c8",
+  "box": "snapshot",
+  "jp": "斎藤　進",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f1e8",
+  "box": "snapshot",
+  "jp": "斎藤進",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f3a9",
+  "box": "snapshot",
+  "jp": "梅原　忠司",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f3c9",
+  "box": "snapshot",
+  "jp": "梅原忠司",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f58a",
+  "box": "snapshot",
+  "jp": "武田　勘吉",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f5aa",
+  "box": "snapshot",
+  "jp": "武田勘吉",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f76b",
+  "box": "snapshot",
+  "jp": "井上　次郎",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f78b",
+  "box": "snapshot",
+  "jp": "井上次郎",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f94c",
+  "box": "snapshot",
+  "jp": "山　三十郎",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21f96c",
+  "box": "snapshot",
+  "jp": "山三十郎",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21fb2d",
+  "box": "snapshot",
+  "jp": "藤堂　平治",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21fb4d",
+  "box": "snapshot",
+  "jp": "藤堂平治",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21fd0e",
+  "box": "snapshot",
+  "jp": "田原　佐之助",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21fd2e",
+  "box": "snapshot",
+  "jp": "田原佐之助",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21feef",
+  "box": "snapshot",
+  "jp": "伊藤　光一",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:21ff0f",
+  "box": "snapshot",
+  "jp": "伊藤光一",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2200d0",
+  "box": "snapshot",
+  "jp": "山南　啓太",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2200f0",
+  "box": "snapshot",
+  "jp": "山南啓太",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2202b1",
+  "box": "snapshot",
+  "jp": "大石　さくら",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2202d1",
+  "box": "snapshot",
+  "jp": "大石さくら",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220492",
+  "box": "snapshot",
+  "jp": "吉良　雪風",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2204b2",
+  "box": "snapshot",
+  "jp": "吉良雪風",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220673",
+  "box": "snapshot",
+  "jp": "レイザーズエッジ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220693",
+  "box": "snapshot",
+  "jp": "ﾚｲｻﾞｰｽﾞｴｯｼﾞ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220854",
+  "box": "snapshot",
+  "jp": "木葉　楓",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220874",
+  "box": "snapshot",
+  "jp": "木葉楓",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220a35",
+  "box": "snapshot",
+  "jp": "木葉　紅葉",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220a55",
+  "box": "snapshot",
+  "jp": "木葉紅葉",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220c16",
+  "box": "snapshot",
+  "jp": "牟田口",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:220c36",
+  "box": "snapshot",
+  "jp": "牟田口",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2211b9",
+  "box": "snapshot",
+  "jp": "伊東美緒",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2211d9",
+  "box": "snapshot",
+  "jp": "伊東美緒",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22139a",
+  "box": "snapshot",
+  "jp": "てぃ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2213ba",
+  "box": "snapshot",
+  "jp": "てぃ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22157b",
+  "box": "snapshot",
+  "jp": "ブランシュ・ルクレール",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22159b",
+  "box": "snapshot",
+  "jp": "ソフィア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22175c",
+  "box": "snapshot",
+  "jp": "ソフィア・ベルツェリウス",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22177c",
+  "box": "snapshot",
+  "jp": "ソフィア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22159b"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22193d",
+  "box": "snapshot",
+  "jp": "ルネ・フォルトゥナ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22195d",
+  "box": "snapshot",
+  "jp": "ルネ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:221b1e",
+  "box": "snapshot",
+  "jp": "リディア・マレンコフ（母国復興）",
+  "en": "",
+  "max": 32,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:221b3e",
+  "box": "snapshot",
+  "jp": "リディア",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2179a8"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:222fc9",
+  "box": "snapshot",
+  "jp": "ジャン",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:222fe9",
+  "box": "snapshot",
+  "jp": "ジャン",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2231aa",
+  "box": "snapshot",
+  "jp": "イルマ",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2231ca",
+  "box": "snapshot",
+  "jp": "イルマ",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22338b",
+  "box": "snapshot",
+  "jp": "ネリー",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2233ab",
+  "box": "snapshot",
+  "jp": "ネリー",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22ed8e",
+  "box": "snapshot",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22edae",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22ef6f",
+  "box": "snapshot",
+  "jp": "母国復興戦線兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22ef8f",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22edae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f150",
+  "box": "snapshot",
+  "jp": "所属不明機",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f170",
+  "box": "snapshot",
+  "jp": "白人青年（20代）",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f331",
+  "box": "snapshot",
+  "jp": "シェンノート部隊",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f351",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22edae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f512",
+  "box": "snapshot",
+  "jp": "日防部隊",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f532",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22edae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f6f3",
+  "box": "snapshot",
+  "jp": "日本連邦",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f713",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22edae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f8d4",
+  "box": "snapshot",
+  "jp": "日本連邦",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22f6f3"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22f8f4",
+  "box": "snapshot",
+  "jp": "アジア青年（20代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22edae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fab5",
+  "box": "snapshot",
+  "jp": "日本連邦",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22f6f3"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fad5",
+  "box": "snapshot",
+  "jp": "アジア壮年（40代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fc96",
+  "box": "snapshot",
+  "jp": "シェンノート部隊",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22f331"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fcb6",
+  "box": "snapshot",
+  "jp": "アジア老年（60代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fe77",
+  "box": "snapshot",
+  "jp": "シェンノート部隊",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22f331"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:22fe97",
+  "box": "snapshot",
+  "jp": "アジア壮年（40代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22fad5"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:230058",
+  "box": "snapshot",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22ed8e"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:230078",
+  "box": "snapshot",
+  "jp": "アジア老年（60代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22fcb6"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:230239",
+  "box": "snapshot",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22ed8e"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:230259",
+  "box": "snapshot",
+  "jp": "アジア壮年（40代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22fad5"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23041a",
+  "box": "snapshot",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22ed8e"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23043a",
+  "box": "snapshot",
+  "jp": "アジア老年（60代",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22fcb6"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2305fb",
+  "box": "snapshot",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:22ed8e"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23061b",
+  "box": "snapshot",
+  "jp": "中東青年（20代）",
+  "en": "",
+  "max": 16,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:231141",
+  "box": "snapshot",
+  "jp": "指揮官",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:231322",
+  "box": "snapshot",
+  "jp": "西沢少将",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23240b",
+  "box": "snapshot",
+  "jp": "下士官",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23242b",
+  "box": "snapshot",
+  "jp": "下士官",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2325ec",
+  "box": "snapshot",
+  "jp": "士官",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:23260c",
+  "box": "snapshot",
+  "jp": "士官",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2327cd",
+  "box": "snapshot",
+  "jp": "古参兵",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2327ed",
+  "box": "snapshot",
+  "jp": "古参兵",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2329ae",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2329ce",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232b8f",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232baf",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232d70",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232d90",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232f51",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:232f71",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:233132",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:233152",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:233313",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:233333",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2334f4",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:233514",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2336d5",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2336f5",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2338b6",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 31,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ae"
+ },
+ {
+  "id": "DATA/SYS/ICNOIRTPS.DAT:2338d6",
+  "box": "snapshot",
+  "jp": "兵士",
+  "en": "",
+  "max": 15,
+  "status": "data",
+  "notes": "",
+  "ref": "DATA/SYS/ICNOIRTPS.DAT:2329ce"
+ }
+]

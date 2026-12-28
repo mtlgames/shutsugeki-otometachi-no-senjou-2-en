@@ -1,0 +1,882 @@
+[
+ {
+  "id": "MAP/MAP712.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』NSドイツの首都の占領\r\n\r\n『敗北条件』ブリギットが撃破される",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP711.OTM:1a6"
+ },
+ {
+  "id": "MAP/MAP712.OTM:4033",
+  "box": "scenario",
+  "jp": "ついに本性を表したブラム、奴の企みをくじくためにも\r\nこの戦いは負けることができない。この戦いが終われば\r\n彼女は開放されるはずだ……",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:423d",
+  "box": "map_title",
+  "jp": "最終決戦！！　ラストダンスは君と",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP712.OTM:43b9",
+  "box": "army",
+  "jp": "NSドイツ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP611.OTM:43b9"
+ },
+ {
+  "id": "MAP/MAP712.OTM:4505",
+  "box": "army",
+  "jp": "NSスウェーデン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:4651",
+  "box": "army",
+  "jp": "ﾜﾙｼｬﾜ方面配備隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:479d",
+  "box": "army",
+  "jp": "SCC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:479d"
+ },
+ {
+  "id": "MAP/MAP712.OTM:48e9",
+  "box": "army",
+  "jp": "アームテック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP712.OTM:4a35",
+  "box": "army",
+  "jp": "NSウクライナ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP712.OTM:4b81",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ad01",
+  "box": "map_marker",
+  "jp": "勝利目標",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1ad01"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ad27",
+  "box": "unit",
+  "jp": "司令部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1adc9",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ae6b",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1af0d",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1afaf",
+  "box": "unit",
+  "jp": "Sb39 グライフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1e75f"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b051",
+  "box": "unit",
+  "jp": "Sb39 グライフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1e75f"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b0f3",
+  "box": "unit",
+  "jp": "Sb39 グライフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1e75f"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b195",
+  "box": "unit",
+  "jp": "Sb39 グライフ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1e75f"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b237",
+  "box": "unit",
+  "jp": "トルナードIDS",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP410.OTM:1c8da"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b2d9",
+  "box": "unit",
+  "jp": "Xa7 パンターブット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:1ba4c"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b37b",
+  "box": "unit",
+  "jp": "Xa22",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP511.OTM:1c5d5"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b41d",
+  "box": "unit",
+  "jp": "Xa16",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1bf81"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b4bf",
+  "box": "unit",
+  "jp": "トルナードECR",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:1baee"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b561",
+  "box": "unit",
+  "jp": "トルナードECR",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:1baee"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b603",
+  "box": "unit",
+  "jp": "PAH-2 ティーガー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP511.OTM:1c85d"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b6a5",
+  "box": "unit",
+  "jp": "PAH-2 ティーガー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP511.OTM:1c85d"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b747",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b7e9",
+  "box": "unit",
+  "jp": "補給車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b195"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b88b",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b92d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1b9cf",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ba71",
+  "box": "unit",
+  "jp": "Xa22",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP511.OTM:1c5d5"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bb13",
+  "box": "unit",
+  "jp": "DC-8 SARIG",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:1c796"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bbb5",
+  "box": "unit",
+  "jp": "Sb340",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP420.OTM:1b0f3"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bc57",
+  "box": "unit",
+  "jp": "A-109 ヒルンド",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP410.OTM:1b0ce"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bcf9",
+  "box": "unit",
+  "jp": "ARS1B",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP711.OTM:1bf81"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bd9b",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1be3d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bedf",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1bf81",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c023",
+  "box": "unit",
+  "jp": "トルナードECR",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP612.OTM:1baee"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c0c5",
+  "box": "unit",
+  "jp": "レーヴェ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP410.OTM:1cd48"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c167",
+  "box": "unit",
+  "jp": "プーマ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP611.OTM:1cccb"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c209",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c2ab",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c34d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c3ef",
+  "box": "unit",
+  "jp": "F-16I スファ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1b908"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c491",
+  "box": "unit",
+  "jp": "F-15I ラーム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c533",
+  "box": "unit",
+  "jp": "F-15I ラーム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP712.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c5d5",
+  "box": "unit",
+  "jp": "Xa16",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1bf81"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c677",
+  "box": "unit",
+  "jp": "メルカバⅣ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP512.OTM:1bcd4"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c719",
+  "box": "unit",
+  "jp": "ゲパルト",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e188"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c7bb",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c85d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c8ff",
+  "box": "unit",
+  "jp": "F-15SE サイレントイーグル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d43e"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1c9a1",
+  "box": "unit",
+  "jp": "F-15SE サイレントイーグル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1d43e"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ca43",
+  "box": "unit",
+  "jp": "F-35B ライトニングⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cae5",
+  "box": "unit",
+  "jp": "EA-18G グラウラー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP410.OTM:1beba"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cb87",
+  "box": "unit",
+  "jp": "九六式装輪装甲車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cc29",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cccb",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cd6d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ce0f",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ceb1",
+  "box": "unit",
+  "jp": "Ef2000 タイフン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1ddbc"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cf53",
+  "box": "unit",
+  "jp": "ギブリAMX",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1de5e"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1cff5",
+  "box": "unit",
+  "jp": "Br50A",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d097",
+  "box": "unit",
+  "jp": "T-96",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d139",
+  "box": "unit",
+  "jp": "T-96",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP712.OTM:1d097"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d1db",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d27d",
+  "box": "unit",
+  "jp": "特殊部隊",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1c491"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d31f",
+  "box": "unit",
+  "jp": "F-4 ファントムⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP512.OTM:1d39c"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d3c1",
+  "box": "unit",
+  "jp": "F-4 ファントムⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP512.OTM:1d39c"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d463",
+  "box": "unit",
+  "jp": "F-4 ファントムⅡ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP512.OTM:1d39c"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d505",
+  "box": "unit",
+  "jp": "AH-1 コブラ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1ae46"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d5a7",
+  "box": "unit",
+  "jp": "トラック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP310.OTM:1c3ef"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d649",
+  "box": "unit",
+  "jp": "八七式偵察警戒車",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d6eb",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d78d",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d82f",
+  "box": "unit",
+  "jp": "歩兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1b212"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1d8d0",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1e2b6",
+  "box": "production",
+  "jp": "NSﾄﾞｲﾂ7",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:2836a"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1ec9c",
+  "box": "production",
+  "jp": "NSｽｳｪｰﾃﾞﾝ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:6ce6"
+ },
+ {
+  "id": "MAP/MAP712.OTM:1f682",
+  "box": "production",
+  "jp": "NSﾄﾞｲﾂ7",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:2836a"
+ },
+ {
+  "id": "MAP/MAP712.OTM:20068",
+  "box": "production",
+  "jp": "SCC7",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:1f8d6"
+ },
+ {
+  "id": "MAP/MAP712.OTM:20a4e",
+  "box": "production",
+  "jp": "ｱｰﾑﾃｯｸ7",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:29736"
+ },
+ {
+  "id": "MAP/MAP712.OTM:21434",
+  "box": "production",
+  "jp": "NSｳｸﾗｲﾅ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:454e"
+ },
+ {
+  "id": "MAP/MAP712.OTM:21e1a",
+  "box": "production",
+  "jp": "SAGE本部",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:15090"
+ }
+]

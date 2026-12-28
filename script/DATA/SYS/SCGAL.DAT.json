@@ -1,0 +1,678 @@
+[
+ {
+  "id": "DATA/SYS/SCGAL.DAT:28",
+  "box": "gallery_title",
+  "jp": "手厚い歓迎",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:7c",
+  "box": "gallery_title",
+  "jp": "道の始まり",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:d0",
+  "box": "gallery_title",
+  "jp": "推参、母国復興戦線！",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:124",
+  "box": "gallery_title",
+  "jp": "大胆不敵、アレクサンドル・バグラチオン",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:178",
+  "box": "gallery_title",
+  "jp": "進発！ブリギット！",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1cc",
+  "box": "gallery_title",
+  "jp": "國違えども通じるは志",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:220",
+  "box": "gallery_title",
+  "jp": "自由都市ドバイ",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:274",
+  "box": "gallery_title",
+  "jp": "重なる困惑",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:2c8",
+  "box": "gallery_title",
+  "jp": "復興作業と見つけた背中",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:31c",
+  "box": "gallery_title",
+  "jp": "掴んだ尻尾",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:370",
+  "box": "gallery_title",
+  "jp": "エチオピア解放作戦",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:3c4",
+  "box": "gallery_title",
+  "jp": "解放宣言",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:418",
+  "box": "gallery_title",
+  "jp": "乙女会談",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:46c",
+  "box": "gallery_title",
+  "jp": "隊長たるもの",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:4c0",
+  "box": "gallery_title",
+  "jp": "発見",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:514",
+  "box": "gallery_title",
+  "jp": "今、誰を思う",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:568",
+  "box": "gallery_title",
+  "jp": "熱砂への転戦",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:5bc",
+  "box": "gallery_title",
+  "jp": "衝報",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:610",
+  "box": "gallery_title",
+  "jp": "信頼か打算か",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:664",
+  "box": "gallery_title",
+  "jp": "仇友貫く銀弾",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:6b8",
+  "box": "gallery_title",
+  "jp": "雨の中の予感",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:70c",
+  "box": "gallery_title",
+  "jp": "守るべき義務と守りたい義務",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:760",
+  "box": "gallery_title",
+  "jp": "お弁当と花嫁修業",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:7b4",
+  "box": "gallery_title",
+  "jp": "錯綜せし真実",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:808",
+  "box": "gallery_title",
+  "jp": "動乱迫る中で",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:85c",
+  "box": "gallery_title",
+  "jp": "錯綜せし真実",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SYS/SCGAL.DAT:7b4"
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:8b0",
+  "box": "gallery_title",
+  "jp": "選択",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:904",
+  "box": "gallery_title",
+  "jp": "復帰",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:958",
+  "box": "gallery_title",
+  "jp": "厄介な任務",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:9ac",
+  "box": "gallery_title",
+  "jp": "意外な敵と意外な休み",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:a00",
+  "box": "gallery_title",
+  "jp": "放たれた禁忌の矢",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:a54",
+  "box": "gallery_title",
+  "jp": "暗躍",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:aa8",
+  "box": "gallery_title",
+  "jp": "ハンニバルの道",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:afc",
+  "box": "gallery_title",
+  "jp": "解放の涙",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:b50",
+  "box": "gallery_title",
+  "jp": "語れぬ真実",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:ba4",
+  "box": "gallery_title",
+  "jp": "蒼穹の再会",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:bf8",
+  "box": "gallery_title",
+  "jp": "変わらぬ思い",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:c4c",
+  "box": "gallery_title",
+  "jp": "悲しみの連鎖の終わり",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:ca0",
+  "box": "gallery_title",
+  "jp": "悲劇を止めろ！",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:cf4",
+  "box": "gallery_title",
+  "jp": "チェックメイト",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:d48",
+  "box": "gallery_title",
+  "jp": "アームテック第1話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:d9c",
+  "box": "gallery_title",
+  "jp": "アームテック第2話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:df0",
+  "box": "gallery_title",
+  "jp": "アームテック第3話前編",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:e44",
+  "box": "gallery_title",
+  "jp": "アームテック第3話後編",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:e98",
+  "box": "gallery_title",
+  "jp": "母国復興戦線第1話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:eec",
+  "box": "gallery_title",
+  "jp": "母国復興戦線第2話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:f40",
+  "box": "gallery_title",
+  "jp": "母国復興戦線第3話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:f94",
+  "box": "gallery_title",
+  "jp": "三姉妹第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:fe8",
+  "box": "gallery_title",
+  "jp": "三姉妹第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:103c",
+  "box": "gallery_title",
+  "jp": "三姉妹第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1090",
+  "box": "gallery_title",
+  "jp": "学美第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:10e4",
+  "box": "gallery_title",
+  "jp": "学美第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1138",
+  "box": "gallery_title",
+  "jp": "学美第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:118c",
+  "box": "gallery_title",
+  "jp": "SAGE第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:11e0",
+  "box": "gallery_title",
+  "jp": "SAGE第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1234",
+  "box": "gallery_title",
+  "jp": "SAGE第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1288",
+  "box": "gallery_title",
+  "jp": "SCC第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:12dc",
+  "box": "gallery_title",
+  "jp": "SCC第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1330",
+  "box": "gallery_title",
+  "jp": "SCC第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1384",
+  "box": "gallery_title",
+  "jp": "昌子第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:13d8",
+  "box": "gallery_title",
+  "jp": "昌子第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:142c",
+  "box": "gallery_title",
+  "jp": "昌子第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1480",
+  "box": "gallery_title",
+  "jp": "ツカサ第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:14d4",
+  "box": "gallery_title",
+  "jp": "ツカサ第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1528",
+  "box": "gallery_title",
+  "jp": "ツカサ第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:157c",
+  "box": "gallery_title",
+  "jp": "UNION第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:15d0",
+  "box": "gallery_title",
+  "jp": "UNION第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1624",
+  "box": "gallery_title",
+  "jp": "UNION第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1678",
+  "box": "gallery_title",
+  "jp": "ホワイトウォーター第1話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:16cc",
+  "box": "gallery_title",
+  "jp": "ホワイトウォーター第2話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1720",
+  "box": "gallery_title",
+  "jp": "ホワイトウォーター第3話前編",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1774",
+  "box": "gallery_title",
+  "jp": "ホワイトウォーター第3話後編",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:17c8",
+  "box": "gallery_title",
+  "jp": "優第１話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:181c",
+  "box": "gallery_title",
+  "jp": "優第２話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SYS/SCGAL.DAT:1870",
+  "box": "gallery_title",
+  "jp": "優第３話",
+  "en": "",
+  "max": 43,
+  "status": "new",
+  "notes": ""
+ }
+]

@@ -1,0 +1,5809 @@
+[
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2",
+  "box": "part",
+  "jp": "パーツ0",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:63",
+  "box": "compatible",
+  "jp": "あいうえお",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e3",
+  "box": "part_help",
+  "jp": "あいうえお",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:165",
+  "box": "part",
+  "jp": "新型航空エンジン+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1c6",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:246",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2c8",
+  "box": "part",
+  "jp": "新型航空エンジン+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:329",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3a9",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:42b",
+  "box": "part",
+  "jp": "新型航空エンジン+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:48c",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:50c",
+  "box": "part_help",
+  "jp": "通常移動+3 高速移動+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:58e",
+  "box": "part",
+  "jp": "アフターバーナー+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5ef",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:66f",
+  "box": "part_help",
+  "jp": "高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6f1",
+  "box": "part",
+  "jp": "アフターバーナー+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:752",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7d2",
+  "box": "part_help",
+  "jp": "高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:854",
+  "box": "part",
+  "jp": "アフターバーナー+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8b5",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:935",
+  "box": "part_help",
+  "jp": "高速移動+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9b7",
+  "box": "part",
+  "jp": "ヘリ用エンジン新型+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a18",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a98",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:246"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b1a",
+  "box": "part",
+  "jp": "ヘリ用エンジン新型+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b7b",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bfb",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3a9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c7d",
+  "box": "part",
+  "jp": "車両エンジン改良+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cde",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d5e",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:246"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:de0",
+  "box": "part",
+  "jp": "車両エンジン改良+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e41",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ec1",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3a9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f43",
+  "box": "part",
+  "jp": "車両エンジン改良+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fa4",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1024",
+  "box": "part_help",
+  "jp": "通常移動+3 高速移動+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10a6",
+  "box": "part",
+  "jp": "電子制御スロットル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1107",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1187",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1 燃料+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1209",
+  "box": "part",
+  "jp": "軽量化装備+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:126a",
+  "box": "compatible",
+  "jp": "歩兵/工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12ea",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1 [避]装甲+3 非装甲+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:136c",
+  "box": "part",
+  "jp": "軽量化装備+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13cd",
+  "box": "compatible",
+  "jp": "歩兵/工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:126a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:144d",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2 [避]装甲+6 非装甲+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14cf",
+  "box": "part",
+  "jp": "軽量化装備+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1530",
+  "box": "compatible",
+  "jp": "歩兵/工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:126a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15b0",
+  "box": "part_help",
+  "jp": "通常移動+3 高速移動+3 [避]装甲+9 非装甲+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1632",
+  "box": "part",
+  "jp": "小型特殊重機+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1693",
+  "box": "compatible",
+  "jp": "工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1713",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1 [避]装甲+3 非装甲+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:12ea"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1795",
+  "box": "part",
+  "jp": "小型特殊重機+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:17f6",
+  "box": "compatible",
+  "jp": "工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1693"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1876",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2 [避]装甲+6 非装甲+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:144d"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:18f8",
+  "box": "part",
+  "jp": "新型スクリュー+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1959",
+  "box": "compatible",
+  "jp": "全海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:19d9",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:246"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1a5b",
+  "box": "part",
+  "jp": "新型スクリュー+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1abc",
+  "box": "compatible",
+  "jp": "全海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1959"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1b3c",
+  "box": "part_help",
+  "jp": "通常移動+2 高速移動+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3a9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1bbe",
+  "box": "part",
+  "jp": "機上レーダー強化型+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1c1f",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1c9f",
+  "box": "part_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1d21",
+  "box": "part",
+  "jp": "機上レーダー強化型+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1d82",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1e02",
+  "box": "part_help",
+  "jp": "[索]高空+2 低空+2 地上+2 海上+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1e84",
+  "box": "part",
+  "jp": "新型集積回路 光ＬＳＩ+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1ee5",
+  "box": "compatible",
+  "jp": "電子戦機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1f65",
+  "box": "part_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1 [命]高空+5 低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1fe7",
+  "box": "part",
+  "jp": "新型集積回路 光ＬＳＩ+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2048",
+  "box": "compatible",
+  "jp": "電子戦機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1ee5"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:20c8",
+  "box": "part_help",
+  "jp": "[索]高空+2 低空+2 地上+2 海上+2 [命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:214a",
+  "box": "part",
+  "jp": "新型集積回路 光ＬＳＩ+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:21ab",
+  "box": "compatible",
+  "jp": "電子戦機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1ee5"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:222b",
+  "box": "part_help",
+  "jp": "[索]高空+3 低空+3 地上+3 海上+3 [命]高空+15 低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:22ad",
+  "box": "part",
+  "jp": "ヘリ用暗視装置改良+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:230e",
+  "box": "compatible",
+  "jp": "攻撃ヘリ/偵察ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:238e",
+  "box": "part_help",
+  "jp": "[索]低空+1 地上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2410",
+  "box": "part",
+  "jp": "ヘリ用暗視装置改良+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2471",
+  "box": "compatible",
+  "jp": "攻撃ヘリ/偵察ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:230e"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:24f1",
+  "box": "part_help",
+  "jp": "[索]低空+2 地上+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2573",
+  "box": "part",
+  "jp": "車載暗視装置の改良+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:25d4",
+  "box": "compatible",
+  "jp": "戦車/戦駆",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2654",
+  "box": "part_help",
+  "jp": "[索]地上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:26d6",
+  "box": "part",
+  "jp": "車載暗視装置の改良+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2737",
+  "box": "compatible",
+  "jp": "戦車/戦駆",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:25d4"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:27b7",
+  "box": "part_help",
+  "jp": "[索]地上+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2839",
+  "box": "part",
+  "jp": "分光波動レーダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:289a",
+  "box": "compatible",
+  "jp": "レーダー車両",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:291a",
+  "box": "part_help",
+  "jp": "隠蔽ランク-3 [索]高空+3 低空+3 [特]ステルス無効化",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:299c",
+  "box": "part",
+  "jp": "ｆｓレーザー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:29fd",
+  "box": "compatible",
+  "jp": "レーダー車両",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:289a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2a7d",
+  "box": "part_help",
+  "jp": "[索]高空+2 低空+2 地上+2 海上+2 海中+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2aff",
+  "box": "part",
+  "jp": "偵察員の増員",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2b60",
+  "box": "compatible",
+  "jp": "偵察車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2be0",
+  "box": "part_help",
+  "jp": "[索]高空+3 低空+3 地上+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2c62",
+  "box": "part",
+  "jp": "レーダー強化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2cc3",
+  "box": "compatible",
+  "jp": "全対空系の兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2d43",
+  "box": "part_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1 海中+1 [特] ステルス無効化",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2dc5",
+  "box": "part",
+  "jp": "超強力懐中電灯",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2e26",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2ea6",
+  "box": "part_help",
+  "jp": "[索]地上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2654"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2f28",
+  "box": "part",
+  "jp": "新型レーダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:2f89",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3009",
+  "box": "part_help",
+  "jp": "[索]海上+1 海中+1 [特]ステルス・潜水無効化",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:308b",
+  "box": "part",
+  "jp": "大型増槽",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:30ec",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:316c",
+  "box": "part_help",
+  "jp": "通常移動-1 高速移動-1 燃料+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:31ee",
+  "box": "part",
+  "jp": "燃料タンクの拡張",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:324f",
+  "box": "compatible",
+  "jp": "給油機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:32cf",
+  "box": "part_help",
+  "jp": "弾薬+5 燃料+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3351",
+  "box": "part",
+  "jp": "コンフォーマルタンク",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:33b2",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3432",
+  "box": "part_help",
+  "jp": "燃料+30",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:34b4",
+  "box": "part",
+  "jp": "ヘリ用増槽+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3515",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3595",
+  "box": "part_help",
+  "jp": "燃料+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3617",
+  "box": "part",
+  "jp": "ヘリ用増槽+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3678",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:36f8",
+  "box": "part_help",
+  "jp": "燃料+20",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:377a",
+  "box": "part",
+  "jp": "追加燃料タンク+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:37db",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:385b",
+  "box": "part_help",
+  "jp": "燃料+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3595"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:38dd",
+  "box": "part",
+  "jp": "追加燃料タンク+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:393e",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:39be",
+  "box": "part_help",
+  "jp": "燃料+20",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:36f8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3a40",
+  "box": "part",
+  "jp": "携帯食料",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3aa1",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3b21",
+  "box": "part_help",
+  "jp": "燃料+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3595"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3ba3",
+  "box": "part",
+  "jp": "燃料消費の効率化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3c04",
+  "box": "compatible",
+  "jp": "全海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1959"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3c84",
+  "box": "part_help",
+  "jp": "燃料+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3595"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3d06",
+  "box": "part",
+  "jp": "空戦支援システム+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3d67",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3de7",
+  "box": "part_help",
+  "jp": "火力+1 [命]高空+5 低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3e69",
+  "box": "part",
+  "jp": "空戦支援システム+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3eca",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3f4a",
+  "box": "part_help",
+  "jp": "火力+2 [命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:3fcc",
+  "box": "part",
+  "jp": "空戦支援システム+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:402d",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:40ad",
+  "box": "part_help",
+  "jp": "火力+3 [命]高空+15 低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:412f",
+  "box": "part",
+  "jp": "対地攻撃支援機構+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4190",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4210",
+  "box": "part_help",
+  "jp": "火力+1 [命]装甲+5 非装甲+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4292",
+  "box": "part",
+  "jp": "対地攻撃支援機構+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:42f3",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4373",
+  "box": "part_help",
+  "jp": "火力+2 [命]装甲+10 非装甲+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:43f5",
+  "box": "part",
+  "jp": "対地攻撃支援機構+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4456",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:44d6",
+  "box": "part_help",
+  "jp": "火力+3 [命]装甲+15 非装甲+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4558",
+  "box": "part",
+  "jp": "改良型ATM+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:45b9",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4639",
+  "box": "part_help",
+  "jp": "火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:46bb",
+  "box": "part",
+  "jp": "改良型ATM+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:471c",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:479c",
+  "box": "part_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:481e",
+  "box": "part",
+  "jp": "改良型ATM+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:487f",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:48ff",
+  "box": "part_help",
+  "jp": "火力+3 [命]装甲+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4981",
+  "box": "part",
+  "jp": "機銃の増設+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:49e2",
+  "box": "compatible",
+  "jp": "輸ヘリ/偵ヘリ/兵輸/歩車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4a62",
+  "box": "part_help",
+  "jp": "火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4639"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4ae4",
+  "box": "part",
+  "jp": "機銃の増設+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4b45",
+  "box": "compatible",
+  "jp": "輸ヘリ/偵ヘリ/兵輸/歩車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:49e2"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4bc5",
+  "box": "part_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:479c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4c47",
+  "box": "part",
+  "jp": "弾薬の改良+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4ca8",
+  "box": "compatible",
+  "jp": "自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4d28",
+  "box": "part_help",
+  "jp": "火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4639"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4daa",
+  "box": "part",
+  "jp": "弾薬の改良+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4e0b",
+  "box": "compatible",
+  "jp": "自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4ca8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4e8b",
+  "box": "part_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:479c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4f0d",
+  "box": "part",
+  "jp": "弾薬の改良+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4f6e",
+  "box": "compatible",
+  "jp": "自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4ca8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:4fee",
+  "box": "part_help",
+  "jp": "火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5070",
+  "box": "part",
+  "jp": "新型弾頭+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:50d1",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5151",
+  "box": "part_help",
+  "jp": "火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4639"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:51d3",
+  "box": "part",
+  "jp": "新型弾頭+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5234",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:52b4",
+  "box": "part_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:479c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5336",
+  "box": "part",
+  "jp": "ティガーシベン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5397",
+  "box": "compatible",
+  "jp": "歩兵・工作部隊以外の全兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5417",
+  "box": "part_help",
+  "jp": "耐久度+5 火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5499",
+  "box": "part",
+  "jp": "空力特性の向上+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:54fa",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:557a",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:55fc",
+  "box": "part",
+  "jp": "空力特性の向上+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:565d",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:56dd",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:575f",
+  "box": "part",
+  "jp": "空力特性の向上+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:57c0",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5840",
+  "box": "part_help",
+  "jp": "[避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:58c2",
+  "box": "part",
+  "jp": "新型対艦防御ECM+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5923",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:59a3",
+  "box": "part_help",
+  "jp": "[避]海上+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5a25",
+  "box": "part",
+  "jp": "新型対艦防御ECM+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5a86",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5b06",
+  "box": "part_help",
+  "jp": "[避]海上+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5b88",
+  "box": "part",
+  "jp": "対地用ECMの強化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5be9",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5c69",
+  "box": "part_help",
+  "jp": "[避]装甲+3 非装甲+3 海上+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5ceb",
+  "box": "part",
+  "jp": "対地用ECMの強化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5d4c",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5dcc",
+  "box": "part_help",
+  "jp": "[避]装甲+6 非装甲+6 海上+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5e4e",
+  "box": "part",
+  "jp": "対地用ECMの強化+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5eaf",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5f2f",
+  "box": "part_help",
+  "jp": "[避]装甲+9 非装甲+9 海上+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:5fb1",
+  "box": "part",
+  "jp": "自動回避システム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6012",
+  "box": "compatible",
+  "jp": "戦闘機/攻撃機/爆撃機/攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6092",
+  "box": "part_help",
+  "jp": "[特]自ターン時全回避率99%",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6114",
+  "box": "part",
+  "jp": "新型対空用ECM+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6175",
+  "box": "compatible",
+  "jp": "全高空・低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:61f5",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6277",
+  "box": "part",
+  "jp": "新型対空用ECM+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:62d8",
+  "box": "compatible",
+  "jp": "全高空・低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6175"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6358",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:63da",
+  "box": "part",
+  "jp": "新型対空用ECM+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:643b",
+  "box": "compatible",
+  "jp": "全高空・低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6175"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:64bb",
+  "box": "part_help",
+  "jp": "[避]高空+9 低空+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:653d",
+  "box": "part",
+  "jp": "ヘリ用新型内臓ECM",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:659e",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:661e",
+  "box": "part_help",
+  "jp": "[避]装甲+3 非装甲+3 海上+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5c69"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:66a0",
+  "box": "part",
+  "jp": "下部装甲版の増設+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6701",
+  "box": "compatible",
+  "jp": "輸送機/給油機/全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6781",
+  "box": "part_help",
+  "jp": "[避]装甲+3 非装甲+3 海上+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5c69"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6803",
+  "box": "part",
+  "jp": "下部装甲版の増設+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6864",
+  "box": "compatible",
+  "jp": "輸送機/給油機/全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6701"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:68e4",
+  "box": "part_help",
+  "jp": "[避]装甲+6 非装甲+6 海上+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5dcc"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6966",
+  "box": "part",
+  "jp": "下部装甲版の増設+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:69c7",
+  "box": "compatible",
+  "jp": "輸送機/給油機/全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6701"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6a47",
+  "box": "part_help",
+  "jp": "[避]装甲+9 非装甲+9 海上+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5f2f"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6ac9",
+  "box": "part",
+  "jp": "反応装甲+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6b2a",
+  "box": "compatible",
+  "jp": "歩兵以外の地上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6baa",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:557a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6c2c",
+  "box": "part",
+  "jp": "反応装甲+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6c8d",
+  "box": "compatible",
+  "jp": "歩兵以外の地上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6b2a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6d0d",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:56dd"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6d8f",
+  "box": "part",
+  "jp": "反応装甲+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6df0",
+  "box": "compatible",
+  "jp": "歩兵以外の地上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6b2a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6e70",
+  "box": "part_help",
+  "jp": "[避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5840"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6ef2",
+  "box": "part",
+  "jp": "車体の装甲化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6f53",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:6fd3",
+  "box": "part_help",
+  "jp": "装甲硬化 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7055",
+  "box": "part",
+  "jp": "車体の装甲化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:70b6",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7136",
+  "box": "part_help",
+  "jp": "装甲硬化 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:71b8",
+  "box": "part",
+  "jp": "車体の装甲化+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7219",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7299",
+  "box": "part_help",
+  "jp": "装甲硬化 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:731b",
+  "box": "part",
+  "jp": "限定ステルス機能",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:737c",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:73fc",
+  "box": "part_help",
+  "jp": "[特]自ターン時全回避率99%",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6092"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:747e",
+  "box": "part",
+  "jp": "新型ECM+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:74df",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:755f",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:61f5"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:75e1",
+  "box": "part",
+  "jp": "新型ECM+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7642",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:76c2",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6358"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7744",
+  "box": "part",
+  "jp": "強化型ECM",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:77a5",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7825",
+  "box": "part_help",
+  "jp": "[特]自ターン時全回避率99%",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6092"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:78a7",
+  "box": "part",
+  "jp": "対空ECMの向上+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7908",
+  "box": "compatible",
+  "jp": "輸艦/補給艦",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7988",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:61f5"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7a0a",
+  "box": "part",
+  "jp": "対空ECMの向上+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7a6b",
+  "box": "compatible",
+  "jp": "輸艦/補給艦",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:7908"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7aeb",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6358"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7b6d",
+  "box": "part",
+  "jp": "対空ECMの向上+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7bce",
+  "box": "compatible",
+  "jp": "輸艦/補給艦",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:7908"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7c4e",
+  "box": "part_help",
+  "jp": "[避]高空+9 低空+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:64bb"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7cd0",
+  "box": "part",
+  "jp": "新型デコイ+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7d31",
+  "box": "compatible",
+  "jp": "潜水",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7db1",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:557a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7e33",
+  "box": "part",
+  "jp": "新型デコイ+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7e94",
+  "box": "compatible",
+  "jp": "潜水",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:7d31"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7f14",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:56dd"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7f96",
+  "box": "part",
+  "jp": "新型爆弾+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:7ff7",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8077",
+  "box": "part_help",
+  "jp": "[命]装甲+5 非装甲+5 海上+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:80f9",
+  "box": "part",
+  "jp": "新型爆弾+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:815a",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:81da",
+  "box": "part_help",
+  "jp": "[命]装甲+10 非装甲+10 海上+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:825c",
+  "box": "part",
+  "jp": "新型爆弾+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:82bd",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:833d",
+  "box": "part_help",
+  "jp": "[命]装甲+15 非装甲+15 海上+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:83bf",
+  "box": "part",
+  "jp": "対空機関砲の増設+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8420",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:84a0",
+  "box": "part_help",
+  "jp": "[避]低空+3 [命]低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8522",
+  "box": "part",
+  "jp": "対空機関砲の増設+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8583",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8603",
+  "box": "part_help",
+  "jp": "[避]低空+6 [命]低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8685",
+  "box": "part",
+  "jp": "対空機関砲の増設+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:86e6",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8766",
+  "box": "part_help",
+  "jp": "[避]低空+9 [命]低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:87e8",
+  "box": "part",
+  "jp": "オート照準装置+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8849",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:88c9",
+  "box": "part_help",
+  "jp": "[命]高空+5 低空+5 装甲+5 非装甲+5 海上+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:894b",
+  "box": "part",
+  "jp": "オート照準装置+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:89ac",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8a2c",
+  "box": "part_help",
+  "jp": "[命]高空+10 低空+10 装甲+10 非装甲+10 海上+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8aae",
+  "box": "part",
+  "jp": "オート照準装置+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8b0f",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8b8f",
+  "box": "part_help",
+  "jp": "[命]高空+15 低空+15 装甲+15 非装甲+15 海上+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8c11",
+  "box": "part",
+  "jp": "対空システムの向上+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8c72",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8cf2",
+  "box": "part_help",
+  "jp": "[避]高空+3 低空+3 [命]高空+5 低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8d74",
+  "box": "part",
+  "jp": "対空システムの向上+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8dd5",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8e55",
+  "box": "part_help",
+  "jp": "[避]高空+6 低空+6 [命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8ed7",
+  "box": "part",
+  "jp": "新型ウェポンラック",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8f38",
+  "box": "compatible",
+  "jp": "戦闘機/攻撃機/VTOL/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:8fb8",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:903a",
+  "box": "part",
+  "jp": "小型ATM+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:909b",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:911b",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:8fb8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:919d",
+  "box": "part",
+  "jp": "小型ATM+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:91fe",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:927e",
+  "box": "part_help",
+  "jp": "弾薬+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9300",
+  "box": "part",
+  "jp": "弾薬スペースの拡張",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9361",
+  "box": "compatible",
+  "jp": "戦車/戦駆/自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:93e1",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:8fb8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9463",
+  "box": "part",
+  "jp": "荷台の大型化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:94c4",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9544",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:8fb8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:95c6",
+  "box": "part",
+  "jp": "荷台の大型化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9627",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:96a7",
+  "box": "part_help",
+  "jp": "弾薬+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:927e"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9729",
+  "box": "part",
+  "jp": "荷台の大型化+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:978a",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:980a",
+  "box": "part_help",
+  "jp": "弾薬+4",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:988c",
+  "box": "part",
+  "jp": "布製弾帯",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:98ed",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:996d",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:8fb8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:99ef",
+  "box": "part",
+  "jp": "装甲の強化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9a50",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9ad0",
+  "box": "part_help",
+  "jp": "耐久度+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9b52",
+  "box": "part",
+  "jp": "装甲の強化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9bb3",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9c33",
+  "box": "part_help",
+  "jp": "耐久度+5 [避]装甲+3 非装甲+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9cb5",
+  "box": "part",
+  "jp": "装甲の強化+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9d16",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9d96",
+  "box": "part_help",
+  "jp": "耐久度+10 [避]装甲+6 非装甲+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9e18",
+  "box": "part",
+  "jp": "追加装甲+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9e79",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9ef9",
+  "box": "part_help",
+  "jp": "耐久度+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:9ad0"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9f7b",
+  "box": "part",
+  "jp": "追加装甲+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:9fdc",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a05c",
+  "box": "part_help",
+  "jp": "耐久度+5 [避]装甲-3 非装甲-3 海上-3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a0de",
+  "box": "part",
+  "jp": "追加装甲+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a13f",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a1bf",
+  "box": "part_help",
+  "jp": "耐久度+10 [避]装甲-6 非装甲-6 海上-6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a241",
+  "box": "part",
+  "jp": "新繊維素材スーツ+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a2a2",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a322",
+  "box": "part_help",
+  "jp": "耐久度+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:9ad0"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a3a4",
+  "box": "part",
+  "jp": "新繊維素材スーツ+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a405",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a485",
+  "box": "part_help",
+  "jp": "耐久度+4",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a507",
+  "box": "part",
+  "jp": "新繊維素材スーツ+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a568",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a5e8",
+  "box": "part_help",
+  "jp": "耐久度+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a66a",
+  "box": "part",
+  "jp": "ダメコンの強化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a6cb",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a74b",
+  "box": "part_help",
+  "jp": "耐久度+2 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a7cd",
+  "box": "part",
+  "jp": "ダメコンの強化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a82e",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a8ae",
+  "box": "part_help",
+  "jp": "耐久度+5 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a930",
+  "box": "part",
+  "jp": "ダメコンの強化+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:a991",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:aa11",
+  "box": "part_help",
+  "jp": "耐久度+10 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:aa93",
+  "box": "part",
+  "jp": "パーツのモジュール化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:aaf4",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ab74",
+  "box": "part_help",
+  "jp": "[特]補充される機数が増加する",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:abf6",
+  "box": "part",
+  "jp": "整備性の向上",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ac57",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:acd7",
+  "box": "part_help",
+  "jp": "[特]補充される機数が増加する",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:ab74"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ad59",
+  "box": "part",
+  "jp": "整備の簡略化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:adba",
+  "box": "compatible",
+  "jp": "全地上兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cde"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ae3a",
+  "box": "part_help",
+  "jp": "[特]補充される機数が増加する",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:ab74"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:aebc",
+  "box": "part",
+  "jp": "フェイルセイフの強化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:af1d",
+  "box": "compatible",
+  "jp": "全高空・低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6175"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:af9d",
+  "box": "part_help",
+  "jp": "[特]ダメージを受けている場合、ターンの頭に補充される",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b01f",
+  "box": "part",
+  "jp": "整備システムの向上",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b080",
+  "box": "compatible",
+  "jp": "歩兵以外の地上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6b2a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b100",
+  "box": "part_help",
+  "jp": "[特]ダメージを受けている場合、ターンの頭に補充される",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:af9d"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b182",
+  "box": "part",
+  "jp": "土建機材の搭載",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b1e3",
+  "box": "compatible",
+  "jp": "補給車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:6f53"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b263",
+  "box": "part_help",
+  "jp": "工作能力の追加",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b2e5",
+  "box": "part",
+  "jp": "ベテラン整備兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b346",
+  "box": "compatible",
+  "jp": "歩兵・工作部隊以外の全兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5397"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b3c6",
+  "box": "part_help",
+  "jp": "[特]補充されると全機補充される",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b448",
+  "box": "part",
+  "jp": "特殊塗料",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b4a9",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b529",
+  "box": "part_help",
+  "jp": "ステルスランク+4",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b5ab",
+  "box": "part",
+  "jp": "可変ノズル+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b60c",
+  "box": "compatible",
+  "jp": "戦闘機/攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b68c",
+  "box": "part_help",
+  "jp": "[特]VTOL性能の追加",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b70e",
+  "box": "part",
+  "jp": "可変ノズル+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b76f",
+  "box": "compatible",
+  "jp": "戦闘機/攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:b60c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b7ef",
+  "box": "part_help",
+  "jp": "通常移動+1 高速移動+1 [特]VTOL性能の追加",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b871",
+  "box": "part",
+  "jp": "着陸装置の強化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b8d2",
+  "box": "compatible",
+  "jp": "早警戒/偵機/対潜機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b952",
+  "box": "part_help",
+  "jp": "[特]VTOL性能の追加",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:b68c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:b9d4",
+  "box": "part",
+  "jp": "光学迷彩服",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ba35",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bab5",
+  "box": "part_help",
+  "jp": "ステルスランク+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bb37",
+  "box": "part",
+  "jp": "地雷除去セット",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bb98",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bc18",
+  "box": "part_help",
+  "jp": "地雷除去+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bc9a",
+  "box": "part",
+  "jp": "兵員室の追加",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bcfb",
+  "box": "compatible",
+  "jp": "攻撃ヘリ/戦車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bd7b",
+  "box": "part_help",
+  "jp": "[特]占領能力を持たせる [避]装甲-6 非装甲-6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bdfd",
+  "box": "part",
+  "jp": "歩兵の心得",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:be5e",
+  "box": "compatible",
+  "jp": "工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1693"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bede",
+  "box": "part_help",
+  "jp": "[特]工作部隊に占領能力を持たせる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bf60",
+  "box": "part",
+  "jp": "長距離誘導射撃装置",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:bfc1",
+  "box": "compatible",
+  "jp": "攻撃ヘリ",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:45b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c041",
+  "box": "part_help",
+  "jp": "射程+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c0c3",
+  "box": "part",
+  "jp": "長砲身化+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c124",
+  "box": "compatible",
+  "jp": "自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4ca8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c1a4",
+  "box": "part_help",
+  "jp": "射程+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:c041"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c226",
+  "box": "part",
+  "jp": "長砲身化+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c287",
+  "box": "compatible",
+  "jp": "自走",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4ca8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c307",
+  "box": "part_help",
+  "jp": "射程+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c389",
+  "box": "part",
+  "jp": "追尾システムの改良+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c3ea",
+  "box": "compatible",
+  "jp": "対空",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c46a",
+  "box": "part_help",
+  "jp": "射程+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:c041"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c4ec",
+  "box": "part",
+  "jp": "早期探知システム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c54d",
+  "box": "compatible",
+  "jp": "歩兵以外の兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c5cd",
+  "box": "part_help",
+  "jp": "[索]高空+3 低空+3 地上+3 海上+1 海中+1 [迎]高空+1 低空+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c64f",
+  "box": "part",
+  "jp": "小型警戒システム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c6b0",
+  "box": "compatible",
+  "jp": "海上・海中兵器以外",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c730",
+  "box": "part_help",
+  "jp": "[特]不意打ちを受けなくなる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c7b2",
+  "box": "part",
+  "jp": "携帯型警戒システム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c813",
+  "box": "compatible",
+  "jp": "歩兵/工作部隊",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:126a"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c893",
+  "box": "part_help",
+  "jp": "[特]不意打ちを受けなくなる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:c730"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c915",
+  "box": "part",
+  "jp": "高精度照準装置",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c976",
+  "box": "compatible",
+  "jp": "全兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:c9f6",
+  "box": "part_help",
+  "jp": "[特]クリティカル率上昇",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ca78",
+  "box": "part",
+  "jp": "生産効率の向上+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cad9",
+  "box": "compatible",
+  "jp": "全兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cb59",
+  "box": "part_help",
+  "jp": "[特]編制費を抑えることが出来る",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cbdb",
+  "box": "part",
+  "jp": "生産効率の向上+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cc3c",
+  "box": "compatible",
+  "jp": "全兵器（歩兵、工作部隊を除く）",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cad9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ccbc",
+  "box": "part_help",
+  "jp": "[特]編制費を抑えることが出来る",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cb59"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cd3e",
+  "box": "part",
+  "jp": "金塊（小）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cd9f",
+  "box": "compatible",
+  "jp": "装備不可",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ce1f",
+  "box": "part_help",
+  "jp": "売れる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cea1",
+  "box": "part",
+  "jp": "金塊（中）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cf02",
+  "box": "compatible",
+  "jp": "装備不可",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cd9f"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:cf82",
+  "box": "part_help",
+  "jp": "そこそこの額で売れる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d004",
+  "box": "part",
+  "jp": "金塊（大）",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d065",
+  "box": "compatible",
+  "jp": "装備不可",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:cd9f"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d0e5",
+  "box": "part_help",
+  "jp": "かなりの額で売れる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d167",
+  "box": "part",
+  "jp": "ヘリ用高出力エンジン",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d1c8",
+  "box": "compatible",
+  "jp": "全低空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:a18"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d248",
+  "box": "part_help",
+  "jp": "通常移動+3 高速移動+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d2ca",
+  "box": "part",
+  "jp": "新型スクリュー+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d32b",
+  "box": "compatible",
+  "jp": "全海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1959"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d3ab",
+  "box": "part_help",
+  "jp": "通常移動+3 高速移動+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d42d",
+  "box": "part",
+  "jp": "レーダー情報解析装置",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d48e",
+  "box": "compatible",
+  "jp": "早警戒/偵機/対潜機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:b8d2"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d50e",
+  "box": "part_help",
+  "jp": "[索]高空+1 低空+1 地上+1 海上+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c9f"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d590",
+  "box": "part",
+  "jp": "偵察ポッド",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d5f1",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d671",
+  "box": "part_help",
+  "jp": "[索]高空+2 低空+2 地上+2 海上+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1e02"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d6f3",
+  "box": "part",
+  "jp": "艦載レーダー強化型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d754",
+  "box": "compatible",
+  "jp": "全海上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2f89"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d7d4",
+  "box": "part_help",
+  "jp": "[索]海上+2 海中+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d856",
+  "box": "part",
+  "jp": "新型航空FCS+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d8b7",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d937",
+  "box": "part_help",
+  "jp": "火力+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4639"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:d9b9",
+  "box": "part",
+  "jp": "新型航空FCS+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:da1a",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:da9a",
+  "box": "part_help",
+  "jp": "火力+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:479c"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:db1c",
+  "box": "part",
+  "jp": "新型航空FCS+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:d9b9"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:db7d",
+  "box": "compatible",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:3d67"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dbfd",
+  "box": "part_help",
+  "jp": "火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4fee"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dc7f",
+  "box": "part",
+  "jp": "新型爆撃システム+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dce0",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dd60",
+  "box": "part_help",
+  "jp": "[避]装甲+3 非装甲+3 海上+3 [命]装甲+5 非装甲+5 海上+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dde2",
+  "box": "part",
+  "jp": "新型爆撃システム+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:de43",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dec3",
+  "box": "part_help",
+  "jp": "[避]装甲+6 非装甲+6 海上+6 [命]装甲+10 非装甲+10 海上+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:df45",
+  "box": "part",
+  "jp": "新型爆撃システム+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:dfa6",
+  "box": "compatible",
+  "jp": "攻撃機/爆撃機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4190"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e026",
+  "box": "part_help",
+  "jp": "[避]装甲+9 非装甲+9 海上+9 [命]装甲+15 非装甲+15 海上+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e0a8",
+  "box": "part",
+  "jp": "機銃の増設+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e109",
+  "box": "compatible",
+  "jp": "輸ヘリ/偵ヘリ/兵輸/歩車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:49e2"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e189",
+  "box": "part_help",
+  "jp": "火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4fee"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e20b",
+  "box": "part",
+  "jp": "主砲口径の拡大",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e26c",
+  "box": "compatible",
+  "jp": "戦車/戦駆/偵察",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e2ec",
+  "box": "part_help",
+  "jp": "火力+3",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:4fee"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e36e",
+  "box": "part",
+  "jp": "新型ECMポッド中",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e3cf",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e44f",
+  "box": "part_help",
+  "jp": "[避]海上+6",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:59a3"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e4d1",
+  "box": "part",
+  "jp": "新型ECMポッド大",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e532",
+  "box": "compatible",
+  "jp": "全高空兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1c6"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e5b2",
+  "box": "part_help",
+  "jp": "[避]海上+9",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:5b06"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e634",
+  "box": "part",
+  "jp": "対空FCS改良型+1",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e695",
+  "box": "compatible",
+  "jp": "対空系の兵器全て",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e715",
+  "box": "part_help",
+  "jp": "[命]高空+5 低空+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e797",
+  "box": "part",
+  "jp": "対空FCS改良型+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e7f8",
+  "box": "compatible",
+  "jp": "対空系の兵器全て",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:e695"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e878",
+  "box": "part_help",
+  "jp": "[命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e8fa",
+  "box": "part",
+  "jp": "対空FCS改良型+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e95b",
+  "box": "compatible",
+  "jp": "対空系の兵器全て",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:e695"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:e9db",
+  "box": "part_help",
+  "jp": "[命]高空+15 低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ea5d",
+  "box": "part",
+  "jp": "対空システムの向上+3",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:eabe",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:eb3e",
+  "box": "part_help",
+  "jp": "[避]高空+9 低空+9 [命]高空+15 低空+15",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ebc0",
+  "box": "part",
+  "jp": "予備弾倉の追加",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ec21",
+  "box": "compatible",
+  "jp": "対空系の兵器/偵察車/歩車",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:eca1",
+  "box": "part_help",
+  "jp": "弾薬+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ed23",
+  "box": "part",
+  "jp": "金属製弾帯",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ed84",
+  "box": "compatible",
+  "jp": "歩兵",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2e26"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ee04",
+  "box": "part_help",
+  "jp": "弾薬+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:8fb8"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ee86",
+  "box": "part",
+  "jp": "雪風の舵輪",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:eee7",
+  "box": "compatible",
+  "jp": "駆逐艦",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ef67",
+  "box": "part_help",
+  "jp": "[避]高空+20 低空+20 装甲+20 非装甲+20 海上+20 海中+20",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:efe9",
+  "box": "part",
+  "jp": "ECCM強化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f04a",
+  "box": "compatible",
+  "jp": "全対空系の兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:2cc3"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f0ca",
+  "box": "part_help",
+  "jp": "[命]高空+10 低空+10",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:e878"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f14c",
+  "box": "part",
+  "jp": "電磁カーボン装甲",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f1ad",
+  "box": "compatible",
+  "jp": "歩兵・工作部隊以外の全地上兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f22d",
+  "box": "part_help",
+  "jp": "耐久度+5 ECM回避+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f2af",
+  "box": "part",
+  "jp": "新素材船体外板",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f310",
+  "box": "compatible",
+  "jp": "全ての海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f390",
+  "box": "part_help",
+  "jp": "耐久度+10 ECM回避+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f412",
+  "box": "part",
+  "jp": "小型ソノブイ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f473",
+  "box": "compatible",
+  "jp": "輸送機",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f4f3",
+  "box": "part_help",
+  "jp": "[索]海中+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f575",
+  "box": "part",
+  "jp": "対潜ヘリの搭載",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f5d6",
+  "box": "compatible",
+  "jp": "戦艦/揚艦",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f656",
+  "box": "part_help",
+  "jp": "[索]海中+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:f4f3"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f6d8",
+  "box": "part",
+  "jp": "追尾システムの改良+2",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f739",
+  "box": "compatible",
+  "jp": "対空系の兵器全て",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:e695"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f7b9",
+  "box": "part_help",
+  "jp": "射程+2",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:c307"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f83b",
+  "box": "part",
+  "jp": "誘導システムの向上",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f89c",
+  "box": "compatible",
+  "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:50d1"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f91c",
+  "box": "part_help",
+  "jp": "射程+1",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:c041"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f99e",
+  "box": "part",
+  "jp": "新警戒管制システム",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:f9ff",
+  "box": "compatible",
+  "jp": "全海上・海中兵器",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/ITEMPARTS.DAT:1959"
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fa7f",
+  "box": "part_help",
+  "jp": "[迎]高空+2 低空+2 [特]不意打ちを受けなくなる",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fb01",
+  "box": "part",
+  "jp": "デバッグ用3939ススメる",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fb62",
+  "box": "compatible",
+  "jp": "デバッグ用",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fbe2",
+  "box": "part_help",
+  "jp": "デバッグ用",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fc64",
+  "box": "part",
+  "jp": "パーツ182",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:fdc7",
+  "box": "part",
+  "jp": "パーツ183",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:ff2a",
+  "box": "part",
+  "jp": "パーツ184",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1008d",
+  "box": "part",
+  "jp": "パーツ185",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:101f0",
+  "box": "part",
+  "jp": "パーツ186",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10353",
+  "box": "part",
+  "jp": "パーツ187",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:104b6",
+  "box": "part",
+  "jp": "パーツ188",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10619",
+  "box": "part",
+  "jp": "パーツ189",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1077c",
+  "box": "part",
+  "jp": "パーツ190",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:108df",
+  "box": "part",
+  "jp": "パーツ191",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10a42",
+  "box": "part",
+  "jp": "パーツ192",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10ba5",
+  "box": "part",
+  "jp": "パーツ193",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10d08",
+  "box": "part",
+  "jp": "パーツ194",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10e6b",
+  "box": "part",
+  "jp": "パーツ195",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:10fce",
+  "box": "part",
+  "jp": "パーツ196",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11131",
+  "box": "part",
+  "jp": "パーツ197",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11294",
+  "box": "part",
+  "jp": "パーツ198",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:113f7",
+  "box": "part",
+  "jp": "パーツ199",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1155a",
+  "box": "part",
+  "jp": "パーツ200",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:116bd",
+  "box": "part",
+  "jp": "機動力0",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1179e",
+  "box": "part_help",
+  "jp": "通常移動-99 高速移動-99",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11820",
+  "box": "part",
+  "jp": "弱体化",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11901",
+  "box": "part_help",
+  "jp": "                 \n[避]超高空-10高空-10低空-10装甲-10非装甲-10海上-10海中-10\n[命]超高空-10高空-10低空-10装甲-10非装甲-10海上-10海",
+  "en": "",
+  "max": 128,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11983",
+  "box": "part",
+  "jp": "パーツ203",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11ae6",
+  "box": "part",
+  "jp": "パーツ204",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11c49",
+  "box": "part",
+  "jp": "パーツ205",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11dac",
+  "box": "part",
+  "jp": "パーツ206",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:11f0f",
+  "box": "part",
+  "jp": "パーツ207",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12072",
+  "box": "part",
+  "jp": "パーツ208",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:121d5",
+  "box": "part",
+  "jp": "パーツ209",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12338",
+  "box": "part",
+  "jp": "強化人間",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12419",
+  "box": "part_help",
+  "jp": "[避]高空+12 低空+12 装甲+12 非装甲+12 海上+12 海中+12 [命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
+  "en": "",
+  "max": 127,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1249b",
+  "box": "part",
+  "jp": "パーツ211",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:125fe",
+  "box": "part",
+  "jp": "パーツ212",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12761",
+  "box": "part",
+  "jp": "パーツ213",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:128c4",
+  "box": "part",
+  "jp": "パーツ214",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12a27",
+  "box": "part",
+  "jp": "パーツ215",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12b8a",
+  "box": "part",
+  "jp": "パーツ216",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12ced",
+  "box": "part",
+  "jp": "パーツ217",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12e50",
+  "box": "part",
+  "jp": "パーツ218",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:12fb3",
+  "box": "part",
+  "jp": "パーツ219",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13116",
+  "box": "part",
+  "jp": "パーツ220",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13279",
+  "box": "part",
+  "jp": "パーツ221",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:133dc",
+  "box": "part",
+  "jp": "パーツ222",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1353f",
+  "box": "part",
+  "jp": "パーツ223",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:136a2",
+  "box": "part",
+  "jp": "パーツ224",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13805",
+  "box": "part",
+  "jp": "パーツ225",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13968",
+  "box": "part",
+  "jp": "パーツ226",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13acb",
+  "box": "part",
+  "jp": "パーツ227",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13c2e",
+  "box": "part",
+  "jp": "パーツ228",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13d91",
+  "box": "part",
+  "jp": "パーツ229",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:13ef4",
+  "box": "part",
+  "jp": "パーツ230",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14057",
+  "box": "part",
+  "jp": "パーツ231",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:141ba",
+  "box": "part",
+  "jp": "パーツ232",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1431d",
+  "box": "part",
+  "jp": "パーツ233",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14480",
+  "box": "part",
+  "jp": "パーツ234",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:145e3",
+  "box": "part",
+  "jp": "パーツ235",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14746",
+  "box": "part",
+  "jp": "パーツ236",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:148a9",
+  "box": "part",
+  "jp": "パーツ237",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14a0c",
+  "box": "part",
+  "jp": "パーツ238",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14b6f",
+  "box": "part",
+  "jp": "パーツ239",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14cd2",
+  "box": "part",
+  "jp": "パーツ240",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14e35",
+  "box": "part",
+  "jp": "パーツ241",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:14f98",
+  "box": "part",
+  "jp": "パーツ242",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:150fb",
+  "box": "part",
+  "jp": "パーツ243",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1525e",
+  "box": "part",
+  "jp": "パーツ244",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:153c1",
+  "box": "part",
+  "jp": "パーツ245",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15524",
+  "box": "part",
+  "jp": "パーツ246",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15687",
+  "box": "part",
+  "jp": "パーツ247",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:157ea",
+  "box": "part",
+  "jp": "パーツ248",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1594d",
+  "box": "part",
+  "jp": "パーツ249",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15ab0",
+  "box": "part",
+  "jp": "パーツ250",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15c13",
+  "box": "part",
+  "jp": "パーツ251",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15d76",
+  "box": "part",
+  "jp": "パーツ252",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:15ed9",
+  "box": "part",
+  "jp": "パーツ253",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1603c",
+  "box": "part",
+  "jp": "パーツ254",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/ITEMPARTS.DAT:1619f",
+  "box": "part",
+  "jp": "パーツ255",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": ""
+ }
+]

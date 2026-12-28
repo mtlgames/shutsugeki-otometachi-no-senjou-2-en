@@ -1,0 +1,47 @@
+[
+ {
+  "id": "DATA/SLG/PROUSR02.DAT:5",
+  "box": "preset",
+  "jp": "ユーザ０３",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "DATA/SLG/PROUSR02.DAT:31",
+  "box": "key",
+  "jp": "航空部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   49
+  ]
+ },
+ {
+  "id": "DATA/SLG/PROUSR02.DAT:3e",
+  "box": "key",
+  "jp": "陸上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   62
+  ]
+ },
+ {
+  "id": "DATA/SLG/PROUSR02.DAT:4b",
+  "box": "key",
+  "jp": "海上部隊",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": "",
+  "slots": [
+   75
+  ]
+ }
+]

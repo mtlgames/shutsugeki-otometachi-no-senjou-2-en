@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CUTIN/AKANE03:788f",
+  "box": "speaker",
+  "jp": "　茜　",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/AKANE01:788f"
+ },
+ {
+  "id": "CUTIN/AKANE03:789b",
+  "box": "dialogue",
+  "jp": "「も、もう限界ですうぅうう！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "　茜　",
+  "voice": "voice\\btcv\\akane_bt0009.wav",
+  "slots": [
+   30875
+  ]
+ }
+]

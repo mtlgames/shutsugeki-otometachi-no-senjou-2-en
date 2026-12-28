@@ -1,0 +1,25 @@
+[
+ {
+  "id": "CUTIN/MISAKI01:7890",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "CUTIN/MISAKI01:789c",
+  "box": "dialogue",
+  "jp": "「かすっただけ、まだいける！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\btcv\\misaki_bt0007.wav",
+  "slots": [
+   30876
+  ]
+ }
+]

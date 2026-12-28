@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CUTIN/MISAKI02:7890",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "CUTIN/MISAKI02:789c",
+  "box": "dialogue",
+  "jp": "「これは考えものね…」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\btcv\\misaki_bt0008.wav",
+  "slots": [
+   30876
+  ]
+ }
+]

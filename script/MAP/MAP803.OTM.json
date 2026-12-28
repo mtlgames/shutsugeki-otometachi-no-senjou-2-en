@@ -1,0 +1,659 @@
+[
+ {
+  "id": "MAP/MAP803.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』敵本拠地制圧\r\n\r\n『敗北条件』味方本拠地陥落",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP803.OTM:4033",
+  "box": "scenario",
+  "jp": "敵は部隊を巧妙に配置し、こちらを翻弄してきます。\r\n敵の策を見破り、逆撃を与えて下さい。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP803.OTM:423d",
+  "box": "map_title",
+  "jp": "策士あらわる",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP803.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP803.OTM:43b9",
+  "box": "army",
+  "jp": "現地勢力",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP410.OTM:48e9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:4505",
+  "box": "army",
+  "jp": "GREEN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4505"
+ },
+ {
+  "id": "MAP/MAP803.OTM:4651",
+  "box": "army",
+  "jp": "YELLOW",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP803.OTM:479d",
+  "box": "army",
+  "jp": "PURPLE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:479d"
+ },
+ {
+  "id": "MAP/MAP803.OTM:48e9",
+  "box": "army",
+  "jp": "CYAN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:48e9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:4a35",
+  "box": "army",
+  "jp": "ORANGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4a35"
+ },
+ {
+  "id": "MAP/MAP803.OTM:4b81",
+  "box": "army",
+  "jp": "MAGENTA",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4b81"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1ad02",
+  "box": "unit",
+  "jp": "殲撃7型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1ada4",
+  "box": "unit",
+  "jp": "殲撃7型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1ae46",
+  "box": "unit",
+  "jp": "殲撃7型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1aee8",
+  "box": "unit",
+  "jp": "殲撃7型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1ad02"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1af8a",
+  "box": "unit",
+  "jp": "強撃5型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b02c",
+  "box": "unit",
+  "jp": "強撃5型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b0ce",
+  "box": "unit",
+  "jp": "強撃5型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b170",
+  "box": "unit",
+  "jp": "強撃5型",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:1af8a"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b212",
+  "box": "unit",
+  "jp": "MD-500 ディフェンダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1e1d2"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b2b4",
+  "box": "unit",
+  "jp": "MD-500 ディフェンダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1e1d2"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b356",
+  "box": "unit",
+  "jp": "MD-500 ディフェンダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1e1d2"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b3f8",
+  "box": "unit",
+  "jp": "MD-500 ディフェンダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1e1d2"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b49a",
+  "box": "unit",
+  "jp": "MD-500 ディフェンダー",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP523.OTM:1e1d2"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b53c",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b5de",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b680",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b722",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b7c4",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b866",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b908",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1b9aa",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1ba4c",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1baee",
+  "box": "unit",
+  "jp": "M60 マーシャル",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP320.OTM:1be18"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bb90",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bc32",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bcd4",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bd76",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1be18",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1beba",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bf5c",
+  "box": "unit",
+  "jp": "LAR12",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1e044"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1bffe",
+  "box": "unit",
+  "jp": "ライントホターS75",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1d072"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c0a0",
+  "box": "unit",
+  "jp": "ライントホターS75",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1d072"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c142",
+  "box": "unit",
+  "jp": "ライントホターS75",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1d072"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c1e4",
+  "box": "unit",
+  "jp": "ライントホターS75",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP200.OTM:1d072"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c286",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c328",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c3ca",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c46c",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c50e",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c5b0",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c652",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c6f4",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c796",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c838",
+  "box": "unit",
+  "jp": "ゲリラ兵",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1b2d9"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c8da",
+  "box": "unit",
+  "jp": "河川砲艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1c97c",
+  "box": "unit",
+  "jp": "河川砲艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1ca1e",
+  "box": "unit",
+  "jp": "河川砲艦",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:1bbb5"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1cabf",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1d4a5",
+  "box": "production",
+  "jp": "現地勢力",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:11f12"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1de8b",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1e871",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1f257",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP803.OTM:1fc3d",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP803.OTM:20623",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ },
+ {
+  "id": "MAP/MAP803.OTM:21009",
+  "box": "production",
+  "jp": "日本",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:1c721"
+ }
+]

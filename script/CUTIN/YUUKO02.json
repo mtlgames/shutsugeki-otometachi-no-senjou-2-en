@@ -1,0 +1,26 @@
+[
+ {
+  "id": "CUTIN/YUUKO02:788f",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "CUTIN/YUUKO02:789b",
+  "box": "dialogue",
+  "jp": "「きゃあっ……ま、まだ大丈夫…だよね？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\btcv\\yuuko_bt0008.wav",
+  "slots": [
+   30875
+  ]
+ }
+]

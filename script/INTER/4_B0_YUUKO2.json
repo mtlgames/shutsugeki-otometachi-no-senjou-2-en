@@ -1,0 +1,7017 @@
+[
+ {
+  "id": "INTER/4_B0_YUUKO2:2f28f",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193167
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f2c7",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193223
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f2fc",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193276
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f336",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193334
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f36f",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193391
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f3a0",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193440
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f3d5",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193493
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f400",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193536
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f42b",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193579
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f461",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193633
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f497",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193687
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f4cc",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193740
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f4f6",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193782
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f521",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193825
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f558",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193880
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f58d",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193933
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f5c4",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193988
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f5f9",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194041
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f634",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194100
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f668",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194152
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f69d",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194205
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f6c8",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194248
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f700",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194304
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f731",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194353
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f765",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194405
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f796",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194454
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f7cc",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194508
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f7ff",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194559
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f832",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194610
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f85f",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194655
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f896",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194710
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f8c1",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194753
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f8f7",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194807
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f92a",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194858
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f961",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194913
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f99d",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194973
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2f9d3",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195027
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fa09",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195081
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fa36",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195126
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fa6d",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195181
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2faa6",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195238
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fae2",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195298
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fb0d",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195341
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fb46",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195398
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fb79",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195449
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fbb4",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195508
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fbe0",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195552
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fc11",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195601
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fc44",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195652
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fc7a",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195706
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fcb7",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195767
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fcec",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195820
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fd17",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195863
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fd42",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195906
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fd6d",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195949
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fd9a",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195994
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fdc9",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196041
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fdf4",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196084
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fe1f",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196127
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fe4a",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196170
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fe75",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196213
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fea1",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196257
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2fed7",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196311
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2ff15",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196373
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2ff44",
+  "box": "dialogue",
+  "jp": "大和を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196420
+  ],
+  "ref": "INTER/0_00_AKANE:2ff44"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2ff95",
+  "box": "dialogue",
+  "jp": "J50Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196501
+  ],
+  "ref": "INTER/0_00_AKANE:2ff95"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:2ffe8",
+  "box": "dialogue",
+  "jp": "東風11を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196584
+  ],
+  "ref": "INTER/0_00_AKANE:2ffe8"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3003d",
+  "box": "dialogue",
+  "jp": "G2Mを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196669
+  ],
+  "ref": "INTER/0_00_AKANE:3003d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3008f",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196751
+  ],
+  "ref": "INTER/0_00_AKANE:3008f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:300f0",
+  "box": "dialogue",
+  "jp": "一〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196848
+  ],
+  "ref": "INTER/0_00_AKANE:300f0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30149",
+  "box": "dialogue",
+  "jp": "MX24Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196937
+  ],
+  "ref": "INTER/0_00_AKANE:30149"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3019d",
+  "box": "dialogue",
+  "jp": "J35Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197021
+  ],
+  "ref": "INTER/0_00_AKANE:3019d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:301f0",
+  "box": "dialogue",
+  "jp": "高波を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197104
+  ],
+  "ref": "INTER/0_00_AKANE:301f0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30243",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197187
+  ],
+  "ref": "INTER/0_00_AKANE:30243"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:302a1",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197281
+  ],
+  "ref": "INTER/0_00_AKANE:302a1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30300",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197376
+  ],
+  "ref": "INTER/0_00_AKANE:30300"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3035d",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197469
+  ],
+  "ref": "INTER/0_00_AKANE:3035d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:303c4",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197572
+  ],
+  "ref": "INTER/0_00_AKANE:303c4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30425",
+  "box": "dialogue",
+  "jp": "B25Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197669
+  ],
+  "ref": "INTER/0_00_AKANE:30425"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30478",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197752
+  ],
+  "ref": "INTER/0_00_AKANE:30478"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:304d1",
+  "box": "dialogue",
+  "jp": "八八式地対艦誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197841
+  ],
+  "ref": "INTER/0_00_AKANE:304d1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30532",
+  "box": "dialogue",
+  "jp": "ペイトリオットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197938
+  ],
+  "ref": "INTER/0_00_AKANE:30532"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3058f",
+  "box": "dialogue",
+  "jp": "朝霧を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198031
+  ],
+  "ref": "INTER/0_00_AKANE:3058f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:305e2",
+  "box": "dialogue",
+  "jp": "LCACを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198114
+  ],
+  "ref": "INTER/0_00_AKANE:305e2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30635",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198197
+  ],
+  "ref": "INTER/0_00_AKANE:30635"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30673",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198259
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:306a7",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198311
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:306eb",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198379
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3071d",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198429
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3075b",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198491
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3078e",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198542
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:307c1",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198593
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:307f4",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198644
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30827",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198695
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3085a",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198746
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3089d",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198813
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:308d9",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198873
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:3091f",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198943
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30952",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198994
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30992",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199058
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:309d0",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199120
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30a04",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199172
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30a42",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199234
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30a7f",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199295
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30abd",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199357
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30b03",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199427
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30b38",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199480
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30b6b",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199531
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30b9e",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199582
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30bd1",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199633
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30c0e",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199694
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30c46",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199750
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30c7d",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199805
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30cc2",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199874
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30d06",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199942
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30d40",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200000
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30d7d",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200061
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30db2",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200114
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30deb",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200171
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30e24",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200228
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30e63",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200291
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30eaa",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200362
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30eeb",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200427
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30f22",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200482
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30f59",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200537
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30f8c",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200588
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30fbf",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200639
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:30ff2",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200690
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:31029",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200745
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:31068",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200808
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:31099",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200857
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:310da",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200922
+  ],
+  "ref": "INTER/0_00_AKANE:310da"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:31117",
+  "box": "dialogue",
+  "jp": "マクベト の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200983
+  ],
+  "ref": "INTER/0_00_AKANE:31117"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:33819",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:33821",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:33d08",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212232
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:33d68",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212328
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:33dc8",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212424
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:59e2c",
+  "box": "dialogue",
+  "jp": "神埼　夏海 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368172
+  ],
+  "ref": "INTER/0_00_AKANE:59e2c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:59eb5",
+  "box": "dialogue",
+  "jp": "神埼　真雪 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368309
+  ],
+  "ref": "INTER/0_00_AKANE:59eb5"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:59f3e",
+  "box": "dialogue",
+  "jp": "亀梨　琥珀 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368446
+  ],
+  "ref": "INTER/0_00_AKANE:59f3e"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:59fe1",
+  "box": "dialogue",
+  "jp": "ラース が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368609
+  ],
+  "ref": "INTER/0_00_AKANE:59fe1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a066",
+  "box": "dialogue",
+  "jp": "グラトニー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368742
+  ],
+  "ref": "INTER/0_00_AKANE:5a066"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a0ef",
+  "box": "dialogue",
+  "jp": "グリード が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368879
+  ],
+  "ref": "INTER/0_00_AKANE:5a0ef"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a190",
+  "box": "dialogue",
+  "jp": "喜虎　琴美 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369040
+  ],
+  "ref": "INTER/0_00_AKANE:5a190"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a219",
+  "box": "dialogue",
+  "jp": "プライド が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369177
+  ],
+  "ref": "INTER/0_00_AKANE:5a219"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a2a0",
+  "box": "dialogue",
+  "jp": "エンヴィー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369312
+  ],
+  "ref": "INTER/0_00_AKANE:5a2a0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a343",
+  "box": "dialogue",
+  "jp": "鳳凰院　あやめ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369475
+  ],
+  "ref": "INTER/0_00_AKANE:5a343"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a3d0",
+  "box": "dialogue",
+  "jp": "スロウス が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369616
+  ],
+  "ref": "INTER/0_00_AKANE:5a3d0"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a457",
+  "box": "dialogue",
+  "jp": "七瀬　静香 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369751
+  ],
+  "ref": "INTER/0_00_AKANE:5a457"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a4fa",
+  "box": "dialogue",
+  "jp": "友永　ジュン が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369914
+  ],
+  "ref": "INTER/0_00_AKANE:5a4fa"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a585",
+  "box": "dialogue",
+  "jp": "内村　知佳 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370053
+  ],
+  "ref": "INTER/0_00_AKANE:5a585"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a60e",
+  "box": "dialogue",
+  "jp": "樋口　洋子 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370190
+  ],
+  "ref": "INTER/0_00_AKANE:5a60e"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a6b1",
+  "box": "dialogue",
+  "jp": "伊東　美緒 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370353
+  ],
+  "ref": "INTER/0_00_AKANE:5a6b1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a73a",
+  "box": "dialogue",
+  "jp": "飛鳥　南 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370490
+  ],
+  "ref": "INTER/0_00_AKANE:5a73a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a7c1",
+  "box": "dialogue",
+  "jp": "美星　葵 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370625
+  ],
+  "ref": "INTER/0_00_AKANE:5a7c1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a85d",
+  "box": "dialogue",
+  "jp": "芹沢　コウ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370781
+  ],
+  "ref": "INTER/0_00_AKANE:5a85d"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a8d7",
+  "box": "dialogue",
+  "jp": "山　三十郎 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370903
+  ],
+  "ref": "INTER/0_00_AKANE:5a8d7"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a951",
+  "box": "dialogue",
+  "jp": "大石　さくら が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371025
+  ],
+  "ref": "INTER/0_00_AKANE:5a951"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5a9cd",
+  "box": "dialogue",
+  "jp": "長倉　新八 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371149
+  ],
+  "ref": "INTER/0_00_AKANE:5a9cd"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5aa47",
+  "box": "dialogue",
+  "jp": "藤堂　平治 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371271
+  ],
+  "ref": "INTER/0_00_AKANE:5aa47"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5aac1",
+  "box": "dialogue",
+  "jp": "武田　勘吉 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371393
+  ],
+  "ref": "INTER/0_00_AKANE:5aac1"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ab3b",
+  "box": "dialogue",
+  "jp": "鈴木 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371515
+  ],
+  "ref": "INTER/0_00_AKANE:5ab3b"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5abaf",
+  "box": "dialogue",
+  "jp": "ロキ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371631
+  ],
+  "ref": "INTER/0_00_AKANE:5abaf"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b4f2",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り２回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374002
+  ],
+  "ref": "INTER/0_00_AKANE:5b4f2"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b546",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り１回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374086
+  ],
+  "ref": "INTER/0_00_AKANE:5b546"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b59a",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り０回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374170
+  ],
+  "ref": "INTER/0_00_AKANE:5b59a"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b625",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b631",
+  "box": "dialogue",
+  "jp": "「はぁ……やれやれ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374321
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b676",
+  "box": "dialogue",
+  "jp": "廊下に出ると、どっと疲れが増した気がした。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374390
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b6b8",
+  "box": "dialogue",
+  "jp": "空腹も感じていたが、\n今は部屋に戻ってひと眠りしたい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374456,
+   374478
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b739",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b745",
+  "box": "dialogue",
+  "jp": "「あ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0055.wav",
+  "slots": [
+   374597
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b761",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b76d",
+  "box": "dialogue",
+  "jp": "「ん？　おう、お疲れ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374637
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b7ac",
+  "box": "speaker",
+  "jp": "エシュロン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b7bc",
+  "box": "dialogue",
+  "jp": "「お疲れさーん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "エシュロン",
+  "voice": "voice\\esyu\\esyu0039.wav",
+  "slots": [
+   374716
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b7e4",
+  "box": "dialogue",
+  "jp": "部屋に戻る途中、学美とエシュロンに鉢合わせた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374756
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b82a",
+  "box": "dialogue",
+  "jp": "エシュロンは、実のところ学美が制作した\nロボットのため、基本的にはこれを通して\n会話が進行する。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374826,
+   374866,
+   374906
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b8a2",
+  "box": "dialogue",
+  "jp": "挨拶もエシュロンだけが言ったように聞こえるが、\n実際は学美の言葉も含まれているのだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374946,
+   374994
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b923",
+  "box": "speaker",
+  "jp": "エシュロン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/4_B0_YUUKO2:5b7ac"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b933",
+  "box": "dialogue",
+  "jp": "「部屋に戻るんか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "エシュロン",
+  "voice": "voice\\esyu\\esyu0040.wav",
+  "slots": [
+   375091
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b959",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b965",
+  "box": "dialogue",
+  "jp": "「ああ、少し疲れたからな。\n　残務処理は紅葉に任せてきた」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375141,
+   375169
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b9c8",
+  "box": "speaker",
+  "jp": "エシュロン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/4_B0_YUUKO2:5b7ac"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5b9d8",
+  "box": "dialogue",
+  "jp": "「それがええ。倒れたりしたら元も子も\n　ないからなぁ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "エシュロン",
+  "voice": "voice\\esyu\\esyu0041.wav",
+  "slots": [
+   375256,
+   375294
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ba20",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ba2c",
+  "box": "dialogue",
+  "jp": "「さっきも言われたよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375340
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ba54",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ba60",
+  "box": "dialogue",
+  "jp": "「そっちも倒れたりしないように気をつけるんだぞ。\n　この段階で有能な兵士にダウンされては、\n　戦力の低下は著しい」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375392,
+   375442,
+   375484
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bb0a",
+  "box": "speaker",
+  "jp": "エシュロン",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/4_B0_YUUKO2:5b7ac"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bb1a",
+  "box": "dialogue",
+  "jp": "「任せときっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "エシュロン",
+  "voice": "voice\\esyu\\esyu0042.wav",
+  "slots": [
+   375578
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bb66",
+  "box": "speaker",
+  "jp": "学　美",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_MANABI:5b9c4"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bb72",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "学　美",
+  "voice": "voice\\manabi\\manabi0056.wav",
+  "slots": [
+   375666
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bb9e",
+  "box": "dialogue",
+  "jp": "学美は何も答えないが、頬がほんの少しだけ赤い。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375710
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bbe4",
+  "box": "dialogue",
+  "jp": "有能な兵士という部分に、やや照れたらしかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375780
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bc24",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bc30",
+  "box": "dialogue",
+  "jp": "「じゃあ、またな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375856
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bc64",
+  "box": "dialogue",
+  "jp": "学美、エシュロンと別れて部屋へと向かう。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375908
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bca4",
+  "box": "dialogue",
+  "jp": "だが、途中まで歩いたところで、\nある重要な事実に気づいた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375972,
+   376004
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bcf0",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bcfc",
+  "box": "dialogue",
+  "jp": "「……どこだっけ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376060
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bd28",
+  "box": "dialogue",
+  "jp": "移動列車に乗るのは久々だったため、\n自分の部屋をど忘れしてしまう。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376104,
+   376140
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bd82",
+  "box": "dialogue",
+  "jp": "相当疲れているのは間違いないようだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376194
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bdbc",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bdc8",
+  "box": "dialogue",
+  "jp": "「だが、これから先がもっと忙しくなるか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376264
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5be08",
+  "box": "dialogue",
+  "jp": "リークされた情報については本部にも\n調査してもらっているが、庄一にはあれが\n本物のように思えてならなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376328,
+   376364,
+   376404
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5be8c",
+  "box": "dialogue",
+  "jp": "これといって証明するものはないのだが、\n誰かが自分達を導こうとしているような感じがする。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376460,
+   376500
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5befc",
+  "box": "dialogue",
+  "jp": "まるで、手のひらの上で踊らされている気分で\nあまり嬉しくはなかったが、今は協力者が\nいてくれると考えることにした。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376572,
+   376616,
+   376656
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bf80",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bf8c",
+  "box": "dialogue",
+  "jp": "「とりあえず、部屋に戻って休むとするか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376716
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5bfcc",
+  "box": "dialogue",
+  "jp": "おぼろげな記憶を頼りに部屋へと向かう。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376780
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c00a",
+  "box": "dialogue",
+  "jp": "こんなことが他の隊員にバレたら\nいい笑いものだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376842,
+   376874
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c056",
+  "box": "dialogue",
+  "jp": "なんだかんだでＳＡＧＥには、\n庄一の定義するところの『バカ』が多いのだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376918,
+   376948
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c0b6",
+  "box": "dialogue",
+  "jp": "こういったくだらない失敗は、\n瞬く間に広がってしまうのが常だった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377014,
+   377044
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c10a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c116",
+  "box": "dialogue",
+  "jp": "「さて、実際どっちのほうだったか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377110
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c14a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c156",
+  "box": "dialogue",
+  "jp": "「適当にあっちに歩いてみるか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377174
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c18c",
+  "box": "dialogue",
+  "jp": "小さく溜息をつきながら、長い廊下を歩く。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377228
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c1cc",
+  "box": "dialogue",
+  "jp": "窓の外はものすごい速さで景色が流れていて、\n船とはまた違う爽快感があった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377292,
+   377336
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c22e",
+  "box": "dialogue",
+  "jp": "この移動列車があるからこそ、\nＳＡＧＥは各地で起こる事態に迅速に\n対応することができる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377390,
+   377420,
+   377456
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c29e",
+  "box": "dialogue",
+  "jp": "そういう意味でも、\nあの会長の底は知れないと言えた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377502,
+   377522
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c2e4",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c2f0",
+  "box": "dialogue",
+  "jp": "「まあ、だからこそ戦争は拡大していく\n　一方なのかもしれないが」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377584,
+   377622
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c342",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c34e",
+  "box": "dialogue",
+  "jp": "「んっ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377678
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c370",
+  "box": "dialogue",
+  "jp": "適当に歩いていると、\nある場所で意外な光景を目にした。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377712,
+   377734
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c3b8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c3c4",
+  "box": "dialogue",
+  "jp": "「あれは……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377796
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c400",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c40c",
+  "box": "dialogue",
+  "jp": "「んじゃ、いただくとするか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0080.wav",
+  "slots": [
+   377868
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c453",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c45f",
+  "box": "dialogue",
+  "jp": "「どうぞどうぞ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0197.wav",
+  "slots": [
+   377951
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c487",
+  "box": "dialogue",
+  "jp": "食堂の片隅で祐子と伊藤の姿を見つけて、\n庄一は思わず足を止めた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377991,
+   378031
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c4df",
+  "box": "dialogue",
+  "jp": "ふたりで食事をしているのは見ればわかるのだが、\nどうも食堂のメニューではないらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378079,
+   378127
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c54b",
+  "box": "dialogue",
+  "jp": "会話から察するに祐子が弁当を作ってきたようで、\nさすがに伊藤もやや照れた様子だった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378187,
+   378235
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c5c8",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c5d4",
+  "box": "dialogue",
+  "jp": "「まさか、こんなお礼をしてもらえるとはな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0081.wav",
+  "slots": [
+   378324
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c629",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c635",
+  "box": "dialogue",
+  "jp": "「これでもまだ足りないくらいです。\n　結局、１日中付き合ってもらったのに」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0198.wav",
+  "slots": [
+   378421,
+   378457
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c6a8",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c6b4",
+  "box": "dialogue",
+  "jp": "「役に立てれば何よりだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0082.wav",
+  "slots": [
+   378548
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c6f7",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c703",
+  "box": "dialogue",
+  "jp": "「すっごく感謝してます。おかげで、\n　かなり的に当たるようになりました」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0199.wav",
+  "slots": [
+   378627,
+   378663
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c763",
+  "box": "dialogue",
+  "jp": "どうやら、先日の射撃訓練のお礼として、\n祐子が弁当を作ってきたらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378723,
+   378763
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c7c1",
+  "box": "dialogue",
+  "jp": "なかなか女の子らしいところも\nあるのだということに、庄一は驚きを隠せなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378817,
+   378847
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c838",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c844",
+  "box": "dialogue",
+  "jp": "「んじゃ、いただくぜ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0083.wav",
+  "slots": [
+   378948
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c883",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c88f",
+  "box": "dialogue",
+  "jp": "「もぐ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0084.wav",
+  "slots": [
+   379023
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c8c6",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c8d2",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0200.wav",
+  "slots": [
+   379090
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c90f",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c91b",
+  "box": "dialogue",
+  "jp": "「おお、いけるっ！　うまいじゃないかっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0085.wav",
+  "slots": [
+   379163
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c970",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c97c",
+  "box": "dialogue",
+  "jp": "「本当ですか？　良かった」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0201.wav",
+  "slots": [
+   379260
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c9ae",
+  "box": "dialogue",
+  "jp": "祐子がホッとした表情を浮かべる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379310
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5c9e6",
+  "box": "dialogue",
+  "jp": "普段の元気なイメージとは、\n随分と印象が違っていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379366,
+   379394
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ca43",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ca4f",
+  "box": "dialogue",
+  "jp": "「料理はよくするのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0086.wav",
+  "slots": [
+   379471
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ca92",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ca9e",
+  "box": "dialogue",
+  "jp": "「家にいたときは、時々ですけど」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0202.wav",
+  "slots": [
+   379550
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cae7",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5caf3",
+  "box": "dialogue",
+  "jp": "「得意料理とかあるのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0087.wav",
+  "slots": [
+   379635
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cb38",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cb44",
+  "box": "dialogue",
+  "jp": "「ここにあるものはだいたい。あとは、カレーとか、\n　ラーメンとか具を変えて結構独自開発してたかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0203.wav",
+  "slots": [
+   379716,
+   379766
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cbcf",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cbdb",
+  "box": "dialogue",
+  "jp": "「なるほど。それも食べてみたいもんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0088.wav",
+  "slots": [
+   379867
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cc2c",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cc38",
+  "box": "dialogue",
+  "jp": "「じゃあ、任務が終わって日本に戻ったら\n　ご馳走します」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0204.wav",
+  "slots": [
+   379960,
+   380000
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cc99",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cca5",
+  "box": "dialogue",
+  "jp": "「ありがたい」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0089.wav",
+  "slots": [
+   380069
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ccde",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ccea",
+  "box": "dialogue",
+  "jp": "「もっと手軽に材料が手に入ったら、\n　ここでもいいんですけどね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0205.wav",
+  "slots": [
+   380138,
+   380174
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cd42",
+  "box": "dialogue",
+  "jp": "そう言って祐子が苦笑いを浮かべる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380226
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cd7c",
+  "box": "dialogue",
+  "jp": "今、弁当の中に入っている食材も、\nかなり苦労して掻き集めたのだろう。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380284,
+   380318
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cdd8",
+  "box": "dialogue",
+  "jp": "そういう意味では、今回の手作り弁当には\n特別な感情のひとつくらい込められていても\nおかしくはなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380376,
+   380416,
+   380458
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ce67",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ce73",
+  "box": "dialogue",
+  "jp": "「しかし、こういう家庭的な味は本当に久しぶりだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0090.wav",
+  "slots": [
+   380531
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cece",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ceda",
+  "box": "dialogue",
+  "jp": "「伊藤さん、奥さんとかは？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0206.wav",
+  "slots": [
+   380634
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cf1f",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cf2b",
+  "box": "dialogue",
+  "jp": "「そんなもんいるかよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0091.wav",
+  "slots": [
+   380715
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cf6c",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cf78",
+  "box": "dialogue",
+  "jp": "「じゃあ、自分で料理とか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0207.wav",
+  "slots": [
+   380792
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cfbd",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5cfc9",
+  "box": "dialogue",
+  "jp": "「俺は全然。学生の頃に一人暮らしを始めてから、\n　こういったのは全然食べてなかったな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0092.wav",
+  "slots": [
+   380873,
+   380921
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d048",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d054",
+  "box": "dialogue",
+  "jp": "「確かあの頃は……基本的には\n　カップ麺だったはずだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0093.wav",
+  "slots": [
+   381012,
+   381042
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d0b5",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d0c1",
+  "box": "dialogue",
+  "jp": "「カップ麺……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0208.wav",
+  "slots": [
+   381121
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d0fa",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d106",
+  "box": "dialogue",
+  "jp": "「男の一人暮らしの必需品ってやつだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0094.wav",
+  "slots": [
+   381190
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d142",
+  "box": "dialogue",
+  "jp": "伊藤が笑いながら食事の手を進める。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381250
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d17c",
+  "box": "dialogue",
+  "jp": "どこからどう見ても、\n単なる同僚以上の雰囲気が広がっていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381308,
+   381330
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d1ca",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d1d6",
+  "box": "dialogue",
+  "jp": "「ふむ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381398
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d1f6",
+  "box": "dialogue",
+  "jp": "こうしたことは、別段珍しいわけではない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381430
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d236",
+  "box": "dialogue",
+  "jp": "自分の命を懸けて同じ戦場に立っている\n男女がいるのだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381494,
+   381532
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d284",
+  "box": "dialogue",
+  "jp": "気の合う者同士が惹かれ合うのは、\nむしろ自然なことと言えた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381572,
+   381606
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d2d8",
+  "box": "dialogue",
+  "jp": "もっとも、実際にふたりの間に、\nそういった感情が芽生えているかどうかは\nわからないのだが……。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381656,
+   381688,
+   381728
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d348",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d354",
+  "box": "dialogue",
+  "jp": "「むしろ、お父さんと娘って感じか……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381780
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d3a5",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d3b1",
+  "box": "dialogue",
+  "jp": "「あ、物欲しそうな顔して見てる人がいる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0209.wav",
+  "slots": [
+   381873
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d3eb",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d3f7",
+  "box": "dialogue",
+  "jp": "「……誰もそんなこと思ってない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381943
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d42f",
+  "box": "dialogue",
+  "jp": "遠くから眺めていただけのはずなのに、\n祐子に見つかってしまう庄一。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381999,
+   382037
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d489",
+  "box": "dialogue",
+  "jp": "邪魔をしてしまったようで気まずい感じがしたが、\nそう思っているのは自分だけのようだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382089,
+   382137
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d50a",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d516",
+  "box": "dialogue",
+  "jp": "「隊長も飯かい？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0095.wav",
+  "slots": [
+   382230
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d53a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d546",
+  "box": "dialogue",
+  "jp": "「まあ、そんなところだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382278
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d589",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d595",
+  "box": "dialogue",
+  "jp": "「食べる？　食べたい？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0210.wav",
+  "slots": [
+   382357
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d5bf",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d5cb",
+  "box": "dialogue",
+  "jp": "「ものすごく食べてもらいたそうだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382411
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d61a",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d626",
+  "box": "dialogue",
+  "jp": "「そんなことないけど、どーしてもって言うなら\n　少し摘んでもいいわよ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0211.wav",
+  "slots": [
+   382502,
+   382548
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d686",
+  "box": "dialogue",
+  "jp": "祐子がニヤニヤしながら言う。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382598
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d6ba",
+  "box": "dialogue",
+  "jp": "それなりに自信はあるのだろうが、\nこの態度が照れ隠しであることはすぐにわかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382650,
+   382684
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d722",
+  "box": "dialogue",
+  "jp": "伊藤のために弁当を作ったという事実が、\n祐子にとってはやや恥ずかしいものでもあるらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382754,
+   382794
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d78c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d798",
+  "box": "dialogue",
+  "jp": "「仕方ない。食べてやるか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382872
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d7dd",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d7e9",
+  "box": "dialogue",
+  "jp": "「素直に食べさせてくださいって\n　言わないとあげない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0212.wav",
+  "slots": [
+   382953,
+   382985
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d831",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d83d",
+  "box": "dialogue",
+  "jp": "「はいはい、食べさせてください」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383037
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d888",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d894",
+  "box": "dialogue",
+  "jp": "「よろしい」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0213.wav",
+  "slots": [
+   383124
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d8bd",
+  "box": "dialogue",
+  "jp": "ここは祐子の顔を立てる形にして、\n庄一が弁当のおかずをひとつ摘む。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383165,
+   383199
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d917",
+  "box": "dialogue",
+  "jp": "こういうものの定番とも言うべき玉子焼きだったが、\n普通においしかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383255,
+   383305
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d96f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d97b",
+  "box": "dialogue",
+  "jp": "「ほう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383355
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d9ae",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d9ba",
+  "box": "dialogue",
+  "jp": "「どう？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0214.wav",
+  "slots": [
+   383418
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d9d6",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5d9e2",
+  "box": "dialogue",
+  "jp": "「食えるじゃないか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383458
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5da21",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5da2d",
+  "box": "dialogue",
+  "jp": "「……なんか褒められてる気がしない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0215.wav",
+  "slots": [
+   383533
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5da63",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5da6f",
+  "box": "dialogue",
+  "jp": "「いや、うまいよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383599
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5da99",
+  "box": "dialogue",
+  "jp": "祐子の弁当を素直に褒める庄一。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383641
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dacf",
+  "box": "dialogue",
+  "jp": "他の料理にも手をつけてみたが、\n何の不満もなくおいしかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383695,
+   383727
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5db34",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5db40",
+  "box": "dialogue",
+  "jp": "「隊長、それ以上食べたら俺の分がなくなる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0096.wav",
+  "slots": [
+   383808
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5db7c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5db88",
+  "box": "dialogue",
+  "jp": "「おっと、失礼」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383880
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dbc1",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dbcd",
+  "box": "dialogue",
+  "jp": "「本気で食べてたな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0097.wav",
+  "slots": [
+   383949
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dbf3",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dbff",
+  "box": "dialogue",
+  "jp": "「……ちょっとな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383999
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dc3c",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dc48",
+  "box": "dialogue",
+  "jp": "「仕方ないな～。今度は隊長の分まで\n　作ってきてあげる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0216.wav",
+  "slots": [
+   384072,
+   384108
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dc92",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dc9e",
+  "box": "dialogue",
+  "jp": "「そりゃありがたい」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384158
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dcdd",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dce9",
+  "box": "dialogue",
+  "jp": "「ふふふっ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0217.wav",
+  "slots": [
+   384233
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dd0d",
+  "box": "dialogue",
+  "jp": "手作り弁当を褒められて祐子は上機嫌だ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   384269
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dd4b",
+  "box": "dialogue",
+  "jp": "顔がニコニコして、まるで子供のようだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   384331
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dd9e",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ddaa",
+  "box": "dialogue",
+  "jp": "「佐山はいい嫁さんになるな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0098.wav",
+  "slots": [
+   384426
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ddf1",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ddfd",
+  "box": "dialogue",
+  "jp": "「え……そ、そう、ですか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0218.wav",
+  "slots": [
+   384509
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5de42",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5de4e",
+  "box": "dialogue",
+  "jp": "「少なくとも、料理ができるって第一関門は\n　クリアしてるだろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0099.wav",
+  "slots": [
+   384590,
+   384632
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5deb9",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dec5",
+  "box": "dialogue",
+  "jp": "「クリア、してるのかなぁ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0219.wav",
+  "slots": [
+   384709
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5def7",
+  "box": "dialogue",
+  "jp": "急に嫁さんなどという表現を聞いて、\n祐子が露骨に戸惑った様子を見せる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   384759,
+   384795
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5df55",
+  "box": "dialogue",
+  "jp": "伊藤にしてみれば大した意味はなかったのだろうが、\nこれはほとんど不意打ちだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   384853,
+   384903
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dfb7",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5dfc3",
+  "box": "dialogue",
+  "jp": "「料理以外の腕はわからんのだし、\n　いい嫁さんは言いすぎだろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384963,
+   384997
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e02e",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e03a",
+  "box": "dialogue",
+  "jp": "「それ、正論だけどムカツク～」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0220.wav",
+  "slots": [
+   385082
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e06a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e076",
+  "box": "dialogue",
+  "jp": "「他はできるのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385142
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e0b5",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e0c1",
+  "box": "dialogue",
+  "jp": "「ま、まあ……家事は普通に……たぶん……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0221.wav",
+  "slots": [
+   385217
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e0fd",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e109",
+  "box": "dialogue",
+  "jp": "「そう言いながら、部屋は思いっきり\n　散らかってたりしてな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385289,
+   385325
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e170",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e17c",
+  "box": "dialogue",
+  "jp": "「そ、そんなことないもん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0222.wav",
+  "slots": [
+   385404
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e1ae",
+  "box": "dialogue",
+  "jp": "祐子がすっと視線を逸らす。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385454
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e1e0",
+  "box": "dialogue",
+  "jp": "綺麗好きというほど、\n部屋の片付けはこまめではないらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385504,
+   385526
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e232",
+  "box": "dialogue",
+  "jp": "少し硬くなった表情が面白かった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385586
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e27d",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e289",
+  "box": "dialogue",
+  "jp": "「ま、お嫁さんより、\n　まずはこの戦いを生き残らないとね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0223.wav",
+  "slots": [
+   385673,
+   385695
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e2ec",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e2f8",
+  "box": "dialogue",
+  "jp": "「そういえば、佐山はどうして傭兵を……って\n　訊いてもいいのか、これ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0100.wav",
+  "slots": [
+   385784,
+   385828
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e36b",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e377",
+  "box": "dialogue",
+  "jp": "「ん～、まあ、なんて言うか……\n　別にいいんですけど……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0224.wav",
+  "slots": [
+   385911,
+   385943
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e3c9",
+  "box": "dialogue",
+  "jp": "伊藤からの質問に、祐子がやや答えにくそうにする。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385993
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e411",
+  "box": "dialogue",
+  "jp": "ほとんどの傭兵は金を稼ぐことを\n目的としているのだが、そういう単純なものでは\nないらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   386065,
+   386097,
+   386143
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e483",
+  "box": "dialogue",
+  "jp": "宙に漂わせた視線が、どこか遠くを\n見つめているような雰囲気を漂わせていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   386179,
+   386213
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e4f8",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e504",
+  "box": "dialogue",
+  "jp": "「事故、みたいなものかな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0225.wav",
+  "slots": [
+   386308
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e530",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e53c",
+  "box": "dialogue",
+  "jp": "「事故？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   386364
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e56f",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e57b",
+  "box": "dialogue",
+  "jp": "「もしかして、傭兵になる気はなかったってこと？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0101.wav",
+  "slots": [
+   386427
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e5d6",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e5e2",
+  "box": "dialogue",
+  "jp": "「ぶっちゃけるとそういうことです。\n　わたしがここにいることは、たぶん人生において\n　最大のアクシデントなんです」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0226.wav",
+  "slots": [
+   386530,
+   386566,
+   386614
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e666",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e672",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   386674
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e6af",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e6bb",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0102.wav",
+  "slots": [
+   386747
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e6e7",
+  "box": "dialogue",
+  "jp": "祐子は軽い調子で言っているが、\n本意でない入隊となると、普通はただ事ではない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   386791,
+   386823
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e74d",
+  "box": "dialogue",
+  "jp": "こんなに落ち着いてなどいられないはずだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   386893
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e7a4",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e7b0",
+  "box": "dialogue",
+  "jp": "「ふたりは、傭兵になるつもりだったんですか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0227.wav",
+  "slots": [
+   386992
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e807",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e813",
+  "box": "dialogue",
+  "jp": "「俺？　俺は……まあ、ありきたりだが\n　最初は金稼ぎ目的ってやつか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0103.wav",
+  "slots": [
+   387091,
+   387129
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e880",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e88c",
+  "box": "dialogue",
+  "jp": "「兵器を使う才能もあったみたいで、しばらく\n　傭兵やって稼いで、そのあとはのんびり暮らせば\n　いいって思ってたな。特に最初のうちは……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0104.wav",
+  "slots": [
+   387212,
+   387256,
+   387304
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e93f",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e94b",
+  "box": "dialogue",
+  "jp": "「隊長は？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0228.wav",
+  "slots": [
+   387403
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e969",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e975",
+  "box": "dialogue",
+  "jp": "「俺は、もともと両親が軍の関係者だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387445
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e9c4",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e9d0",
+  "box": "dialogue",
+  "jp": "「へー……それなのに傭兵？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0229.wav",
+  "slots": [
+   387536
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5e9fe",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ea0a",
+  "box": "dialogue",
+  "jp": "「まあ、色々あったんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   387594
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ea4d",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ea59",
+  "box": "dialogue",
+  "jp": "「ふ～ん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0230.wav",
+  "slots": [
+   387673
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ea7b",
+  "box": "dialogue",
+  "jp": "興味がないのか、それとも気を遣っているのか、\n祐子は深くは尋ねてこない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   387707,
+   387753
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eadb",
+  "box": "dialogue",
+  "jp": "しばらく、何かを考えるように視線を宙に漂わせて、\n突然庄一のほうを真っ直ぐに見つめてきた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   387803,
+   387853
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eb60",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eb6c",
+  "box": "dialogue",
+  "jp": "「隊長って何のために戦ってるの？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0231.wav",
+  "slots": [
+   387948
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eba0",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ebac",
+  "box": "dialogue",
+  "jp": "「は？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388012
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ebdf",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ebeb",
+  "box": "dialogue",
+  "jp": "「そういうのある？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0232.wav",
+  "slots": [
+   388075
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ec11",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ec1d",
+  "box": "dialogue",
+  "jp": "「何のため……まあ、人並みにはな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388125
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ec6a",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ec76",
+  "box": "dialogue",
+  "jp": "「秘密のこと？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0233.wav",
+  "slots": [
+   388214
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ec98",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eca4",
+  "box": "dialogue",
+  "jp": "「秘密というほどじゃない。\n　簡単に言えば実績と身の潔白だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388260,
+   388288
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ed0b",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ed17",
+  "box": "dialogue",
+  "jp": "「実績と、身の潔白？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0234.wav",
+  "slots": [
+   388375
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ed3f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ed4b",
+  "box": "dialogue",
+  "jp": "「実績はそのままの意味だ。戦果を上げて、\n　周りに自分を認めさせる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388427,
+   388469
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5edba",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5edc6",
+  "box": "dialogue",
+  "jp": "「潔白って言うのは？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0235.wav",
+  "slots": [
+   388550
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5edee",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5edfa",
+  "box": "dialogue",
+  "jp": "「俺がここにいるのは、牟田口って奴が起こした\n　クーデターに関与してると誤認されたからだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388602,
+   388648
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ee66",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ee72",
+  "box": "dialogue",
+  "jp": "「だから、奴を捕らえて俺との\n　関わりをはっきりさせる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388722,
+   388752
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eed5",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5eee1",
+  "box": "dialogue",
+  "jp": "「ああ、それで軍を解雇されて傭兵になったんだ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0236.wav",
+  "slots": [
+   388833
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ef23",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ef2f",
+  "box": "dialogue",
+  "jp": "「そんなところだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   388911
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ef6a",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5ef76",
+  "box": "dialogue",
+  "jp": "「……と言うか、わりと有名な話だろ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0105.wav",
+  "slots": [
+   388982
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5efc5",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5efd1",
+  "box": "dialogue",
+  "jp": "「あれ？　そーなんですか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0237.wav",
+  "slots": [
+   389073
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f016",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f022",
+  "box": "dialogue",
+  "jp": "「自分達の隊長のことだし、\n　自然とそういう話は流れるってもんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0106.wav",
+  "slots": [
+   389154,
+   389182
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f08f",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f09b",
+  "box": "dialogue",
+  "jp": "「なるほど」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0238.wav",
+  "slots": [
+   389275
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f0bf",
+  "box": "dialogue",
+  "jp": "祐子が感心したようにうなずく。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389311
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f0f5",
+  "box": "dialogue",
+  "jp": "人の話を真剣に聞く姿は、\n普段とは違ってやや大人びて見えた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389365,
+   389391
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f143",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f14f",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   389455
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f17b",
+  "box": "dialogue",
+  "jp": "多少の興味がわいた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389499
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f1a7",
+  "box": "dialogue",
+  "jp": "今まで抱いていた祐子のイメージとは違う\n部分を見て、庄一は少しだけ彼女のことが\n気になった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389543,
+   389583,
+   389623
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f21b",
+  "box": "dialogue",
+  "jp": "傭兵になかったのであれば、\n祐子は何故ここにいるのだろうか。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389659,
+   389687
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f26f",
+  "box": "dialogue",
+  "jp": "どういった経緯で、戦場に身を投じることに\nなったのだろうか。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389743,
+   389785
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f2c3",
+  "box": "dialogue",
+  "jp": "詳しく聞いてみたい気はしたが、\nなんとなくそれを口に出しづらい\n雰囲気になっている。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389827,
+   389859,
+   389891
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f32f",
+  "box": "dialogue",
+  "jp": "内容によっては場の空気を重くしてしまいそうで、\n庄一はただ口を噤むしかなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   389935,
+   389983
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f3d0",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f3dc",
+  "box": "dialogue",
+  "jp": "「んーっ、うまかった。ごちそーさん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0107.wav",
+  "slots": [
+   390108
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f42b",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f437",
+  "box": "dialogue",
+  "jp": "「お粗末様でした」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0239.wav",
+  "slots": [
+   390199
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f481",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f48d",
+  "box": "dialogue",
+  "jp": "「へへっ、羨ましいだろ。隊長」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0108.wav",
+  "slots": [
+   390285
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f4bd",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f4c9",
+  "box": "dialogue",
+  "jp": "「羨ましいというか、\n　娘の弁当に喜ぶ親父にしか見えん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   390345,
+   390367
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f52a",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f536",
+  "box": "dialogue",
+  "jp": "「おう、まさにそんな感じだな。俺に娘がいたら、\n　きっとこんな感じなんだろう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0109.wav",
+  "slots": [
+   390454,
+   390502
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f5be",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f5ca",
+  "box": "dialogue",
+  "jp": "「そ、そうですか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0240.wav",
+  "slots": [
+   390602
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f5f6",
+  "box": "dialogue",
+  "jp": "祐子が照れたように下をうつむく。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   390646
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f62e",
+  "box": "dialogue",
+  "jp": "さすがに庄一には理解できなかったが、\n娘扱いされるというのも悪い気はしないものらしい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   390702,
+   390740
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f69c",
+  "box": "dialogue",
+  "jp": "……こういう照れた姿はちょっと可愛らしいな。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   390812
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f6f1",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f6fd",
+  "box": "dialogue",
+  "jp": "「隊長、部下にそういう色目を使うのは良くないな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0110.wav",
+  "slots": [
+   390909
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f73f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f74b",
+  "box": "dialogue",
+  "jp": "「……色目なんぞ使ってない」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   390987
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f790",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f79c",
+  "box": "dialogue",
+  "jp": "「どこの馬の骨とも知れん奴に祐子はやらんぞ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0111.wav",
+  "slots": [
+   391068
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f7da",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f7e6",
+  "box": "dialogue",
+  "jp": "「……何の話だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   391142
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f81f",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f82b",
+  "box": "dialogue",
+  "jp": "「はははははっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0112.wav",
+  "slots": [
+   391211
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f877",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f883",
+  "box": "dialogue",
+  "jp": "「あははっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0241.wav",
+  "slots": [
+   391299
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f8a9",
+  "box": "dialogue",
+  "jp": "祐子と伊藤が楽しそうに笑う。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391337
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f8dd",
+  "box": "dialogue",
+  "jp": "彼がこれほどご機嫌なのは、\n庄一も数えるほどしか見たことがなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391389,
+   391417
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f933",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f93f",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   391487
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f96b",
+  "box": "dialogue",
+  "jp": "今はこれでいい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391531
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f993",
+  "box": "dialogue",
+  "jp": "考えることは色々とあるが、\n重要なのは前に進むことだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391571,
+   391599
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5f9e1",
+  "box": "dialogue",
+  "jp": "そのための支え、或いは道標として伊藤が\n立ってくれるのなら、庄一としても\n少し安心することができた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   391649,
+   391689,
+   391723
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fa57",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fa63",
+  "box": "dialogue",
+  "jp": "「さてと、そういえば俺は\n　部屋に戻ろうとしてたんだった」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   391779,
+   391805
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fad5",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fae1",
+  "box": "dialogue",
+  "jp": "「そうかい。お疲れさん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0113.wav",
+  "slots": [
+   391905
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb0b",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb17",
+  "box": "dialogue",
+  "jp": "「伊藤、気をつけろよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   391959
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb56",
+  "box": "speaker",
+  "jp": "伊　藤",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_YUUKO:5b914"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb62",
+  "box": "dialogue",
+  "jp": "「うん？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "伊　藤",
+  "voice": "voice\\itou\\itou0114.wav",
+  "slots": [
+   392034
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb7e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fb8a",
+  "box": "dialogue",
+  "jp": "「念のためあとで胃薬を飲んでおくことを\n　俺は勧める」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   392074,
+   392114
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fbfa",
+  "box": "speaker",
+  "jp": "祐　子",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/YUUKO01:788f"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fc06",
+  "box": "dialogue",
+  "jp": "「ちょっ……どういう意味よ、それっ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "祐　子",
+  "voice": "voice\\yuuko\\yuuko0242.wav",
+  "slots": [
+   392198
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fc3e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fc4a",
+  "box": "dialogue",
+  "jp": "「じゃあ、またあとでな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   392266
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fc84",
+  "box": "dialogue",
+  "jp": "去り際に祐子をからかって、\n庄一が食堂を後にする。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   392324,
+   392352
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fcce",
+  "box": "dialogue",
+  "jp": "予想通りの反応で笑わずにはいられなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   392398
+  ]
+ },
+ {
+  "id": "INTER/4_B0_YUUKO2:5fd10",
+  "box": "dialogue",
+  "jp": "少々騒がしくはあったが、祐子の新しい一面を\n知ることができた楽しい時間だった……。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   392464,
+   392508
+  ]
+ }
+]

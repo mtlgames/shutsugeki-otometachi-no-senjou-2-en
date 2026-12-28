@@ -1,0 +1,190 @@
+[
+ {
+  "id": "MAP/MAP908.OTM:1a6",
+  "box": "objectives",
+  "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方の全滅",
+  "en": "",
+  "max": 401,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP900.OTM:1a6"
+ },
+ {
+  "id": "MAP/MAP908.OTM:4033",
+  "box": "scenario",
+  "jp": "運命の裁きからは逃げられない―。",
+  "en": "",
+  "max": 511,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP908.OTM:423d",
+  "box": "map_title",
+  "jp": "Judgement Me",
+  "en": "",
+  "max": 41,
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "MAP/MAP908.OTM:426d",
+  "box": "army",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP000.OTM:426d"
+ },
+ {
+  "id": "MAP/MAP908.OTM:43b9",
+  "box": "army",
+  "jp": "RED",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP901.OTM:43b9"
+ },
+ {
+  "id": "MAP/MAP908.OTM:4505",
+  "box": "army",
+  "jp": "GREEN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4505"
+ },
+ {
+  "id": "MAP/MAP908.OTM:4651",
+  "box": "army",
+  "jp": "YELLOW",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP802.OTM:4651"
+ },
+ {
+  "id": "MAP/MAP908.OTM:479d",
+  "box": "army",
+  "jp": "PURPLE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:479d"
+ },
+ {
+  "id": "MAP/MAP908.OTM:48e9",
+  "box": "army",
+  "jp": "CYAN",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:48e9"
+ },
+ {
+  "id": "MAP/MAP908.OTM:4a35",
+  "box": "army",
+  "jp": "ORANGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4a35"
+ },
+ {
+  "id": "MAP/MAP908.OTM:4b81",
+  "box": "army",
+  "jp": "MAGENTA",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "MAP/MAP100.OTM:4b81"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1ada3",
+  "box": "production",
+  "jp": "SAGE",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:591a"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1b789",
+  "box": "production",
+  "jp": "現地勢力",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:11f12"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1c16f",
+  "box": "production",
+  "jp": "ﾎﾜｲﾄｳｫｰﾀｰ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/EDIT/PRODUCTTYPE.DAT:76cc"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1cb55",
+  "box": "production",
+  "jp": "ｱｰﾑﾃｯｸ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:1db6"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1d53b",
+  "box": "production",
+  "jp": "ﾕﾆｵﾝ",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:e3ae"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1df21",
+  "box": "production",
+  "jp": "ACO･PMC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:c5fc"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1e907",
+  "box": "production",
+  "jp": "NSEU･PMC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:80b2"
+ },
+ {
+  "id": "MAP/MAP908.OTM:1f2ed",
+  "box": "production",
+  "jp": "ｿ連傘下PMC",
+  "en": "",
+  "max": 31,
+  "status": "new",
+  "notes": "",
+  "ref": "DATA/SLG/PRODUCTTYPE.DAT:f77a"
+ }
+]

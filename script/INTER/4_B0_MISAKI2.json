@@ -1,0 +1,5563 @@
+[
+ {
+  "id": "INTER/4_B0_MISAKI2:2f28f",
+  "box": "dialogue",
+  "jp": "F-14 トムキャットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193167
+  ],
+  "ref": "INTER/0_00_AKANE:2f28f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f2c7",
+  "box": "dialogue",
+  "jp": "F-5 タイガーⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193223
+  ],
+  "ref": "INTER/0_00_AKANE:2f2c7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f2fc",
+  "box": "dialogue",
+  "jp": "F-35 ライトニングⅡを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193276
+  ],
+  "ref": "INTER/0_00_AKANE:2f2fc"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f336",
+  "box": "dialogue",
+  "jp": "F-117 ナイトホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193334
+  ],
+  "ref": "INTER/0_00_AKANE:2f336"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f36f",
+  "box": "dialogue",
+  "jp": "ハリアーGRを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193391
+  ],
+  "ref": "INTER/0_00_AKANE:2f36f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f3a0",
+  "box": "dialogue",
+  "jp": "B-2 スピリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193440
+  ],
+  "ref": "INTER/0_00_AKANE:2f3a0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f3d5",
+  "box": "dialogue",
+  "jp": "Xa22を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193493
+  ],
+  "ref": "INTER/0_00_AKANE:2f3d5"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f400",
+  "box": "dialogue",
+  "jp": "Xa16を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193536
+  ],
+  "ref": "INTER/0_00_AKANE:2f400"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f42b",
+  "box": "dialogue",
+  "jp": "E-2C ホークアイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193579
+  ],
+  "ref": "INTER/0_00_AKANE:2f42b"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f461",
+  "box": "dialogue",
+  "jp": "エタンダールⅣPを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193633
+  ],
+  "ref": "INTER/0_00_AKANE:2f461"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f497",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193687
+  ],
+  "ref": "INTER/0_00_AKANE:2f497"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f4cc",
+  "box": "dialogue",
+  "jp": "L1Yを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193740
+  ],
+  "ref": "INTER/0_00_AKANE:2f4cc"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f4f6",
+  "box": "dialogue",
+  "jp": "T67Bを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193782
+  ],
+  "ref": "INTER/0_00_AKANE:2f4f6"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f521",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチLBを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193825
+  ],
+  "ref": "INTER/0_00_AKANE:2f521"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f558",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193880
+  ],
+  "ref": "INTER/0_00_AKANE:2f558"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f58d",
+  "box": "dialogue",
+  "jp": "A-129 マングスタを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193933
+  ],
+  "ref": "INTER/0_00_AKANE:2f58d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f5c4",
+  "box": "dialogue",
+  "jp": "MV-22 オスプリを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   193988
+  ],
+  "ref": "INTER/0_00_AKANE:2f5c4"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f5f9",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194041
+  ],
+  "ref": "INTER/0_00_AKANE:2f5f9"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f634",
+  "box": "dialogue",
+  "jp": "UH-1 イロコイを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194100
+  ],
+  "ref": "INTER/0_00_AKANE:2f634"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f668",
+  "box": "dialogue",
+  "jp": "CH-47 チヌークを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194152
+  ],
+  "ref": "INTER/0_00_AKANE:2f668"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f69d",
+  "box": "dialogue",
+  "jp": "OH-1を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194205
+  ],
+  "ref": "INTER/0_00_AKANE:2f69d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f6c8",
+  "box": "dialogue",
+  "jp": "SA-532 ホライゾンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194248
+  ],
+  "ref": "INTER/0_00_AKANE:2f6c8"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f700",
+  "box": "dialogue",
+  "jp": "シーキングを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194304
+  ],
+  "ref": "INTER/0_00_AKANE:2f700"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f731",
+  "box": "dialogue",
+  "jp": "シーキングAEWを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194353
+  ],
+  "ref": "INTER/0_00_AKANE:2f731"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f765",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194405
+  ],
+  "ref": "INTER/0_00_AKANE:2f765"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f796",
+  "box": "dialogue",
+  "jp": "M1 エイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194454
+  ],
+  "ref": "INTER/0_00_AKANE:2f796"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f7cc",
+  "box": "dialogue",
+  "jp": "M48 パットンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194508
+  ],
+  "ref": "INTER/0_00_AKANE:2f7cc"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f7ff",
+  "box": "dialogue",
+  "jp": "レオパルト2Aを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194559
+  ],
+  "ref": "INTER/0_00_AKANE:2f7ff"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f832",
+  "box": "dialogue",
+  "jp": "AMX-30を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194610
+  ],
+  "ref": "INTER/0_00_AKANE:2f832"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f85f",
+  "box": "dialogue",
+  "jp": "StuG103 バルカンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194655
+  ],
+  "ref": "INTER/0_00_AKANE:2f85f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f896",
+  "box": "dialogue",
+  "jp": "M765を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194710
+  ],
+  "ref": "INTER/0_00_AKANE:2f896"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f8c1",
+  "box": "dialogue",
+  "jp": "AB32 パンテーラを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194753
+  ],
+  "ref": "INTER/0_00_AKANE:2f8c1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f8f7",
+  "box": "dialogue",
+  "jp": "アチザリットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194807
+  ],
+  "ref": "INTER/0_00_AKANE:2f8f7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f92a",
+  "box": "dialogue",
+  "jp": "九六式装輪装甲車を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194858
+  ],
+  "ref": "INTER/0_00_AKANE:2f92a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f961",
+  "box": "dialogue",
+  "jp": "TPz203 レインディアーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194913
+  ],
+  "ref": "INTER/0_00_AKANE:2f961"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f99d",
+  "box": "dialogue",
+  "jp": "ストライカーICVを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   194973
+  ],
+  "ref": "INTER/0_00_AKANE:2f99d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2f9d3",
+  "box": "dialogue",
+  "jp": "ストライカーMGSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195027
+  ],
+  "ref": "INTER/0_00_AKANE:2f9d3"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fa09",
+  "box": "dialogue",
+  "jp": "LAV-ATを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195081
+  ],
+  "ref": "INTER/0_00_AKANE:2fa09"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fa36",
+  "box": "dialogue",
+  "jp": "九九式自走榴弾砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195126
+  ],
+  "ref": "INTER/0_00_AKANE:2fa36"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fa6d",
+  "box": "dialogue",
+  "jp": "七七式自走カノン砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195181
+  ],
+  "ref": "INTER/0_00_AKANE:2fa6d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2faa6",
+  "box": "dialogue",
+  "jp": "PzH7 ボーゲンシュッツを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195238
+  ],
+  "ref": "INTER/0_00_AKANE:2faa6"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fae2",
+  "box": "dialogue",
+  "jp": "MLRSを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195298
+  ],
+  "ref": "INTER/0_00_AKANE:2fae2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fb0d",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195341
+  ],
+  "ref": "INTER/0_00_AKANE:2fb0d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fb46",
+  "box": "dialogue",
+  "jp": "トライデントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195398
+  ],
+  "ref": "INTER/0_00_AKANE:2fb46"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fb79",
+  "box": "dialogue",
+  "jp": "八七式自走高射機関砲を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195449
+  ],
+  "ref": "INTER/0_00_AKANE:2fb79"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fbb4",
+  "box": "dialogue",
+  "jp": "SAA95を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195508
+  ],
+  "ref": "INTER/0_00_AKANE:2fbb4"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fbe0",
+  "box": "dialogue",
+  "jp": "ローラントを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195552
+  ],
+  "ref": "INTER/0_00_AKANE:2fbe0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fc11",
+  "box": "dialogue",
+  "jp": "アベンジャーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195601
+  ],
+  "ref": "INTER/0_00_AKANE:2fc11"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fc44",
+  "box": "dialogue",
+  "jp": "ヴュルフェルK12を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195652
+  ],
+  "ref": "INTER/0_00_AKANE:2fc44"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fc7a",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195706
+  ],
+  "ref": "INTER/0_00_AKANE:2fc7a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fcb7",
+  "box": "dialogue",
+  "jp": "タイコンデロガを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195767
+  ],
+  "ref": "INTER/0_00_AKANE:2fcb7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fcec",
+  "box": "dialogue",
+  "jp": "金剛を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195820
+  ],
+  "ref": "INTER/0_00_AKANE:2fcec"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fd17",
+  "box": "dialogue",
+  "jp": "高波を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195863
+  ],
+  "ref": "INTER/0_00_AKANE:2fd17"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fd42",
+  "box": "dialogue",
+  "jp": "村雨を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195906
+  ],
+  "ref": "INTER/0_00_AKANE:2fd42"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fd6d",
+  "box": "dialogue",
+  "jp": "キッドを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195949
+  ],
+  "ref": "INTER/0_00_AKANE:2fd6d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fd9a",
+  "box": "dialogue",
+  "jp": "ザクセンを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   195994
+  ],
+  "ref": "INTER/0_00_AKANE:2fd9a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fdc9",
+  "box": "dialogue",
+  "jp": "日向を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196041
+  ],
+  "ref": "INTER/0_00_AKANE:2fdc9"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fdf4",
+  "box": "dialogue",
+  "jp": "蒼龍を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196084
+  ],
+  "ref": "INTER/0_00_AKANE:2fdf4"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fe1f",
+  "box": "dialogue",
+  "jp": "親潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196127
+  ],
+  "ref": "INTER/0_00_AKANE:2fe1f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fe4a",
+  "box": "dialogue",
+  "jp": "春潮を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196170
+  ],
+  "ref": "INTER/0_00_AKANE:2fe4a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fe75",
+  "box": "dialogue",
+  "jp": "209型を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196213
+  ],
+  "ref": "INTER/0_00_AKANE:2fe75"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fea1",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196257
+  ],
+  "ref": "INTER/0_00_AKANE:2fea1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2fed7",
+  "box": "dialogue",
+  "jp": "M1 スーパーエイブラムスを入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196311
+  ],
+  "ref": "INTER/0_00_AKANE:2fed7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2ff15",
+  "box": "dialogue",
+  "jp": "ゲリラ兵を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196373
+  ],
+  "ref": "INTER/0_00_AKANE:2ff15"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2ff44",
+  "box": "dialogue",
+  "jp": "大和を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196420
+  ],
+  "ref": "INTER/0_00_AKANE:2ff44"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2ff95",
+  "box": "dialogue",
+  "jp": "J50Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196501
+  ],
+  "ref": "INTER/0_00_AKANE:2ff95"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:2ffe8",
+  "box": "dialogue",
+  "jp": "東風11を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196584
+  ],
+  "ref": "INTER/0_00_AKANE:2ffe8"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3003d",
+  "box": "dialogue",
+  "jp": "G2Mを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196669
+  ],
+  "ref": "INTER/0_00_AKANE:3003d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3008f",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196751
+  ],
+  "ref": "INTER/0_00_AKANE:3008f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:300f0",
+  "box": "dialogue",
+  "jp": "一〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196848
+  ],
+  "ref": "INTER/0_00_AKANE:300f0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30149",
+  "box": "dialogue",
+  "jp": "MX24Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   196937
+  ],
+  "ref": "INTER/0_00_AKANE:30149"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3019d",
+  "box": "dialogue",
+  "jp": "J35Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197021
+  ],
+  "ref": "INTER/0_00_AKANE:3019d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:301f0",
+  "box": "dialogue",
+  "jp": "高波を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197104
+  ],
+  "ref": "INTER/0_00_AKANE:301f0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30243",
+  "box": "dialogue",
+  "jp": "ARH-66 コマンチを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197187
+  ],
+  "ref": "INTER/0_00_AKANE:30243"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:302a1",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197281
+  ],
+  "ref": "INTER/0_00_AKANE:302a1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30300",
+  "box": "dialogue",
+  "jp": "P-3 オライオンを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197376
+  ],
+  "ref": "INTER/0_00_AKANE:30300"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3035d",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197469
+  ],
+  "ref": "INTER/0_00_AKANE:3035d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:303c4",
+  "box": "dialogue",
+  "jp": "八三式自走ロケットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197572
+  ],
+  "ref": "INTER/0_00_AKANE:303c4"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30425",
+  "box": "dialogue",
+  "jp": "B25Rを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197669
+  ],
+  "ref": "INTER/0_00_AKANE:30425"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30478",
+  "box": "dialogue",
+  "jp": "九〇式戦車を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197752
+  ],
+  "ref": "INTER/0_00_AKANE:30478"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:304d1",
+  "box": "dialogue",
+  "jp": "八八式地対艦誘導弾を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197841
+  ],
+  "ref": "INTER/0_00_AKANE:304d1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30532",
+  "box": "dialogue",
+  "jp": "ペイトリオットを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   197938
+  ],
+  "ref": "INTER/0_00_AKANE:30532"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3058f",
+  "box": "dialogue",
+  "jp": "朝霧を入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198031
+  ],
+  "ref": "INTER/0_00_AKANE:3058f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:305e2",
+  "box": "dialogue",
+  "jp": "LCACを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198114
+  ],
+  "ref": "INTER/0_00_AKANE:305e2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30635",
+  "box": "dialogue",
+  "jp": "UH-60 ブラックホークを入手した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198197
+  ],
+  "ref": "INTER/0_00_AKANE:30635"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30673",
+  "box": "dialogue",
+  "jp": "949型の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198259
+  ],
+  "ref": "INTER/0_00_AKANE:30673"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:306a7",
+  "box": "dialogue",
+  "jp": "A-10 サンダーボルトⅡの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198311
+  ],
+  "ref": "INTER/0_00_AKANE:306a7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:306eb",
+  "box": "dialogue",
+  "jp": "A17の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198379
+  ],
+  "ref": "INTER/0_00_AKANE:306eb"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3071d",
+  "box": "dialogue",
+  "jp": "A-18 ホーネットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198429
+  ],
+  "ref": "INTER/0_00_AKANE:3071d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3075b",
+  "box": "dialogue",
+  "jp": "A33Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198491
+  ],
+  "ref": "INTER/0_00_AKANE:3075b"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3078e",
+  "box": "dialogue",
+  "jp": "A44Yの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198542
+  ],
+  "ref": "INTER/0_00_AKANE:3078e"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:307c1",
+  "box": "dialogue",
+  "jp": "ARS2の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198593
+  ],
+  "ref": "INTER/0_00_AKANE:307c1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:307f4",
+  "box": "dialogue",
+  "jp": "B25Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198644
+  ],
+  "ref": "INTER/0_00_AKANE:307f4"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30827",
+  "box": "dialogue",
+  "jp": "B34Rの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198695
+  ],
+  "ref": "INTER/0_00_AKANE:30827"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3085a",
+  "box": "dialogue",
+  "jp": "C-130 ハーキュリーズの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198746
+  ],
+  "ref": "INTER/0_00_AKANE:3085a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3089d",
+  "box": "dialogue",
+  "jp": "F-15 イーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198813
+  ],
+  "ref": "INTER/0_00_AKANE:3089d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:308d9",
+  "box": "dialogue",
+  "jp": "F-15 サイレントイーグルの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198873
+  ],
+  "ref": "INTER/0_00_AKANE:308d9"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:3091f",
+  "box": "dialogue",
+  "jp": "JK38の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198943
+  ],
+  "ref": "INTER/0_00_AKANE:3091f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30952",
+  "box": "dialogue",
+  "jp": "M109A6 パラディンの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   198994
+  ],
+  "ref": "INTER/0_00_AKANE:30952"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30992",
+  "box": "dialogue",
+  "jp": "Mg29 シュワルベの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199058
+  ],
+  "ref": "INTER/0_00_AKANE:30992"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:309d0",
+  "box": "dialogue",
+  "jp": "RA-18の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199120
+  ],
+  "ref": "INTER/0_00_AKANE:309d0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30a04",
+  "box": "dialogue",
+  "jp": "RQ-1 プレデターの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199172
+  ],
+  "ref": "INTER/0_00_AKANE:30a04"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30a42",
+  "box": "dialogue",
+  "jp": "S-3 バイキングの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199234
+  ],
+  "ref": "INTER/0_00_AKANE:30a42"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30a7f",
+  "box": "dialogue",
+  "jp": "SA-330 ピューマの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199295
+  ],
+  "ref": "INTER/0_00_AKANE:30a7f"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30abd",
+  "box": "dialogue",
+  "jp": "Sb37 ブリッツシュラークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199357
+  ],
+  "ref": "INTER/0_00_AKANE:30abd"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30b03",
+  "box": "dialogue",
+  "jp": "SH-212の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199427
+  ],
+  "ref": "INTER/0_00_AKANE:30b03"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30b38",
+  "box": "dialogue",
+  "jp": "T67Bの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199480
+  ],
+  "ref": "INTER/0_00_AKANE:30b38"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30b6b",
+  "box": "dialogue",
+  "jp": "Xa16の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199531
+  ],
+  "ref": "INTER/0_00_AKANE:30b6b"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30b9e",
+  "box": "dialogue",
+  "jp": "Xa22の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199582
+  ],
+  "ref": "INTER/0_00_AKANE:30b9e"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30bd1",
+  "box": "dialogue",
+  "jp": "アーレイバークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199633
+  ],
+  "ref": "INTER/0_00_AKANE:30bd1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30c0e",
+  "box": "dialogue",
+  "jp": "ギブリAMXの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199694
+  ],
+  "ref": "INTER/0_00_AKANE:30c0e"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30c46",
+  "box": "dialogue",
+  "jp": "ゲパルトの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199750
+  ],
+  "ref": "INTER/0_00_AKANE:30c46"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30c7d",
+  "box": "dialogue",
+  "jp": "Rbs.2 ザイデンスピナーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199805
+  ],
+  "ref": "INTER/0_00_AKANE:30c7d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30cc2",
+  "box": "dialogue",
+  "jp": "KC-135 スカイタンカーの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199874
+  ],
+  "ref": "INTER/0_00_AKANE:30cc2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30d06",
+  "box": "dialogue",
+  "jp": "ニムロッドRの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   199942
+  ],
+  "ref": "INTER/0_00_AKANE:30d06"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30d40",
+  "box": "dialogue",
+  "jp": "ペイトリオットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200000
+  ],
+  "ref": "INTER/0_00_AKANE:30d40"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30d7d",
+  "box": "dialogue",
+  "jp": "ホークの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200061
+  ],
+  "ref": "INTER/0_00_AKANE:30d7d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30db2",
+  "box": "dialogue",
+  "jp": "メルカバⅢの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200114
+  ],
+  "ref": "INTER/0_00_AKANE:30db2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30deb",
+  "box": "dialogue",
+  "jp": "一〇式戦車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200171
+  ],
+  "ref": "INTER/0_00_AKANE:30deb"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30e24",
+  "box": "dialogue",
+  "jp": "九九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200228
+  ],
+  "ref": "INTER/0_00_AKANE:30e24"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30e63",
+  "box": "dialogue",
+  "jp": "九三式近距離地対空誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200291
+  ],
+  "ref": "INTER/0_00_AKANE:30e63"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30eaa",
+  "box": "dialogue",
+  "jp": "九六式多目的誘導弾の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200362
+  ],
+  "ref": "INTER/0_00_AKANE:30eaa"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30eeb",
+  "box": "dialogue",
+  "jp": "空挺部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200427
+  ],
+  "ref": "INTER/0_00_AKANE:30eeb"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30f22",
+  "box": "dialogue",
+  "jp": "山岳部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200482
+  ],
+  "ref": "INTER/0_00_AKANE:30f22"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30f59",
+  "box": "dialogue",
+  "jp": "春潮の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200537
+  ],
+  "ref": "INTER/0_00_AKANE:30f59"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30f8c",
+  "box": "dialogue",
+  "jp": "大鳳の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200588
+  ],
+  "ref": "INTER/0_00_AKANE:30f8c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30fbf",
+  "box": "dialogue",
+  "jp": "朝霧の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200639
+  ],
+  "ref": "INTER/0_00_AKANE:30fbf"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:30ff2",
+  "box": "dialogue",
+  "jp": "特殊部隊の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200690
+  ],
+  "ref": "INTER/0_00_AKANE:30ff2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:31029",
+  "box": "dialogue",
+  "jp": "八九式装甲戦闘車の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200745
+  ],
+  "ref": "INTER/0_00_AKANE:31029"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:31068",
+  "box": "dialogue",
+  "jp": "隼の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200808
+  ],
+  "ref": "INTER/0_00_AKANE:31068"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:31099",
+  "box": "dialogue",
+  "jp": "六三式自走ロケットの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200857
+  ],
+  "ref": "INTER/0_00_AKANE:31099"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:310da",
+  "box": "dialogue",
+  "jp": "AH-64 アパッチの設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200922
+  ],
+  "ref": "INTER/0_00_AKANE:310da"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:31117",
+  "box": "dialogue",
+  "jp": "マクベト の設計図を入手。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   200983
+  ],
+  "ref": "INTER/0_00_AKANE:31117"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:33819",
+  "box": "chapter",
+  "jp": "出撃前",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33819"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:33821",
+  "box": "place",
+  "jp": "８７０装甲列車内",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:33821"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:33d08",
+  "box": "dialogue",
+  "jp": "金塊（大） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212232
+  ],
+  "ref": "INTER/0_00_AKANE:33d08"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:33d68",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212328
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:33dc8",
+  "box": "dialogue",
+  "jp": "金塊（小） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   212424
+  ],
+  "ref": "INTER/0_00_AKANE:33dc8"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:59e2c",
+  "box": "dialogue",
+  "jp": "神埼　夏海 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368172
+  ],
+  "ref": "INTER/0_00_AKANE:59e2c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:59eb5",
+  "box": "dialogue",
+  "jp": "神埼　真雪 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368309
+  ],
+  "ref": "INTER/0_00_AKANE:59eb5"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:59f3e",
+  "box": "dialogue",
+  "jp": "亀梨　琥珀 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368446
+  ],
+  "ref": "INTER/0_00_AKANE:59f3e"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:59fe1",
+  "box": "dialogue",
+  "jp": "ラース が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368609
+  ],
+  "ref": "INTER/0_00_AKANE:59fe1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a066",
+  "box": "dialogue",
+  "jp": "グラトニー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368742
+  ],
+  "ref": "INTER/0_00_AKANE:5a066"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a0ef",
+  "box": "dialogue",
+  "jp": "グリード が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   368879
+  ],
+  "ref": "INTER/0_00_AKANE:5a0ef"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a190",
+  "box": "dialogue",
+  "jp": "喜虎　琴美 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369040
+  ],
+  "ref": "INTER/0_00_AKANE:5a190"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a219",
+  "box": "dialogue",
+  "jp": "プライド が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369177
+  ],
+  "ref": "INTER/0_00_AKANE:5a219"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a2a0",
+  "box": "dialogue",
+  "jp": "エンヴィー が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369312
+  ],
+  "ref": "INTER/0_00_AKANE:5a2a0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a343",
+  "box": "dialogue",
+  "jp": "鳳凰院　あやめ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369475
+  ],
+  "ref": "INTER/0_00_AKANE:5a343"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a3d0",
+  "box": "dialogue",
+  "jp": "スロウス が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369616
+  ],
+  "ref": "INTER/0_00_AKANE:5a3d0"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a457",
+  "box": "dialogue",
+  "jp": "七瀬　静香 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369751
+  ],
+  "ref": "INTER/0_00_AKANE:5a457"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a4fa",
+  "box": "dialogue",
+  "jp": "友永　ジュン が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   369914
+  ],
+  "ref": "INTER/0_00_AKANE:5a4fa"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a585",
+  "box": "dialogue",
+  "jp": "内村　知佳 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370053
+  ],
+  "ref": "INTER/0_00_AKANE:5a585"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a60e",
+  "box": "dialogue",
+  "jp": "樋口　洋子 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370190
+  ],
+  "ref": "INTER/0_00_AKANE:5a60e"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a6b1",
+  "box": "dialogue",
+  "jp": "伊東　美緒 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370353
+  ],
+  "ref": "INTER/0_00_AKANE:5a6b1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a73a",
+  "box": "dialogue",
+  "jp": "飛鳥　南 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370490
+  ],
+  "ref": "INTER/0_00_AKANE:5a73a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a7c1",
+  "box": "dialogue",
+  "jp": "美星　葵 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370625
+  ],
+  "ref": "INTER/0_00_AKANE:5a7c1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a85d",
+  "box": "dialogue",
+  "jp": "芹沢　コウ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370781
+  ],
+  "ref": "INTER/0_00_AKANE:5a85d"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a8d7",
+  "box": "dialogue",
+  "jp": "山　三十郎 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   370903
+  ],
+  "ref": "INTER/0_00_AKANE:5a8d7"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a951",
+  "box": "dialogue",
+  "jp": "大石　さくら が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371025
+  ],
+  "ref": "INTER/0_00_AKANE:5a951"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5a9cd",
+  "box": "dialogue",
+  "jp": "長倉　新八 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371149
+  ],
+  "ref": "INTER/0_00_AKANE:5a9cd"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5aa47",
+  "box": "dialogue",
+  "jp": "藤堂　平治 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371271
+  ],
+  "ref": "INTER/0_00_AKANE:5aa47"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5aac1",
+  "box": "dialogue",
+  "jp": "武田　勘吉 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371393
+  ],
+  "ref": "INTER/0_00_AKANE:5aac1"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ab3b",
+  "box": "dialogue",
+  "jp": "鈴木 が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371515
+  ],
+  "ref": "INTER/0_00_AKANE:5ab3b"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5abaf",
+  "box": "dialogue",
+  "jp": "ロキ が仲間になりました。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   371631
+  ],
+  "ref": "INTER/0_00_AKANE:5abaf"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b4f2",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り２回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374002
+  ],
+  "ref": "INTER/0_00_AKANE:5b4f2"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b546",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り１回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374086
+  ],
+  "ref": "INTER/0_00_AKANE:5b546"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b59a",
+  "box": "dialogue",
+  "jp": "インターミッションカウント残り０回\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374170
+  ],
+  "ref": "INTER/0_00_AKANE:5b59a"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b625",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b631",
+  "box": "dialogue",
+  "jp": "「おっ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374321
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b682",
+  "box": "dialogue",
+  "jp": "訓練場を覗くと、小気味良い射撃音が\nあちこちから響いていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374402,
+   374438
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b6d6",
+  "box": "dialogue",
+  "jp": "ざっと見ただけでも１０人はいて、\nそれぞれが真剣な顔をしながら訓練に励んでいる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374486,
+   374520
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b73e",
+  "box": "dialogue",
+  "jp": "戦闘兵器に乗って戦うのが常ではあるが、\n生身でも相応のことができるようになっているほうが\n望ましい。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374590,
+   374630,
+   374680
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b7ba",
+  "box": "dialogue",
+  "jp": "いつ何時、自分の身ひとつで戦わなければならない\n時が来ないとも限らないのだから……。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374714,
+   374762
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b820",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b82c",
+  "box": "dialogue",
+  "jp": "「久々にやるか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   374828
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b854",
+  "box": "dialogue",
+  "jp": "訓練用の銃を手に取って、専用のスコープを付けて、\n空いている場所に移動する。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374868,
+   374918
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b8d4",
+  "box": "dialogue",
+  "jp": "１発目――命中。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   374996
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b918",
+  "box": "dialogue",
+  "jp": "２発目――命中。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375064
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b95c",
+  "box": "dialogue",
+  "jp": "３発目――ど真ん中に命中。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375132
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b9aa",
+  "box": "dialogue",
+  "jp": "４発目――命中。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375210
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b9cc",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5b9d8",
+  "box": "dialogue",
+  "jp": "「……………………」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375256
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ba04",
+  "box": "dialogue",
+  "jp": "ひとまず、自分の腕が鈍っていないことを確認する\n庄一。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375300,
+   375348
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ba52",
+  "box": "dialogue",
+  "jp": "専門職ではないが、\n射撃にはちょっとした自信があるのだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375378,
+   375398
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5baa2",
+  "box": "dialogue",
+  "jp": "続けて引き金を引いたが、\n弾丸はほとんど同じ場所に続けて命中した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375458,
+   375484
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bb20",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bb2c",
+  "box": "dialogue",
+  "jp": "「上手いのね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0163.wav",
+  "slots": [
+   375596
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bb4c",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bb58",
+  "box": "dialogue",
+  "jp": "「ん？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375640
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bb78",
+  "box": "dialogue",
+  "jp": "一息つくと、ミサキが声をかけてきた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375672
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bbb4",
+  "box": "dialogue",
+  "jp": "隣のスペースにいたらしく、\n感心した様子で庄一のことを見ている。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   375732,
+   375760
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bc06",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bc12",
+  "box": "dialogue",
+  "jp": "「一通りの武器は使えるようにしごかれたよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375826
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bc69",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bc75",
+  "box": "dialogue",
+  "jp": "「傭兵歴、長いの？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0164.wav",
+  "slots": [
+   375925
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bc9b",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bca7",
+  "box": "dialogue",
+  "jp": "「それなりに」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   375975
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bcc7",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bcd3",
+  "box": "dialogue",
+  "jp": "「……君は？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376019
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bd0e",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bd1a",
+  "box": "dialogue",
+  "jp": "「私もそれなりに、ね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0165.wav",
+  "slots": [
+   376090
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bd52",
+  "box": "dialogue",
+  "jp": "そんな会話を交わしながら、\n互いに射撃訓練を続ける。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376146,
+   376174
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bd9e",
+  "box": "dialogue",
+  "jp": "庄一のことを褒めたわりには、\nミサキも的の中心を外さない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376222,
+   376252
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bdf0",
+  "box": "dialogue",
+  "jp": "外見からは想像もできないが、\n相当高い射撃技術を持っているようだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376304,
+   376334
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5be48",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5be54",
+  "box": "dialogue",
+  "jp": "「やるな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376404
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5be8b",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5be97",
+  "box": "dialogue",
+  "jp": "「隊長ほどじゃないわよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0166.wav",
+  "slots": [
+   376471
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bec1",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5becd",
+  "box": "dialogue",
+  "jp": "「どうかな。今のところ同じくらいの正確性か」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376525
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bf26",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bf32",
+  "box": "dialogue",
+  "jp": "「早撃ちはできる？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0167.wav",
+  "slots": [
+   376626
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bf58",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bf64",
+  "box": "dialogue",
+  "jp": "「多少なら」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376676
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bfa2",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bfae",
+  "box": "dialogue",
+  "jp": "「勝負でもしてみる？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0168.wav",
+  "slots": [
+   376750
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5bfdc",
+  "box": "dialogue",
+  "jp": "ミサキがニッと口の端をつり上げる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376796
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c016",
+  "box": "dialogue",
+  "jp": "相当の自信があるのは、\n表情から読み取ることができた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   376854,
+   376878
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c05e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c06a",
+  "box": "dialogue",
+  "jp": "「やってもいいが、\n　ただ勝負するだけなのはつまらないな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   376938,
+   376958
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c0d1",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c0dd",
+  "box": "dialogue",
+  "jp": "「隊長から賭け事に誘導？\n　上層部にバレたら懲罰モノよ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0169.wav",
+  "slots": [
+   377053,
+   377079
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c129",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c135",
+  "box": "dialogue",
+  "jp": "「君が黙っててくれれば大丈夫だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377141
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c182",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c18e",
+  "box": "dialogue",
+  "jp": "「アハハッ！　ＯＫ、受けて立つわ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0170.wav",
+  "slots": [
+   377230
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c1c2",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c1ce",
+  "box": "dialogue",
+  "jp": "「勝負の方法は？　早撃ち？\n　それとも一発ごとに距離を遠くしていくか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377294,
+   377322
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c243",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c24f",
+  "box": "dialogue",
+  "jp": "「隊長の得意なほうで」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0171.wav",
+  "slots": [
+   377423
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c277",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c283",
+  "box": "dialogue",
+  "jp": "「じゃあ、ひとつ正確性で競うとするか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377475
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c2bb",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c2c7",
+  "box": "dialogue",
+  "jp": "「せっかくだ。一番手前からいこう」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377543
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c316",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c322",
+  "box": "dialogue",
+  "jp": "「了解」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0172.wav",
+  "slots": [
+   377634
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c342",
+  "box": "dialogue",
+  "jp": "手元の装置を操作して、\n的を一番手前まで引き寄せる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377666,
+   377690
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c38e",
+  "box": "dialogue",
+  "jp": "これで的に当たらなければ、\n傭兵など辞めたほうがいいと思えるほどの距離だ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377742,
+   377770
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c3ea",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c3f6",
+  "box": "dialogue",
+  "jp": "「勝った側にはどんな特典が？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   377846
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c42c",
+  "box": "dialogue",
+  "jp": "まずは、庄一から引き金を絞る。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377900
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c47e",
+  "box": "dialogue",
+  "jp": "撃ち出された弾丸は、\n寸分違わぬ正確さで的の中心を貫いた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   377982,
+   378004
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c4e5",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c4f1",
+  "box": "dialogue",
+  "jp": "「負けたほうが勝ったほうの言うことを\n　ひとつだけ聞く、なんて言うのはやり過ぎ？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0173.wav",
+  "slots": [
+   378097,
+   378135
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c577",
+  "box": "dialogue",
+  "jp": "続いてミサキも撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378231
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c5a3",
+  "box": "dialogue",
+  "jp": "弾はあっさりと的の中心を撃ち抜いた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378275
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c5df",
+  "box": "dialogue",
+  "jp": "そして、ふたり同時に手元の装置を操作して、\n的を一段階遠くに移動させる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378335,
+   378379
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c639",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c645",
+  "box": "dialogue",
+  "jp": "「何でも？　本当にいいのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   378437
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c697",
+  "box": "dialogue",
+  "jp": "すぐに庄一が撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378519
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c6c1",
+  "box": "dialogue",
+  "jp": "弾はまたしても的の中心を撃ち抜く。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378561
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c710",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c71c",
+  "box": "dialogue",
+  "jp": "「いいわよ。常識の範囲内ならね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0174.wav",
+  "slots": [
+   378652
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c770",
+  "box": "dialogue",
+  "jp": "ミサキも撃ち、同じく的の中心を貫いた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   378736
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c7a8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c7b4",
+  "box": "dialogue",
+  "jp": "「常識の範囲というのは難しいな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   378804
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c801",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c80d",
+  "box": "dialogue",
+  "jp": "「そう？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0175.wav",
+  "slots": [
+   378893
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c829",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c835",
+  "box": "dialogue",
+  "jp": "「そういうのは個人差があるんじゃないか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   378933
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c88c",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c898",
+  "box": "dialogue",
+  "jp": "「たとえば……どんなことさせる\n　つもりなのかしら？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0176.wav",
+  "slots": [
+   379032,
+   379064
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c8e0",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c8ec",
+  "box": "dialogue",
+  "jp": "「さてね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   379116
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c92a",
+  "box": "dialogue",
+  "jp": "的を移動させて、庄一が銃を撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379178
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c962",
+  "box": "dialogue",
+  "jp": "結果は今までと変わらない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379234
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c9b0",
+  "box": "dialogue",
+  "jp": "もちろん、ミサキもすぐに撃って、\n的の真ん中に穴を開けた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379312,
+   379346
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5c9fc",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ca08",
+  "box": "dialogue",
+  "jp": "「ちなみに、今なら逃げるのも可だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   379400
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ca57",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ca63",
+  "box": "dialogue",
+  "jp": "「逃げる？　まさか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0177.wav",
+  "slots": [
+   379491
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5caab",
+  "box": "dialogue",
+  "jp": "今度はミサキから先に撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379563
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cadd",
+  "box": "dialogue",
+  "jp": "弾は見事に的に命中した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379613
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cb22",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cb2e",
+  "box": "dialogue",
+  "jp": "「隊長にお願い事ができるチャンスなんて\n　滅多にないのに」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0178.wav",
+  "slots": [
+   379694,
+   379734
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cb7a",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cb86",
+  "box": "dialogue",
+  "jp": "「お願い事、ね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   379782
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cbcf",
+  "box": "dialogue",
+  "jp": "庄一も引き金を絞り、的を撃ち抜く。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379855
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cc09",
+  "box": "dialogue",
+  "jp": "今のところは全くの互角。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379913
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cc39",
+  "box": "dialogue",
+  "jp": "大して狙いを定めるようなこともしないため、\nどちらの実力が上かは不明のままだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   379961,
+   380005
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cc9f",
+  "box": "dialogue",
+  "jp": "もちろん、庄一としては負けるつもりはなく、\n勝負に対しても徐々に真剣になってきていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380063,
+   380107
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cd07",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cd13",
+  "box": "dialogue",
+  "jp": "「ん……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   380179
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cd35",
+  "box": "dialogue",
+  "jp": "均衡が崩れたのは１５分ほど経ってから。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380213
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cd73",
+  "box": "dialogue",
+  "jp": "庄一の撃った弾が、的の中心をわずかに外した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380275
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cdcc",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cdd8",
+  "box": "dialogue",
+  "jp": "「不満そうね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0179.wav",
+  "slots": [
+   380376
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cdf8",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ce04",
+  "box": "dialogue",
+  "jp": "「君は真ん中に当ててる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   380420
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ce49",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ce55",
+  "box": "dialogue",
+  "jp": "「今のところはね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0180.wav",
+  "slots": [
+   380501
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ce7f",
+  "box": "dialogue",
+  "jp": "そう言いながら、\nミサキが的をさらに一段階後ろに下げる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380543,
+   380561
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ceeb",
+  "box": "dialogue",
+  "jp": "狙いを定めて引き金を絞って――\n的の中心を撃ち抜いた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380651,
+   380683
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cf4e",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cf5a",
+  "box": "dialogue",
+  "jp": "「ふぅ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0181.wav",
+  "slots": [
+   380762
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cf78",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cf84",
+  "box": "dialogue",
+  "jp": "「大したもんだ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   380804
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cfc1",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cfcd",
+  "box": "dialogue",
+  "jp": "「もしかして、敗北宣言？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0182.wav",
+  "slots": [
+   380877
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5cff9",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d005",
+  "box": "dialogue",
+  "jp": "「まさか」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   380933
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d027",
+  "box": "dialogue",
+  "jp": "庄一も同じ位置に設定して、銃口を定める。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   380967
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d083",
+  "box": "dialogue",
+  "jp": "撃ち出した弾丸は、\n今度は見事に的の真ん中に穴を開けた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381059,
+   381079
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d0e8",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d0f4",
+  "box": "dialogue",
+  "jp": "「お見事」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0183.wav",
+  "slots": [
+   381172
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d110",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d11c",
+  "box": "dialogue",
+  "jp": "「勝負はここからだな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381212
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d164",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d170",
+  "box": "dialogue",
+  "jp": "「この銃だと射程はギリギリね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0184.wav",
+  "slots": [
+   381296
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d1a6",
+  "box": "dialogue",
+  "jp": "どこか嬉しそうに言いながら、\nミサキが銃を構える。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381350,
+   381380
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d1f0",
+  "box": "dialogue",
+  "jp": "口元には笑みが浮かんでいたが、\nそれは決して余裕の表れではなかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381424,
+   381456
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d261",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d26d",
+  "box": "dialogue",
+  "jp": "「……ッ！」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0185.wav",
+  "slots": [
+   381549
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d2ad",
+  "box": "dialogue",
+  "jp": "引き金を絞り、弾を撃ち出す。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381613
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d2e1",
+  "box": "dialogue",
+  "jp": "あたった場所は、\n的の中心からは少し右側に離れた場所だった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   381665,
+   381683
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d34a",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d356",
+  "box": "dialogue",
+  "jp": "「命令内容はもう考えた？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0186.wav",
+  "slots": [
+   381782
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d382",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d38e",
+  "box": "dialogue",
+  "jp": "「命令？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381838
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d3c5",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d3d1",
+  "box": "dialogue",
+  "jp": "「勝ったときのよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0187.wav",
+  "slots": [
+   381905
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d3f5",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d401",
+  "box": "dialogue",
+  "jp": "「まだわからん」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   381953
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d445",
+  "box": "dialogue",
+  "jp": "同じ距離の的に、庄一が撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382021
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d479",
+  "box": "dialogue",
+  "jp": "弾丸は的の中心からわずかに左上にそれた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382073
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d4d3",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d4df",
+  "box": "dialogue",
+  "jp": "「次か、その次くらいで決まりそうね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0188.wav",
+  "slots": [
+   382175
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d515",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d521",
+  "box": "dialogue",
+  "jp": "「君のほうは決まったのか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382241
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d56a",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d576",
+  "box": "dialogue",
+  "jp": "「ん？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0189.wav",
+  "slots": [
+   382326
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d590",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d59c",
+  "box": "dialogue",
+  "jp": "「俺に対する命令だ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382364
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d5dd",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d5e9",
+  "box": "dialogue",
+  "jp": "「そうねぇ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0190.wav",
+  "slots": [
+   382441
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d622",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d62e",
+  "box": "dialogue",
+  "jp": "「ちょっとお腹が空いてきたし、隊長の得意料理でも\n　ご馳走してもらおうかしら？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0191.wav",
+  "slots": [
+   382510,
+   382560
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d6b2",
+  "box": "dialogue",
+  "jp": "そう言って、的を一段階後ろに下げて、\nミサキがそれを狙い撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382642,
+   382680
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d708",
+  "box": "dialogue",
+  "jp": "弾丸は的の左下端ギリギリの場所に当たった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382728
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d744",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d750",
+  "box": "dialogue",
+  "jp": "「得意料理なんてないんだがな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   382800
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d7a2",
+  "box": "dialogue",
+  "jp": "同様の距離を庄一も撃つ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382882
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d7d2",
+  "box": "dialogue",
+  "jp": "弾は見事に的の中心を捉えた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   382930
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d81b",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d827",
+  "box": "dialogue",
+  "jp": "「それじゃあ、私のために頑張って何か作ってね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0192.wav",
+  "slots": [
+   383015
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d867",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d873",
+  "box": "dialogue",
+  "jp": "「出来栄えによっては罰ゲームだが、\n　まあそれでいいのなら……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383091,
+   383127
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d8cb",
+  "box": "dialogue",
+  "jp": "的の距離をさらに一段階下げる。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383179
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d91d",
+  "box": "dialogue",
+  "jp": "狙いを定めて、先に撃ったのは庄一のほうだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383261
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d963",
+  "box": "dialogue",
+  "jp": "弾は、的の右端を掠めるようにして抜けた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383331
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d99d",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d9a9",
+  "box": "dialogue",
+  "jp": "「危ない……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383401
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d9e4",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5d9f0",
+  "box": "dialogue",
+  "jp": "「今の当たった？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0193.wav",
+  "slots": [
+   383472
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5da14",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5da20",
+  "box": "dialogue",
+  "jp": "「装置の判定では当たってるな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383520
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5da70",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5da7c",
+  "box": "dialogue",
+  "jp": "「本当にギリギリね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0194.wav",
+  "slots": [
+   383612
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5daa8",
+  "box": "dialogue",
+  "jp": "楽しそうに笑いながら、ミサキが銃を構える。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383656
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5db06",
+  "box": "dialogue",
+  "jp": "引き金を絞って放たれた弾丸は――――\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383750
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5db57",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5db63",
+  "box": "dialogue",
+  "jp": "「あ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0195.wav",
+  "slots": [
+   383843
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5db7f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5db8b",
+  "box": "dialogue",
+  "jp": "「んっ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   383883
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dbab",
+  "box": "dialogue",
+  "jp": "わずかに的の外側を通過した。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   383915
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dc08",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dc14",
+  "box": "dialogue",
+  "jp": "「残念。隊長さんの手料理が……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0196.wav",
+  "slots": [
+   384020
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dc46",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dc52",
+  "box": "dialogue",
+  "jp": "「僅差だな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384082
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dc9a",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dca6",
+  "box": "dialogue",
+  "jp": "「でも、負けは負けよ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0197.wav",
+  "slots": [
+   384166
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dce9",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dcf5",
+  "box": "dialogue",
+  "jp": "「……で、ご命令は？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0198.wav",
+  "slots": [
+   384245
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dd1d",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dd29",
+  "box": "dialogue",
+  "jp": "「いや、いいよ。これだけで充分楽しめた」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384297
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dd7e",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dd8a",
+  "box": "dialogue",
+  "jp": "「そういうのは、優しいようで男らしくないわね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0199.wav",
+  "slots": [
+   384394
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ddca",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5ddd6",
+  "box": "dialogue",
+  "jp": "「……そうか？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384470
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5de22",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5de2e",
+  "box": "dialogue",
+  "jp": "「別に難しく考える必要ないんだし。\n　さらっと何かひとつ言うほうが\n　カッコイイんじゃない？」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0200.wav",
+  "slots": [
+   384558,
+   384594,
+   384626
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5de9e",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5deaa",
+  "box": "dialogue",
+  "jp": "「なるほど」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384682
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dee3",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5deef",
+  "box": "dialogue",
+  "jp": "「軽くユーモアを混ぜてね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0201.wav",
+  "slots": [
+   384751
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5df1b",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5df27",
+  "box": "dialogue",
+  "jp": "「……それだけで難易度が上がる」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   384807
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5df83",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5df8f",
+  "box": "dialogue",
+  "jp": "「フフッ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0202.wav",
+  "slots": [
+   384911
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dfb1",
+  "box": "dialogue",
+  "jp": "ミサキが肩を揺らして嬉しそうに笑う。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   384945
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5dfed",
+  "box": "dialogue",
+  "jp": "勝負には負けたものの、結局のところ彼女は\n楽しむところを楽しんでいるらしかった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385005,
+   385047
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e04f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e05b",
+  "box": "dialogue",
+  "jp": "「すぐには浮かばん。保留にしといてくれ」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385115
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e0b0",
+  "box": "speaker",
+  "jp": "ミサキ",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "CUTIN/MISAKI01:7890"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e0bc",
+  "box": "dialogue",
+  "jp": "「了解。楽しみにしてるわね」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "ミサキ",
+  "voice": "voice\\misaki\\misaki0203.wav",
+  "slots": [
+   385212
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e0f5",
+  "box": "dialogue",
+  "jp": "そう言って、ミサキが訓練場を出ていく。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385269
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e133",
+  "box": "dialogue",
+  "jp": "空腹を口にしていたことを考えると、\nどうやら食堂にでも向かったようだった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385331,
+   385367
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e18f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e19b",
+  "box": "dialogue",
+  "jp": "「ふぅ……」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385435
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e1bf",
+  "box": "dialogue",
+  "jp": "庄一は、ひとりになって改めて吐息を漏らす。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385471
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e201",
+  "box": "dialogue",
+  "jp": "久々に真剣に射撃訓練をしたが、\nミサキの実力は想像していたより遥かに高かった。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385537,
+   385569
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e267",
+  "box": "dialogue",
+  "jp": "よほど天才的な才能でもないかぎり、\n訓練もなしにあの正確性は身につかないはずだ。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385639,
+   385675
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e2cf",
+  "box": "dialogue",
+  "jp": "彼女がどれほどの訓練を積んできたのか、\nそもそもどういった経験を積んできたのか、\n庄一は少しだけ興味がわいた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385743,
+   385783,
+   385825
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e34f",
+  "box": "speaker",
+  "jp": "庄　一",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "ref": "INTER/0_00_AKANE:5b62c"
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e35b",
+  "box": "dialogue",
+  "jp": "「……腹減ったな」\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "庄　一",
+  "voice": "",
+  "slots": [
+   385883
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e385",
+  "box": "dialogue",
+  "jp": "時計を確認すると、\n昼食をとるのにちょうどいい時間になっていた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   385925,
+   385945
+  ]
+ },
+ {
+  "id": "INTER/4_B0_MISAKI2:5e3dd",
+  "box": "dialogue",
+  "jp": "どうせなら、このままミサキと\n一緒に食事をしてみるのもいいかもしれない。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   386013,
+   386043
+  ]
+ }
+]

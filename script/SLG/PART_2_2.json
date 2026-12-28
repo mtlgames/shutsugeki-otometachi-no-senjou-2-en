@@ -1,0 +1,215 @@
+[
+ {
+  "id": "SLG/PART_2_2:40",
+  "box": "dialogue",
+  "jp": "ｆｓレーザー を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   64
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:93",
+  "box": "dialogue",
+  "jp": "偵察員の増員 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   147
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:e6",
+  "box": "dialogue",
+  "jp": "レーダー強化 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   230
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:139",
+  "box": "dialogue",
+  "jp": "対地攻撃支援機構+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   313
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:192",
+  "box": "dialogue",
+  "jp": "改良型ATM+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   402
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:1e4",
+  "box": "dialogue",
+  "jp": "弾薬の改良+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   484
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:237",
+  "box": "dialogue",
+  "jp": "対地用ECMの強化+3 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   567
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:28f",
+  "box": "dialogue",
+  "jp": "自動回避システム を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   655
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:2e6",
+  "box": "dialogue",
+  "jp": "下部装甲版の増設+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   742
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:33f",
+  "box": "dialogue",
+  "jp": "反応装甲+2 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   831
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:390",
+  "box": "dialogue",
+  "jp": "車体の装甲化+1 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   912
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:3e5",
+  "box": "dialogue",
+  "jp": "限定ステルス機能 を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   997
+  ]
+ },
+ {
+  "id": "SLG/PART_2_2:43c",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1084
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "SLG/PART_2_2:48d",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1165
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ },
+ {
+  "id": "SLG/PART_2_2:4de",
+  "box": "dialogue",
+  "jp": "金塊（中） を手に入れた。\n",
+  "en": "",
+  "max": null,
+  "status": "new",
+  "notes": "",
+  "speaker": "",
+  "voice": "",
+  "slots": [
+   1246
+  ],
+  "ref": "INTER/0_00_AKANE:33d68"
+ }
+]
