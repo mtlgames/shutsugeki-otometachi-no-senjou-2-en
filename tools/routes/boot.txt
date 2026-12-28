@@ -1,0 +1,10 @@
+# cold boot -> logo -> autosave notice (OK) -> no system data, start anyway (Yes) -> skip the opening movie -> title menu
+200 -
+6 circle
+250 -
+6 left
+20 -
+6 circle
+400 -
+6 start
+300 -
