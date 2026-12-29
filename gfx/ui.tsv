@@ -82,7 +82,7 @@
 1784_1F170	9,144,60,2	#adadad	small	lm	-
 1784_1F170	64,110,42,12	#ffffff	small	cm@60,110,51,12	High
 1784_1F170	132,110,42,12	#ffffff	small	cm@128,110,51,12	Low
-1784_1F170	201,110,51,12	#ffffff	small	cm	Armored
+1784_1F170	201,110,51,12	#ffffff	small	cm	Armor
 1784_1F170	269,110,51,12	#ffffff	small	cm	Soft
 1784_1F170	332,110,51,12	#ffffff	small	cm	Naval
 1784_1F170	400,110,45,12	#ffffff	small	cm	Undersea
@@ -158,7 +158,7 @@
 1787_2FC70	6,8,88,22	row	ui-step	cm	PILOT
 1787_2FC70	6,58,88,22	row	ui-stepon	cm	PILOT
 1787_2FC70	36,104,33,20	row	button	lm@37,106,60,18	Funds
-1788_D6B0	367,3,55,22	row	button	lm@367,5,115,20	CG Completion
+1788_D6B0	367,3,55,22	row	button	lm@367,5,67,20	Completion
 # gallery buttons: normal, selected, normal
 1788_1AD30	0,0,128,20	clear	ui-gal	lm@1,0,127,20	CG Gallery
 1788_1AD30	0,20,128,20	clear	ui-galon	lm@1,20,127,20	CG Gallery
@@ -169,12 +169,13 @@
 1788_1CFF0	0,0,128,20	clear	ui-gal	lm@1,0,127,20	Music Room
 1788_1CFF0	0,20,128,20	clear	ui-galon	lm@1,20,127,20	Music Room
 1788_1CFF0	0,40,128,20	clear	ui-gal	lm@1,40,127,20	Music Room
-# battle HUD: horizontal scanlines, so each label area is copied from x=130 of the same rows
+# battle HUD: horizontal scanlines, so each label area is copied from x=130 of the same rows. The game draws the bars and
+# the weapon's name 37 and 41 px right of the labels, over them: Durability doesn't fit
 2668_105C0	14,1,37,15	from:130,1	ui-hud	lm@14,1,60,15	Unit
-2668_105C0	51,21,38,16	from:130,21	ui-hud	lm@51,21,70,16	Durability
-2668_105C0	68,54,38,15	from:130,54	ui-hud	lm@68,54,70,15	Weapon
-2668_105C0	5,124,38,16	from:130,124	ui-hud	lm@5,124,70,16	Durability
-2668_105C0	21,156,38,15	from:130,156	ui-hud	lm@21,156,70,15	Weapon
+2668_105C0	51,21,38,16	from:130,21	ui-hud	lm@51,21,36,16	HP
+2668_105C0	68,54,38,15	from:130,54	ui-hud	lm@68,54,40,15	Weapon
+2668_105C0	5,124,38,16	from:130,124	ui-hud	lm@5,124,36,16	HP
+2668_105C0	21,156,38,15	from:130,156	ui-hud	lm@21,156,40,15	Weapon
 2668_105C0	5,175,37,14	from:130,175	ui-hud	lm@5,175,60,14	Unit
 # room for descenders and anti-aliasing that reach a pixel past the boxes above; nothing is cleared
 1784_1F170	370,17,4,12	keep	label	lm	-
@@ -191,6 +192,5 @@
 1787_1A750	286,135,1,11	keep	label	lm	-
 1784_1F170	208,179,1,11	keep	label	lm	-
 1784_1F170	468,179,1,11	keep	label	lm	-
-2668_105C0	95,69,12,1	keep	label	lm	-
-2668_105C0	58,140,12,1	keep	label	lm	-
-2668_105C0	48,171,12,1	keep	label	lm	-
+2668_105C0	82,69,16,1	keep	label	lm	-
+2668_105C0	36,171,16,1	keep	label	lm	-

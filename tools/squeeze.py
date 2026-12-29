@@ -6,10 +6,14 @@ that. It stands in 184e0, an intersection test that nothing calls, points at or 
 """
 import struct
 
+import advfont
+
 DRAW, QUAD, STUB, ROOM = 0x13e60, 0x15194, 0x184e0, 0x40
-# The settings labels (three loops of QUAD calls) go through two words after status_line's stub, which set the most
-# pixels and branch to STUB: from x=43, where the focus arrow puts a label, to the button at x=160.
-LABEL, LABEL_MOST, LABEL_CALLS = 0x39e8, 112, (0x921e4, 0x923a8, 0x926e4)
+# Loops of QUAD calls that go through two words each after status_line's stub, which set the most pixels and branch to
+# STUB: (address, most pixels, calls)
+QUADS = ((0x39f0, 112, (0x921e4, 0x923a8, 0x926e4)),   # settings labels, x=43 (focus arrow) to the button at x=160
+         (0x39f8, 108, (0xdc958, 0xdca80)))            # campaign briefing's armies, x=102 to the first digits at 213
+HELPERS = (0x39b4, 0x3a20), (STUB, STUB + ROOM)        # unused functions that the stubs stand in
 # the unit sheet (efc28): copied to the stack from 28984a, {x, y, align, colour}, and 289932, {x, align, colour}
 SHEET = {0x28984a + 8 * 1 + 4: 90,   # branch, from x=384
          0x28984a + 8 * 2 + 4: 96,   # unit type, x=84 to the Crew Type label (gfx/ui.tsv) at 185
@@ -18,6 +22,10 @@ SHEET = {0x28984a + 8 * 1 + 4: 90,   # branch, from x=384
 CREW_X = 0x28984a + 8 * 3
 # the type column of the two unit lists, x=14 to the rule at 104: address, instruction there (move a2,zero; mov.s f15,f22)
 LIST = {0xf3858: (0x00003025, 88), 0xf6df4: (0x4600b3c6, 88)}
+# the income report's four labels, centred in the orange band: address of x (centre) and its register bits, of align=1, of
+# the call. The stub draws from the left, so they start half their most pixels before the centre.
+REPORT = 48, ((0xa1aec, 0x26450000, 0xa1af4, 0xa1b04), (0xa1b34, 0x26440000, 0xa1b7c, 0xa1b78),
+              (0xa1b9c, 0x26440000, 0xa1bd8, 0xa1bd4), (0xa1bfc, 0x26450000, 0xa1c0c, 0xa1c1c))
 
 
 def branch(op, at, to):
@@ -49,10 +57,11 @@ def status_line(elf, data, word):
         0x44888800,                              # mtc1 t0,f17
         0x46108c43,                              # div.s f17,f17,f16 = the widest scale that fits
         0x460e883c,                              # c.lt.s f17,f14
+        0,                                       # the PSP needs a gap here; the game's own code always has one
         0x45000002,                              # bc1f: it fits
         0,
         0x46008b86,                              # mov.s f14,f17 = horizontal scale
-        branch(0x10000000, stub + 4 * 12, draw),  # b 13f50
+        branch(0x10000000, stub + 4 * 13, draw),  # b 13f50
         0,
     ]
     if any(a in elf.xrefs or a in elf.ref_at for a in range(stub, stub + 4 * len(code), 4)):
@@ -104,13 +113,31 @@ def patch(elf, data):
     # -> ori a2,zero,most << 4. The database list's f15 (vertical scale) is the f14 that the stub copies there.
     for at, (old, most) in LIST.items():
         word(at, old, 0x34060000 | most << 4)
+    most, labels = REPORT
+    for x, add, align, call in labels:
+        word(x, add | 37, add | 37 - most // 2)
+        word(align, 0x34060001, 0x34060000 | most << 4)
+        word(call, jal, to_stub)
     status_line(elf, data, word)
-    if any(a in elf.xrefs or a in elf.ref_at for a in (LABEL, LABEL + 4)):
-        raise ValueError("39e8 is in use")
-    # beq zero,zero,STUB; ori a2,zero,most << 4
-    struct.pack_into("<2I", data, elf.off(LABEL), branch(0x10000000, LABEL, STUB), 0x34060000 | LABEL_MOST << 4)
-    for call in LABEL_CALLS:
-        word(call, 0x0c000000 | QUAD >> 2, 0x0c000000 | LABEL >> 2)
+    for at, most, calls in QUADS:
+        if any(a in elf.xrefs or a in elf.ref_at for a in (at, at + 4)):
+            raise ValueError(f"{at:x} is in use")
+        # beq zero,zero,STUB; ori a2,zero,most << 4
+        struct.pack_into("<2I", data, elf.off(at), branch(0x10000000, at, STUB), 0x34060000 | most << 4)
+        for call in calls:
+            word(call, 0x0c000000 | QUAD >> 2, 0x0c000000 | at >> 2)
+    # Two things that work in PPSSPP and not on a PSP: a branch in the delay slot of another, and a branch right after
+    # the float comparison it depends on.
+    def branches(w):
+        return w >> 26 in (1, 2, 3, 4, 5, 6, 7) or w >> 21 == 0x228
+
+    for lo, hi in (*HELPERS, advfont.STUBS):
+        for at in range(lo, hi - 4, 4):
+            if elf.u32(at) == struct.unpack_from("<I", data, elf.off(at))[0]:
+                break                            # the end of the stubs
+            a, b = struct.unpack_from("<2I", data, elf.off(at))
+            if branches(b) and (branches(a) or a >> 21 == 0x230 and a & 0x30 == 0x30):
+                raise ValueError(f"{at:x}: a branch too close to what precedes it")
     # the terrain matrix narrows row captions over 108 (at 2/3 scale) by itself; 115 still ends before the rule at x=86
     word(0x8bf94, 0x28a5006d, 0x28a50074)       # slti a1,a1,116
     word(0x8bf54, 0x3c0442d8, 0x3c0442e6)       # lui a0,115.0

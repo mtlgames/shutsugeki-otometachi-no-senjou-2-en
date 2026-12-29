@@ -63,9 +63,9 @@ def read_string(string_id):
 
 
 class Game:
-    def __init__(self, iso, out):
+    def __init__(self, iso, out, extra=()):
         self.iso = Path(iso)
-        self.run = psp.Run(psp.find_emu(None), str(iso), str(out))
+        self.run = psp.Run(psp.find_emu(None), str(iso), str(out), extra=extra)
         print(f"PPSSPP pid {self.run.p.pid}", flush=True)
         self.ws = self.run.ws
         self.ws.s.settimeout(300)
@@ -74,11 +74,32 @@ class Game:
         self.seen = set()          # script names held by the VM during mashing
         self.last_stop = None
         self.repeat = 0
+        self.hooks = {}            # address -> function called there; the run goes on after it
+        self.swap = lambda drawn: drawn    # with trace_text: the text to draw instead
         self.run.wait_stop = self.wait_stop
+
+    def trace_text(self, seen):
+        """Call seen(register, text) for every string the game turns into a picture: 14d50 (menus) and 14080 (plates)."""
+        def hook(reg):
+            def read():
+                raw = self.ws.mem(self.reg(reg), 512)
+                end = next((i for i in range(0, 512, 2) if raw[i:i + 2] == b"\0\0"), 512)
+                drawn = raw[:end].decode("utf-16-le", "replace")
+                other = self.swap(drawn)
+                if other != drawn:                 # unused stack below the current frame, as in load()
+                    self.write(self.reg("sp") - 0x4000, other.encode("utf-16-le") + b"\0\0")
+                    self.set_reg(reg, self.reg("sp") - 0x4000)
+                seen(reg, other)
+            return read
+        for at, reg in ((0x14d50, "a0"), (0x14080, "a1")):
+            self.hooks[BASE + at] = hook(reg)
+            self.ws.call("cpu.breakpoint.add", address=BASE + at)
 
     def wait_stop(self, end):
         psp.Run.wait_stop(self.run, end)
         st = self.ws.call("cpu.status")
+        if st["stepping"] and st["pc"] in self.hooks:
+            self.hooks[st["pc"]]()
         here = (st["us"], st["pc"])
         self.repeat = self.repeat + 1 if here == self.last_stop else 0
         self.last_stop = here

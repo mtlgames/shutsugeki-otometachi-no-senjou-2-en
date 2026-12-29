@@ -52,7 +52,7 @@ def load():
             if box == "interface" and (kind := layout.link(position(r))):
                 source[r["id"]] = (kind, r["jp"])      # the program's own copy of a part or production name
             elif is_message(r) or box == "interface":
-                source[r["id"]] = r.get("ref", r["id"])
+                source[r["id"]] = r["id"] if r.get("en") else r.get("ref", r["id"])
             else:
                 source[r["id"]] = names.setdefault((box, r["jp"]), r["id"])
     return files, {k: names[v] if isinstance(v, tuple) else v for k, v in source.items()}
@@ -206,7 +206,7 @@ def room(e):
         return ""
     if not e["groups"]:
         return f"{e['bytes']} bytes"
-    n = min(int(fit.LIMIT[g] / fit.SCALE.get(g, 0.68) / 11.3) for g in e["groups"])
+    n = min(int(fit.LIMIT[g] / fit.SCALE.get(g, 2 / 3) / 11.3) for g in e["groups"])
     return f"{min(n, e['bytes'] or n)} chars"
 
 

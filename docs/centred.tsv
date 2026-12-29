@@ -1,0 +1,8 @@
+# Centred boxes that `tour.py centred` measures with the skill's inkbox.py: shot, ink colour, insides x,y,w,h.
+# The game centres a line by its advances, so margins may differ by the last letter's side bearing: tolerance 4 px.
+# Choice boxes (choice_*) are left-aligned in the original too.
+title/config	0,0,0	261,53,159,15 269,79,161,15 279,105,161,15 289,131,161,15 289,157,161,15 279,183,161,15 261,235,159,15
+config/a001	255,255,255	165,45,136,14 330,45,136,14 165,64,136,14 330,64,136,14 165,83,136,14 330,83,136,14
+dialogs/d001	255,255,255	176,129,53,18 290,129,53,18
+produce/ask	255,255,255	176,129,53,18 290,129,53,18
+status/menu	0,0,0	122,47,238,17 122,82,238,17 122,117,238,17 122,152,238,17 122,187,238,17

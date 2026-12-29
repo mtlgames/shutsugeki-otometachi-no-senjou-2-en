@@ -40,7 +40,9 @@ per occupied cell via 14b84. The grid capacity is larger than the texture.
 starts a second strip at column 20. 14b84 samples the corresponding strip.
 Both functions have just one caller. Each line must end after its LF.
 There is no new allocation or relocation. Pack 38 printable ASCII characters
-per line, at most 3 lines, even for narration. The display advances by 10 px.
+per line, at most 3 lines, even for narration. The display is proportional
+since phase 8 (the marker shots have a 10 px grid): a line may be 380 px wide
+(`fit.places`).
 The history pane also fits 38. The marker for SLG/CHAPTER1_00_SLG:68a63
 uses three rows. Translate the whole four-line source into three lines.
 `sd.rewrite(..., messages={first_slot: lines})` updates the count and all

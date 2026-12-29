@@ -10,14 +10,14 @@ objectives	px	421	work/qa/marker/finalsingle/brief.png	5 rows at 15px. x=32..452
 scenario	px	421	work/qa/marker/finalsingle/brief.png	3 rows at 16px. x=32..452, 38 marker chars.
 army	px	138	work/qa/marker/finalsingle/army.png	List x=98..235 before behavior x=242. 14 marker chars.
 production	px	213	work/qa/marker/single/army.png	Right aligned x=234..451, 12 marker chars. Also see database footer.
-terrain	px	64	work/qa/marker/finalsingle/stats.png	Footer field (the status line narrows a long line). The matrix stacks the letters and flattens past 6.
+terrain	px	72	work/qa/marker/finalsingle/stats.png	Footer field (the status line narrows a long line). The matrix stacks the letters and flattens past 6.
 unit	px	126	work/qa/marker/gear/pilot.png	1 row. Formation x=307..436, also weapons/db.png x=110..295.
 weapon	px	144	work/qa/marker/weapons/sub.png	1 row. Database list x=110..295. Unit sheet x=9..103: tools/squeeze.py draws wider names narrower, to 0.65 at 144.
-pilot	px	133	work/qa/marker/gear/p.png	1 row. x=123 to bevel x=260. 19 marker chars.
+pilot	px	134	work/qa/marker/gear/p.png	1 row. x=123 to bevel x=260. 19 marker chars.
 system	px	353	work/qa/marker/smoke/f000200.png	Firmware notice x=70..423 variable advances. Auto wrap and scroll.
 gallery_track	px	364	work/qa/marker/fitgallery/music.png	x=55..424, 7 rows.
 controls	px	480	work/qa/marker/finaladv/first.png	Status line centred at x=240. squeeze.status_line narrows past 470 and holds 127 characters.
-confirm	px	294	work/qa/marker/finalsingle/s.png	2 lines above buttons, x=105..398.
+confirm	px	298	work/qa/marker/finalsingle/s.png	2 lines above buttons, x=105..398.
 chapter	px	305	work/qa/marker/w_chap/load.png	Save detail after "Scene: ". The longest title (303px by the estimate) is drawn x=210..449 on one line.
 place	px	220	work/qa/marker/chapter/load.png	Save detail x=233..454 after prefix. 18 ASCII.
 skill	px	127	work/qa/marker/fitmap/skill.png	Formation x=81..208. 13 ASCII, 18 ran to x=233.
@@ -36,11 +36,11 @@ config_label	px	145	work/qa/marker/fitcfg/page.png	Toggle rows x=28..159, focus 
 config_value	px	130	work/qa/marker/fitcfg/audio.png	Toggle x=160..303 minus end caps. One line per option.
 army_setting	px	56	work/qa/marker/finalsingle/army.png	AI settings. List x=242..297 before money and top right boxes x=385..456.
 matrix_cell	px	14	work/qa/marker/fitmatrix/info.png	One glyph, 17px pitch, vertical dividers.
-matrix_label	px	122	work/qa/marker/fitmatrix/matrix.png	Row captions x=8..85 before first column x=86: the game (8bf94) draws wider ones narrower, to 0.63 at 122.
+matrix_label	px	124	work/qa/marker/fitmatrix/matrix.png	Row captions x=8..85 before first column x=86: the game (8bf94) draws wider ones narrower, to 0.63 at 122.
 hud_field	px	480	work/qa/marker/finalsingle/info.png	One field of the status line. The joined footers are checked whole (text.FOOTERS).
 menu_help	px	300	work/qa/marker/fitdb/menu.png	System menu, right aligned to x=467, stay to right of logo and label.
 unit_type	px	109	work/qa/marker/fitdb/db.png	Database x=14..101, detail x=84..180 before next label in fitdb/sub: tools/squeeze.py draws wider names narrower, to 0.65 at 108.
 stat	px	90	work/qa/marker/fitdb/sub.png	Unit stats x=384..474 right of category labels. Tightest headings 1 row.
-ability	px	68	work/qa/marker/fitdb/more.png	4 trait pills, first x=158..229. Leave 2px each side.
+ability	px	69	work/qa/marker/fitdb/more.png	4 trait pills, first x=158..229. Leave 2px each side.
 detail_hint	px	200	work/qa/marker/fitdb/sub.png	Up to four prompts joined on one line, checked whole (text.FOOTERS).
 detail_format	px	426	work/qa/marker/fitparts/parts.png	Two lines per entry. Bullet and name, then expanded description. x=27..452.

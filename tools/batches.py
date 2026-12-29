@@ -35,7 +35,7 @@ GLOSSARY = ROOT / "glossary.md"
 KEEP = ROOT / "script/keep_jp.txt"
 MAX_ENTRIES = 360
 JAPANESE = re.compile(r"[぀-ヿ㐀-鿿ｦ-ﾟ]")
-SYMBOLS = set("♪☆★♥○×△□◯◇◆→←↑↓＼α")  # in both the cp932 table and the PSP font; ♥ is not: see problems()
+SYMBOLS = set("♪☆★♥○×△□◯◇◆→←↑↓＼～α")  # in both the cp932 table and the PSP font; ♥ is not: see problems()
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "君": "-kun", "くん": "-kun", "様": "-sama", "さま": "-sama",
               "先輩": "-senpai", "氏": "-shi"}
 SPOKEN = "Characters"  # glossary section whose names a message may replace by a pronoun; only Avoid is enforced there

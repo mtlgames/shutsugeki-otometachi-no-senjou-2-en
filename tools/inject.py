@@ -98,6 +98,35 @@ def gallery_titles(elf, data):
         struct.pack_into("<I", data, elf.off(at), new)
 
 
+# Local arrays (char x[] = "...") that the program fills with memcpy(array, string, its Japanese length):
+# string -> (the `ori a2,zero,length` before the call, that length, room in the array). All memcpy calls whose source is
+# a translated string are here.
+COPIES = {0x284610: (0x89f8c, 7, 8), 0x286b2c: (0xa126c, 5, 8), 0x286b34: (0xa1280, 7, 8), 0x286b3c: (0xa1294, 7, 8),
+          0x286b44: (0xa12a8, 5, 8), 0x28e488: (0x1ba0f4, 5, 8),
+          0x2876ec: (0xb969c, 13, 13), 0x2897ec: (0xeee6c, 23, 23), 0x28a47c: (0xf5f78, 46, 46)}
+
+
+def copies(elf, data, edits):
+    """Copy as much as the English needs: a longer string was cut and lost its NUL."""
+    for pos, (at, old, room) in COPIES.items():
+        if elf.u32(at) != 0x34060000 | old:
+            raise ValueError(f"unexpected code at {at:x}: {elf.u32(at):08x}")
+        need = len(edits[pos]) + 1 if pos in edits else old
+        if need > room:
+            raise ValueError(f"string at {pos:x} needs {need} bytes, its array holds {room}")
+        struct.pack_into("<H", data, elf.off(at), max(old, need))
+
+
+def recruit(elf, data):
+    """The pilot list's last row (兵士雇用, hire a soldier) is built in code: two words stored to s5, NUL at +8."""
+    for at, old, word in ((0x9e448, (0x3c046d8f, 0x2484ba95), b"Recr"), (0x9e454, (0x3c047098, 0x2484d98c), b"uit\0")):
+        if (elf.u32(at), elf.u32(at + 4)) != old:
+            raise ValueError(f"unexpected code at {at:x}: {elf.u32(at):08x}")
+        low, high = struct.unpack("<2H", word)
+        struct.pack_into("<H", data, elf.off(at), high)         # lui a0,high
+        struct.pack_into("<2H", data, elf.off(at + 4), low, 0x3484)   # ori a0,a0,low
+
+
 def edited_elf(raw, edits):
     elf, _ = fields.executable(raw)
     data = bytearray(elf.d)
@@ -116,6 +145,8 @@ def edited_elf(raw, edits):
         if elf.u32(at) != 0x34040000 | int.from_bytes(jp.encode("cp932"), "little"):
             raise ValueError(f"unexpected code at {at:x}")
         data[elf.off(at):elf.off(at) + 2] = en
+    recruit(elf, data)
+    copies(elf, data, edits)
     place(elf, data, edits)
     return data
 

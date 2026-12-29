@@ -1,0 +1,68 @@
+name	scene	steps
+# Screens for tools/tour.py. Steps: tools/debug/probe.py. $NAME stands for the steps of an $NAME row. NAME_[A B C] is
+# one row for each word, which also takes the place of `*` in the others. `crop X,Y,W,H` is for the contact sheets.
+$parts	-	map MAP100.OTM;1000 -;circle;600 -;circle;500 -;1800 mash;300 -
+$field	-	$parts;start;180 -;start;180 -;circle;900 -
+$hills	-	$field;r;190 right;45 up;30 -;triangle;triangle;60 -
+$battle	-	circle;150 -;circle;150 -;circle;200 -;circle;200 -;cross;100 -;start;150 -;right;circle;300 -;circle;300 -;circle;600 -
+$system	-	1200 -;square;180 -
+$units	-	$system;down;down;down;circle;240 -
+$buy	-	circle;90 -;circle;120 -;start;90 -
+$bought	-	$field;start;60 -;circle;300 -;3 up;40 -;3 right;40 -;circle;90 -;circle;90 -;$buy;circle;90 -;circle;90 -;up;up;60 -;$buy;circle;90 -;circle;90 -;down;down;down;down;down;down;down;60 -;$buy;circle;90 -;circle;90 -;up;up;up;up;up;60 -;$buy
+$bought2	-	$bought;start;60 -;circle;300 -;circle;4800 -;circle;900 -
+$turn2	-	$bought2;square;60 -;down;down;circle;200 -;down;down;down;down;down;down;down;down;down;down;down;right;60 -;down;right;60 -;start;90 -;circle;100 -;cross;90 -
+$near	-	circle;60 -;circle;60 -;3 down;30 -;3 down;30 -;3 right;30 -;3 down;30 -;3 down;30 -;3 left;30 -
+capture	new	$bought2;start;60 -;circle;300 -;circle;90 -;circle;90 -;up;up;up;up;60 -;$buy;start;60 -;circle;300 -;walk 10 99 x circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-;300 -;l;60 -;l;60 -;circle;60 -;circle;60 -;l;60 -;l;60 -;circle;60 -;3 right;40 -;3 right;40 -;3 right;40 -;3 right;40 -;circle;60 -;3 right;40 -;3 right;40 -;3 right;40 -;circle;60 -;square;60 -;r;40 -;@wheel;6 circle;walk 8 1 c -
+victory	new	$bought2;win;start;60 -;circle;300 -;@victory;circle;100 -;@result;200 -;@medal;circle;30 -;@reward;circle;60 -;@paid
+defeat	new	$bought2;last_turn;start;60 -;circle;300 -;start;60 -;circle;300 -;walk 7 1 a circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-;right;circle;400 -;@no
+status	single_maps	$battle;start;60 -;@menu;down;circle;100 -;@auto;right;circle;100 -;start;60 -;down;down;circle;100 -;@units;cross;60 -;start;60 -;down;down;down;circle;100 -;@status;cross;60 -;start;60 -;down;down;down;down;circle;100 -;@player
+base	intermission	circle;200 -;circle;200 -;circle;300 -;walk 8 1 a up,-,-,-,-
+title	title	@menu;down;@load;down;down;@single;down;down;down;@config
+config	config	@a;walk 3 1 a down,down,down,down,down,down,down;r;100 -;@b;walk 4 1 b down,down,down,down,down,down,down;r;100 -;@c;walk 2 1 c down,down,down,down,down,down,down
+produce	new	$field;start;60 -;circle;300 -;3 up;40 -;3 right;40 -;@base;circle;90 -;@pilot;circle;90 -;@unit;circle;90 -;@ask;circle;120 -;@parts;start;90 -;start;60 -;circle;300 -;@end;circle;120 -;@thinking;4800 -;@income
+fight	new	$turn2;$near;3 down;30 -;circle;60 -;square;40 -;@wheel;r;40 -;@wheel1;r;40 -;@wheel2;cross;40 -;3 right;30 -;@forecast;circle;100 -;@hud;80 -;@hud1;120 -;@hud2;120 -;@hud3
+supply	new	$turn2;circle;60 -;circle;60 -;3 left;40 -;circle;60 -;circle;60 -;@move;circle;400 -;@moved;start;60 -;circle;300 -;start;60 -;circle;300 -;circle;200 -;walk 24 1 s circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+repair	new	$bought2;$near;circle;60 -;circle;60 -;circle;200 -;start;60 -;circle;300 -;start;60 -;circle;300 -;circle;200 -;walk 10 10 a circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-;circle;60 -;3 up;30 -;3 up;30 -;3 up;30 -;3 up;30 -;@b;circle;60 -;circle;60 -;circle;250 -;start;60 -;circle;300 -;start;60 -;circle;300 -;circle;200 -;walk 24 1 c circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+lessons	tutorial	@menu;12 up;60 -;@last
+gallery_top	gallery	@top;circle;200 -;@cg
+gallery_scenes	gallery	down;circle;200 -;@locked;gallery_rows;8 -;@titles
+gallery_music	gallery	down;down;circle;180 -;@music;l;60 -;@music2
+single	single_maps	@maps;circle;150 -;@brief;circle;150 -;@army;circle;200 -;circle;200 -;cross;100 -;start;150 -;@start;right;circle;300 -;circle;300 -;circle;600 -;@map;triangle;@info;triangle;@stats
+database	new	$system;@menu;down;down;down;circle;240 -;@db;circle;200 -;@sub;circle;@more
+matrix	new	$system;down;down;down;down;circle;240 -;@matrix;circle;120 -;@info
+system_menu	new	$system;@m0;down;@m1;down;@m2;down;@m3;down;@m4;down;@m5;down;@m6;down;@m7
+history	new	1200 -;circle;200 -;circle;200 -;up;120 -;@log
+formation	new	$parts;@units;start;180 -;@menu;r;r;down;r;@skill;l;l;l;triangle;circle;circle;@detail
+parts	new	$parts;part_detail;200 -;circle;circle;@parts
+stock	new	$parts;start;200 -;circle;200 -;inventory;300 -;@slots;circle;200 -;@select
+field	new	$field;@map;r;@unit;190 right;45 up;30 -;@flag;triangle;@info;triangle;@stats
+maps	single_maps	circle;150 -;@m000;walk 11 1 m cross,-,-,-,-,-,down,circle,-,-,-,-,-,-,-
+briefing_[000 100 200 310 320 410 420 511 512 523 524 611 612 623 624 711 712 723 724 800 801 802 803 804 805 806]	new	map MAP*.OTM;1000 -;briefing b
+dialogs	new	crop 0,72,480,92;$system;down;down;down;down;down;say confirm 2956b0 295728 d 6 circle,90 -,@,6 circle,90 -
+notices	new	$system;notices n
+traits	new	crop 150,200,330,56;$units;circle;200 -;swap ability Sup:Air t 6 down,50 -,6 up,50 -,6 circle,60 -,@,6 cross,60 -
+names_[0:110 110:220 220:330 330:440]	new	crop 0,0,310,30;$units;circle;200 -;swap unit:* J50R u 6 down,50 -,6 up,50 -,@
+weapons_[0:130 130:270]	new	crop 0,186,480,20;$units;circle;200 -;swap weapon:* AAM-4 w 6 down,50 -,6 up,50 -,@
+unit_types	new	crop 0,0,310,30;$units;circle;200 -;swap unit_type Fighter u 6 down,50 -,6 up,50 -,@
+move_types	new	crop 300,0,180,30;$units;circle;200 -;swap stat High_Altitude m 6 down,50 -,6 up,50 -,@
+compatible	new	crop 0,96,480,48;$parts;start;200 -;circle;200 -;inventory;300 -;circle;200 -;swap compatible All_High_Altitude_units c 6 down,30 -,6 up,40 -,@
+armies	single_maps	crop 0,110,480,30;circle;150 -;circle;150 -;swap army SAGE a 6 cross,150 -,6 circle,150 -,@
+objectives	single_maps	crop 0,72,480,150;circle;150 -;swap objectives Victory:_Wipe_out_the_enemy\n\nDefeat:_Our_side_is_wiped_out o 6 cross,150 -,6 circle,150 -,@
+markers	new	crop 120,30,240,80;$field;r;190 right;45 up;30 -;swap map_marker Objective m 6 triangle,60 -,6 triangle,60 -,6 triangle,60 -,@
+map_status	new	crop 0,254,480,18;$hills;swap hud_field Hills h 6 right,30 -,6 left,40 -,@
+matrix_rows	new	crop 0,80,480,20;$system;down;down;down;down;circle;240 -;swap matrix_label Income m 6 circle,60 -,6 circle,60 -,6 circle,60 -,6 circle,60 -,@
+units_down	new	$units;circle;200 -;walk 216 24 u r,r,r,down
+units_rest	new	$units;circle;200 -;walk 214 999 x down;walk 220 24 u r,r,r,down
+production	new	crop 0,254,480,18;$units;swap production All p 6 rtrigger,30 -,6 ltrigger,60 -,@
+part_list	new	crop 0,96,480,48;$parts;start;200 -;circle;200 -;inventory;300 -;circle;200 -;walk 254 8 p down
+part_help	new	crop 0,60,480,180;$parts;details f1fa8 a2 56 254 4 h
+skill_help	new	crop 0,12,480,64;$parts;start;180 -;details f1e9c a0 0 92 1 s
+pilots_[0:54 54:107]	new	$parts;start;180 -;swap pilot:* Shoichi_Nogi p 6 circle,150 -,6 start,200 -,@
+short_names	new	crop 0,36,162,48;$bought2;r;r;swap short_name Akane n 6 rtrigger,60 -,6 ltrigger,60 -,@
+terrain	new	crop 0,254,480,18;$hills;swap terrain Hills t 6 right,30 -,6 left,40 -,@
+controls	new	crop 0,254,480,18;$hills;swap controls Hills_Income:_0_Sight:_-/-/-/-/- c 6 right,30 -,6 left,40 -,@
+quotes	single_maps	crop 200,218,280,38;$battle;quotes battle_quote q
+reward_[0 1 2 3 4]	new	$field;r;reward * r
+choice_[0 1 2 3 4 5 6 7]	new	1200 -;choices * a;down;down;@b;down;down;@c;down;down;@d
+saves_[0 100 200]	new	crop 170,180,310,56;$system;circle;300 -;left;circle;600 -;saves *;cross;200 -;circle;200 -;down;circle;400 -;walk 110 999 x up,-;@s000;walk 99 1 s down,-
+ch_[0_00 1_00 2_00 3_A0 4_A0 5_A1 6_A1 7_A1 5_A2 6_A2 7_A2 3_B0 4_B01 4_B02 5_B3 6_B3 7_B3 5_B4 6_B4 7_B4 ending]	ch_*	@a;300 mash;@b;600 mash;@c

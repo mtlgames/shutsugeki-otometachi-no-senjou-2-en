@@ -32,8 +32,8 @@ def test_markers():
             assert linked.setdefault((r['box'], r['jp']), en) == en
             assert ',' not in en
     assert 'SYSDIR/EBOOT.BIN:28bdfc' not in ids
-    # Residual banks, preset names and 61 non-display executable strings.
-    assert len(ids) == 91839 - 2141 - 3702 - 32 - 61
+    # Residual banks, preset names and 60 non-display executable strings.
+    assert len(ids) == 91839 - 2141 - 3702 - 32 - 60
 
 
 def test_marker_insertion():
@@ -63,7 +63,7 @@ def test_marker_insertion():
 
 def test_signed_program_and_adv_grid():
     # Exercise the signing and verification path on the real dump, including
-    # the parser token. Check both x advances and the end-of-line branch.
+    # the parser token. Check the letter spacing's call and the end-of-line branch.
     original = next(raw for name, raw in extract.sources() if name == extract.EBOOT)
     rows = [(r, en) for bank, r, en in marker.markers() if bank == extract.EBOOT]
     signed = marker.insert(extract.EBOOT, original, rows)
@@ -72,8 +72,7 @@ def test_signed_program_and_adv_grid():
     assert elf.ref_at[0x10e4f0] == 0x29d318
     assert elf.ref_at[0x1176a0] == 0x29e7c8
     assert elf.cstr(elf.u32(0x29e7cc)) == '戦闘機'
-    assert elf.u32(0xebc78) == 0x3408000a
-    assert elf.u32(0xeb8cc) == 0x3409000a
+    assert elf.u32(0xeb8e0) == 0x0c000000 | 0x38d4 >> 2      # the stub that places a letter after the ones before it
     assert elf.u32(0x14658) == 0x10000092
     assert elf.ref_at[0x14650] == 0x13770
     assert elf.ref_at[0x1462c] == 0x294e20

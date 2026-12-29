@@ -118,9 +118,9 @@ def interface(p):
         return 'gallery_track'
     if p == 0x28178c:
         return 'gallery_title'
-    if 0x281c04 <= p <= 0x281e60 or 0x283af8 <= p <= 0x283b6c:
+    if 0x281c04 <= p <= 0x281e60 and p != 0x281e2c or 0x283af8 <= p <= 0x283b6c:
         return None  # event condition and action diagnostics
-    if 0x281f08 <= p <= 0x282014:
+    if p == 0x281e2c or 0x281f08 <= p <= 0x282014:  # 281e2c: also the status line's phase name (4c1b4)
         return 'hud_field'
     if 0x2825cc <= p <= 0x2826dc:
         return 'tutorial'

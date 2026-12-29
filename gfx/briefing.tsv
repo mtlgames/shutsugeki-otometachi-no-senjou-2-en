@@ -1,5 +1,6 @@
 # key	rect	bg	style	align	text
-1783_6BB50	6,2,142,20	row	headline	lm@6,2,142,19	Victory Conditions
+# row 21 stays as it is: the game stretches it into the white panel under the strip
+1783_6BB50	6,2,142,19	row	headline	lm@6,2,142,17	Victory Conditions
 1783_6BB50	6,24,140,20	row	headline	lm	Map Comments
 # a bar with several labels: clear it once, then place each label with `keep`
 1783_6BB50	33,49,325,18	row	head	lm	-

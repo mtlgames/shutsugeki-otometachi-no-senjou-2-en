@@ -185,7 +185,7 @@ headings that have no number: just the title. `〜シナリオを読む` -> `X a
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 索敵 | recon | | value of a unit; 索敵範囲 = Recon Range | |
-| 軍資金 | war funds | | | |
+| 軍資金 | war funds / Funds | | Funds: only the label beside the amount | |
 | 耐久度 | Durability | | | |
 | 燃料 | Fuel | | | |
 | 弾薬 | Ammo | | | |
