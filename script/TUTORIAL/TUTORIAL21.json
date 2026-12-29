@@ -2637,7 +2637,7 @@
   "id": "TUTORIAL/TUTORIAL21:5b9a5",
   "box": "dialogue",
   "jp": "「地上だけは２つに分かれてて、それぞれ\n　装甲車両か非装甲車両かで数値が変わっている」\n",
-  "en": "Ground targets alone fall into two classes, 'Armored' and 'Soft'. Each has its own evasion value.",
+  "en": "Ground attackers alone fall into two classes, 'Armored' and 'Soft'. Your evasion value differs depending on which class attacks you.",
   "max": null,
   "status": "done",
   "notes": "",

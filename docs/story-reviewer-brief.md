@@ -16,7 +16,7 @@ everything you need is in this prompt.
   register, how they address others. Name the line where a voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
-- Children (Annerose, Anneliese, Simon, Elina, Marina, Lilia, Manabi, Beth): innuendo about them was made harmless on
+- Children (Annerose, Anneliese, Simon, Elina, Marina, Lilia, Manabi, Beth, and the young mechanics Shoko and Ralf): innuendo about them was made harmless on
   purpose; report any that is left.
 
 ## Report: only these lines, nothing before or after
