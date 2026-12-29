@@ -2661,7 +2661,7 @@
   "id": "TUTORIAL/TUTORIAL10:5ba04",
   "box": "dialogue",
   "jp": "「補給を行いたいときは、行動フェイズで、部隊を\n　補給拠点に集結させておくことが必要になるな」\n",
-  "en": "So when you want units to resupply, you need to have them gathered at a supply base during the Action Phase.",
+  "en": "So if you want your units to resupply, gather them at a supply base during the preceding Action Phase.",
   "max": null,
   "status": "done",
   "notes": "",
