@@ -1883,7 +1883,7 @@
   "id": "SYSDIR/EBOOT.BIN:281f7c",
   "box": "interface",
   "jp": "　軍資金：%u",
-  "en": " War Funds:%u",
+  "en": " War Funds: %u",
   "max": null,
   "status": "done",
   "notes": "",

@@ -6,7 +6,7 @@ speaker	px	108	work/qa/marker/finaladv/full.png	1 row. Center x=60, right bevel 
 choice	px	350	work/qa/marker/finaladv/choice.png	1 row per option. x=63 to right bevel at 418. 30 marker chars.
 gallery_title	px	338	work/qa/marker/fitgallery/titles.png	1 row. x=72 to x=425. 20 ASCII, 28 cut after 20.
 map_title	px	224	work/qa/marker/finalsingle/maps.png	1 row. Tightest is single list x=246..469. 20 ASCII.
-objectives	px	421	work/qa/marker/finalsingle/brief.png	5 rows at 15px. x=32..452, 38 marker chars per nonblank row.
+objectives	px	421	work/qa/marker/finalsingle/brief.png	5 rows at 15px, but 3 in a story briefing (work/qa/shoot/en/briefing_410). x=32..452, 38 marker chars per nonblank row.
 scenario	px	421	work/qa/marker/finalsingle/brief.png	3 rows at 16px. x=32..452, 38 marker chars.
 army	px	138	work/qa/marker/finalsingle/army.png	List x=98..235 before behavior x=242. 14 marker chars.
 production	px	213	work/qa/marker/single/army.png	Right aligned x=234..451, 12 marker chars. Also see database footer.

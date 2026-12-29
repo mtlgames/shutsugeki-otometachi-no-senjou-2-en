@@ -31,11 +31,11 @@
 1747_0	174,80,68,20	clear	misc-medal	cm@178,80,60,20	3rd Class
 1747_0	174,100,68,20	clear	misc-medal	cm@178,100,60,20	2nd Class
 1747_0	174,120,68,20	clear	misc-medal	cm@178,120,60,20	1st Class
-1789_B9B00	165,66,91,24	clear	misc-room	cm@163,66,87,24	Operations Room
-1789_B9B00	163,90,93,24	clear	misc-room	cm@163,90,87,24	Office
-1789_B9B00	163,114,93,24	clear	misc-room	cm@163,114,87,24	Living Quarters
-1789_B9B00	163,138,93,24	clear	misc-room	cm@163,138,87,24	Hangar
-1790_B9B00	165,66,91,24	clear	misc-room	cm@167,66,87,24	Lead Car
-1790_B9B00	165,90,91,24	clear	misc-room	cm@167,90,87,24	Car 2
-1790_B9B00	165,114,91,24	clear	misc-room	cm@167,114,87,24	Car 3
-1790_B9B00	165,138,91,24	clear	misc-room	cm@167,138,87,24	Rear Car
+1789_B9B00	165,66,91,24	clear	misc-room	cm@168,66,79,24	Operations Room
+1789_B9B00	163,90,93,24	clear	misc-room	cm@168,90,79,24	Office
+1789_B9B00	163,114,93,24	clear	misc-room	cm@168,114,79,24	Living Quarters
+1789_B9B00	163,138,93,24	clear	misc-room	cm@168,138,79,24	Hangar
+1790_B9B00	165,66,91,24	clear	misc-room	cm@168,66,79,24	Lead Car
+1790_B9B00	165,90,91,24	clear	misc-room	cm@168,90,79,24	Car 2
+1790_B9B00	165,114,91,24	clear	misc-room	cm@168,114,79,24	Car 3
+1790_B9B00	165,138,91,24	clear	misc-room	cm@168,138,79,24	Rear Car

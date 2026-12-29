@@ -15,7 +15,7 @@ $near	-	circle;60 -;circle;60 -;3 down;30 -;3 down;30 -;3 right;30 -;3 down;30 -
 capture	new	$bought2;start;60 -;circle;300 -;circle;90 -;circle;90 -;up;up;up;up;60 -;$buy;start;60 -;circle;300 -;walk 10 99 x circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-;300 -;l;60 -;l;60 -;circle;60 -;circle;60 -;l;60 -;l;60 -;circle;60 -;3 right;40 -;3 right;40 -;3 right;40 -;3 right;40 -;circle;60 -;3 right;40 -;3 right;40 -;3 right;40 -;circle;60 -;square;60 -;r;40 -;@wheel;6 circle;walk 8 1 c -
 victory	new	$bought2;win;start;60 -;circle;300 -;@victory;circle;100 -;@result;200 -;@medal;circle;30 -;@reward;circle;60 -;@paid
 defeat	new	$bought2;last_turn;start;60 -;circle;300 -;start;60 -;circle;300 -;walk 7 1 a circle,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-;right;circle;400 -;@no
-status	single_maps	$battle;start;60 -;@menu;down;circle;100 -;@auto;right;circle;100 -;start;60 -;down;down;circle;100 -;@units;cross;60 -;start;60 -;down;down;down;circle;100 -;@status;cross;60 -;start;60 -;down;down;down;down;circle;100 -;@player
+status	single_maps	$battle;start;60 -;@menu;down;down;circle;100 -;@units;cross;60 -;start;60 -;down;down;down;circle;100 -;@status;cross;60 -;start;60 -;down;down;down;down;circle;100 -;@player;cross;60 -;start;60 -;down;circle;100 -;@auto
 base	intermission	circle;200 -;circle;200 -;circle;300 -;walk 8 1 a up,-,-,-,-
 title	title	@menu;down;@load;down;down;@single;down;down;down;@config
 config	config	@a;walk 3 1 a down,down,down,down,down,down,down;r;100 -;@b;walk 4 1 b down,down,down,down,down,down,down;r;100 -;@c;walk 2 1 c down,down,down,down,down,down,down

@@ -305,11 +305,11 @@ def passed(code):
 
 def check():
     """Every message on the build's disc was shown and right."""
-    done = passed(drawing())
-    lost = [(b, rows) for b, rows in boxes().items() if row_text(b) not in done]
+    done, every = passed(drawing()), boxes()
+    lost = [(b, rows) for b, rows in every.items() if row_text(b) not in done]
     for (_, who, lines), rows in lost[:10]:
         print(f"not shown right: {rows[0]} {who}: {' '.join(lines)!r}")
-    print(f"{len(boxes()) - len(lost)} distinct messages shown and right, {len(lost)} not")
+    print(f"{len(every) - len(lost)} distinct messages shown and right, {len(lost)} not")
     return bool(lost)
 
 

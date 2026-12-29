@@ -4,6 +4,7 @@
   python -X utf8 tools/tour.py sheets                    contact sheets of all shots: work/qa/tour/, work/qa/tour_jp/
   python -X utf8 tools/tour.py cover                    which texts were seen: work/qa/cover/ for the skill's textcover.py
   python -X utf8 tools/tour.py centred                  the boxes of docs/centred.tsv hold their text in the middle
+  python -X utf8 tools/tour.py passed                   phase 8's check: messages, coverage, centred boxes, verdicts
 """
 import re
 import subprocess
@@ -19,7 +20,9 @@ SHOOT = ROOT / "work" / "qa" / "shoot"
 COVER = ROOT / "work" / "qa" / "cover"
 BUILT = ROOT / "build" / "otometachi2_en.iso"
 JOBS = 6
-CROPS = {"messages": (0, 160, 480, 96)}           # shot by view.py shoot, not by a row of menus.tsv
+# Text-box crops, on the sheets at double size. Not a row of menus.tsv: shot by
+# view.py shoot --ids tools/debug/messages.txt --out work/qa/shoot/en/messages (widest lines and plates, one of every file)
+CROPS = {"messages": (0, 160, 480, 96)}
 
 
 def rows():
@@ -80,7 +83,7 @@ def sheets():
             steps = rows().get(source.name, ("", ""))[1]
             crop = re.match(r"crop (\d+),(\d+),(\d+),(\d+);", steps)
             x, y, w, h = map(int, crop.groups()) if crop else CROPS.get(source.name, (0, 0, 480, 272))
-            cols, lines = 960 // w, 816 // h
+            cols, lines = (1, 4) if source.name in CROPS else (960 // w, 816 // h)
             for n in range(0, len(shots), cols * lines):
                 part = shots[n:n + cols * lines]
                 sheet = Image.new("RGB", (cols * w + 4 * (cols - 1), -(-len(part) // cols) * (h + 4) - 4), (255, 0, 255))
@@ -89,6 +92,8 @@ def sheets():
                         with Image.open(shot) as im:
                             sheet.paste(im.convert("RGB").crop((x, y, x + w, y + h)), (i % cols * (w + 4), i // cols * (h + 4)))
                 name = f"{source.name}_{n // (cols * lines):02d}.png"
+                if source.name in CROPS:
+                    sheet = sheet.resize((2 * sheet.width, 2 * sheet.height), Image.Resampling.NEAREST)
                 sheet.save(out / name)
                 made.add(name)
         for old in out.glob("*.png"):
@@ -153,7 +158,25 @@ def centred():
     return bad
 
 
+def passed():
+    """The phase 8 check. The coverage is counted again first, then its parts run side by side."""
+    cover()
+    parts = (["tools/debug/view.py", "check"], ["tools/tour.py", "centred"],
+             ["tools/skill.py", "textcover.py", COVER, COVER / "strings.tsv", "--waive", "docs/text_unshown.tsv"],
+             ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"])
+    running = [subprocess.Popen([sys.executable, "-X", "utf8", *map(str, p)], cwd=ROOT, stdin=subprocess.DEVNULL,
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT) for p in parts]
+    bad = 0
+    for part, p in zip(parts, running):
+        out = p.communicate()[0].decode("utf-8", "replace").strip()
+        bad |= p.returncode != 0
+        print(f"== {part[0]} {part[1]}: {'FAILED' if p.returncode else 'ok'}\n{out[-1500:]}")
+    return bad
+
+
 def main(argv):
+    if argv == ["passed"]:
+        return passed()
     if argv == ["centred"]:
         return centred()
     if argv == ["cover"]:

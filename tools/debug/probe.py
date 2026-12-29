@@ -303,6 +303,7 @@ def probe(iso, name, scene, steps, out=None, trace=False):
                 # quotes GROUP SHOT: every line of the battle cut-ins in turn
                 for i, s in enumerate(group_texts(step.split()[1])):
                     overlay(g, 'caption', s)
+                    drawn[s] = None                # drawn by a direct call, which the text log does not see
                     shoot_white(f'{step.split()[2]}{i:03d}', (320, 228, 420, 232))
                     g.go(4)
             elif step.startswith('footer '):

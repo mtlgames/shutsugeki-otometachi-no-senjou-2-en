@@ -12,4 +12,6 @@ upstream archives named here (checked 2026-12-29).
 | fonts/LiberationSansNarrow-Bold.ttf | https://github.com/liberationfonts/liberation-sans-narrow, 1.07.5 (`liberation-narrow-fonts-ttf-1.07.5.tar.gz`) | Liberation Font License: GPL 2 with a font exception (`fonts/LiberationSansNarrow-AGREEMENT.txt`, `-LICENSE.txt`) | yes, as rendered glyphs | redrawn graphics: tables, menus, narrow labels (`sans-cond-b`) | none |
 | `PIXEL` in tools/gfx.py | drawn for this project | same as the repo | yes | headings of 5 pixels on tutorial slides 1289, 1292, 1293 | - |
 
-The game's running text uses the PSP's own fonts, which the patch neither contains nor changes.
+The game's running text uses its own font on the disc (`PSP_GAME/USRDIR/FONT/FONT.BIN.GZ`), which the patch neither
+contains nor changes. `tools/font_widths.json` holds its letter widths as the running game reports them
+(`tools/debug/view.py widths`).

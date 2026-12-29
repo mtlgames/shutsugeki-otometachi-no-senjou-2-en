@@ -3,7 +3,7 @@
   "id": "MAP/MAP410.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』NSイギリス軍とNSイタリア軍の司令部を撃破する。\r\n\r\n『敗北条件』ブリギッドが撃破される",
-  "en": "Victory: Destroy NS United Kingdom and\\nNS Italy HQs\\n\\nDefeat: Brigid is destroyed",
+  "en": "Victory: Destroy the NS United Kingdom\\nand NS Italy HQs\\nDefeat: Brigid is destroyed",
   "max": 401,
   "status": "done",
   "notes": ""

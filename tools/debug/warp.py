@@ -16,6 +16,7 @@ and pc moved on from the warp point (title rows: the picture changed from the ti
 set, is a script-name prefix that must have been in the VM at some point of the mash (the intermission swaps scripts).
 """
 import base64
+import functools
 import struct
 import sys
 import time
@@ -38,14 +39,21 @@ TSV = ROOT / "tools" / "debug" / "scenes.tsv"
 MSG = 0x15                 # message opcode: u32 id, 2 x (00 ffffffff), 00, speaker, second name (empty), u32 n, lines
 
 
+@functools.lru_cache(4)
+def files(iso, changed):
+    """{path: (sector, size)} of an image; `changed` is its mtime, so a rebuilt image is listed again"""
+    with iso.open("rb") as f:
+        return {p: (lba, size) for p, lba, size, _ in iso9660.listing(f)}
+
+
 def script_file(name, iso=ISO):
     path = "/PSP_GAME/USRDIR/DATA/SCRIPT/" + name.replace("\\", "/").upper() + ".SD"
+    at = files(iso, iso.stat().st_mtime_ns).get(path)
+    if not at:
+        raise SystemExit(f"no script {name}")
     with iso.open("rb") as f:
-        for p, lba, size, _ in iso9660.listing(f):
-            if p == path:
-                f.seek(2048 * lba)
-                return f.read(size)
-    raise SystemExit(f"no script {name}")
+        f.seek(2048 * at[0])
+        return f.read(at[1])
 
 
 def message(speaker, lines, msg_id=0):
