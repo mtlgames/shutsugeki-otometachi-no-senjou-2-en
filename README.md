@@ -13,11 +13,38 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
+| Dialogue / story (all routes, sub-events, battle talk, tutorials) | Translated (34,832 strings; proportional dialogue font) |
+| Menus, units, weapons, skills, parts, briefings, system messages | Translated |
+| Title screen, UI graphics, tutorial slides | Translated (original Japanese title logo kept; no official English logo) |
+| Opening movie song credits | Translated |
+| Staff credits | Translated |
 
-Known issues: see [Issues](../../issues).
+### Base ROM
+
+- **Game:** Shutsugeki!! Otometachi no Senjou 2: Amakakeru Shougeki no Kizuna (Japan, ULJS00392)
+- **Format:** PSP UMD ISO (unmodified dump)
+- **Size:** 1,637,646,336 bytes
+- **CRC32:** `B6B492A0`
+- **MD5:** `b1a5b5abbec6041e57cab51c1c53020a`
+- **SHA-1:** `d7567c7593ee3f4a3de59206da3d015898fcba6e`
+
+### Testing and known issues
+
+- **Tested in PPSSPP only** (PPSSPPHeadless QA fork qa-4 with hardware-like settings: signed `~PSP` EBOOT, no texture
+  packs, no cheats). Real PSP / PS Vita (Adrenaline) hardware has not been tested.
+- **Cold boot:** Start from a cold boot (not a savestate from the Japanese ISO or an older patch version).
+- **Known issues / intentional trade-offs:**
+  - The original Japanese title logo on the title screen, XMB `ICON0.PNG`, and opening movie is kept (no official English
+    logo exists).
+  - Terrain matrix stacked column headings and map footer use short terrain names (`Mtn`, `D.River`, `S.Frst`, etc.);
+    the tutorial slides give the full names.
+  - Military unit classifications use standard abbreviations (`MBT`, `IFV`, `APC`, `SAM`, `SPAAG`, `MRL`, `ASW`, `AEW`,
+    `SP`) in narrow table columns; dialogue writes them out.
+  - Two faction names are shortened to fit the 94 px battle HUD (`New Colom.`, `New Venez.`), and `夜間100%` is `Night Max`
+    in the 68 px trait pill.
+  - One Chapter 6 A2 battle line (`SLG/6_A2_SLG:5ecad`) displays Tsubasa's speaker plate where the scene appears to mean
+    Tsukasa; this matches the original Japanese release and voice clip (`tubasa0020.wav`).
+  - See [Issues](../../issues) for any later bug reports.
 
 ## What's here
 
@@ -25,6 +52,7 @@ Known issues: see [Issues](../../issues).
 |---|---|
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
+| `gfx/` | Redrawn UI textures, tutorial slides, and staff credit cards. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
 | `docs/re/` | Reverse-engineering notes. |
@@ -35,16 +63,16 @@ Known issues: see [Issues](../../issues).
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game. The extraction tests also use pytest and pyeboot.
+Needs Python 3.12+ and your own dump of the Japanese game. The build and test suite also use `pytest`, `pyeboot`, `Pillow`,
+`numpy`, `opencv-python`, and `ffmpeg`.
 
 ```sh
 git clone https://github.com/mtlgames/shutsugeki-otometachi-no-senjou-2-en
 cd shutsugeki-otometachi-no-senjou-2-en
 # copy your dump to: rom/Shutsugeki Otometachi no Senjou 2.iso
-#   (1637646336 bytes, SHA-1 d7567c7593ee3f4a3de59206da3d015898fcba6e; the build refuses any other dump, see rom.sha1)
+#   (1,637,646,336 bytes, CRC32 B6B492A0, SHA-1 d7567c7593ee3f4a3de59206da3d015898fcba6e; see rom.sha1)
+python -m pip install pytest pyeboot==0.3.0 pillow numpy opencv-python
 python -X utf8 tools/build.py                          # -> build/otometachi2_en.iso
-python -m pip install pytest pyeboot==0.3.0
-python -X utf8 tools/extract.py --out work/source      # optional fresh copy, see docs/re/extraction.md
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -59,6 +87,7 @@ If you enjoy this translation, you can support my work on Ko-fi:
 Tools and English translation: MIT. The original Japanese text in `script/` is SystemSoft Alpha's and is included only
 so the translation can be checked against it. Shutsugeki!! Otometachi no Senjou 2 is (c) SystemSoft Alpha; this
 project is not affiliated with them.
-Do not share patched ROMs.
+Unofficial fan translation — do not share pre-patched ROMs or ISOs.
 
-The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
+The translation was made with extensive AI assistance (Claude by Anthropic, Codex by OpenAI, and Gemini by Google).
+Corrections are very welcome.
