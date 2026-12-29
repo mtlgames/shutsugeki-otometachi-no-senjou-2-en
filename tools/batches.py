@@ -4,6 +4,7 @@
                                                       bNNN.ids and build/terms_bNNN.txt for text without English
     python -X utf8 tools/batches.py check [bNNN ...]  a batch's output; with no batch, the whole script: every rule, and
                                                       no text without English (the phase check runs this)
+    python -X utf8 tools/batches.py lint              the same as check with no batch (tools/check.py runs it)
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry] [--since PAIRS]   review fixes, id<TAB>English: check, then overwrite.
                                                       --since: skip and list rows whose English changed after that file
@@ -231,6 +232,7 @@ def check_all():
     keep = keep_jp()
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in todo.items() if e["en"] and i not in keep for p in problems(e, e["en"])]
     missing = [i for i, e in todo.items() if not e["en"] and i not in keep]
+    bad += text.joined() if not missing else []
     print(f"{len(todo)} texts, {len(missing)} without English, {len(bad)} problems")
     print("\n".join(bad[:60] + missing[:5]))
     return 1 if bad or missing else 0
@@ -356,7 +358,7 @@ def main(argv):
         return 1 if bad else 0
     overwrite = "--overwrite" in args
     names = [a for a in args if a != "--overwrite"]
-    if cmd == "check" and not names:
+    if cmd in ("check", "lint") and not names:
         return check_all()
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)

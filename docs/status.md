@@ -18,7 +18,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Build:** `tools/build.py` makes the full English ISO (308 text banks, 65 art files). The movie is encoded only when
   its tool or font changes (1-4 minutes), then taken from `work/pmf/en/`.
 - **Done, phase 7:** `docs/polish.md` fully ticked (136 Minors applied; 124 from the closing review kept, reason
-  there). `tools/build.py` fails on any write outside the files it replaces (`stray_writes`).
+  there). The harness's phase 7 review then failed (4 Important), all fixed: the gallery cut titles at 21 characters and
+  the status line under every screen at 63 (engine patches, `docs/re/marker.md` §Renderers); the width lint now uses
+  measured limits only, fills printf codes with their widest values and checks joined footers; `tools/check.py` runs the
+  validator and `tests/test_english.py` (builds and reads back the English; the pre-commit check now takes ~2 minutes);
+  `build.check_disc` compares the image with a layout planned from the original.
+- **Left from that review (Minor):** `New Colom.`/`New Venez.` (battle HUD, 94 px) are unrecorded shortenings; very short
+  last rows in some message boxes are not flagged.
 - **Next (phase 8):** tour the changed scenes with the debug tool, including the screens the text viewer cannot show;
   visual QA with `review_agent.py` (codex); set the phase 8 `check` to this repo's `qa_gate.py` command.
 - **To verify in the emulator:** the weapon list's 攻/全/防/直 cells; the four longest speaker plates (INTER/SUBEV:7cfa6
@@ -37,6 +43,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user** (nothing blocks):
   - D10: terrain names stay shortened in the matrix's stacked column headings and the map footer (Mtn, S.Frst, D.River).
     D11: military abbreviations stay in tables and unit types (MBT, SAM, APC). Say so if you want either in full.
+  - The battle HUD's `New Colom.` and `New Venez.` shorten two faction names (the portrait leaves 94 px).
   - Keyboard input in the windowed emulator (`tools/ppsspp/`) is not tested (unattended run). Scripted input in the
     headless one works.
   - Staff names whose reading the game never gives were romanised by the most common reading: 高城みつ, 平山縁, 瑞沢渓,

@@ -73,11 +73,37 @@ def place(elf, data, edits):
             struct.pack_into("<H", data, elf.off(a), to & 0xFFFF)
 
 
+def gallery_titles(elf, data):
+    """The SCGAL loader turned each title into UTF-16 inside its 44-byte field: 21 characters at most. Keep the
+    cp932 there and convert when the texture is drawn, into the drawing function's 128-byte stack buffer (63
+    characters; the record holds 43). The stub sits in the loader's now dead loop; its two jal slots are relocated."""
+    patches = (
+        (0x30a8c, 0x10800012, 0x10000012),  # b 30ad8: skip the conversion loop
+        (0x30a98, 0x03a02025, 0xafbf009c),  # stub: sw ra,9c(sp) (unused slot of 3df08's frame)
+        (0x30a9c, 0x00b02821, 0x00803025),  # move a2,a0 (the cp932 title)
+        (0x30aa0, 0x24a60028, 0x34050080),  # ori a1,zero,80
+        (0x30aa4, 0x0c079340, 0x0c079340),  # jal 1e4d00
+        (0x30aa8, 0x3405002c, 0x03a02025),  # move a0,sp
+        (0x30aac, 0x8e645c50, 0x34000000),  # relocated low half: keep it writing $zero
+        (0x30ab0, 0x03a02825, 0x8fbf009c),  # lw ra,9c(sp)
+        (0x30ab4, 0x00902021, 0),
+        (0x30ab8, 0x24840028, 0),
+        (0x30abc, 0x0c0718f2, 0x08000000 | 0x14d50 >> 2),  # j 14d50, which returns to 3df08
+        (0x30ac0, 0x3406002c, 0x03a02025),  # move a0,sp
+        (0x3df78, 0x0c000000 | 0x14d50 >> 2, 0x0c000000 | 0x30a98 >> 2),
+    )
+    for at, old, new in patches:
+        if elf.u32(at) != old:
+            raise ValueError(f"unexpected code at {at:x}: {elf.u32(at):08x}")
+        struct.pack_into("<I", data, elf.off(at), new)
+
+
 def edited_elf(raw, edits):
     elf, _ = fields.executable(raw)
     data = bytearray(elf.d)
     advfont.patch(elf, data)
     squeeze.patch(elf, data)
+    gallery_titles(elf, data)
     # The database accessor shares the parser's type names. Redirect its LO16
     # to the detail view's display-only array. The first 57 types match.
     if elf.ref_at[0x10e4f0] != 0x29e7c8 or any(

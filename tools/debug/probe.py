@@ -130,11 +130,17 @@ def probe(iso, name, scene, steps):
             elif step in ('reward', 'caption'):
                 overlay(g, step)
                 return  # single-use window, no parent to dispose it
-            elif step == 'gallery_rows':
-                # Substitute scene indices for -1 (locked) for the current page only.
+            elif step.startswith('footer '):
+                # Replace the status line that 4be60 hands to its window (a1) with `_`-spaced text.
+                g.run.press({'triangle'})
+                g.stop_at(BASE + 0x4c33c, 1200)
+                g.write(g.reg('sp'), step.split()[1].replace('_', ' ').encode('cp932') + b'\0')
+            elif step.split()[0] == 'gallery_rows':
+                # Substitute scene indices for -1 (locked) for the current page only: 0..6, or the seven given.
                 # The textures are all built by 3df08, even with no system save.
                 g.stop_at(BASE + 0x3ead8)
-                g.write(g.reg('s0') + 0xe0, struct.pack('<7I', *range(7)))
+                ids = step.split()[1].split(',') if ' ' in step else range(7)
+                g.write(g.reg('s0') + 0xe0, struct.pack('<7I', *map(int, ids)))
             elif step == 'inventory':
                 # 2576c and 257f8 enumerate counts for the parts list, IDs 0..254.
                 g.run.press({'circle'})

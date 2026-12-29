@@ -73,6 +73,17 @@ font maps byte 5c to yen. Keep paths and parser tokens unchanged.
   reads skill help at f1f08 and part help at f20c4. The parts loader reads
   255 of the 256 records.
 
+## Renderers (measured on the English build)
+
+- Gallery titles: the loader (30a3c) converted them to UTF-16 inside the 44-byte record field, 21 characters.
+  `inject.gallery_titles` keeps cp932 there and converts in 3df08's stack buffer.
+- The line under every screen (set a2224, draw a2104): a 128-byte UTF-16 buffer, 63 characters.
+  `squeeze.status_line` makes it 256 and narrows past 470px. Its text texture ends at 1024 font pixels.
+- `eef68` (skill and part descriptions) starts a new line at every ` [`.
+- Confirm windows and campaign briefings neither wrap nor scale. The briefing banner title draws at 0.89 of the
+  font, narrower than the Single list's 1.04.
+- A string built with printf is checked with `text.VALUES`; lines joined from several are in `text.FOOTERS`.
+
 ## Reproduce
 
 Smoke with `python -X utf8 tools/skill.py emu.py build/marker.iso --out work/qa/marker/smoke --route tools/routes/boot.txt --shots 200,456 --smoke --timeout 3600`.

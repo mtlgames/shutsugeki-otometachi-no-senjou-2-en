@@ -49,11 +49,15 @@ def limits():
     return {r[0]: int(r[2]) * (BATTLE_QUOTE if r[0] == "battle_quote" else 1) for r in rows}
 
 
-LIMIT = limits() | {"speaker": 118}  # centred on x=60, so 118px still ends before the bevel at x=124
+# speaker: centred on x=60, so 118px still ends before the bevel at x=124
+# campaign_title: the story briefing's banner draws "Ruse Afoot!! Cover the Suez Run!" 302px wide, and ends near x=340
+LIMIT = limits() | {"speaker": 118, "campaign_title": 325}
+SCALE["campaign_title"] = 302 / advance("Ruse Afoot!! Cover the Suez Run!")
 
 
 def px(text, group):
-    return advance(layout.FMT.sub("00", text)) * SCALE.get(group, 0.68)
+    """Width of a line with its printf codes already filled in (text.expand)."""
+    return advance(text) * SCALE.get(group, 0.68)
 
 
 def wrap(text, columns=COLUMNS):

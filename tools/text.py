@@ -6,6 +6,7 @@ with the same Japanese for names and other table text, which the game compares o
 import json
 import re
 from bisect import bisect_right
+from functools import cache
 from pathlib import Path
 
 import fit
@@ -76,6 +77,95 @@ def entries(files, source):
     return out
 
 
+FIRMWARE = {"system"}                       # the PSP's own message dialog wraps
+SPLIT = {"skill_help", "part_help"}         # eef68 starts a new line at every " ["
+STATUS = 127                                # characters the line under every screen holds (squeeze.status_line)
+
+# What each printf code of a program string can print at its widest, in order. "@:x" is the English of the program string
+# at x, "@group" the widest English of that group. A string with codes that is not listed fails the check.
+VALUES = {
+    0x23e8f4: ("@chapter", "@place"), 0x23e92c: ("@map_title", "@place", "@army"), 0x23e974: ("@map_title", "@army"),
+    0x27fd74: ("SCGAL.DAT",), 0x2814b0: ("100",), 0x2814d8: ("99", "99"), 0x2817a0: ("99", "99"),
+    0x281a08: ("@:281a50", "99", "99"), 0x281f40: ("999", "999", "@:281f0c"), 0x281f58: ("999", "999"),
+    0x281f6c: ("@:281f30",), 0x281f7c: ("999999",), 0x281f8c: ("999",), 0x281f9c: ("65535",), 0x281fa8: ("100",),
+    0x281fbc: ("9",) * 5, 0x281fe8: ("20", "20"), 0x282004: ("30", "30"), 0x2829b8: ("@map_marker",),
+    0x286b50: ("100",), 0x2876fc: ("99", "99"), 0x288c4c: ("99",), 0x28909c: ("999999",),
+    0x289d74: ("", ""), 0x289d80: ("", ""),     # name and description: measured as skill, part and *_help
+    0x28a47c: ("@:28a4ac", "@:28a4b8"), 0x28be28: ("", ""), 0x28ce08: ("@army",), 0x28cea0: ("@army",),
+    0x28cf38: ("@army",), 0x28cfd8: ("@army",), 0x28d020: ("@army",), 0x28d078: ("@army",), 0x28d150: ("99",),
+}
+# Lines the program joins from several strings: (name, the strings, most pixels before the status line narrows it)
+RIVER, BUILDING = "@river", "@building"   # the program's names for a map hex: rivers and rails, then buildings
+NAMES = {RIVER: range(0x282818, 0x28286c, 4), BUILDING: range(0x28714c, 0x2871ec, 4)}
+# only a building has income, capture and building counts
+# The status line's text texture ends at 1024 font pixels: 696 at its scale
+FOOTERS = (("turn footer", (0x281f40, 0x281f6c, 0x281f7c, 0x281f8c), 696),
+           ("building footer", (BUILDING, 0x282818, 0x281f9c, 0x281fa8, 0x281fbc, 0x281fe8, 0x282004), 696),
+           ("river footer", (RIVER, 0x282860, 0x281fa8, 0x281fbc), 696),
+           ("unit sheet prompts", (0x2897ec, 0x289804, 0x289818, 0x289824), 470))
+
+
+@cache
+def _translated():
+    files, source = load()
+    return entries(files, source)
+
+
+def _program(at):
+    return _translated()[f"{EBOOT}:{at:x}"]
+
+
+@cache
+def widest(ref):
+    if ref.startswith("@:"):
+        return _program(int(ref[2:], 16))["en"]
+    if ref in NAMES:
+        found = [_program(a)["en"] for a in NAMES[ref]
+                 if f"{EBOOT}:{a:x}" in _translated() and a not in (0x282818, 0x282860)]
+    else:
+        found = [e["en"] for e in _translated().values() if ref[1:] in e["groups"]]
+    return max(found, key=fit.advance)
+
+
+def expand(e, line):
+    """The line with each printf code replaced by the widest thing it can print."""
+    codes = [m for m in layout.FMT.finditer(line) if m[0] != "%%"]
+    if codes:
+        at = int(e["id"].rsplit(":", 1)[1], 16)
+        whole = [m for m in layout.FMT.findall(e["en"]) if m != "%%"]
+        before = e["en"].split(line)[0]
+        first = len([m for m in layout.FMT.findall(before) if m != "%%"])
+        values = VALUES[at]
+        if len(values) != len(whole):
+            raise ValueError(f"{e['id']}: {len(whole)} codes, {len(values)} values in text.VALUES")
+        for m, value in reversed(list(zip(codes, values[first:]))):
+            value = widest(value) if value.startswith("@") else value
+            width = re.match(r"%[-+0 ]*(\d*)", m[0])[1]
+            line = line[:m.start()] + value.rjust(int(width or 0)) + line[m.end():]
+    return line.replace("%%", "%")
+
+
+def joined():
+    """The lines the program builds from several strings, too wide or too long."""
+    out = []
+    for name, parts, most in FOOTERS:
+        line = "".join(widest(p) if p in NAMES else expand(_program(p), _program(p)["en"]) for p in parts)
+        if (n := fit.px(line, "hud_field")) > most or len(line) > STATUS:
+            out.append(f"{name}: {n:.0f}px (most {most}), {len(line)} characters (most {STATUS}): {line!r}")
+    return out
+
+
+def measures(e, g, line):
+    """[(piece, group to measure it as)] of one stored line, as the renderer breaks it."""
+    if g == "map_title" and not e.get("id", "").startswith("MAP/MAP9"):
+        g = "campaign_title"            # the story briefing's banner; MAP9xx are the Single list's
+    if g in FIRMWARE:
+        return [(word, g) for word in line.split()]
+    if g in SPLIT:
+        return [(x, g) for x in line.replace(" [", "\n[").split("\n")]
+    return [(line, g)]
+
+
 def problems(e, en):
     """What the box can't show; the language checks are in batches.py."""
     out = []
@@ -88,13 +178,17 @@ def problems(e, en):
             return [f"too long: {err}"]
         return []
     lines, jp = en.split("\\n"), e["jp"].split("\\n")
-    if len(lines) > max(len(jp), 2 if "confirm" in e["groups"] else 1):
-        out.append(f"{len(lines)} lines, the Japanese has {len(jp)}")
+    most = max(len(jp), *(layout.ROWS.get(g, 1) for g in e["groups"] or [""]))
+    if len(lines) > most:
+        out.append(f"{len(lines)} lines, the window holds {most}")
     for g in e["groups"]:
-        limit = max(fit.LIMIT[g], *(fit.px(x, g) for x in jp))
         for line in lines:
-            if (n := fit.px(line, g)) > limit:
-                out.append(f"{g}: {n:.0f}px, over {limit:.0f}px: {line!r}")
+            for piece, group in measures(e, g, line):
+                piece = expand(e, piece)
+                if (n := fit.px(piece, group)) > fit.LIMIT[group]:
+                    out.append(f"{group}: {n:.0f}px, over {fit.LIMIT[group]:.0f}px: {piece!r}")
+                if group == "controls" and len(piece) > STATUS:
+                    out.append(f"{len(piece)} characters, the status line holds {STATUS}")
     if e["bytes"] and len(en.replace("\\n", "\r\n").encode("cp932", "replace")) > e["bytes"]:
         out.append(f"over {e['bytes']} bytes")
     if e["box"] in CSV and re.search('[,"]', en):
@@ -110,8 +204,7 @@ def room(e):
         return ""
     if not e["groups"]:
         return f"{e['bytes']} bytes"
-    n = min(int(max(fit.LIMIT[g], *(fit.px(x, g) for x in e["jp"].split("\\n"))) / fit.SCALE.get(g, 0.68) / 11.3)
-            for g in e["groups"])
+    n = min(int(fit.LIMIT[g] / fit.SCALE.get(g, 0.68) / 11.3) for g in e["groups"])
     return f"{min(n, e['bytes'] or n)} chars"
 
 

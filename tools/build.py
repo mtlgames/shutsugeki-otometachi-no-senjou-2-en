@@ -6,11 +6,13 @@
 """
 import argparse
 import hashlib
+import mmap
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import check_rom
 import iso9660
+import romdiff
 import sd
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,39 +34,60 @@ def build(output=OUTPUT, transform=identity):
     iso9660.repack(ISO, output, transform)
 
 
-def stray_writes(original, built, names):
-    """First offset where `built` differs from `original` outside the files in `names` (data and record), or None."""
+def sectors(size):
+    return -(-size // 2048)
+
+
+def plan(original, updates):
+    """Where the build must put every file, and every byte it must write, from the original and the new files alone.
+
+    -> ({path: (lba, size, record offset)}, [(offset, new bytes, writer)], image size). Nothing is read from a build."""
     with original.open("rb") as f:
-        old = {p: (lba, size) for p, lba, size, _ in iso9660.listing(f)}
-    with built.open("rb") as f:
-        new = list(iso9660.listing(f))
-    if [p for p, *_ in new] != list(old):
-        raise ValueError("the built image holds other files than the original")
-    names = {"/" + n for n in names}
-    if unknown := names - old.keys():
+        files = {p: (lba, size, pos) for p, lba, size, pos in iso9660.listing(f)}
+    updates = {"/" + name: data for name, data in updates.items()}
+    if unknown := updates.keys() - files.keys():
         raise ValueError(f"not on the disc: {sorted(unknown)}")
-    allowed = [(16 * 2048 + 80, 16 * 2048 + 88)]  # volume size
-    for path, lba, size, pos in new:
-        if path in names:
-            was_lba, was_size = old[path]
-            # a file patched in place may have shrunk: its cleared old sectors are its own
-            sectors = -(-max(size, was_size if lba == was_lba else 0) // 2048)
-            allowed += [(lba * 2048, (lba + sectors) * 2048), (pos + 2, pos + 18)]
-    end = built.stat().st_size
-    at = 0
-    with original.open("rb") as a, built.open("rb") as b:
-        for start, stop in sorted(allowed) + [(end, end)]:
-            while at < start:
-                a.seek(at)
-                b.seek(at)
-                n = min(start - at, 1 << 20)
-                want, got = a.read(n), b.read(n)
-                want += bytes(len(got) - len(want))  # past the original's end only zeros
-                if want != got:
-                    return at + next((i for i, (x, y) in enumerate(zip(want, got)) if x != y), len(got))
-                at += n
-            at = max(at, stop)
-    return None
+    if original.stat().st_size % 2048:
+        raise ValueError("the original is not whole sectors")
+    end, writes = original.stat().st_size // 2048, []
+    for path, data in updates.items():   # the order iso9660.patch appends in
+        lba, size, pos = files[path]
+        room = sectors(size)
+        if sectors(len(data)) > room:    # moves to the end of the image
+            lba, room, end = end, sectors(len(data)), end + sectors(len(data))
+        files[path] = lba, len(data), pos
+        writes += [(lba * 2048, data.ljust(room * 2048, b"\0"), path),
+                   (pos + 2, iso9660.both(lba) + iso9660.both(len(data)), path + " record")]
+    writes.append((16 * 2048 + 80, iso9660.both(end), "volume size"))
+    last, owner = 0, None
+    for lba, size, path in sorted((lba, size, p) for p, (lba, size, _) in files.items() if size):
+        if lba < last and {path, owner} & updates.keys():
+            raise ValueError(f"{path} overlaps {owner}")
+        if lba + sectors(size) > end:
+            raise ValueError(f"{path} ends past the image")
+        if lba + sectors(size) > last:
+            last, owner = lba + sectors(size), path
+    return files, writes, end * 2048
+
+
+def check_disc(original, built, updates):
+    """Raise unless `built` is `original` with exactly the planned writes, and reads back as the new files."""
+    files, writes, size = plan(original, updates)
+    if built.stat().st_size != size:
+        raise ValueError(f"the image is {built.stat().st_size} bytes, planned {size}")
+    with original.open("rb") as a, built.open("rb") as b, \
+            mmap.mmap(a.fileno(), 0, access=mmap.ACCESS_READ) as old, mmap.mmap(b.fileno(), 0, access=mmap.ACCESS_READ) as new:
+        log = [(at, old[at:at + len(data)] + b"\xff" * max(0, at + len(data) - max(at, len(old))), data, who)
+               for at, data, who in writes]
+        if errors := romdiff.check(old, new, [], log)[0]:
+            raise ValueError("\n".join(["the build wrote other than planned", *errors[:20]]))
+        listed = {p: (lba, n, pos) for p, lba, n, pos in iso9660.listing(b)}
+        if listed != files:
+            raise ValueError(f"directory differs from the plan: {sorted(set(listed.items()) ^ set(files.items()))[:6]}")
+        for name, data in updates.items():
+            lba, n, _ = listed["/" + name]
+            if new[lba * 2048:lba * 2048 + n] != data:
+                raise ValueError(f"{name}: the image reads back other bytes")
 
 
 def banks(partial=False):
@@ -120,8 +143,7 @@ def main():
         raise ValueError(f"text and art in one file: {both}")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(ISO, args.output, updates | art)
-    if (at := stray_writes(ISO, args.output, updates | art)) is not None:
-        raise SystemExit(f"the build wrote outside its files, at {at:#x}")
+    check_disc(ISO, args.output, updates | art)
     with args.output.open("rb") as f:
         print(hashlib.file_digest(f, "sha1").hexdigest(), args.output, f"{len(updates)} text banks, {len(art)} art files")
 
