@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (v1.0 built and verified 2026-12-30; not published). Phases 0-7 passed 2026-12-29, phases 8-9 2026-12-30.
+- **Phase:** 9. v1.0 published 2026-12-30: https://github.com/mtlgames/shutsugeki-otometachi-no-senjou-2-en/releases/tag/v1.0
+  (repo public). Disk cleaned after it with the skill's `clean.py`: before new work run `tools/build.py`, and
+  `tools/skill.py fetch_emu.py ppsspp-headless` for the emulator if it is missing. `qa_gate.py check` calls every tour
+  sheet STALE while `build/otometachi2_en.iso` is missing; the exact v1.0 image is `xdelta3 -d -B 1637646336 -s rom/<dump>
+  release/<patch>.xdelta build/otometachi2_en.iso`. Phases 0-7 passed 2026-12-29, phases 8-9 2026-12-30.
 - **Done, phases 0-5:** repo setup; recon (`docs/re/`), `tools/sd.py` (script container), `tools/elfx.py` (EBOOT), boot
   route (`tools/routes/boot.txt`); debug tool `tools/debug/warp.py` (30 scenes and a string viewer; `docs/re/script.md`
   §Script VM); byte-identical rebuild; extraction (`docs/re/extraction.md`); marker build and 45 measured layouts
@@ -56,8 +60,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `2268ee183bb0d385b720f8f0a4711f37f486fc83`; re-applied byte-identical; `patchaudit.py` ok, 8.5 MB carried, no original
   data), and packaged `release/Shutsugeki_Otometachi_no_Senjou_2_EN_v1.0.zip` (6,535,286 bytes, SHA-1
   `7f6e41ba035c60de07fc63bd1396f80a21a743e3`).
-- **Next:** owner review/playtest (including real PSP / Vita hardware if desired) and manual release publishing if
-  approved (never run `gh release create` or change visibility unattended).
+- **Next:** player bug reports (`gh issue list --label bug`); owner playtest, real PSP / Vita hardware if desired.
 - **After any script edit:** `batches.py chapters`, `review.py story NAME ...` for the changed chapters, then
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then the new verdict lines
   (`NAME<TAB>ok<TAB>note`) in `work/qa/story/verdicts/`: a verdict older than the init doesn't count.
