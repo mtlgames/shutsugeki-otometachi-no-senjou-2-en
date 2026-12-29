@@ -7,6 +7,9 @@ that. It stands in 184e0, an intersection test that nothing calls, points at or 
 import struct
 
 DRAW, QUAD, STUB, ROOM = 0x13e60, 0x15194, 0x184e0, 0x40
+# The settings labels (three loops of QUAD calls) go through two words after status_line's stub, which set the most
+# pixels and branch to STUB: from x=43, where the focus arrow puts a label, to the button at x=160.
+LABEL, LABEL_MOST, LABEL_CALLS = 0x39e8, 112, (0x921e4, 0x923a8, 0x926e4)
 # the unit sheet (efc28): copied to the stack from 28984a, {x, y, align, colour}, and 289932, {x, align, colour}
 SHEET = {0x28984a + 8 * 1 + 4: 90,   # branch, from x=384
          0x28984a + 8 * 2 + 4: 96,   # unit type, x=84 to the Crew Type label (gfx/ui.tsv) at 185
@@ -102,6 +105,12 @@ def patch(elf, data):
     for at, (old, most) in LIST.items():
         word(at, old, 0x34060000 | most << 4)
     status_line(elf, data, word)
+    if any(a in elf.xrefs or a in elf.ref_at for a in (LABEL, LABEL + 4)):
+        raise ValueError("39e8 is in use")
+    # beq zero,zero,STUB; ori a2,zero,most << 4
+    struct.pack_into("<2I", data, elf.off(LABEL), branch(0x10000000, LABEL, STUB), 0x34060000 | LABEL_MOST << 4)
+    for call in LABEL_CALLS:
+        word(call, 0x0c000000 | QUAD >> 2, 0x0c000000 | LABEL >> 2)
     # the terrain matrix narrows row captions over 108 (at 2/3 scale) by itself; 115 still ends before the rule at x=86
     word(0x8bf94, 0x28a5006d, 0x28a50074)       # slti a1,a1,116
     word(0x8bf54, 0x3c0442d8, 0x3c0442e6)       # lui a0,115.0

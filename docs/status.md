@@ -23,6 +23,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   measured limits only, fills printf codes with their widest values and checks joined footers; `tools/check.py` runs the
   validator and `tests/test_english.py` (builds and reads back the English; the pre-commit check now takes ~2 minutes);
   `build.check_disc` compares the image with a layout planned from the original.
+  Its second review failed (3 Important), all fixed: settings labels are drawn 112 px at most (`tools/squeeze.py`,
+  every row checked in the emulator); `tests/test_english.py` takes what the disc must hold from `script/` alone, scans
+  for Japanese left anywhere in the built text, runs `boxes.py` and has a dropped-line negative test; the format-code
+  check parses the whole printf format on rows the program formats.
+  Minors left from it: `[Allied Bldgs]`/`Reinf./Repair` (Rule Settings); short last lines; no branch-target scan for the
+  code patches.
 - **Left from that review (Minor):** `New Colom.`/`New Venez.` (battle HUD, 94 px) are unrecorded shortenings; very short
   last rows in some message boxes are not flagged.
 - **Next (phase 8):** tour the changed scenes with the debug tool, including the screens the text viewer cannot show;

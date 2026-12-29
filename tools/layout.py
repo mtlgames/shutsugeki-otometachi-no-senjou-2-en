@@ -2,7 +2,8 @@
 import re
 
 
-FMT = re.compile(r'%(?:[-+0 ]*\d*(?:\.\d+)?[sdifuXx]|%)')
+FMT = re.compile(r'%(?:%|[-+ #0]*(?:\*|\d+)?(?:\.(?:\*|\d+))?(?:hh|h|ll|l)?[diouxXeEfFgGcspn])')
+ORDINAL = re.compile(f'(?:{FMT.pattern})(?:st|nd|rd|th)(?![a-z])')
 RESIDUAL = {'DATA/SYS/MAPINFO.DAT', 'DATA/SYS/BGMLIST.DAT', 'DATA/EDIT/ANTHEM.LST'}
 
 # Tested marker lengths. For variable-width text these describe the probe
@@ -70,10 +71,17 @@ def check(banks, boxes):
 
 
 def same_codes(jp, en):
-    """The same printf codes in the same order. A drawn percent sign may be ％ in the Japanese and %% in the English."""
+    """The same printf codes in the same order. A drawn percent sign may be ％ in the Japanese and %% in the English.
+
+    A row the program formats (the Japanese has a code) may hold no other '%' and no "%uth". On other rows '%' is just
+    a character, so "50% off" (which reads as "% o") is fine there."""
     a, b = FMT.findall(jp), FMT.findall(en)
     codes = [c for c in a if c != '%%']
-    return a == b or bool(codes) and codes == [c for c in b if c != '%%'] \
+    if not codes:
+        return [c for c in a if ' ' not in c] == [c for c in b if ' ' not in c]
+    if '%' in FMT.sub('', en) or ORDINAL.search(en):
+        return False
+    return codes == [c for c in b if c != '%%'] \
         and a.count('%%') <= b.count('%%') <= a.count('%%') + jp.count('％')
 
 

@@ -6,6 +6,22 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import batches  # noqa: E402
+import layout  # noqa: E402
+
+
+@pytest.mark.parametrize("jp, en, ok", [
+    ("軍資金:%u", "War Funds:%u", True),
+    ("軍資金:%u", "War Funds:%u %c", False),
+    ("軍資金:%u", "War Funds:%u %", False),
+    ("軍資金:%u", "War Funds:%u %q", False),
+    ("第%u回", "%uth round", False),
+    ("%d日 %s", "%s day %d", False),
+    ("率%d％", "Rate %d%%", True),
+    ("５０％オフ", "50% off", True),
+    ("完了", "Done %s", False),
+])
+def test_format_codes(jp, en, ok):
+    assert layout.same_codes(jp, en) == ok
 
 
 @pytest.mark.parametrize("jp, en, ok", [

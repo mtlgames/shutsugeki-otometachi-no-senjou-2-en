@@ -32,7 +32,7 @@ reaction	px	164	work/qa/marker/finalfield/reward2.png	Reward bubble x=111..274, 
 title_menu	px	158	work/qa/marker/smoke/final.png	Title ribbon excluding round caps. 14 ASCII, centered, selected item moves left.
 tutorial	px	147	work/qa/marker/fitlesson/menu.png	Step list x=322..468, 1 row. 15 ASCII, 22 crossed screen edge.
 config_header	px	430	work/qa/marker/fitcfg/page.png	Page heading x=15..445 under top logo.
-config_label	px	145	work/qa/marker/fitcfg/page.png	Toggle rows x=28..159, focus arrow shifts to x=43. Slider rows end before MIN at x=195: the 145px labels are there.
+config_label	px	145	work/qa/marker/fitcfg/page.png	Toggle rows x=28..159, focus arrow shifts to x=43. Slider rows end before MIN at x=195: the 145px labels are there. The build draws every label narrowed to 112px at most (tools/squeeze.py LABEL), so a focused toggle label stops before its button.
 config_value	px	130	work/qa/marker/fitcfg/audio.png	Toggle x=160..303 minus end caps. One line per option.
 army_setting	px	56	work/qa/marker/finalsingle/army.png	AI settings. List x=242..297 before money and top right boxes x=385..456.
 matrix_cell	px	14	work/qa/marker/fitmatrix/info.png	One glyph, 17px pitch, vertical dividers.

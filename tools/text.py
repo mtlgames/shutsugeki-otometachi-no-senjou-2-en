@@ -91,7 +91,9 @@ VALUES = {
     0x281fbc: ("9",) * 5, 0x281fe8: ("20", "20"), 0x282004: ("30", "30"), 0x2829b8: ("@map_marker",),
     0x286b50: ("100",), 0x2876fc: ("99", "99"), 0x288c4c: ("99",), 0x28909c: ("999999",),
     0x289d74: ("", ""), 0x289d80: ("", ""),     # name and description: measured as skill, part and *_help
-    0x28a47c: ("@:28a4ac", "@:28a4b8"), 0x28be28: ("", ""), 0x28ce08: ("@army",), 0x28cea0: ("@army",),
+    0x28a47c: ("@:28a4ac", "@:28a4b8"),
+    0x28be28: ("Antitank Rocket", "tALL2"),  # widest WARM.DAT name + sub-code (tests/test_english.py checks it)
+    0x28ce08: ("@army",), 0x28cea0: ("@army",),
     0x28cf38: ("@army",), 0x28cfd8: ("@army",), 0x28d020: ("@army",), 0x28d078: ("@army",), 0x28d150: ("99",),
 }
 # Lines the program joins from several strings: (name, the strings, most pixels before the status line narrows it)
@@ -130,7 +132,7 @@ def widest(ref):
 def expand(e, line):
     """The line with each printf code replaced by the widest thing it can print."""
     codes = [m for m in layout.FMT.finditer(line) if m[0] != "%%"]
-    if codes:
+    if codes and any(c != "%%" for c in layout.FMT.findall(e["jp"])):   # else "%" is only a character
         at = int(e["id"].rsplit(":", 1)[1], 16)
         whole = [m for m in layout.FMT.findall(e["en"]) if m != "%%"]
         before = e["en"].split(line)[0]
