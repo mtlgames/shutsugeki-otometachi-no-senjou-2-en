@@ -36,7 +36,7 @@ config_label	px	132	work/qa/marker/fitcfg/page.png	x=28..159 up to toggle. Focus
 config_value	px	130	work/qa/marker/fitcfg/audio.png	Toggle x=160..303 minus end caps. One line per option.
 army_setting	px	56	work/qa/marker/finalsingle/army.png	AI settings. List x=242..297 before money and top right boxes x=385..456.
 matrix_cell	px	14	work/qa/marker/fitmatrix/info.png	One glyph, 17px pitch, vertical dividers.
-matrix_label	px	76	work/qa/marker/fitmatrix/matrix.png	Row captions x=8..83 before first column x=86.
+matrix_label	px	122	work/qa/marker/fitmatrix/matrix.png	Row captions x=8..85 before first column x=86: the game (8bf94) draws wider ones narrower, to 0.63 at 122.
 hud_field	px	100	work/qa/marker/finalsingle/info.png	One field within centered 460px footer. Turn incl. counter, phase, funds, market. See stats for terrain.
 menu_help	px	300	work/qa/marker/fitdb/menu.png	System menu, right aligned to x=467, stay to right of logo and label.
 unit_type	px	109	work/qa/marker/fitdb/db.png	Database x=14..101, detail x=84..180 before next label in fitdb/sub: tools/squeeze.py draws wider names narrower, to 0.65 at 108.

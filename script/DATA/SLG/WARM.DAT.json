@@ -1816,7 +1816,7 @@
   "id": "DATA/SLG/WARM.DAT:3890",
   "box": "weapon",
   "jp": "対戦車ミサイル",
-  "en": "AT Missile",
+  "en": "Antitank Missile",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1825,7 +1825,7 @@
   "id": "DATA/SLG/WARM.DAT:38e0",
   "box": "weapon",
   "jp": "対戦車ロケット",
-  "en": "AT Rocket",
+  "en": "Antitank Rocket",
   "max": null,
   "status": "done",
   "notes": ""

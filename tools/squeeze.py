@@ -64,3 +64,6 @@ def patch(elf, data):
     # -> ori a2,zero,most << 4. The database list's f15 (vertical scale) is the f14 that the stub copies there.
     for at, (old, most) in LIST.items():
         word(at, old, 0x34060000 | most << 4)
+    # the terrain matrix narrows row captions over 108 (at 2/3 scale) by itself; 115 still ends before the rule at x=86
+    word(0x8bf94, 0x28a5006d, 0x28a50074)       # slti a1,a1,116
+    word(0x8bf54, 0x3c0442d8, 0x3c0442e6)       # lui a0,115.0

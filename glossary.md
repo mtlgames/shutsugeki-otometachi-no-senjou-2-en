@@ -199,7 +199,7 @@ Commands (as commands; in dialogue use whatever word reads naturally): 占領 Ca
 
 Weapons and units, story text included: 機関砲 Cannon, 砲 Gun, 滑腔砲 SB, 無反動砲 RCL, ガトリング砲 Gatling, バルカン砲
 Vulcan (the gun), StuG103 バルカン Vulkan (the unit), 自走榴弾砲 SP Howitzer, 自走カノン砲 SP Gun, 自走ロケット MRL,
-自走高射機関砲 SPAAG, 装甲戦闘車 IFV, 装甲車 APC, 空挺部隊 Airborne Troops, 特殊部隊 Special Forces. Table names win over
+対戦車ミサイル Antitank Missile, 対戦車ロケット Antitank Rocket, 戦車駆逐車 Tank Destroyer, 自走高射機関砲 SPAAG, 装甲戦闘車 IFV, 装甲車 APC, 空挺部隊 Airborne Troops, 特殊部隊 Special Forces. Table names win over
 story names; the units' own names are in `work/tl/b002.out.tsv` to `b006.out.tsv`.
 
 The six target classes and their one-letter forms, the same everywhere (help text, table cells, redrawn art):

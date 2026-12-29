@@ -16,7 +16,8 @@ gfx/<GROUP>.tsv, tab-separated, # starts a comment line:
   align  l, c or r, with t, m or b: `lm`; `cm90` reads downwards, `cm-30` climbs at 30 degrees; optionally @x,y,w,h to place the text in another box than rect
   text   English, \\n for a line break
 Labels are squeezed horizontally down to the style's minimum width; past that the run fails: shorten or use a
-narrower style. Styles: name, font (file in fonts/), size, fill, stroke width, stroke colour, minimum xscale, tracking.
+narrower style. Styles: name, font (file in fonts/, or `pixel`: PIXEL below, fill only), size, fill, stroke width, stroke colour,
+minimum xscale, tracking.
 """
 import math
 import sys
@@ -125,10 +126,36 @@ def clear(im, jp, rect, how):
     return im
 
 
+# capitals for the font name `pixel`: five rows each, for lettering too small for a smoothed font
+PIXEL = {c: rows.split("/") for c, rows in (glyph.split(" ") for glyph in (
+    "A .#./#.#/###/#.#/#.#", "C .##/#../#../#../.##", "D ##./#.#/#.#/#.#/##.", "E ###/#../##./#../###", "G .##/#../#.#/#.#/.##",
+    "H #.#/#.#/###/#.#/#.#", "I #/#/#/#/#", "K #.#/#.#/##./#.#/#.#", "L #../#../#../#../###", "M #...#/##.##/#.#.#/#...#/#...#",
+    "N #..#/##.#/#.##/#..#/#..#", "O ###/#.#/#.#/#.#/###", "P ##./#.#/##./#../#..", "R ##./#.#/##./#.#/#.#", "S .##/#../.#./..#/##.",
+    "T ###/.#./.#./.#./.#.", "U #.#/#.#/#.#/#.#/###", "W #...#/#...#/#.#.#/##.##/#...#", "Y #.#/#.#/.#./.#./.#."))}
+
+
+def pixel_label(im, box, fill, align, text):
+    x, y, w, h = box
+    wide = sum(len(PIXEL[c][0]) + 1 for c in text) - 1
+    if wide > w or h < 5:
+        raise ValueError(f"{text!r} is {wide} x 5 pixels, the box {w} x {h}")
+    x += {"l": 0, "c": (w - wide) // 2, "r": w - wide}[align[0]]
+    y += {"t": 0, "m": (h - 5) // 2, "b": h - 5}[align[1]]
+    for c in text:
+        for j, row in enumerate(PIXEL[c]):
+            for i, dot in enumerate(row):
+                if dot == "#":
+                    im.putpixel((x + i, y + j), fill)
+        x += len(PIXEL[c][0]) + 1
+    return im, 1.0
+
+
 def label(im, box, style, align, text):
     """Draw one label; returns the image and the squeeze it needed."""
     st = dict(styles()[style])
     least = st.pop("least")
+    if st["font_name"] == "pixel":
+        return pixel_label(im, box, st["fill"], align, text)
     lines = text.replace("\\n", "\n")
     font = typeset.font(st["font_name"], st["size"])
     edge = 2 * (st["stroke"][0] if st["stroke"] else 0)
@@ -174,11 +201,15 @@ def draw(group):
             bad.append(f"{group} {key} {rect}: {err}")
         rects[key] += [rect, box]
     for key, (jp, en) in images.items():
-        rest = ImageChops.difference(jp.convert("RGBa"), en.convert("RGBa")).point(lambda v: v if v > 8 else 0)   # rounding
+        images[key][1] = only = jp.copy()   # what a label's soft edge leaves outside its rects is not kept
+        for x, y, w, h in rects[key]:
+            only.paste(en.crop((x, y, x + w, y + h)), (x, y))
+        rest =ImageChops.difference(jp.convert("RGBa"), en.convert("RGBa")).point(lambda v: v if v > 8 else 0)   # rounding
         for x, y, w, h in rects[key]:
             rest.paste((0, 0, 0, 0), (x, y, x + w, y + h))
         if box := rest.getbbox(alpha_only=False):
             bad.append(f"{group} {key}: drawn outside the rects, in {box}")
+        images[key].append(rects[key])
     return images, bad
 
 
@@ -189,7 +220,16 @@ def groups():
 def finished(group):
     """[(key, Japanese image, new texture bytes)] of one group, and what is wrong with it."""
     images, bad = draw(group)
-    return [(key, jp, encode(key, en)) for key, (jp, en) in images.items()], bad
+    out = []
+    for key, (jp, en, rects) in images.items():
+        new = encode(key, en)
+        rest = ImageChops.difference(jp.convert("RGBa"), picture(new).convert("RGBa"))   # RGBa: a clear pixel has no colour
+        for x, y, w, h in rects:
+            rest.paste((0, 0, 0, 0), (x, y, x + w, y + h))
+        if box := rest.getbbox(alpha_only=False):
+            bad.append(f"{group} {key}: the encoded texture differs outside the rects, in {box}")
+        out.append((key, jp, new))
+    return out, bad
 
 
 def every(names):

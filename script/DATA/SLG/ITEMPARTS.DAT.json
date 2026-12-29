@@ -3824,7 +3824,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:bc9a",
   "box": "part",
   "jp": "兵員室の追加",
-  "en": "Troop Compartment",
+  "en": "Extra Troop Bay",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -5062,7 +5062,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f99e",
   "box": "part",
   "jp": "新警戒管制システム",
-  "en": "New Alert & Control",
+  "en": "New Alert/Control Suite",
   "max": 31,
   "status": "done",
   "notes": ""

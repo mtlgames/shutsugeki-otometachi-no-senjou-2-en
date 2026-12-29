@@ -122,39 +122,39 @@
 1277_0	105,110,33,11	art	tutb-pop	cm@85,110,72,11	Special Forces
 1277_0	34,122,40,10	#ffffff	tutb-ui	lm@35,121,70,11	Special Forces
 # 1278: terrain table (screenshot): names, then the column heads turned on their side
-1278_0	28,58,45,9	#c3c3c3	tutb-grid	lm@28,58,44,9	Transport
-1278_0	28,68,45,8	#a4a4a4	tutb-grid	lm@28,68,44,8	Trans. Heli
-1278_0	28,78,45,8	#c3c3c3	tutb-grid	lm@28,78,44,8	IFV
-1278_0	28,87,45,8	#a4a4a4	tutb-grid	lm@28,87,44,8	APC
-1278_0	28,97,45,8	#c3c3c3	tutb-grid	lm@28,97,44,8	Carrier
-1278_0	28,106,45,8	#a4a4a4	tutb-grid	lm@28,106,44,8	Heli Carr./Air
-1278_0	28,116,45,8	#c3c3c3	tutb-grid	lm@28,116,44,8	Heli Carr./Land
-1278_0	28,126,45,8	#a4a4a4	tutb-grid	lm@28,126,44,8	Assault/Air
-1278_0	28,136,45,8	#c3c3c3	tutb-grid	lm@28,136,44,8	Assault/Land
-1278_0	28,145,45,8	#a4a4a4	tutb-grid	lm@28,145,44,8	Hovercraft
-1278_0	75,11,8,33	#ffde45	tutb-grid	lm90	Blank
-1278_0	84,11,8,33	#ffde45	tutb-grid	lm90	Plains
-1278_0	93,11,8,33	#ffde45	tutb-grid	lm90	Farm
-1278_0	102,11,8,33	#ffde45	tutb-grid	lm90	Woods
-1278_0	111,11,8,33	#ffde45	tutb-grid	lm90	Forest
-1278_0	120,11,8,33	#ffde45	tutb-grid	lm90	Jungle
-1278_0	129,11,8,33	#ffde45	tutb-grid	lm90	Desert
-1278_0	138,11,8,33	#ffde45	tutb-grid	lm90	Beach
-1278_0	147,11,8,33	#ffde45	tutb-grid	lm90	Wilds
-1278_0	156,11,8,33	#ffde45	tutb-grid	lm90	Hills
-1278_0	166,11,8,33	#ffde45	tutb-grid	lm90	Dunes
-1278_0	175,11,8,33	#ffde45	tutb-grid	lm90	Mtn
-1278_0	184,11,8,33	#ffde45	tutb-grid	lm90	Peaks
-1278_0	193,11,8,33	#ffde45	tutb-grid	lm90	Bog
-1278_0	202,11,8,33	#ffde45	tutb-grid	lm90	River
-1278_0	211,11,8,33	#ffde45	tutb-grid	lm90	D.River
-1278_0	220,11,8,33	#ffde45	tutb-grid	lm90	Lake
-1278_0	229,11,8,33	#ffde45	tutb-grid	lm90	Snow
-1278_0	238,11,8,33	#ffde45	tutb-grid	lm90	S.Farm
-1278_0	247,11,8,33	#ffde45	tutb-grid	lm90	S.Wds
-1278_0	257,11,8,33	#ffde45	tutb-grid	lm90	S.Frst
-1278_0	266,11,8,33	#ffde45	tutb-grid	lm90	S.Wild
-1278_0	275,11,8,33	#ffde45	tutb-grid	lm90	S.Hills
+1278_0	28,58,45,9	#c3c3c3	tutb-term	lm@28,58,44,9	Transport
+1278_0	28,68,45,8	#a4a4a4	tutb-term	lm@28,68,44,8	Cargo Heli
+1278_0	28,78,45,8	#c3c3c3	tutb-term	lm@28,78,44,8	IFV
+1278_0	28,87,45,8	#a4a4a4	tutb-term	lm@28,87,44,8	APC
+1278_0	28,97,45,8	#c3c3c3	tutb-term	lm@28,97,44,8	Carrier
+1278_0	28,106,45,8	#a4a4a4	tutb-term	lm@28,106,44,8	Heli Carrier: Air
+1278_0	28,116,45,8	#c3c3c3	tutb-term	lm@28,116,44,8	Heli Carrier: Land
+1278_0	28,126,45,8	#a4a4a4	tutb-term	lm@28,126,44,8	Assault Ship: Air
+1278_0	28,136,45,8	#c3c3c3	tutb-term	lm@28,136,44,8	Assault Ship: Land
+1278_0	28,145,45,8	#a4a4a4	tutb-term	lm@28,145,44,8	Hovercraft
+1278_0	75,11,8,33	#ffde45	tutb-term	lm90@74,11,10,31	Blank
+1278_0	84,11,8,33	#ffde45	tutb-term	lm90@83,11,10,31	Plains
+1278_0	93,11,8,33	#ffde45	tutb-term	lm90@92,11,10,31	Farm
+1278_0	102,11,8,33	#ffde45	tutb-term	lm90@101,11,10,31	Woods
+1278_0	111,11,8,33	#ffde45	tutb-term	lm90@110,11,10,31	Forest
+1278_0	120,11,8,33	#ffde45	tutb-term	lm90@119,11,10,31	Jungle
+1278_0	129,11,8,33	#ffde45	tutb-term	lm90@128,11,10,31	Desert
+1278_0	138,11,8,33	#ffde45	tutb-term	lm90@137,11,10,31	Beach
+1278_0	147,11,8,33	#ffde45	tutb-term	lm90@146,11,10,31	Wilds
+1278_0	156,11,8,33	#ffde45	tutb-term	lm90@155,11,10,31	Hills
+1278_0	166,11,8,33	#ffde45	tutb-term	lm90@165,11,10,31	Dunes
+1278_0	175,11,8,33	#ffde45	tutb-term	lm90@174,11,10,31	Mountain
+1278_0	184,11,8,33	#ffde45	tutb-term	lm90@183,11,10,31	Peaks
+1278_0	193,11,8,33	#ffde45	tutb-term	lm90@192,11,10,31	Bog
+1278_0	202,11,8,33	#ffde45	tutb-term	lm90@201,11,10,31	River
+1278_0	211,11,8,33	#ffde45	tutb-term	lm90@210,11,10,31	Deep River
+1278_0	220,11,8,33	#ffde45	tutb-term	lm90@219,11,10,31	Lake
+1278_0	229,11,8,33	#ffde45	tutb-term	lm90@228,11,10,31	Snow
+1278_0	238,11,8,33	#ffde45	tutb-term	lm90@237,11,10,31	Snowy Farm
+1278_0	247,11,8,33	#ffde45	tutb-term	lm90@246,11,10,31	Snowy Woods
+1278_0	257,11,8,33	#ffde45	tutb-term	lm90@256,11,10,31	Snowy Forest
+1278_0	266,11,8,33	#ffde45	tutb-term	lm90@265,11,10,31	Snowy Wilds
+1278_0	275,11,6,33	#ffde45	tutb-term	lm90@274,11,10,31	Snowy Hills
 # 1279: movement range (screenshot)
 1279_0	90,30,20,11	#ffffff	tutb-ui	rm@74,30,35,11	Soldier
 1279_0	36,121,28,9	#ffffff	tutb-ui	lm@37,119,60,11	Marines

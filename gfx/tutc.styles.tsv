@@ -9,6 +9,9 @@ tutc-bardk	sans-cond-b	10	#101010	0	#000000	0.6	0
 tutc-tab	sans-b	9	#ffffff	0	#000000	0.65	0
 tutc-tabdk	sans-b	9	#101010	0	#000000	0.65	0
 # tables and the tiny lettering of the screenshots
+tutc-pixel	pixel	5	#101010	0	#000000	1	0
+tutc-pixelw	pixel	5	#ffffff	0	#000000	1	0
+tutc-term	sans-cond-b	8	#101010	0	#000000	0.6	0
 tutc-row	sans-cond-b	9	#101010	0	#000000	0.65	0
 tutc-ui	sans-cond-b	8	#101010	0	#000000	0.55	0
 tutc-mini	sans-cond-b	7	#101010	0	#000000	0.55	0

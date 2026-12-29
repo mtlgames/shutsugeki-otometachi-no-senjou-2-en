@@ -1754,7 +1754,7 @@
   "id": "DATA/EDIT/WARM.DAT:37d9",
   "box": "weapon",
   "jp": "対戦車ﾐｻｲﾙ",
-  "en": "AT Missile",
+  "en": "Antitank Missile",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1763,7 +1763,7 @@
   "id": "DATA/EDIT/WARM.DAT:3826",
   "box": "weapon",
   "jp": "対戦車ﾛｹｯﾄ",
-  "en": "AT Rocket",
+  "en": "Antitank Rocket",
   "max": null,
   "status": "done",
   "notes": ""

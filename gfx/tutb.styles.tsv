@@ -16,6 +16,7 @@ tutb-tds	sans-cond-b	9	#101010	0	#000000	0.75	0
 tutb-reds	sans-cond-b	9	#e01010	0	#000000	0.75	0
 # terrain table of the screenshot
 tutb-grid	sans-cond-b	8	#101010	0	#000000	0.7	0
+tutb-term	sans-cond-b	8	#101010	0	#000000	0.6	0
 # lettering inside the game screenshots
 tutb-pop	sans-b	9	#ffffff	1	#303030	0.65	0
 tutb-ui	sans-cond-b	9	#202020	0	#000000	0.7	0

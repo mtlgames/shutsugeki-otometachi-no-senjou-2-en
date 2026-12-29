@@ -42,18 +42,24 @@
 1289_0	40,117,238,10	keep	tutc-fine	lm@40,114,240,16	You can change loadout at the start of the Action Phase
 1289_0	40,127,238,10	keep	tutc-fine	lm@40,124,240,16	or after moving, if the unit can resupply ammo.
 1289_0	40,137,238,10	keep	tutc-fine	lm@40,134,240,16	You can also produce units with the loadout changed.
-1289_0	188,27,44,10	row	tutc-ui	cm@187,24,46,16	Anti-Air 1
-1289_0	188,81,44,9	row	tutc-ui	cm@187,78,46,15	Anti-Gnd 2
+1289_0	188,27,44,10	row	tutc-ui	cm@187,24,46,16	vs Air 1
+1289_0	188,81,44,9	row	tutc-ui	cm@187,78,46,15	vs Land 2
+1289_0	165,37,18,6	row	tutc-pixel	cm@161,37,28,5	WEAPON
+1289_0	197,37,10,6	row	tutc-pixel	cm@192,37,20,5	AMMO
+1289_0	235,37,18,6	row	tutc-pixel	cm@226,37,36,5	CURRENT
+1289_0	149,36,7,5	#560a0a	tutc-pixelw	cm	-
+1289_0	145,39,6,5	#560a0a	tutc-pixelw	cm	-
+1289_0	145,36,11,5	keep	tutc-pixelw	lm	AIR
 1289_0	150,46,46,6	row	tutc-mini	lm@150,42,48,14	Sparrow
-1289_0	222,47,37,6	row	tutc-mini	lm@222,43,38,14	Sparrow
+1289_0	222,47,37,6	row	tutc-mini	lm@221,43,37,14	Sparrow
 1289_0	150,52,46,6	row	tutc-mini	lm@150,48,48,14	Sidewinder
-1289_0	222,53,37,6	row	tutc-mini	lm@222,49,38,14	Sidewinder
+1289_0	222,53,37,6	row	tutc-mini	lm@221,49,37,14	Sidewinder
 1289_0	150,58,46,6	row	tutc-mini	lm@150,54,48,14	Guided Bomb
-1289_0	222,59,37,6	row	tutc-mini	lm@222,55,38,14	Guided Bomb
+1289_0	222,59,37,6	row	tutc-mini	lm@221,55,37,14	Guided Bomb
 1289_0	150,64,46,6	row	tutc-mini	lm@150,60,48,14	Ground Rocket
-1289_0	222,65,37,6	row	tutc-mini	lm@222,61,38,14	Ground Rocket
+1289_0	222,65,37,6	row	tutc-mini	lm@221,61,37,14	Ground Rocket
 1289_0	150,70,46,6	row	tutc-mini	lm@150,66,48,14	20mm Vulcan
-1289_0	222,71,37,6	row	tutc-mini	lm@222,67,38,14	20mm Vulcan
+1289_0	222,71,37,6	row	tutc-mini	lm@221,67,37,14	20mm Vulcan
 1291_0	199,15,19,10	row	tutc-ui	cm@195,12,26,16	Funds
 1291_0	184,29,44,9	row	tutc-ui	lm@184,26,46,15	F-4 Phantom II
 1291_0	189,52,42,9	row	tutc-ui	lm@189,49,44,15	F-5 Tiger II
@@ -70,33 +76,33 @@
 1291_0	197,141,8,7	row	tutc-uiw	cm@195,137,12,15	L
 1292_0	30,12,30,6	#acabab	tutc-ui	lm@30,8,32,14	Unit Name
 1292_0	30,19,31,6	#acabab	tutc-ui	lm@30,15,33,14	Unit Type
-1292_0	70,18,24,7	row	tutc-ui	lm@70,14,26,15	Fighter
-1292_0	110,18,31,7	row	tutc-ui	lm@110,14,33,15	Crew Type
-1292_0	193,12,24,6	row	tutc-ui	lm@193,8,26,14	Branch
-1292_0	193,18,32,7	row	tutc-ui	lm@193,14,34,15	Move Type
-1292_0	231,12,24,6	row	tutc-ui	lm@231,8,26,14	Aircraft
-1292_0	231,18,18,7	row	tutc-ui	lm@231,14,20,15	High
+1292_0	68,18,26,7	#ffffff	tutc-ui	lm@70,14,26,15	Fighter
+1292_0	108,18,33,7	#ffffff	tutc-ui	lm@110,14,33,15	Crew Type
+1292_0	191,12,26,6	#ffffff	tutc-ui	lm@193,8,26,14	Branch
+1292_0	191,18,34,7	#ffffff	tutc-ui	lm@193,14,34,15	Move Type
+1292_0	229,12,26,6	#ffffff	tutc-ui	lm@231,8,26,14	Aircraft
+1292_0	229,18,20,7	#ffffff	tutc-ui	lm@231,14,20,15	High
 1292_0	113,31,24,7	#eebe24	tutc-ui	lm@113,27,26,15	Price
-1292_0	194,31,36,7	#eebe24	tutc-ui	lm@194,27,38,15	Unit Size
-1292_0	194,38,40,6	#eebe24	tutc-ui	lm@194,34,42,14	Forming Cost
-1292_0	113,48,29,7	row	tutc-ui	lm@113,44,31,15	Durability
-1292_0	113,56,32,6	row	tutc-ui	lm@113,52,34,14	Normal Move
-1292_0	113,62,32,6	row	tutc-ui	lm@113,58,34,14	ECM Evade
-1292_0	193,48,26,7	row	tutc-ui	lm@193,44,28,15	Fuel
-1292_0	193,56,32,6	row	tutc-ui	lm@193,52,34,14	Fast Move
+1292_0	192,31,38,7	#eebe24	tutc-ui	lm@194,27,38,15	Unit Size
+1292_0	192,38,42,6	#eebe24	tutc-ui	lm@194,34,42,14	Forming Cost
+1292_0	111,48,31,7	#ffffff	tutc-ui	lm@113,44,31,15	Durability
+1292_0	111,56,34,6	#ffffff	tutc-ui	lm@113,52,34,14	Normal Move
+1292_0	111,62,34,6	#ffffff	tutc-ui	lm@113,58,34,14	ECM Evade
+1292_0	191,48,28,7	#ffffff	tutc-ui	lm@193,44,28,15	Fuel
+1292_0	191,56,34,6	#ffffff	tutc-ui	lm@193,52,34,14	Fast Move
 1292_0	29,72,27,6	#a5a5a5	tutc-mini	lm@29,68,29,14	Evade
 1292_0	61,72,20,6	#ffffff	tutc-mini	cm@60,68,22,14	High
-1292_0	98,72,20,6	#ffffff	tutc-mini	cm@97,68,22,14	Low
+1292_0	96,72,22,6	#ffffff	tutc-mini	cm@97,68,22,14	Low
 1292_0	29,78,27,6	#a5a5a5	tutc-mini	lm@29,74,29,14	Recon
 1292_0	61,78,20,6	#ffffff	tutc-mini	cm@60,74,22,14	High
-1292_0	98,78,20,6	#ffffff	tutc-mini	cm@97,74,22,14	Low
+1292_0	96,78,22,6	#ffffff	tutc-mini	cm@97,74,22,14	Low
 1292_0	29,84,27,6	#a5a5a5	tutc-mini	lm@29,80,29,14	Intercept
 1292_0	61,84,20,6	#ffffff	tutc-mini	cm@60,80,22,14	High
-1292_0	98,84,20,6	#ffffff	tutc-mini	cm@97,80,22,14	Low
-1292_0	133,72,22,6	#ffffff	tutc-mini	cm@132,68,24,14	Armored
+1292_0	96,84,22,6	#ffffff	tutc-mini	cm@97,80,22,14	Low
+1292_0	133,72,22,6	#ffffff	tutc-mini	cm@131,68,24,14	Armored
 1292_0	169,72,22,6	#ffffff	tutc-mini	cm@168,68,24,14	Soft
 1292_0	207,72,20,6	#ffffff	tutc-mini	cm@206,68,22,14	Naval
-1292_0	243,72,22,6	row	tutc-mini	cm@242,68,24,14	Undersea
+1292_0	243,72,22,6	row	tutc-mini	cm@240,68,24,14	Undersea
 1292_0	133,78,20,6	#ffffff	tutc-mini	cm@132,74,22,14	Ground
 1292_0	169,78,20,6	#ffffff	tutc-mini	cm@168,74,22,14	Naval
 1292_0	206,78,22,6	row	tutc-mini	cm@205,74,24,14	Undersea
@@ -104,102 +110,120 @@
 1292_0	169,84,20,6	#ffffff	tutc-mini	cm@168,80,22,14	Naval
 1292_0	206,84,22,6	row	tutc-mini	cm@205,80,24,14	Undersea
 1292_0	31,99,14,6	#ffffff	tutc-minir	cm@29,95,18,14	vs Air
-1292_0	51,99,14,6	#000000	tutc-miniw	cm@48,95,20,14	vs Air 2
-1292_0	71,99,15,6	#000000	tutc-miniw	cm@69,95,19,14	vs Land
+1292_0	94,97,10,10	from:78,97	tutc-miniw	cm	-
+1292_0	86,97,8,10	from:70,97	tutc-miniw	cm	-
+1292_0	76,97,10,10	from:68,97	tutc-miniw	cm	-
+1292_0	66,97,10,10	from:58,97	tutc-miniw	cm	-
+1292_0	58,97,8,10	from:50,97	tutc-miniw	cm	-
+1292_0	50,99,24,6	#000000	tutc-miniw	cm@48,95,28,14	vs Air 2
+1292_0	78,99,24,6	#000000	tutc-miniw	cm@76,95,28,14	vs Land
 1292_0	160,102,22,7	#000000	tutc-uiw	cm@152,98,38,15	Accuracy
-1292_0	228,102,25,7	#000000	tutc-uiw	cm@219,98,46,15	Specs
-1292_0	207,120,12,6	#ececec	tutc-mini	cm@206,116,14,15	ADE
-1292_0	221,120,13,6	#e4e4e4	tutc-mini	cm@220,116,15,15	DI
-1292_0	207,126,12,7	#e8e8e8	tutc-mini	cm@206,123,14,15	AD
-1292_0	221,126,13,7	#e4e4e4	tutc-mini	cm@220,123,15,15	D--
-1292_0	207,133,12,6	#e4e4e4	tutc-mini	cm@206,129,14,15	A
-1292_0	221,133,13,6	#e4e4e4	tutc-mini	cm@220,129,15,15	D--
-1292_0	207,139,12,7	#e4e4e4	tutc-mini	cm@206,136,14,15	AD
-1292_0	221,139,13,7	#e4e4e4	tutc-mini	cm@220,136,15,15	D--
-1292_0	31,112,24,7	#eebe24	tutc-mini	cm@30,108,26,15	Weapon
-1292_0	84,112,12,7	#eebe24	tutc-mini	cm@83,108,14,15	Power
-1292_0	97,112,12,7	#eebe24	tutc-mini	cm@96,108,14,15	Attacks
-1292_0	110,112,13,7	#eebe24	tutc-mini	cm@109,108,15,15	Range
-1292_0	124,112,13,7	#eebe24	tutc-mini	cm@123,108,15,15	Ammo
-1292_0	139,112,8,7	#eebe24	tutc-mini	cm@138,108,10,15	H
-1292_0	150,112,8,7	#eebe24	tutc-mini	cm@149,108,10,15	L
-1292_0	162,112,8,7	#eebe24	tutc-mini	cm@161,108,10,15	A
-1292_0	174,112,8,7	#eebe24	tutc-mini	cm@173,108,10,15	S
-1292_0	185,112,8,7	#eebe24	tutc-mini	cm@184,108,10,15	N
-1292_0	197,112,8,7	#eebe24	tutc-mini	cm@196,108,10,15	U
-1292_0	208,112,12,7	#eebe24	tutc-mini	cm@207,108,14,15	Trait
-1292_0	221,112,13,7	#eebe24	tutc-mini	cm@220,108,15,15	Attack
-1292_0	235,112,12,7	#eebe24	tutc-mini	cm@234,108,14,15	Mega
-1292_0	246,112,16,7	#eebe24	tutc-mini	cm@245,108,18,15	Destroy
-1292_0	262,112,14,7	#eebe24	tutc-mini	cm@261,108,16,15	Supply
-1292_0	31,133,30,6	row	tutc-ui	lm@31,129,44,14	Guided Bomb
-1292_0	31,139,41,6	row	tutc-ui	lm@31,135,44,14	30mm Cannon
+1292_0	228,102,25,7	#000000	tutc-uiw	cm@219,98,46,15	Performance
+# 1292_0: the weapon rows stand 6 pixels lower than on the original slide, which gives the headings two rows
+1292_0	28,125,254,28	from:28,119	tutc-pixel	cm	-
+1292_0	31,112,248,13	#eebe24	tutc-pixel	cm	-
+1292_0	33,119,27,5	keep	tutc-pixel	lm	WEAPON
+1292_0	74,113,29,5	keep	tutc-pixel	cm	POWER
+1292_0	87,119,29,5	keep	tutc-pixel	cm	ATTACKS
+1292_0	101,113,29,5	keep	tutc-pixel	cm	RANGE
+1292_0	113,119,29,5	keep	tutc-pixel	cm	AMMO
+1292_0	135,119,15,5	keep	tutc-pixel	cm	H
+1292_0	146,119,15,5	keep	tutc-pixel	cm	L
+1292_0	158,119,15,5	keep	tutc-pixel	cm	A
+1292_0	169,119,15,5	keep	tutc-pixel	cm	S
+1292_0	181,119,15,5	keep	tutc-pixel	cm	N
+1292_0	192,119,15,5	keep	tutc-pixel	cm	U
+1292_0	199,113,29,5	keep	tutc-pixel	cm	TRAIT
+1292_0	212,119,29,5	keep	tutc-pixel	cm	ATTACK
+1292_0	226,113,29,5	keep	tutc-pixel	cm	MEGA
+1292_0	240,119,29,5	keep	tutc-pixel	cm	DESTROY
+1292_0	251,113,29,5	keep	tutc-pixel	cm	SUPPLY
+1292_0	207,126,12,6	#ececec	tutc-mini	cm@206,122,14,15	ADE
+1292_0	221,126,13,6	#e4e4e4	tutc-mini	cm@220,122,15,15	DI
+1292_0	207,132,12,7	#e8e8e8	tutc-mini	cm@206,128,14,15	AD
+1292_0	221,132,13,7	#e4e4e4	tutc-mini	cm@220,128,15,15	D--
+1292_0	207,139,12,6	#e4e4e4	tutc-mini	cm@206,135,14,15	A
+1292_0	221,139,13,6	#e4e4e4	tutc-mini	cm@220,135,15,15	D--
+1292_0	207,145,12,6	#e4e4e4	tutc-mini	cm@206,141,14,15	AD
+1292_0	221,145,13,6	#e4e4e4	tutc-mini	cm@220,141,15,15	D--
+1292_0	31,139,42,12	#ffffff	tutc-ui	lm	-
+1292_0	31,139,30,6	keep	tutc-mini	lm@31,136,44,14	Guided Bomb
+1292_0	31,145,41,6	keep	tutc-mini	lm@31,142,44,14	30mm Cannon
 1293_0	30,12,30,6	#acabab	tutc-ui	lm@30,8,32,14	Unit Name
 1293_0	30,19,31,6	#acabab	tutc-ui	lm@30,15,33,14	Unit Type
-1293_0	70,18,24,7	row	tutc-ui	lm@70,14,26,15	Fighter
-1293_0	110,18,31,7	row	tutc-ui	lm@110,14,33,15	Crew Type
-1293_0	193,12,24,6	row	tutc-ui	lm@193,8,26,14	Branch
-1293_0	193,18,32,7	row	tutc-ui	lm@193,14,34,15	Move Type
-1293_0	231,12,24,6	row	tutc-ui	lm@231,8,26,14	Aircraft
-1293_0	231,18,18,7	row	tutc-ui	lm@231,14,20,15	High
+1293_0	68,18,26,7	#ffffff	tutc-ui	lm@70,14,26,15	Fighter
+1293_0	108,18,33,7	#ffffff	tutc-ui	lm@110,14,33,15	Crew Type
+1293_0	191,12,26,6	#ffffff	tutc-ui	lm@193,8,26,14	Branch
+1293_0	191,18,34,7	#ffffff	tutc-ui	lm@193,14,34,15	Move Type
+1293_0	229,12,26,6	#ffffff	tutc-ui	lm@231,8,26,14	Aircraft
+1293_0	229,18,20,7	#ffffff	tutc-ui	lm@231,14,20,15	High
 1293_0	113,31,24,7	#eebe24	tutc-ui	lm@113,27,26,15	Price
-1293_0	194,31,36,7	#eebe24	tutc-ui	lm@194,27,38,15	Unit Size
-1293_0	194,38,40,6	#eebe24	tutc-ui	lm@194,34,42,14	Forming Cost
-1293_0	113,48,29,7	row	tutc-ui	lm@116,46,30,15	Durability
-1293_0	113,56,32,6	row	tutc-ui	lm@116,54,34,14	Normal Move
-1293_0	113,62,32,6	row	tutc-ui	lm@116,60,34,14	ECM Evade
-1293_0	193,48,26,7	row	tutc-ui	lm@195,46,28,15	Fuel
-1293_0	193,56,32,6	row	tutc-ui	lm@195,54,34,14	Fast Move
+1293_0	192,31,38,7	#eebe24	tutc-ui	lm@194,27,38,15	Unit Size
+1293_0	192,38,42,6	#eebe24	tutc-ui	lm@194,34,42,14	Forming Cost
+1293_0	111,48,31,7	#ffffff	tutc-ui	lm@116,46,30,15	Durability
+1293_0	111,56,34,6	#ffffff	tutc-ui	lm@116,54,34,14	Normal Move
+1293_0	111,62,34,6	#ffffff	tutc-ui	lm@116,60,34,14	ECM Evade
+1293_0	191,48,28,8	#ffffff	tutc-ui	lm@195,46,28,15	Fuel
+1293_0	191,56,34,8	#ffffff	tutc-ui	lm@195,54,34,14	Fast Move
 1293_0	29,72,27,6	#a5a5a5	tutc-mini	lm@32,68,29,14	Evade
-1293_0	61,72,20,6	#ffffff	tutc-mini	cm@63,68,22,14	High
-1293_0	98,72,20,6	#ffffff	tutc-mini	cm@100,68,22,14	Low
-1293_0	29,78,27,6	#a5a5a5	tutc-mini	lm@32,74,29,14	Recon
-1293_0	61,78,20,6	#ffffff	tutc-mini	cm@63,74,22,14	High
-1293_0	98,78,20,6	#ffffff	tutc-mini	cm@100,74,22,14	Low
-1293_0	29,84,27,6	#a5a5a5	tutc-mini	lm@32,80,29,14	Intercept
-1293_0	61,84,20,6	#ffffff	tutc-mini	cm@63,80,22,14	High
-1293_0	98,84,20,6	#ffffff	tutc-mini	cm@100,80,22,14	Low
-1293_0	133,72,22,6	#ffffff	tutc-mini	cm@134,68,24,14	Armored
-1293_0	169,72,22,6	#ffffff	tutc-mini	cm@170,68,24,14	Soft
+1293_0	61,72,23,6	#ffffff	tutc-mini	cm@63,68,22,14	High
+1293_0	98,72,22,6	#ffffff	tutc-mini	cm@100,68,22,14	Low
+1293_0	29,78,31,6	#a5a5a5	tutc-mini	lm@32,74,29,14	Recon
+1293_0	61,78,23,6	#ffffff	tutc-mini	cm@63,74,22,14	High
+1293_0	98,78,22,6	#ffffff	tutc-mini	cm@100,74,22,14	Low
+1293_0	29,84,32,6	#a5a5a5	tutc-mini	lm@32,80,29,14	Intercept
+1293_0	61,84,23,6	#ffffff	tutc-mini	cm@63,80,22,14	High
+1293_0	98,84,22,6	#ffffff	tutc-mini	cm@100,80,22,14	Low
+1293_0	133,72,24,6	#ffffff	tutc-mini	cm@133,68,24,14	Armored
+1293_0	169,72,24,6	#ffffff	tutc-mini	cm@170,68,24,14	Soft
 1293_0	207,72,20,6	#ffffff	tutc-mini	cm@206,68,22,14	Naval
-1293_0	243,72,22,6	row	tutc-mini	cm@242,68,24,14	Undersea
+1293_0	243,72,22,6	row	tutc-mini	cm@240,68,24,14	Undersea
 1293_0	133,78,20,6	#ffffff	tutc-mini	cm@134,74,22,14	Ground
-1293_0	169,78,20,6	#ffffff	tutc-mini	cm@170,74,22,14	Naval
+1293_0	169,78,23,6	#ffffff	tutc-mini	cm@170,74,22,14	Naval
 1293_0	206,78,22,6	row	tutc-mini	cm@205,74,24,14	Undersea
 1293_0	133,84,20,6	#ffffff	tutc-mini	cm@134,80,22,14	Ground
-1293_0	169,84,20,6	#ffffff	tutc-mini	cm@170,80,22,14	Naval
+1293_0	169,84,23,6	#ffffff	tutc-mini	cm@170,80,22,14	Naval
 1293_0	206,84,22,6	row	tutc-mini	cm@205,80,24,14	Undersea
 1293_0	31,99,14,6	#ffffff	tutc-minir	cm@29,95,18,14	vs Air
-1293_0	51,99,14,6	#000000	tutc-miniw	cm@48,95,20,14	vs Air 2
-1293_0	71,99,15,6	#000000	tutc-miniw	cm@69,95,19,14	vs Land
+1293_0	94,97,10,10	from:78,97	tutc-miniw	cm	-
+1293_0	86,97,8,10	from:70,97	tutc-miniw	cm	-
+1293_0	76,97,10,10	from:68,97	tutc-miniw	cm	-
+1293_0	66,97,10,10	from:58,97	tutc-miniw	cm	-
+1293_0	58,97,8,10	from:50,97	tutc-miniw	cm	-
+1293_0	50,99,24,6	#000000	tutc-miniw	cm@48,95,28,14	vs Air 2
+1293_0	78,99,24,6	#000000	tutc-miniw	cm@76,95,28,14	vs Land
 1293_0	160,102,22,7	#000000	tutc-uiw	cm@152,98,38,15	Accuracy
-1293_0	228,102,25,7	#000000	tutc-uiw	cm@219,98,46,15	Specs
-1293_0	207,118,12,7	#ececec	tutc-mini	cm@206,115,14,15	ADE
-1293_0	221,118,13,7	#e4e4e4	tutc-mini	cm@220,115,15,15	DI
-1293_0	207,125,12,7	#e8e8e8	tutc-mini	cm@206,122,14,15	AD
-1293_0	221,125,13,7	#e4e4e4	tutc-mini	cm@220,122,15,15	D--
-1293_0	207,132,12,7	#e4e4e4	tutc-mini	cm@206,129,14,15	A
-1293_0	221,132,13,7	#e4e4e4	tutc-mini	cm@220,129,15,15	D--
-1293_0	207,139,12,7	#e4e4e4	tutc-mini	cm@206,136,14,15	AD
-1293_0	221,139,13,7	#e4e4e4	tutc-mini	cm@220,136,15,15	D--
-1293_0	30,110,24,7	#eebe24	tutc-mini	cm@29,106,26,15	Weapon
-1293_0	83,110,12,7	#eebe24	tutc-mini	cm@82,106,14,15	Power
-1293_0	96,110,12,7	#eebe24	tutc-mini	cm@95,106,14,15	Attacks
-1293_0	109,110,13,7	#eebe24	tutc-mini	cm@108,106,15,15	Range
-1293_0	123,110,13,7	#eebe24	tutc-mini	cm@122,106,15,15	Ammo
-1293_0	138,110,8,7	#eebe24	tutc-mini	cm@137,106,10,15	H
-1293_0	149,110,8,7	#eebe24	tutc-mini	cm@148,106,10,15	L
-1293_0	161,110,8,7	#eebe24	tutc-mini	cm@160,106,10,15	A
-1293_0	173,110,8,7	#eebe24	tutc-mini	cm@172,106,10,15	S
-1293_0	184,110,8,7	#eebe24	tutc-mini	cm@183,106,10,15	N
-1293_0	196,110,8,7	#eebe24	tutc-mini	cm@195,106,10,15	U
-1293_0	207,110,12,7	#eebe24	tutc-mini	cm@206,106,14,15	Trait
-1293_0	220,110,13,7	#eebe24	tutc-mini	cm@219,106,15,15	Attack
-1293_0	234,110,12,7	#eebe24	tutc-mini	cm@233,106,14,15	Mega
-1293_0	245,110,16,7	#eebe24	tutc-mini	cm@244,106,18,15	Destroy
-1293_0	261,110,14,7	#eebe24	tutc-mini	cm@260,106,16,15	Supply
-1293_0	30,132,30,6	row	tutc-ui	lm@30,128,44,14	Guided Bomb
-1293_0	30,138,41,6	row	tutc-ui	lm@30,134,44,14	30mm Cannon
+1293_0	228,102,25,7	#000000	tutc-uiw	cm@219,98,46,15	Performance
+# 1293_0: the weapon rows stand 6 pixels lower than on the original slide, which gives the headings two rows
+1293_0	28,123,252,28	from:28,117	tutc-pixel	cm	-
+1293_0	28,109,252,14	#eebe24	tutc-pixel	cm	-
+1293_0	31,117,27,5	keep	tutc-pixel	lm	WEAPON
+1293_0	72,110,29,5	keep	tutc-pixel	cm	POWER
+1293_0	86,117,29,5	keep	tutc-pixel	cm	ATTACKS
+1293_0	99,110,29,5	keep	tutc-pixel	cm	RANGE
+1293_0	112,117,29,5	keep	tutc-pixel	cm	AMMO
+1293_0	133,117,15,5	keep	tutc-pixel	cm	H
+1293_0	145,117,15,5	keep	tutc-pixel	cm	L
+1293_0	157,117,15,5	keep	tutc-pixel	cm	A
+1293_0	169,117,15,5	keep	tutc-pixel	cm	S
+1293_0	181,117,15,5	keep	tutc-pixel	cm	N
+1293_0	192,117,15,5	keep	tutc-pixel	cm	U
+1293_0	199,110,29,5	keep	tutc-pixel	cm	TRAIT
+1293_0	212,117,29,5	keep	tutc-pixel	cm	ATTACK
+1293_0	226,110,29,5	keep	tutc-pixel	cm	MEGA
+1293_0	240,117,29,5	keep	tutc-pixel	cm	DESTROY
+1293_0	251,110,29,5	keep	tutc-pixel	cm	SUPPLY
+1293_0	207,124,12,7	#ececec	tutc-mini	cm@206,120,14,15	ADE
+1293_0	221,124,13,7	#e4e4e4	tutc-mini	cm@220,120,15,15	DI
+1293_0	207,131,12,7	#e8e8e8	tutc-mini	cm@206,127,14,15	AD
+1293_0	221,131,13,7	#e4e4e4	tutc-mini	cm@220,127,15,15	D--
+1293_0	207,138,12,7	#e4e4e4	tutc-mini	cm@206,134,14,15	A
+1293_0	221,138,13,7	#e4e4e4	tutc-mini	cm@220,134,15,15	D--
+1293_0	207,145,12,6	#e4e4e4	tutc-mini	cm@206,141,14,15	AD
+1293_0	221,145,13,6	#e4e4e4	tutc-mini	cm@220,141,15,15	D--
+1293_0	29,138,42,12	#ffffff	tutc-ui	lm	-
+1293_0	29,138,31,6	keep	tutc-mini	lm@30,135,44,14	Guided Bomb
+1293_0	29,144,42,7	keep	tutc-mini	lm@30,141,44,14	30mm Cannon
 1294_0	38,15,30,16	row	tutc-tab	cm@31,12,40,22	High\nAltitude
 1294_0	38,43,30,16	row	tutc-tabdk	cm@31,40,40,22	Low\nAltitude
 1294_0	38,68,30,16	row	tutc-tab	cm@31,65,40,22	Ground
@@ -211,72 +235,72 @@
 1294_0	73,106,105,9	row	tutc-bar	lm@74,102,172,17	Naval (destroyers, missile ships, etc.)
 1294_0	73,133,53,10	row	tutc-bar	lm@74,129,102,17	Undersea (submarines)
 1294_0	248,66,28,36	row	tutc-bardk	cm@236,63,45,42	Peaks &\nSnowy\nPeaks
-1295_0	74,11,8,31	#ffd845	tutc-row	lm90@72,11,12,31	Blank
-1295_0	83,11,8,31	#ffd845	tutc-row	lm90@81,11,12,31	Plains
-1295_0	92,11,8,31	#ffd845	tutc-row	lm90@90,11,12,31	Farm
-1295_0	101,11,8,31	#ffd845	tutc-row	lm90@99,11,12,31	Woods
-1295_0	110,11,8,31	#ffd845	tutc-row	lm90@108,11,12,31	Forest
-1295_0	119,11,8,31	#ffd845	tutc-row	lm90@117,11,12,31	Jungle
-1295_0	128,11,8,31	#ffd845	tutc-row	lm90@126,11,12,31	Desert
-1295_0	137,11,8,31	#ffd845	tutc-row	lm90@135,11,12,31	Beach
-1295_0	146,11,8,31	#ffd845	tutc-row	lm90@144,11,12,31	Wilds
-1295_0	155,11,8,31	#ffd845	tutc-row	lm90@153,11,12,31	Hills
-1295_0	164,11,8,31	#ffd845	tutc-row	lm90@162,11,12,31	Dunes
-1295_0	173,11,8,31	#ffd845	tutc-row	lm90@171,11,12,31	Mtn
-1295_0	182,11,8,31	#ffd845	tutc-row	lm90@180,11,12,31	Peaks
-1295_0	191,11,8,31	#ffd845	tutc-row	lm90@189,11,12,31	Bog
-1295_0	200,11,8,31	#ffd845	tutc-row	lm90@198,11,12,31	River
-1295_0	209,11,8,31	#ffd845	tutc-row	lm90@207,11,12,31	D.River
-1295_0	218,11,8,31	#ffd845	tutc-row	lm90@216,11,12,31	Lake
-1295_0	227,11,8,31	#ffd845	tutc-row	lm90@225,11,12,31	Snow
-1295_0	236,11,8,31	#ffd845	tutc-row	lm90@234,11,12,31	S.Farm
-1295_0	245,11,8,31	#ffd845	tutc-row	lm90@243,11,12,31	S.Wds
-1295_0	254,11,8,31	#ffd845	tutc-row	lm90@252,11,12,31	S.Frst
-1295_0	263,11,8,31	#ffd845	tutc-row	lm90@261,11,12,31	S.Wild
-1295_0	272,11,8,31	#ffd845	tutc-row	lm90@270,11,12,31	S.Hills
-1295_0	30,57,42,8	row	tutc-row	lm@30,54,44,14	High
-1295_0	30,67,42,8	row	tutc-row	lm@30,64,44,14	Low
-1295_0	30,76,42,9	row	tutc-row	lm@30,73,44,15	Tracked A
-1295_0	30,86,42,8	row	tutc-row	lm@30,83,44,14	Tracked B
-1295_0	30,95,42,9	row	tutc-row	lm@30,92,44,15	Tracked C
-1295_0	30,105,42,8	row	tutc-row	lm@30,102,44,14	Wheeled A
-1295_0	30,114,42,9	row	tutc-row	lm@30,111,44,15	Wheeled B
-1295_0	30,124,42,8	row	tutc-row	lm@30,121,44,14	Wheeled C
-1295_0	30,134,42,8	row	tutc-row	lm@30,131,44,14	Infantry
-1295_0	30,143,42,9	row	tutc-row	lm@30,140,44,15	Mtn. Inf.
-1296_0	74,11,8,31	#ffd845	tutc-row	lm90@72,11,12,31	Blank
-1296_0	83,11,8,31	#ffd845	tutc-row	lm90@81,11,12,31	Plains
-1296_0	92,11,8,31	#ffd845	tutc-row	lm90@90,11,12,31	Farm
-1296_0	101,11,8,31	#ffd845	tutc-row	lm90@99,11,12,31	Woods
-1296_0	110,11,8,31	#ffd845	tutc-row	lm90@108,11,12,31	Forest
-1296_0	119,11,8,31	#ffd845	tutc-row	lm90@117,11,12,31	Jungle
-1296_0	128,11,8,31	#ffd845	tutc-row	lm90@126,11,12,31	Desert
-1296_0	137,11,8,31	#ffd845	tutc-row	lm90@135,11,12,31	Beach
-1296_0	146,11,8,31	#ffd845	tutc-row	lm90@144,11,12,31	Wilds
-1296_0	155,11,8,31	#ffd845	tutc-row	lm90@153,11,12,31	Hills
-1296_0	164,11,8,31	#ffd845	tutc-row	lm90@162,11,12,31	Dunes
-1296_0	173,11,8,31	#ffd845	tutc-row	lm90@171,11,12,31	Mtn
-1296_0	182,11,8,31	#ffd845	tutc-row	lm90@180,11,12,31	Peaks
-1296_0	191,11,8,31	#ffd845	tutc-row	lm90@189,11,12,31	Bog
-1296_0	200,11,8,31	#ffd845	tutc-row	lm90@198,11,12,31	River
-1296_0	209,11,8,31	#ffd845	tutc-row	lm90@207,11,12,31	D.River
-1296_0	218,11,8,31	#ffd845	tutc-row	lm90@216,11,12,31	Lake
-1296_0	227,11,8,31	#ffd845	tutc-row	lm90@225,11,12,31	Snow
-1296_0	236,11,8,31	#ffd845	tutc-row	lm90@234,11,12,31	S.Farm
-1296_0	245,11,8,31	#ffd845	tutc-row	lm90@243,11,12,31	S.Wds
-1296_0	254,11,8,31	#ffd845	tutc-row	lm90@252,11,12,31	S.Frst
-1296_0	263,11,8,31	#ffd845	tutc-row	lm90@261,11,12,31	S.Wild
-1296_0	272,11,8,31	#ffd845	tutc-row	lm90@270,11,12,31	S.Hills
-1296_0	30,57,42,8	row	tutc-row	lm@30,54,44,14	High
-1296_0	30,67,42,8	row	tutc-row	lm@30,64,44,14	Low
-1296_0	30,76,42,9	row	tutc-row	lm@30,73,44,15	Tracked A
-1296_0	30,86,42,8	row	tutc-row	lm@30,83,44,14	Tracked B
-1296_0	30,95,42,9	row	tutc-row	lm@30,92,44,15	Tracked C
-1296_0	30,105,42,8	row	tutc-row	lm@30,102,44,14	Wheeled A
-1296_0	30,114,42,9	row	tutc-row	lm@30,111,44,15	Wheeled B
-1296_0	30,124,42,8	row	tutc-row	lm@30,121,44,14	Wheeled C
-1296_0	30,134,42,8	row	tutc-row	lm@30,131,44,14	Infantry
-1296_0	30,143,42,9	row	tutc-row	lm@30,140,44,15	Mtn. Inf.
+1295_0	74,11,8,31	#ffd845	tutc-term	lm90@72,11,12,31	Blank
+1295_0	83,11,8,31	#ffd845	tutc-term	lm90@81,11,12,31	Plains
+1295_0	92,11,8,31	#ffd845	tutc-term	lm90@90,11,12,31	Farm
+1295_0	101,11,8,31	#ffd845	tutc-term	lm90@99,11,12,31	Woods
+1295_0	110,11,8,31	#ffd845	tutc-term	lm90@108,11,12,31	Forest
+1295_0	119,11,8,31	#ffd845	tutc-term	lm90@117,11,12,31	Jungle
+1295_0	128,11,8,31	#ffd845	tutc-term	lm90@126,11,12,31	Desert
+1295_0	137,11,8,31	#ffd845	tutc-term	lm90@135,11,12,31	Beach
+1295_0	146,11,8,31	#ffd845	tutc-term	lm90@144,11,12,31	Wilds
+1295_0	155,11,8,31	#ffd845	tutc-term	lm90@153,11,12,31	Hills
+1295_0	164,11,8,31	#ffd845	tutc-term	lm90@162,11,12,31	Dunes
+1295_0	173,11,8,31	#ffd845	tutc-term	lm90@171,11,12,31	Mountain
+1295_0	182,11,8,31	#ffd845	tutc-term	lm90@180,11,12,31	Peaks
+1295_0	191,11,8,31	#ffd845	tutc-term	lm90@189,11,12,31	Bog
+1295_0	200,11,8,31	#ffd845	tutc-term	lm90@198,11,12,31	River
+1295_0	209,11,8,31	#ffd845	tutc-term	lm90@207,11,12,31	Deep River
+1295_0	218,11,8,31	#ffd845	tutc-term	lm90@216,11,12,31	Lake
+1295_0	227,11,8,31	#ffd845	tutc-term	lm90@225,11,12,31	Snow
+1295_0	236,11,8,31	#ffd845	tutc-term	lm90@234,11,12,31	Snowy Farm
+1295_0	245,11,8,31	#ffd845	tutc-term	lm90@243,11,12,31	Snowy Woods
+1295_0	254,11,8,31	#ffd845	tutc-term	lm90@252,11,12,31	Snowy Forest
+1295_0	263,11,8,31	#ffd845	tutc-term	lm90@261,11,12,31	Snowy Wilds
+1295_0	272,11,8,31	#ffd845	tutc-term	lm90@270,11,12,31	Snowy Hills
+1295_0	30,57,40,8	row	tutc-row	lm@30,54,44,14	High
+1295_0	30,67,40,8	row	tutc-row	lm@30,64,44,14	Low
+1295_0	30,76,40,9	row	tutc-row	lm@30,73,44,15	Tracked A
+1295_0	30,86,40,8	row	tutc-row	lm@30,83,44,14	Tracked B
+1295_0	30,95,40,9	row	tutc-row	lm@30,92,44,15	Tracked C
+1295_0	30,105,40,8	row	tutc-row	lm@30,102,44,14	Wheeled A
+1295_0	30,114,40,9	row	tutc-row	lm@30,111,44,15	Wheeled B
+1295_0	30,124,40,8	row	tutc-row	lm@30,121,44,14	Wheeled C
+1295_0	30,134,40,8	row	tutc-row	lm@30,131,44,14	Infantry
+1295_0	30,143,40,9	row	tutc-term	lm@30,140,42,15	Mountain Infantry
+1296_0	74,11,8,31	#ffd845	tutc-term	lm90@72,11,12,31	Blank
+1296_0	83,11,8,31	#ffd845	tutc-term	lm90@81,11,12,31	Plains
+1296_0	92,11,8,31	#ffd845	tutc-term	lm90@90,11,12,31	Farm
+1296_0	101,11,8,31	#ffd845	tutc-term	lm90@99,11,12,31	Woods
+1296_0	110,11,8,31	#ffd845	tutc-term	lm90@108,11,12,31	Forest
+1296_0	119,11,8,31	#ffd845	tutc-term	lm90@117,11,12,31	Jungle
+1296_0	128,11,8,31	#ffd845	tutc-term	lm90@126,11,12,31	Desert
+1296_0	137,11,8,31	#ffd845	tutc-term	lm90@135,11,12,31	Beach
+1296_0	146,11,8,31	#ffd845	tutc-term	lm90@144,11,12,31	Wilds
+1296_0	155,11,8,31	#ffd845	tutc-term	lm90@153,11,12,31	Hills
+1296_0	164,11,8,31	#ffd845	tutc-term	lm90@162,11,12,31	Dunes
+1296_0	173,11,8,31	#ffd845	tutc-term	lm90@171,11,12,31	Mountain
+1296_0	182,11,8,31	#ffd845	tutc-term	lm90@180,11,12,31	Peaks
+1296_0	191,11,8,31	#ffd845	tutc-term	lm90@189,11,12,31	Bog
+1296_0	200,11,8,31	#ffd845	tutc-term	lm90@198,11,12,31	River
+1296_0	209,11,8,31	#ffd845	tutc-term	lm90@207,11,12,31	Deep River
+1296_0	218,11,8,31	#ffd845	tutc-term	lm90@216,11,12,31	Lake
+1296_0	227,11,8,31	#ffd845	tutc-term	lm90@225,11,12,31	Snow
+1296_0	236,11,8,31	#ffd845	tutc-term	lm90@234,11,12,31	Snowy Farm
+1296_0	245,11,8,31	#ffd845	tutc-term	lm90@243,11,12,31	Snowy Woods
+1296_0	254,11,8,31	#ffd845	tutc-term	lm90@252,11,12,31	Snowy Forest
+1296_0	263,11,8,31	#ffd845	tutc-term	lm90@261,11,12,31	Snowy Wilds
+1296_0	272,11,8,31	#ffd845	tutc-term	lm90@270,11,12,31	Snowy Hills
+1296_0	30,57,40,8	row	tutc-row	lm@30,54,44,14	High
+1296_0	30,67,40,8	row	tutc-row	lm@30,64,44,14	Low
+1296_0	30,76,40,9	row	tutc-row	lm@30,73,44,15	Tracked A
+1296_0	30,86,40,8	row	tutc-row	lm@30,83,44,14	Tracked B
+1296_0	30,95,40,9	row	tutc-row	lm@30,92,44,15	Tracked C
+1296_0	30,105,40,8	row	tutc-row	lm@30,102,44,14	Wheeled A
+1296_0	30,114,40,9	row	tutc-row	lm@30,111,44,15	Wheeled B
+1296_0	30,124,40,8	row	tutc-row	lm@30,121,44,14	Wheeled C
+1296_0	30,134,40,8	row	tutc-row	lm@30,131,44,14	Infantry
+1296_0	30,143,40,9	row	tutc-term	lm@30,140,42,15	Mountain Infantry
 1297_0	153,54,30,9	row	tutc-ui	lm@154,50,62,17	Holy Grail War
 1297_0	70,109,140,15	col	tutc-head	cm@69,106,142,21	■About Single Maps
 1297_0	38,126,236,14	col	tutc-fine	cm@37,123,238,20	You can enjoy all kinds of maps on the simulator.
@@ -298,10 +322,10 @@
 1291_0	77,120,2,4	keep	tutc-ui	lm	-
 1292_0	257,12,2,6	keep	tutc-ui	lm	-
 1292_0	58,88,1,1	keep	tutc-ui	lm	-
-1292_0	75,135,1,9	keep	tutc-ui	lm	-
+1292_0	75,141,1,9	keep	tutc-ui	lm	-
 1293_0	257,12,2,6	keep	tutc-ui	lm	-
 1293_0	229,62,1,1	keep	tutc-ui	lm	-
-1293_0	74,134,1,9	keep	tutc-ui	lm	-
+1293_0	74,140,1,9	keep	tutc-ui	lm	-
 1292_0	236,38,2,6	keep	tutc-ui	lm	-
 1292_0	144,49,1,1	keep	tutc-ui	lm	-
 1292_0	147,57,1,5	keep	tutc-ui	lm	-
@@ -310,3 +334,5 @@
 1293_0	146,51,1,1	keep	tutc-ui	lm	-
 1293_0	150,59,1,4	keep	tutc-ui	lm	-
 1293_0	229,59,1,4	keep	tutc-ui	lm	-
+1295_0	74,42,207,1	keep	tutc-term	lm	-
+1296_0	74,42,207,1	keep	tutc-term	lm	-
