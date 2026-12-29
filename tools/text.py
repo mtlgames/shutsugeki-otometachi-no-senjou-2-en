@@ -180,7 +180,9 @@ def problems(e, en):
             return [f"too long: {err}"]
         return []
     lines, jp = en.split("\\n"), e["jp"].split("\\n")
-    most = max(len(jp), *(layout.ROWS.get(g, 1) for g in e["groups"] or [""]))
+    most = max(*(layout.ROWS.get(g, 1) for g in e["groups"] or [""]), 1)
+    if e["groups"] != ["objectives"]:       # the original's five lines on map 905 run over the heading below
+        most = max(len(jp), most)
     if len(lines) > most:
         out.append(f"{len(lines)} lines, the window holds {most}")
     for g in e["groups"]:

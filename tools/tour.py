@@ -21,9 +21,10 @@ SHOOT = ROOT / "work" / "qa" / "shoot"
 COVER = ROOT / "work" / "qa" / "cover"
 BUILT = ROOT / "build" / "otometachi2_en.iso"
 JOBS = 6
-# Text-box crops, on the sheets at double size. Not a row of menus.tsv: shot by
+# On the sheets at double size: text boxes, and the slides, which the game draws small. Not rows of menus.tsv: shot by
 # view.py shoot --ids tools/debug/messages.txt --out work/qa/shoot/en/messages (widest lines and plates, one of every file)
-CROPS = {"messages": (0, 160, 480, 96)}
+# view.py pictures --out work/qa/shoot/en/pictures
+CROPS = {"messages": (0, 160, 480, 96), "pictures": (0, 0, 480, 256)}
 
 
 def rows():
@@ -85,7 +86,7 @@ def sheets():
             steps = rows().get(source.name, ("", ""))[1]
             crop = re.match(r"crop (\d+),(\d+),(\d+),(\d+);", steps)
             x, y, w, h = map(int, crop.groups()) if crop else CROPS.get(source.name, (0, 0, 480, 272))
-            cols, lines = (1, 4) if source.name in CROPS else (960 // w, 816 // h)
+            cols, lines = (1, 816 // (2 * h)) if source.name in CROPS else (960 // w, 816 // h)
             for n in range(0, len(shots), cols * lines):
                 part = shots[n:n + cols * lines]
                 sheet = Image.new("RGB", (cols * w + 4 * (cols - 1), -(-len(part) // cols) * (h + 4) - 4), (255, 0, 255))

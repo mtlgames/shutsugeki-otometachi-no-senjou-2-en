@@ -56,15 +56,24 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - capture_* and saves_*: the black Save and Load screens are the PSP's, drawn by the emulator;
 - choice_*: the message under the options is the scene's last one;
 - pictures_*: staff cards and tutorial slides one after the other. The slide "How the Game Flows" holds two thumbnails of
-  the game whose letters are 4 px high: unreadable in any language, and left as they are;
+  the game whose letters are 4 px high: unreadable in any language, and left as they are, like the lettering inside the
+  small game picture of "How to Rebuild" and "Buildings you can capture". One slide is an empty grey panel in the original
+  too. The game draws slides at half size, so the labels of the terrain and unit tables are small in both languages: an
+  issue only when a word is cut off, runs into another or can't be made out at all;
 - messages_*: single messages out of their scene, so a sheet does not read as a conversation. The original splits long
   sentences over several messages: one may begin or end in the middle of a sentence, bracket or quote;
 - checked against the original, which does the same: list entries sliding under the Funds panel and the top edge of the
   screen, settings sliding under the CONFIG banner and the button line, map names showing through "Select this map?",
+  the pack selector (arrows and H/L/A/S squares) covering the unit list, values right-aligned in the settings' boxes,
   a first row left empty in "Dismiss them?", "Sell this?" and "Discard this?", and ": Seized!" (a name goes before it);
 - lists whose entries are toured elsewhere: gallery scenes and tutorial lessons replay dialogue (every message of the
   game is compared letter by letter by `tools/debug/view.py`), parts on part_help_*, pilots on skill_help_*, units on
   units_* and database_*. "Part 225" and the like are the game's own unused entries;
+- short_names_*: the test puts every name beside the widest portrait, so a first letter may stand on its hair. An issue
+  only when a letter can't be read. reward_*: two short rows in a small bubble, so the second may hold a word or two;
+- notices_*: the PSP's own dialog in the emulator's font, specks between its letters included. field_*: the cursor may
+  stand on another unit than in the original's shot. A shout or a short closing sentence alone on a message's last row;
+- skill_help_*: a circle alone is one of the original's empty skill numbers. ch_*: long sentences go on in the next box;
 - C'wealth (Commonwealth) and American Continental Org. are shortened to fit their fields.
 
 ## Verdicts

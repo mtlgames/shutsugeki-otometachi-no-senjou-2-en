@@ -70,8 +70,8 @@
 1291_0	33,120,40,6	row	tutc-ui	lm@33,116,44,13	Normal Move
 1291_0	96,120,40,6	row	tutc-ui	lm@102,116,40,13	Fast Move
 1291_0	33,126,40,6	row	tutc-ui	lm@33,122,44,13	ECM Evade
-1291_0	73,135,15,7	#ffffff	tutc-minir	cm@71,131,19,15	vs Land
-1291_0	91,135,17,7	#000000	tutc-miniw	cm@89,131,21,15	vs Land 2
+1291_0	73,135,15,7	#ffffff	tutc-minir	cm@71,131,19,15	Land
+1291_0	91,135,17,7	#000000	tutc-miniw	cm@90,131,20,15	Land 2
 1291_0	186,141,8,7	row	tutc-uiw	cm@184,137,12,15	H
 1291_0	197,141,8,7	row	tutc-uiw	cm@195,137,12,15	L
 1292_0	30,12,30,6	#acabab	tutc-ui	lm@30,8,32,14	Unit Name
@@ -228,7 +228,7 @@
 1294_0	38,43,30,16	row	tutc-tabdk	cm@31,40,40,22	Low\nAltitude
 1294_0	38,68,30,16	row	tutc-tab	cm@31,65,40,22	Ground
 1294_0	38,99,30,16	row	tutc-tab	cm@31,96,40,22	Naval
-1294_0	38,127,30,16	row	tutc-tab	cm@31,124,40,22	Under-\nsea
+1294_0	38,127,30,16	row	tutc-tab	cm@31,124,40,22	Undersea
 1294_0	73,23,141,9	row	tutc-bar	lm@74,19,174,17	Aircraft (fighters, attackers, early warning, etc.)
 1294_0	73,49,102,9	row	tutc-bardk	lm@74,45,168,17	Helicopters (attack, transport, etc.)
 1294_0	73,75,107,9	row	tutc-bar	lm@74,71,112,17	Ground (tanks, SP guns, infantry)

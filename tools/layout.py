@@ -18,7 +18,7 @@ COLUMNS = dict(dialogue=38, narration=38, history=38, speaker=12, choice=30,
                title_menu=14, matrix_cell=1, matrix_label=9, hud_field=10,
                detail_hint=12, stat=8, ability=8, unit_type=9, army_setting=6,
                reaction=14, detail_format=6, menu_help=28)
-ROWS = dict(dialogue=3, narration=3, history=3, scenario=3, objectives=3,  # 5 on the single maps, 3 in a story briefing
+ROWS = dict(dialogue=3, narration=3, history=3, scenario=3, objectives=3,
             part_help=3, confirm=2, reaction=2, detail_format=2, system=7)
 
 

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next. Phases 0-7 passed 2026-12-29.
+- **Phase:** 9. Release is next. Phases 0-7 passed 2026-12-29, phase 8 2026-12-30.
 - **Done, phases 0-5:** repo setup; recon (`docs/re/`), `tools/sd.py` (script container), `tools/elfx.py` (EBOOT), boot
   route (`tools/routes/boot.txt`); debug tool `tools/debug/warp.py` (30 scenes and a string viewer; `docs/re/script.md`
   §Script VM); byte-identical rebuild; extraction (`docs/re/extraction.md`); marker build and 45 measured layouts
@@ -31,16 +31,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
   code patches.
 - **Left from that review (Minor):** `New Colom.`/`New Venez.` (battle HUD, 94 px) are unrecorded shortenings; very short
   last rows in some message boxes are not flagged.
-- **Next (phase 8):** tour the changed scenes with the debug tool, including the screens the text viewer cannot show;
-  visual QA with `review_agent.py` (codex); set the phase 8 `check` to this repo's `qa_gate.py` command.
-- **To verify in the emulator:** the weapon list's 攻/全/防/直 cells; the four longest speaker plates (INTER/SUBEV:7cfa6
-  and 1459c6, MAIN/MAIN:92130, SLG/5_B4_SLG:5e2b0); SLG/6_A2_SLG:5ecad shows Tsubasa's plate where the scene has Tsukasa
-  (the original's own slip, D9); the tutorial slides and staff roll in place.
+  Its third review (1 Important) is fixed too: `tests/test_english.py` lets Japanese stay in the program only at its own
+  address, scans every script and table byte outside the parsed strings, and has the reviewer's case as a negative test.
+- **Done, phase 8:** the whole tour is `tools/debug/menus.tsv` (rows), shot and laid out by `tools/tour.py`; every message
+  of the game is drawn by the game itself and compared letter by letter by `tools/debug/view.py check`. One command is the
+  phase's check: `tools/tour.py passed` (messages, text coverage, centred boxes, codex verdicts, boot). Three strings can't
+  be reached (`docs/text_unshown.tsv`). Codex passed 291 of the 302 sheets; the last 11 (tiny lettering on tutorial
+  slides, the longest names in a dialog) were ruled by hand beside the original, reasons in `work/qa/verdicts/hand.tsv`.
+  SLG/6_A2_SLG:5ecad shows Tsubasa's plate where the scene has Tsukasa: the
+  original's own slip (D9).
+- **After any change that shows:** `build.py`, `tour.py shoot NAME ...` for the rows it touches, `tour.py sheets`,
+  `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `vqa.py codex` on `qa_gate.py todo`'s chunks
+  (`--brief docs/visual-qa-brief.md --glossary glossary.md --jp work/qa/tour_jp --passes 2`), `tour.py passed`.
+- **Next (phase 9):** write `tools/release.py` (patch, verify, zip). Never publish.
 - **After any script edit:** `batches.py chapters`, `review.py story NAME ...` for the changed chapters, then
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then the new verdict lines
   (`NAME<TAB>ok<TAB>note`) in `work/qa/story/verdicts/`: a verdict older than the init doesn't count.
-- **Not covered by the debug tool** (add when needed): battle results, full tutorial, EBOOT strings in the
-  viewer, a persistent save editor. The inventory and gallery probes edit only the running game's RAM.
+- **Not covered by the debug tool** (add when needed): the tutorial played through, a persistent save editor. The inventory and gallery probes edit only the running game's RAM.
 - **Boot notes:** circle confirms. Two system dialogs come before the title: the autosave notice, then "no system data,
   start anyway?" which defaults to No. Start skips the opening movie. Single mode: after START, answer "load army data
   from save?" with No.

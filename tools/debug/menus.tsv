@@ -64,4 +64,4 @@ quotes	single_maps	crop 200,218,280,38;$battle;quotes battle_quote q
 reward_[0 1 2 3 4]	new	$field;r;reward * r
 choice_[0 1 2 3 4 5 6 7]	new	1200 -;choices * a;down;down;@b;down;down;@c;down;down;@d
 saves_[0 100 200]	new	crop 170,180,310,56;$system;circle;300 -;left;circle;600 -;saves *;cross;200 -;circle;200 -;down;circle;400 -;walk 110 999 x up,-;@s000;walk 99 1 s down,-
-ch_[0_00 1_00 2_00 3_A0 4_A0 5_A1 6_A1 7_A1 5_A2 6_A2 7_A2 3_B0 4_B01 4_B02 5_B3 6_B3 7_B3 5_B4 6_B4 7_B4 ending]	ch_*	@a;300 mash;@b;600 mash;@c
+ch_[0_00 1_00 2_00 3_A0 4_A0 5_A1 6_A1 7_A1 5_A2 6_A2 7_A2 3_B0 4_B01 4_B02 5_B3 6_B3 7_B3 5_B4 6_B4 7_B4 ending]	ch_*	@a;300 mash;240 -;@b;600 mash;240 -;@c

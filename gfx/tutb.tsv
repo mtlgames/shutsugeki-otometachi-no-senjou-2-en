@@ -241,7 +241,7 @@
 1282_0	354,145,31,10	keep	tutb-tds	lm	Factory
 1282_0	383,145,46,10	keep	tutb-reds	lm	(repair only)
 1282_0	354,157,100,10	keep	tutb-tds	lm	Capital, Army Base,
-1282_0	354,167,71,10	keep	tutb-tds	lm	Factory, Port, Naval Base
+1282_0	354,167,67,10	keep	tutb-tds	lm	Factory, Port, Naval Base
 1282_0	424,167,46,10	keep	tutb-reds	lm	(repair only)
 1282_0	354,184,62,10	keep	tutb-tds	lm	Naval Base, Port
 1282_0	413,184,46,10	keep	tutb-reds	lm	(repair only)
@@ -277,13 +277,14 @@
 1284_0	193,12,72,17	row	tutb-glow	cm	-
 1284_0	186,11,88,17	keep	tutb-glow	cm	Select a unit
 1284_0	186,11,88,17	keep	tutb-cap	cm	Select a unit
-1284_0	198,59,74,43	row	tutb-glow	cm	-
-1284_0	196,60,86,15	keep	tutb-midglow	cm	Choose Convert
-1284_0	196,60,86,15	keep	tutb-mid	cm	Choose Convert
-1284_0	196,73,86,15	keep	tutb-midglow	cm	on the
-1284_0	196,73,86,15	keep	tutb-mid	cm	on the
-1284_0	196,86,86,15	keep	tutb-midglow	cm	command panel
-1284_0	196,86,86,15	keep	tutb-mid	cm	command panel
+1284_0	198,66,74,40	row	tutb-glow	cm	-
+1284_0	216,66,8,5	from:216,66	tutb-glow	cm	-
+1284_0	198,70,84,15	keep	tutb-midglow	cm	Choose Convert
+1284_0	198,70,84,15	keep	tutb-mid	cm	Choose Convert
+1284_0	198,82,84,15	keep	tutb-midglow	cm	on the
+1284_0	198,82,84,15	keep	tutb-mid	cm	on the
+1284_0	198,94,84,15	keep	tutb-midglow	cm	command panel
+1284_0	198,94,84,15	keep	tutb-mid	cm	command panel
 1284_0	159,124,69,23	row	tutb-glow	cm	-
 1284_0	130,125,100,19	keep	tutb-glow	cm	Converted!
 1284_0	130,125,100,19	keep	tutb-cap	cm	Converted!
