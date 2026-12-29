@@ -16,3 +16,4 @@ D1-D7 are the owner's standing answers for unattended runs, given in the harness
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. Never run `gh release create`, never change the repo's visibility; the run ends at a built and verified release zip. |
 | D7 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex (the harness's setting), through the skill's `review_agent.py`. |
 | D8 | 2026-12-29 | Existing saves or savestates | none, list | None provided; build the debug tool. |
+| D9 | 2026-12-29 | Speaker plate of SLG/6_A2_SLG:5ecad (silent "......") | keep Tsubasa, change to Tsukasa | Default set in an unattended run, not asked: keep Tsubasa. The original has ツバサ on the plate and plays Tsubasa's clip (`tubasa0020.wav`), so a changed plate would no longer match the voice. The scene reads as if Tsukasa were meant; that slip is the original's. |

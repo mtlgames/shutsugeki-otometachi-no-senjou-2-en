@@ -36,7 +36,7 @@
 # weapon spec sheet
 1784_1F170	9,5,54,12	#adadad	label	lm	Unit Name
 1784_1F170	9,17,57,12	#adadad	label	lm	Unit Type
-1784_1F170	157,17,57,12	#ffffff	label	lm	Crew Type
+1784_1F170	157,17,57,12	#ffffff	label	lm@185,17,54,12	Crew Type
 1784_1F170	313,5,57,12	#ffffff	label	lm	Branch
 1784_1F170	313,17,60,12	#ffffff	label	lm	Move Type
 1784_1F170	166,39,50,12	#edbe23	label	lm	Price
@@ -102,7 +102,7 @@
 # weapon table heads
 1784_1F170	8,179,42,11	#edbe23	ui-col	lm	Weapon
 1784_1F170	105,179,25,11	#edbe23	ui-col	cm	Power
-1784_1F170	130,179,25,11	#edbe23	ui-col	cm	Atks
+1784_1F170	130,179,25,11	#edbe23	ui-col	cm	Attacks
 1784_1F170	156,179,26,11	#edbe23	ui-col	cm	Range
 1784_1F170	182,179,26,11	#edbe23	ui-col	cm	Ammo
 1784_1F170	211,179,15,11	#edbe23	ui-col	cm	H

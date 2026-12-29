@@ -254,7 +254,7 @@
   "id": "DATA/EDIT/WARM.DAT:864",
   "box": "weapon",
   "jp": "40/25mm機関砲",
-  "en": "40/25mm Cn.",
+  "en": "40/25 Cannon",
   "max": null,
   "status": "done",
   "notes": ""
@@ -803,7 +803,7 @@
   "id": "DATA/EDIT/WARM.DAT:1a10",
   "box": "weapon",
   "jp": "対地ﾛｹｯﾄ",
-  "en": "A/G Rocket",
+  "en": "Ground Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1928,7 +1928,7 @@
   "id": "DATA/EDIT/WARM.DAT:3d3c",
   "box": "weapon",
   "jp": "300mmﾛｹｯﾄ弾",
-  "en": "300mm Rkt.",
+  "en": "300mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1937,7 +1937,7 @@
   "id": "DATA/EDIT/WARM.DAT:3d87",
   "box": "weapon",
   "jp": "120mmﾛｹｯﾄ弾",
-  "en": "120mm Rkt.",
+  "en": "120mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1956,7 +1956,7 @@
   "id": "DATA/EDIT/WARM.DAT:3e1d",
   "box": "weapon",
   "jp": "227mmﾛｹｯﾄ弾",
-  "en": "227mm Rkt.",
+  "en": "227mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1975,7 +1975,7 @@
   "id": "DATA/EDIT/WARM.DAT:3eb5",
   "box": "weapon",
   "jp": "130mmﾛｹｯﾄ弾",
-  "en": "130mm Rkt.",
+  "en": "130mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1984,7 +1984,7 @@
   "id": "DATA/EDIT/WARM.DAT:3eff",
   "box": "weapon",
   "jp": "214mmﾛｹｯﾄ弾",
-  "en": "214mm Rkt.",
+  "en": "214mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1993,7 +1993,7 @@
   "id": "DATA/EDIT/WARM.DAT:3f4a",
   "box": "weapon",
   "jp": "32cmﾛｹｯﾄ弾",
-  "en": "32cm Rkt.",
+  "en": "32cm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2002,7 +2002,7 @@
   "id": "DATA/EDIT/WARM.DAT:3f94",
   "box": "weapon",
   "jp": "18cmﾛｹｯﾄ弾",
-  "en": "18cm Rkt.",
+  "en": "18cm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2011,7 +2011,7 @@
   "id": "DATA/EDIT/WARM.DAT:3fdd",
   "box": "weapon",
   "jp": "12cmﾛｹｯﾄ弾",
-  "en": "12cm Rkt.",
+  "en": "12cm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2020,7 +2020,7 @@
   "id": "DATA/EDIT/WARM.DAT:4026",
   "box": "weapon",
   "jp": "122mmﾛｹｯﾄ弾",
-  "en": "122mm Rkt.",
+  "en": "122mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2029,7 +2029,7 @@
   "id": "DATA/EDIT/WARM.DAT:4070",
   "box": "weapon",
   "jp": "220mmﾛｹｯﾄ弾",
-  "en": "220mm Rkt.",
+  "en": "220mm Rocket",
   "max": null,
   "status": "done",
   "notes": ""
@@ -2688,7 +2688,7 @@
   "id": "DATA/EDIT/WARM.DAT:55c2",
   "box": "weapon",
   "jp": "73式魚雷",
-  "en": "Type 73 Torp.",
+  "en": "Type 73 Torpedo",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3014,7 +3014,7 @@
   "id": "DATA/EDIT/WARM.DAT:600d",
   "box": "weapon",
   "jp": "97式魚雷",
-  "en": "Type 97 Torp.",
+  "en": "Type 97 Torpedo",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3023,7 +3023,7 @@
   "id": "DATA/EDIT/WARM.DAT:6056",
   "box": "weapon",
   "jp": "89式魚雷",
-  "en": "Type 89 Torp.",
+  "en": "Type 89 Torpedo",
   "max": null,
   "status": "done",
   "notes": ""
@@ -3032,7 +3032,7 @@
   "id": "DATA/EDIT/WARM.DAT:609f",
   "box": "weapon",
   "jp": "80式魚雷",
-  "en": "Type 80 Torp.",
+  "en": "Type 80 Torpedo",
   "max": null,
   "status": "done",
   "notes": ""

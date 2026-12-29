@@ -12,6 +12,7 @@ import advfont
 import extract
 import fields
 import sd
+import squeeze
 
 SCRIPT = ("dialogue", "speaker", "choice", "chapter", "place")
 ADDIU = 0x09
@@ -76,6 +77,7 @@ def edited_elf(raw, edits):
     elf, _ = fields.executable(raw)
     data = bytearray(elf.d)
     advfont.patch(elf, data)
+    squeeze.patch(elf, data)
     # The database accessor shares the parser's type names. Redirect its LO16
     # to the detail view's display-only array. The first 57 types match.
     if elf.ref_at[0x10e4f0] != 0x29e7c8 or any(

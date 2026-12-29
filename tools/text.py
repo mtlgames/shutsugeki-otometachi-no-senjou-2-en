@@ -99,7 +99,7 @@ def problems(e, en):
         out.append(f"over {e['bytes']} bytes")
     if e["box"] in CSV and re.search('[,"]', en):
         out.append("no comma or double quote in a table name")
-    if e["box"] in ("interface", "system") and layout.FMT.findall(en) != layout.FMT.findall(e["jp"]):
+    if e["box"] in ("interface", "system") and not layout.same_codes(e["jp"], en):
         out.append(f"format codes must stay as they are, in order: {layout.FMT.findall(e['jp'])}")
     return out
 

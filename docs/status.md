@@ -8,10 +8,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   §Script VM); byte-identical rebuild; extraction (`docs/re/extraction.md`); marker build and 45 measured layouts
   (`docs/re/marker.md`, `docs/boxes.tsv`).
 - **Done, phase 6:** all 34,832 texts in English, 118 batches, each reviewed by codex; the story pass over 32 chapters
-  (`work/qa/story/`). Every Critical and Important finding was applied or ruled on; the few Minors not applied are in
-  `docs/polish.md`. All graphics rows of `docs/re/graphics.md` redrawn (`tools/gfx.py`, `gfx/*.tsv`), the opening movie's
+  (`work/qa/story/`). After the harness's phase 6 review failed, the changed chapters were reviewed again until all 32
+  came back `ok` on the text as it stands, with no Critical or Important finding (verdicts are taken from those
+  reports). 125 Minors are open in `docs/polish.md`; D9 rules on the one speaker plate. All graphics rows of `docs/re/graphics.md` redrawn (`tools/gfx.py`, `gfx/*.tsv`), the opening movie's
   song credits too (`tools/movie.py`). `tools/inject.py` also patches the weapon list's one-kanji cells, which the
-  program builds in code.
+  program builds in code; `tools/squeeze.py` draws unit and weapon names wider than their column narrower.
 - **Build:** `tools/build.py` makes the full English ISO (308 text banks, 65 art files). The movie is encoded only when
   its tool or font changes (1-4 minutes), then taken from `work/pmf/en/`.
 - **Next (phase 7):** replace the placeholder `check` in `docs/status.json` with one command: build, `batches.py check`
@@ -19,7 +20,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   text viewer cannot show.
 - **To verify in the emulator:** the weapon list's 攻/全/防/直 cells; the four longest speaker plates (INTER/SUBEV:7cfa6
   and 1459c6, MAIN/MAIN:92130, SLG/5_B4_SLG:5e2b0); SLG/6_A2_SLG:5ecad shows Tsubasa's plate where the scene has Tsukasa
-  (the original's own slip); the tutorial slides and staff roll in place.
+  (the original's own slip, D9); the tutorial slides and staff roll in place.
 - **After any script edit:** `batches.py chapters`, then `qa_gate.py init` on `work/qa/story/manifest.tsv`; a changed
   chapter needs a new verdict in `work/qa/story/verdicts/`.
 - **Not covered by the debug tool** (add when needed): battle results, full tutorial, EBOOT strings in the

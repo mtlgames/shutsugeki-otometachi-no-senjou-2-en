@@ -2926,7 +2926,7 @@
   "id": "TUTORIAL/TUTORIAL01:5beae",
   "box": "dialogue",
   "jp": "「このボタンを押すと、未行動の部隊に対して『独自\n　の判断で動け』という命令を出したことになる。\n　もちろん生産フェイズには押すことができない」\n",
-  "en": "Pressing it tells every unit that has not acted yet to 'act at your own discretion'. Naturally, you cannot press it during the Production Phase.",
+  "en": "This button here tells every unit that has yet to act to 'act at your own discretion'. Naturally, you cannot use it during the Production Phase.",
   "max": null,
   "status": "done",
   "notes": "",

@@ -19,6 +19,12 @@ everything you need is in this prompt.
 - Children (Annerose, Anneliese, Simon, Elina, Marina, Lilia, Manabi, Beth, and the young mechanics Shoko and Ralf): innuendo about them was made harmless on
   purpose; report any that is left.
 
+- Settled, don't report: the rulings in the glossary; chapter titles (limited to one narrow line, "Ch." stays); the plate
+  of SLG/6_A2_SLG:5ecad, which is Tsubasa in the original with Tsubasa's own voice clip (docs/decisions.md D9);
+  what the Japanese itself reveals early (INTER/SUBEV:9122c, Misaki's leg) or gets wrong (MAIN/MAIN:1b603b names Europe
+  where New York was hit, so the English names neither); lines about children that were reworded harmlessly and no
+  longer say what the Japanese does (INTER/SUBEV:11fe82).
+
 ## Report: only these lines, nothing before or after
 One line per issue, tab-separated, most severe first:
 `id<TAB>Critical|Important|Minor<TAB>what is wrong, with the JP gist<TAB>your corrected full English line`

@@ -1,6 +1,7 @@
 """Classify extracted rows by consumer. Shared by marker export and translation tooling."""
 import re
 
+
 FMT = re.compile(r'%(?:[-+0 ]*\d*(?:\.\d+)?[sdifuXx]|%)')
 RESIDUAL = {'DATA/SYS/MAPINFO.DAT', 'DATA/SYS/BGMLIST.DAT', 'DATA/EDIT/ANTHEM.LST'}
 
@@ -46,7 +47,7 @@ def check(banks, boxes):
     for rows in banks.values():
         for row, en in rows:
             ident = row['id']
-            if row['box'] in ('system', 'interface') and FMT.findall(en) != FMT.findall(row['jp']):
+            if row['box'] in ('system', 'interface') and not same_codes(row['jp'], en):
                 raise ValueError(f'{ident}: format string changed')
             if row['box'] == 'disc_title':
                 if len(en.encode('utf8')) > row['max']:
@@ -66,6 +67,14 @@ def check(banks, boxes):
     if seen != set(COLUMNS) or seen != set(limits):
         raise ValueError(f'layout mismatch: {seen ^ set(COLUMNS)}, {seen ^ set(limits)}')
     print(f'checked marker lengths, rows and format codes in {len(seen)} layouts')
+
+
+def same_codes(jp, en):
+    """The same printf codes in the same order. A drawn percent sign may be ％ in the Japanese and %% in the English."""
+    a, b = FMT.findall(jp), FMT.findall(en)
+    codes = [c for c in a if c != '%%']
+    return a == b or bool(codes) and codes == [c for c in b if c != '%%'] \
+        and a.count('%%') <= b.count('%%') <= a.count('%%') + jp.count('％')
 
 
 # Per-character pixel envelopes for the test pattern in each renderer.

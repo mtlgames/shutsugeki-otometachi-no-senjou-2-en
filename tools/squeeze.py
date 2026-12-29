@@ -1,0 +1,66 @@
+"""Unit and weapon names wider than their column are drawn narrower, so that they need no abbreviations (docs/decisions.md D4).
+
+13e60(texture, colour, align, x, y, scale) draws a run of text. align uses bits 0-3 only. The stub below reads a width in
+pixels from bits 4 up, and gives 15194, which takes both scales, a smaller horizontal one when the run is wider than
+that. It stands in 184e0, an intersection test that nothing calls, points at or branches to.
+"""
+import struct
+
+DRAW, QUAD, STUB, ROOM = 0x13e60, 0x15194, 0x184e0, 0x40
+# the unit sheet (efc28): copied to the stack from 28984a, {x, y, align, colour}, and 289932, {x, align, colour}
+SHEET = {0x28984a + 8 * 1 + 4: 90,   # branch, from x=384
+         0x28984a + 8 * 2 + 4: 96,   # unit type, x=84 to the Crew Type label (gfx/ui.tsv) at 185
+         0x28984a + 8 * 3 + 4: 68,   # crew type, x=242 to the Move Type label at 313
+         0x289932 + 2: 94}           # weapon name, x=9 to the power column's digits at 106
+CREW_X = 0x28984a + 8 * 3
+# the type column of the two unit lists, x=14 to the rule at 104: address, instruction there (move a2,zero; mov.s f15,f22)
+LIST = {0xf3858: (0x00003025, 88), 0xf6df4: (0x4600b3c6, 88)}
+
+
+def branch(op, at, to):
+    return op | (to - at - 4 >> 2 & 0xffff)
+
+
+def patch(elf, data):
+    def word(at, old, new):
+        if elf.u32(at) != old:
+            raise ValueError(f"{at:x} holds {elf.u32(at):08x}, not {old:08x}")
+        struct.pack_into("<I", data, elf.off(at), new)
+
+    def half(at, old, new):
+        if struct.unpack_from("<h", elf.d, elf.off(at))[0] != old:
+            raise ValueError(f"the sheet's table at {at:x} is not the known one")
+        struct.pack_into("<h", data, elf.off(at), new)
+
+    if any(a in elf.xrefs or a in elf.ref_at for a in range(STUB, STUB + ROOM, 4)):
+        raise ValueError("184e0 is in use")
+    code = [
+        0x00064102,                                 # srl t0,a2,4 = the most pixels
+        branch(0x11000000, STUB + 4, DRAW),         # beqz t0: the plain way
+        0x84890004,                                 # lh t1,4(a0)
+        0x848a0010,                                 # lh t2,10(a0)
+        0x012a4821,                                 # addu t1,t1,t2 = the run's width
+        0x44897800,                                 # mtc1 t1,f15
+        0x44888000,                                 # mtc1 t0,f16
+        0x46807be0,                                 # cvt.s.w f15,f15
+        0x46808420,                                 # cvt.s.w f16,f16
+        0x460f8403,                                 # div.s f16,f16,f15
+        0x460e803c,                                 # c.lt.s f16,f14
+        0x460073c6,                                 # mov.s f15,f14 = vertical scale
+        branch(0x45000000, STUB + 4 * 12, QUAD),    # bc1f: it fits
+        0,
+        branch(0x10000000, STUB + 4 * 14, QUAD),    # b
+        0x46008386,                                 # mov.s f14,f16 = horizontal scale
+    ]
+    struct.pack_into(f"<{len(code)}I", data, elf.off(STUB), *code)
+
+    jal, to_stub = 0x0c000000 | DRAW >> 2, 0x0c000000 | STUB >> 2   # the relocation of each call stays right
+    for call in (0xeffac, 0xf0060, 0xf385c):
+        word(call, jal, to_stub)
+    for at, most in SHEET.items():
+        half(at, 0, most << 4)
+    half(CREW_X, 220, 242)
+    word(0xf6e14, 0x0c000000 | QUAD >> 2, to_stub)
+    # -> ori a2,zero,most << 4. The database list's f15 (vertical scale) is the f14 that the stub copies there.
+    for at, (old, most) in LIST.items():
+        word(at, old, 0x34060000 | most << 4)

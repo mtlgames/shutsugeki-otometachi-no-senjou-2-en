@@ -12,7 +12,7 @@ army	px	138	work/qa/marker/finalsingle/army.png	List x=98..235 before behavior x
 production	px	213	work/qa/marker/single/army.png	Right aligned x=234..451, 12 marker chars. Also see database footer.
 terrain	px	56	work/qa/marker/finalsingle/stats.png	6 marker chars plus rank. Shares footer with status fields. Also 6 stacked glyphs in fitmatrix/info.
 unit	px	126	work/qa/marker/gear/pilot.png	1 row. Formation x=307..436, also weapons/db.png x=110..295.
-weapon	px	90	work/qa/marker/weapons/sub.png	1 row. x=9..99 before ammo x=106. 8 marker chars.
+weapon	px	103	work/qa/marker/weapons/sub.png	1 row. Unit sheet x=9..103 before power x=106: tools/squeeze.py draws wider names narrower. 8 marker chars.
 pilot	px	133	work/qa/marker/gear/p.png	1 row. x=123 to bevel x=260. 19 marker chars.
 system	px	353	work/qa/marker/smoke/f000200.png	Firmware notice x=70..423 variable advances. Auto wrap and scroll.
 gallery_track	px	364	work/qa/marker/fitgallery/music.png	x=55..424, 7 rows.
@@ -25,7 +25,7 @@ skill_help	px	426	work/qa/marker/fitmap/detail.png	Details overlay x=27..452, un
 part	px	134	work/qa/marker/stock2/slots.png	Small list x=318..452 before bevel. 18 marker chars fit.
 compatible	px	269	work/qa/marker/stock2/select.png	Orange row x=118..386 before cost. 30 marker chars fit.
 part_help	px	426	work/qa/marker/fitparts/parts.png	Details overlay x=27..452 under part heading, 36 ASCII shown.
-short_name	px	90	work/qa/marker/finalfield/unit.png	Battle HUD right aligned to x=150, portrait ends x=57. 8 ASCII, 12 crossed portrait.
+short_name	px	92	work/qa/marker/finalfield/unit.png	Battle HUD right aligned to x=150, portrait ends x=57. 8 ASCII, 12 crossed portrait.
 map_marker	px	80	work/qa/marker/finalfield/flag.png	MAP100 world label centered on the objective. 10 ASCII across 80 px. Scroll clips it at screen edge.
 battle_quote	px	252	work/qa/marker/finalsingle/caption2.png	Real Fight caption centered at x=331 y=248. 252px horizontal scaler at b77fc.
 reaction	px	164	work/qa/marker/finalfield/reward2.png	Reward bubble x=111..274, 2 rows y=48,68. 14 ASCII reaches the bevel.
@@ -39,8 +39,8 @@ matrix_cell	px	14	work/qa/marker/fitmatrix/info.png	One glyph, 17px pitch, verti
 matrix_label	px	76	work/qa/marker/fitmatrix/matrix.png	Row captions x=8..83 before first column x=86.
 hud_field	px	100	work/qa/marker/finalsingle/info.png	One field within centered 460px footer. Turn incl. counter, phase, funds, market. See stats for terrain.
 menu_help	px	300	work/qa/marker/fitdb/menu.png	System menu, right aligned to x=467, stay to right of logo and label.
-unit_type	px	72	work/qa/marker/fitdb/db.png	Database x=14..101, detail x=84..155 before next label in fitdb/sub. Same ID.
-stat	px	84	work/qa/marker/fitdb/sub.png	Unit stats x=384..467 right of category labels. Tightest headings 1 row.
+unit_type	px	109	work/qa/marker/fitdb/db.png	Database x=14..101, detail x=84..180 before next label in fitdb/sub: tools/squeeze.py draws wider names narrower, to 0.65 at 108.
+stat	px	90	work/qa/marker/fitdb/sub.png	Unit stats x=384..474 right of category labels. Tightest headings 1 row.
 ability	px	68	work/qa/marker/fitdb/more.png	4 trait pills, first x=158..229. Leave 2px each side.
 detail_hint	px	112	work/qa/marker/fitdb/sub.png	Up to four joined prompts share one 460px line.
 detail_format	px	426	work/qa/marker/fitparts/parts.png	Two lines per entry. Bullet and name, then expanded description. x=27..452.

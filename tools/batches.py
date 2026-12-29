@@ -36,7 +36,7 @@ MAX_ENTRIES = 360
 JAPANESE = re.compile(r"[぀-ヿ㐀-鿿ｦ-ﾟ]")
 SYMBOLS = set("♪☆★♥○×△□◯◇◆→←↑↓＼α")  # in both the cp932 table and the PSP font; ♥ is not: see problems()
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "君": "-kun", "くん": "-kun", "様": "-sama", "さま": "-sama",
-              "先輩": "-senpai"}
+              "先輩": "-senpai", "氏": "-shi"}
 SPOKEN = "Characters"  # glossary section whose names a message may replace by a pronoun; only Avoid is enforced there
 
 
@@ -81,6 +81,12 @@ def glossary():
     return rows
 
 
+@cache
+def drawn_out(honorific):
+    """-san, and a shouted -saaan."""
+    return re.compile(re.sub(r"([aeiou])", r"\1+", honorific))
+
+
 def problems(e, en):
     """Every rule, on one text."""
     jp = e["jp"]
@@ -105,9 +111,11 @@ def problems(e, en):
         if hit and not (message and section == SPOKEN) and not any(x.lower() in lower for x in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a} (write {ens[0]})" for a in avoid if hit and re.search(rf"\b{re.escape(a)}\b", plain)]
-        if hit and message and section == SPOKEN:
+        if message and section == SPOKEN:   # not `hit`: a kanji honorific (様, 氏, 君) is one run with the name
+            # a line may say "you" for the name, but a name that stays keeps its honorific
+            named = any(re.search(rf"\b{re.escape(x)}\b", plain) for x in ens)
             out += [f"honorific {j}{h} needs {want}" for j in jps for h, want in HONORIFICS.items()
-                    if j + h in jp and want not in lower and "you" not in lower][:1]
+                    if j + h in jp and not drawn_out(want).search(lower) and (named or "you" not in lower)][:1]
     if message:
         if re.search("[。！？…]", jp) and len(en) < 0.55 * len(jp):
             out.append(f"{len(en)} characters for {len(jp)} of Japanese: something left out?")

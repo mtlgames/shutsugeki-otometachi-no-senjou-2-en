@@ -254,7 +254,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c7d",
   "box": "part",
   "jp": "車両エンジン改良+1",
-  "en": "Improved Veh. Engine +1",
+  "en": "Better Vehicle Engine +1",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -282,7 +282,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:de0",
   "box": "part",
   "jp": "車両エンジン改良+2",
-  "en": "Improved Veh. Engine +2",
+  "en": "Better Vehicle Engine +2",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -311,7 +311,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f43",
   "box": "part",
   "jp": "車両エンジン改良+3",
-  "en": "Improved Veh. Engine +3",
+  "en": "Better Vehicle Engine +3",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -1316,7 +1316,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:412f",
   "box": "part",
   "jp": "対地攻撃支援機構+1",
-  "en": "Ground Atk Support +1",
+  "en": "Ground Attack Aid +1",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -1343,7 +1343,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4292",
   "box": "part",
   "jp": "対地攻撃支援機構+2",
-  "en": "Ground Atk Support +2",
+  "en": "Ground Attack Aid +2",
   "max": 31,
   "status": "done",
   "notes": ""
@@ -1371,7 +1371,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:43f5",
   "box": "part",
   "jp": "対地攻撃支援機構+3",
-  "en": "Ground Atk Support +3",
+  "en": "Ground Attack Aid +3",
   "max": 31,
   "status": "done",
   "notes": ""

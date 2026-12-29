@@ -2558,7 +2558,7 @@
   "id": "TUTORIAL/TUTORIAL07:5b792",
   "box": "dialogue",
   "jp": "「この中から出撃させる部隊を選ぶと、その部隊を\n　選択したことになって、移動範囲が表示されるの。\n　後は移動の手順と同じ」\n",
-  "en": "Pick the unit you want to send out, and it counts as selecting that unit, so its movement range appears. From there it's the same as moving.",
+  "en": "Pick the unit you want to send out, and it's automatically selected. You'll see its movement range, and from there it's just like a normal move.",
   "max": null,
   "status": "done",
   "notes": "",
