@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next. Phases 0-7 passed 2026-12-29, phase 8 2026-12-30.
+- **Phase:** 9. Release done (v1.0 built and verified 2026-12-30; not published). Phases 0-7 passed 2026-12-29, phases 8-9 2026-12-30.
 - **Done, phases 0-5:** repo setup; recon (`docs/re/`), `tools/sd.py` (script container), `tools/elfx.py` (EBOOT), boot
   route (`tools/routes/boot.txt`); debug tool `tools/debug/warp.py` (30 scenes and a string viewer; `docs/re/script.md`
   §Script VM); byte-identical rebuild; extraction (`docs/re/extraction.md`); marker build and 45 measured layouts
@@ -43,7 +43,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **After any change that shows:** `build.py`, `tour.py shoot NAME ...` for the rows it touches, `tour.py sheets`,
   `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png"`, `vqa.py codex` on `qa_gate.py todo`'s chunks
   (`--brief docs/visual-qa-brief.md --glossary glossary.md --jp work/qa/tour_jp --passes 2`), `tour.py passed`.
-- **Next (phase 9):** write `tools/release.py` (patch, verify, zip). Never publish.
+- **Done, phase 9:** agent playtesters covered boot/config/tutorial/gallery, new game, intermission, single-mode battle,
+  system menus, ending, and all 22 chapter openings (`work/playtest/`, `tools/debug/play.py`, `docs/playtester-brief.md`).
+  Two findings filed in `docs/bugs.md`, both resolved (intermission `Ugh..` confirmed false alarm on 3x crop; `ch_7_A2`
+  `MAIN/MAIN:11bbb2` mid-sentence page split fixed and `12_CH_7_A2` story pass re-reviewed `ok` by codex; all 33,484
+  distinct messages verified by `view.py read`; `ch_7_A2` re-toured and re-reviewed `ok` by codex in 2 passes; unchanged
+  tour sheets waived for build `0490ba96`; `qa_gate.py scope` lists 0 scenes). 4 page screenshots committed in
+  `docs/screenshots/`; `README.md` and `docs/release/README.md` populated with base ISO hashes, translation status, and
+  known trade-offs. `python -X utf8 tools/release.py --version 1.0 --force` exited 0: built `build/otometachi2_en.iso`
+  (1,655,975,936 bytes, CRC32 `855EC2FB`, SHA-1 `0490ba965991a309074194a5f72dfb7c3f1c550d`), verified xdelta3 patch
+  `release/Shutsugeki_Otometachi_no_Senjou_2_EN_v1.0.xdelta` (6,531,456 bytes, SHA-1
+  `2268ee183bb0d385b720f8f0a4711f37f486fc83`; re-applied byte-identical; `patchaudit.py` ok, 8.5 MB carried, no original
+  data), and packaged `release/Shutsugeki_Otometachi_no_Senjou_2_EN_v1.0.zip` (6,535,286 bytes, SHA-1
+  `7f6e41ba035c60de07fc63bd1396f80a21a743e3`).
+- **Next:** owner review/playtest (including real PSP / Vita hardware if desired) and manual release publishing if
+  approved (never run `gh release create` or change visibility unattended).
 - **After any script edit:** `batches.py chapters`, `review.py story NAME ...` for the changed chapters, then
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then the new verdict lines
   (`NAME<TAB>ok<TAB>note`) in `work/qa/story/verdicts/`: a verdict older than the init doesn't count.
