@@ -2,7 +2,7 @@
 
   python -X utf8 tools/build.py             -> build/otometachi2_en.iso; every live row needs English
   python -X utf8 tools/build.py --partial   rows without English stay Japanese (work in progress, never a release)
-  python -X utf8 tools/build.py --no-gfx    without the redrawn textures
+  python -X utf8 tools/build.py --no-gfx    without the redrawn textures and the opening movie
 """
 import argparse
 import hashlib
@@ -73,13 +73,14 @@ def text_files(partial=False):
 
 def main():
     import gfx
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    import movie
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--partial", action="store_true")
     ap.add_argument("--no-gfx", action="store_true")
     ap.add_argument("--output", type=Path, default=OUTPUT)
     args = ap.parse_args()
     updates = text_files(args.partial)
-    art = {} if args.no_gfx else gfx.replacements()
+    art = {} if args.no_gfx else gfx.replacements() | {movie.DISC: movie.movie()}
     if both := updates.keys() & art.keys():
         raise ValueError(f"text and art in one file: {both}")
     args.output.parent.mkdir(parents=True, exist_ok=True)
