@@ -1,0 +1,16 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+# auto-turn buttons: black with a light halo, grey halo when disabled
+slgb_btn	sans-cond-b	12	#000000	2	#d6d5d6	0.65	0
+slgb_btnoff	sans-cond-b	12	#000000	2	#515050	0.65	0
+# the faction colour names (misspelt MAZENTA)
+slgb_color	sans-cond-b	15	#000000	0	#000000	0.75	0
+# unit commands: blue glow pass, then white with a black outline on top
+slgb_glow	sans-b	16	#0112ff	4	#0112ff	0.7	0
+slgb_cmd	sans-b	16	#ffffff	2	#020202	0.7	0
+slgb_glow2	sans-cond-b	14	#0112ff	4	#0112ff	0.7	0
+slgb_cmd2	sans-cond-b	14	#ffffff	2	#020202	0.7	0
+# system menu buttons
+slgb_menu	sans-b	15	#101010	2	#ffffff	0.7	0
+# faction setup
+slgb_side	sans-cond-b	13	#ffffff	2	#a51c1c	0.7	0
+slgb_field	sans-cond-b	13	#101010	0	#000000	0.75	0

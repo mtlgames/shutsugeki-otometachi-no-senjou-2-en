@@ -35,7 +35,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マリナ | Marina | | maid, youngest sister; she | |
 | 荻谷学美 / 荻谷　学美 / 荻谷 | Manabi Ogiya / Ogiya | | girl genius, speaks through Echelon; she | |
 | 学美 / 学　美 | Manabi | | | |
-| エシュロン | Echelon | | Manabi's robot; it | Eschelon |
+| エシュロン | Echelon | | Manabi's stuffed-animal robot; he | Eschelon |
 | 武藤ツカサ / 武藤　ツカサ / 武藤 | Tsukasa Muto / Muto | | operator, photo lover; she | Mutou |
 | ツカサ | Tsukasa | | | |
 | ツバサ | Tsubasa | | operator, a boy in a girls' uniform (Momiji says so in CH_0_00); he, but strangers take him for a girl | |
@@ -70,7 +70,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | リーゼ | Liese | | | |
 | メリッサ | Melissa | | Whitewater pilot; she | |
 | ヴォルト | Volt | | Whitewater leader, stern; he | |
-| ヘルモード | Hermod | | Whitewater mechanic, coarse; he | Helmod |
+| ヘルモード | Hermod | | Whitewater pilot and field commander, coarse; he. Volt is his "chief" (ダンナ), Melissa "little lady" | Helmod |
 | ラルフ | Ralf | | Whitewater's girl mechanic; she | Ralph |
 | シモン | Simon | | Union, hot-headed; he | |
 | エリナ | Elina | | Union, quarrels with Simon; she | |
@@ -160,7 +160,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | ＩＯＳ | IOS | | Interoperate System: direct mental control of weapons | |
 | インターオペレートシステム | Interoperate System | | | |
-| 民間軍事会社 | private military company | | | |
+| 民間軍事会社 | private military company / PMC | | PMC only where width forces it | |
 | 装甲列車 | armored train | | the unit's base on land | |
 | アンドロイド | android | | | |
 | 士官学校 | academy | | "military academy" on first mention | |
@@ -170,7 +170,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 第二次アフリカ戦争 | Second African War | | | |
 | 日防祭 | JDF Festival | | | |
 
-Preferred, not checked: 特別対応班/特殊対応班 Special Response Team ("the team" after that), 特別即応班 Special Rapid Response
+Forms of address: Yulia to Mutaguchi 主 -> my lord (off duty "Mutaguchi-san"; 本来の主/本当の主 original/true lord); Elena to Alek
+ご主人さま -> Master; Simon to Saito 師匠 -> Sensei, Keita to Saito -> boss man; Alek to Shoichi 隊長殿 -> (my good) Captain.
+Preferred, not checked: 陣営イベント faction event, 過激派/穏健派 hard-liners/moderates (Federation), 抗戦派 die-hards (HRF),
+連合艦隊 Combined Fleet, 帝都 imperial capital, 作戦室 operations room, 特別対応班/特殊対応班 Special Response Team ("the team" after that), 特別即応班 Special Rapid Response
 Team, 陸戦隊 ground combat team, 総務課/総務部 General Affairs, 支社長 (branch) director, 強化実験 enhancement experiment,
 適性レベル aptitude level, 模擬戦 mock battle.
 

@@ -4620,7 +4620,7 @@
   "id": "RF/RFWEAPON.DAT:b0f3",
   "box": "weapon",
   "jp": "140mm滑腔砲",
-  "en": "140mm Gun",
+  "en": "140mm SB",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7458,7 +7458,7 @@
   "id": "RF/RFWEAPON.DAT:124f1",
   "box": "weapon",
   "jp": "300mmロケット弾",
-  "en": "300mm Rocket",
+  "en": "300mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7477,7 +7477,7 @@
   "id": "RF/RFWEAPON.DAT:12604",
   "box": "weapon",
   "jp": "120mmロケット弾",
-  "en": "120mm Rocket",
+  "en": "120mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7516,7 +7516,7 @@
   "id": "RF/RFWEAPON.DAT:1281e",
   "box": "weapon",
   "jp": "227mmロケット弾",
-  "en": "227mm Rocket",
+  "en": "227mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7555,7 +7555,7 @@
   "id": "RF/RFWEAPON.DAT:12a34",
   "box": "weapon",
   "jp": "130mmロケット弾",
-  "en": "130mm Rocket",
+  "en": "130mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7574,7 +7574,7 @@
   "id": "RF/RFWEAPON.DAT:12b4b",
   "box": "weapon",
   "jp": "214mmロケット弾",
-  "en": "214mm Rocket",
+  "en": "214mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7593,7 +7593,7 @@
   "id": "RF/RFWEAPON.DAT:12c5a",
   "box": "weapon",
   "jp": "32cmロケット弾",
-  "en": "32cm Rocket",
+  "en": "32cm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7612,7 +7612,7 @@
   "id": "RF/RFWEAPON.DAT:12d5d",
   "box": "weapon",
   "jp": "18cmロケット弾",
-  "en": "18cm Rocket",
+  "en": "18cm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7641,7 +7641,7 @@
   "id": "RF/RFWEAPON.DAT:12e8a",
   "box": "weapon",
   "jp": "12cmロケット弾",
-  "en": "12cm Rocket",
+  "en": "12cm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7660,7 +7660,7 @@
   "id": "RF/RFWEAPON.DAT:12f8b",
   "box": "weapon",
   "jp": "122mmロケット弾",
-  "en": "122mm Rocket",
+  "en": "122mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7689,7 +7689,7 @@
   "id": "RF/RFWEAPON.DAT:130b8",
   "box": "weapon",
   "jp": "220mmロケット弾",
-  "en": "220mm Rocket",
+  "en": "220mm Rkt.",
   "max": null,
   "status": "done",
   "notes": ""

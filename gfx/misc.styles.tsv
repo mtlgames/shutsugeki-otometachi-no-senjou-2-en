@@ -1,0 +1,6 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+misc-title	sans-b	21	#111111	2	#ffffff	0.75	0
+misc-head	sans-b	13	#ffffff	1	#dd2200	0.7	0
+misc-red	sans-b	15	#ffffff	0	#000000	0.7	0.5
+misc-medal	sans-b	14	#ffffff	1	#202020	0.7	0
+misc-room	LiberationSans-BoldItalic.ttf	14	#ffffff	0	#000000	0.65	0

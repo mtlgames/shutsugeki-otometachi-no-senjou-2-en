@@ -3,27 +3,27 @@
   "id": "MAP/MAP805.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "",
+  "en": "Victory: Wipe out the enemy\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP805.OTM:4033",
   "box": "scenario",
   "jp": "今回の任務は街の防衛だ。\r\nあくまで防衛であって、敵を全滅させるのが目的ではない。\r\n敵勢力の規模は大きくないため、全滅も一つの手ではあるが…。",
-  "en": "",
+  "en": "Your mission is to defend the town, not to wipe\\nout the enemy. Then again, their force is small,\\nso destroying them all is one option...",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP805.OTM:423d",
   "box": "map_title",
   "jp": "誰が為に戦うか",
-  "en": "",
+  "en": "For Whom We Fight",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

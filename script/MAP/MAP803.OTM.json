@@ -3,27 +3,27 @@
   "id": "MAP/MAP803.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵本拠地制圧\r\n\r\n『敗北条件』味方本拠地陥落",
-  "en": "",
+  "en": "Victory: Seize the enemy base\\n\\nDefeat: Our base falls",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP803.OTM:4033",
   "box": "scenario",
   "jp": "敵は部隊を巧妙に配置し、こちらを翻弄してきます。\r\n敵の策を見破り、逆撃を与えて下さい。",
-  "en": "",
+  "en": "The enemy deploys its units cleverly to toy with\\nus. Please see through the ruse and strike back.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP803.OTM:423d",
   "box": "map_title",
   "jp": "策士あらわる",
-  "en": "",
+  "en": "Enter the Schemer",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

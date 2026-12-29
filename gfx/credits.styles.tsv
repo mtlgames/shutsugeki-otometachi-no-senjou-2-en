@@ -1,0 +1,4 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+credits-head	sans-b	14	#ffffff	0	#000000	0.75	0
+credits-name	sans	13	#ffffff	0	#000000	0.75	0
+credits-cond	sans-cond-b	13	#ffffff	0	#000000	0.75	0

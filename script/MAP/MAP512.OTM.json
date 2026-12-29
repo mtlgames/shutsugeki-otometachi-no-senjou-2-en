@@ -3,27 +3,27 @@
   "id": "MAP/MAP512.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』ドイツ軍司令部を撃破する。\r\n\r\n『敗北条件』ブリギットが撃破される。",
-  "en": "",
+  "en": "Victory: Destroy the German HQ\\n\\nDefeat: Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP512.OTM:4033",
   "box": "scenario",
   "jp": "敵の展開の速さはこちらの想像をはるかに超えるものであった。\r\nしかし今それを考えている暇はない。\r\n一刻も早くこの包囲網を突破するんだ！！",
-  "en": "",
+  "en": "The enemy deployed far faster than we imagined.\\nBut there's no time to think about that now.\\nBreak through this encirclement, and fast!!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP512.OTM:423d",
   "box": "map_title",
   "jp": "予想外！！　敵包囲網を突破せよ",
-  "en": "",
+  "en": "Surprise!! Break the Siege",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,9 +40,9 @@
   "id": "MAP/MAP512.OTM:43b9",
   "box": "army",
   "jp": "駐留ドイツ軍",
-  "en": "",
+  "en": "German Garrison",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,9 +69,9 @@
   "id": "MAP/MAP512.OTM:479d",
   "box": "army",
   "jp": "英連邦下PMC",
-  "en": "",
+  "en": "Commonwealth PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

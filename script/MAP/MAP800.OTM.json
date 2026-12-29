@@ -3,27 +3,27 @@
   "id": "MAP/MAP800.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵指揮官機の撃破、もしくは一定ターン経過\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "",
+  "en": "Victory: Destroy enemy leader or last the set turns\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP800.OTM:4033",
   "box": "scenario",
   "jp": "世界中に存在する反抗勢力が一同に手を結ぶなど考えられない。\r\nこの戦いの裏には必ず奴らが居るはず、\r\nここで奴らのしっぽを掴んでやる！",
-  "en": "",
+  "en": "Rebels all over the world joining hands? No way.\\nThose people must be behind this battle. Here's\\nwhere we catch them by the tail!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP800.OTM:423d",
   "box": "map_title",
   "jp": "もう一つの決戦",
-  "en": "",
+  "en": "Another Showdown",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,18 +40,18 @@
   "id": "MAP/MAP800.OTM:43b9",
   "box": "army",
   "jp": "武装組織",
-  "en": "",
+  "en": "Armed Group",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP800.OTM:4505",
   "box": "army",
   "jp": "連合軍",
-  "en": "",
+  "en": "Allied Forces",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,9 +78,9 @@
   "id": "MAP/MAP800.OTM:48e9",
   "box": "army",
   "jp": "武装勢力",
-  "en": "",
+  "en": "Armed Faction",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,9 +326,9 @@
   "id": "MAP/MAP800.OTM:1baee",
   "box": "unit",
   "jp": "勝利条件",
-  "en": "",
+  "en": "Victory Condition",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -13,18 +13,18 @@
   "id": "MAP/MAP712.OTM:4033",
   "box": "scenario",
   "jp": "ついに本性を表したブラム、奴の企みをくじくためにも\r\nこの戦いは負けることができない。この戦いが終われば\r\n彼女は開放されるはずだ……",
-  "en": "",
+  "en": "Bram has finally shown his true colors. To crush\\nhis scheme, we can't lose this battle. Once it's\\nover, she should be free...",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP712.OTM:423d",
   "box": "map_title",
   "jp": "最終決戦！！　ラストダンスは君と",
-  "en": "",
+  "en": "Finale!! Last Dance with You",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,18 +51,18 @@
   "id": "MAP/MAP712.OTM:4505",
   "box": "army",
   "jp": "NSスウェーデン",
-  "en": "",
+  "en": "NS Sweden",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP712.OTM:4651",
   "box": "army",
   "jp": "ﾜﾙｼｬﾜ方面配備隊",
-  "en": "",
+  "en": "Warsaw Sector Unit",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

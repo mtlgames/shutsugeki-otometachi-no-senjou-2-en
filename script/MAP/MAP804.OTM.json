@@ -3,27 +3,27 @@
   "id": "MAP/MAP804.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵本拠地制圧\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "",
+  "en": "Victory: Seize the enemy base\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP804.OTM:4033",
   "box": "scenario",
   "jp": "今回の任務は街を荒らすゲリラの討伐だ。\r\n情報によると敵はかなり弱小の組織だという。\r\n作戦区域には川が流れているため、越えるのに一手間かかるだろう。",
-  "en": "",
+  "en": "Your mission: take out guerrillas ravaging a town.\\nIntel says they're a very weak group. A river\\nruns through the area, so crossing will take work.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP804.OTM:423d",
   "box": "map_title",
   "jp": "ゲリラ討伐作戦",
-  "en": "",
+  "en": "Guerrilla Hunt",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

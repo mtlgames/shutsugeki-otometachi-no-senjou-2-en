@@ -3,27 +3,27 @@
   "id": "MAP/MAP711.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』NSドイツの首都の占領\r\n\r\n『敗北条件』ブリギットが撃破される",
-  "en": "",
+  "en": "Victory: Capture the NS German capital\\n\\nDefeat: Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP711.OTM:4033",
   "box": "scenario",
   "jp": "この戦いを裏で操っているものがついに表舞台に出てきた。\r\n奴らを許すわけには行かない。我々は全力を持って奴らを\r\n粉砕する。さあ行こうこれが最後の戦いだ！",
-  "en": "",
+  "en": "The ones pulling the strings have taken the stage\\nat last. We can't forgive them. We'll crush them\\nwith all we have. On to the final battle!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP711.OTM:423d",
   "box": "map_title",
   "jp": "最終決戦！！　届け私の声！",
-  "en": "",
+  "en": "Finale!! Hear My Voice!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,9 +70,9 @@
   "id": "MAP/MAP711.OTM:479d",
   "box": "army",
   "jp": "NSフランス",
-  "en": "",
+  "en": "NS France",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

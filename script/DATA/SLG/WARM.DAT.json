@@ -3,9 +3,9 @@
   "id": "DATA/SLG/WARM.DAT:d3",
   "box": "weapon",
   "jp": "30㎜機関砲",
-  "en": "",
+  "en": "30mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,18 +52,18 @@
   "id": "DATA/SLG/WARM.DAT:24c",
   "box": "weapon",
   "jp": "30㎜バルカン砲",
-  "en": "",
+  "en": "30mm Vulcan",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:29a",
   "box": "weapon",
   "jp": "25㎜機関砲",
-  "en": "",
+  "en": "25mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,9 +80,9 @@
   "id": "DATA/SLG/WARM.DAT:32c",
   "box": "weapon",
   "jp": "20㎜バルカン砲",
-  "en": "",
+  "en": "20mm Vulcan",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,9 +109,9 @@
   "id": "DATA/SLG/WARM.DAT:413",
   "box": "weapon",
   "jp": "20㎜機関砲",
-  "en": "",
+  "en": "20mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -128,9 +128,9 @@
   "id": "DATA/SLG/WARM.DAT:4a5",
   "box": "weapon",
   "jp": "3㎝機関砲",
-  "en": "",
+  "en": "3cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,9 +177,9 @@
   "id": "DATA/SLG/WARM.DAT:610",
   "box": "weapon",
   "jp": "2㎝機関砲",
-  "en": "",
+  "en": "2cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,9 +216,9 @@
   "id": "DATA/SLG/WARM.DAT:730",
   "box": "weapon",
   "jp": "23㎜機関砲",
-  "en": "",
+  "en": "23mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -245,18 +245,18 @@
   "id": "DATA/SLG/WARM.DAT:825",
   "box": "weapon",
   "jp": "105㎜砲",
-  "en": "",
+  "en": "105mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:86e",
   "box": "weapon",
   "jp": "40/25㎜機関砲",
-  "en": "",
+  "en": "40/25mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,54 +283,54 @@
   "id": "DATA/SLG/WARM.DAT:962",
   "box": "weapon",
   "jp": "AMRAAM-S",
-  "en": "",
+  "en": "AMRAAM-S",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:9aa",
   "box": "weapon",
   "jp": "AMRAAM",
-  "en": "",
+  "en": "AMRAAM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:9f0",
   "box": "weapon",
   "jp": "フェニックス",
-  "en": "",
+  "en": "Phoenix",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:a3d",
   "box": "weapon",
   "jp": "スパローM",
-  "en": "",
+  "en": "Sparrow M",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:a86",
   "box": "weapon",
   "jp": "スパロー",
-  "en": "",
+  "en": "Sparrow",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:ace",
   "box": "weapon",
   "jp": "メテオール",
-  "en": "",
+  "en": "Meteor",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,18 +367,18 @@
   "id": "DATA/SLG/WARM.DAT:be6",
   "box": "weapon",
   "jp": "シュペル530",
-  "en": "",
+  "en": "Super 530",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:c31",
   "box": "weapon",
   "jp": "ダービー",
-  "en": "",
+  "en": "Derby",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,27 +415,27 @@
   "id": "DATA/SLG/WARM.DAT:d5f",
   "box": "weapon",
   "jp": "サイドワインダーX",
-  "en": "",
+  "en": "Sidewinder X",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:daf",
   "box": "weapon",
   "jp": "サイドワインダーL",
-  "en": "",
+  "en": "Sidewinder L",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:dff",
   "box": "weapon",
   "jp": "サイドワインダー",
-  "en": "",
+  "en": "Sidewinder",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,81 +472,81 @@
   "id": "DATA/SLG/WARM.DAT:f1b",
   "box": "weapon",
   "jp": "マジック2",
-  "en": "",
+  "en": "Magic 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:f63",
   "box": "weapon",
   "jp": "マジック",
-  "en": "",
+  "en": "Magic",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:faa",
   "box": "weapon",
   "jp": "パイソン5",
-  "en": "",
+  "en": "Python 5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:ff2",
   "box": "weapon",
   "jp": "パイソン4",
-  "en": "",
+  "en": "Python 4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:103a",
   "box": "weapon",
   "jp": "PL-5",
-  "en": "",
+  "en": "PL-5",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:107d",
   "box": "weapon",
   "jp": "PL-2",
-  "en": "",
+  "en": "PL-2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:10da",
   "box": "weapon",
   "jp": "マーベリック",
-  "en": "",
+  "en": "Maverick",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:112b",
   "box": "weapon",
   "jp": "ブリムストーン",
-  "en": "",
+  "en": "Brimstone",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:117d",
   "box": "weapon",
   "jp": "ヘルファイア",
-  "en": "",
+  "en": "Hellfire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,18 +583,18 @@
   "id": "DATA/SLG/WARM.DAT:12b6",
   "box": "weapon",
   "jp": "ハープーンAGMⅡ",
-  "en": "",
+  "en": "Harpoon AGM II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:1304",
   "box": "weapon",
   "jp": "ハープーンAGM",
-  "en": "",
+  "en": "Harpoon AGM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,45 +631,45 @@
   "id": "DATA/SLG/WARM.DAT:1422",
   "box": "weapon",
   "jp": "AS34コルモラン",
-  "en": "",
+  "en": "Kormoran",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:146f",
   "box": "weapon",
   "jp": "エグゾセAM39",
-  "en": "",
+  "en": "Exocet AM39",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:14ba",
   "box": "weapon",
   "jp": "ペンギンMk.3",
-  "en": "",
+  "en": "Penguin Mk.3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:1505",
   "box": "weapon",
   "jp": "ガブリエル4",
-  "en": "",
+  "en": "Gabriel 4",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:154f",
   "box": "weapon",
   "jp": "ガブリエル3",
-  "en": "",
+  "en": "Gabriel 3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -836,9 +836,9 @@
   "id": "DATA/SLG/WARM.DAT:1a59",
   "box": "weapon",
   "jp": "対地ロケット",
-  "en": "",
+  "en": "Ground Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,9 +895,9 @@
   "id": "DATA/SLG/WARM.DAT:1c1e",
   "box": "weapon",
   "jp": "YU-3",
-  "en": "",
+  "en": "YU-3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -994,18 +994,18 @@
   "id": "DATA/SLG/WARM.DAT:1f5e",
   "box": "weapon",
   "jp": "スティンガーAIM",
-  "en": "",
+  "en": "Stinger AIM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:1fac",
   "box": "weapon",
   "jp": "ミストラル",
-  "en": "",
+  "en": "Mistral",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1032,9 +1032,9 @@
   "id": "DATA/SLG/WARM.DAT:20a5",
   "box": "weapon",
   "jp": "TRIGAT",
-  "en": "",
+  "en": "TRIGAT",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,9 +1051,9 @@
   "id": "DATA/SLG/WARM.DAT:212e",
   "box": "weapon",
   "jp": "ミラン",
-  "en": "",
+  "en": "MILAN",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1160,9 +1160,9 @@
   "id": "DATA/SLG/WARM.DAT:24cb",
   "box": "weapon",
   "jp": "120㎜滑腔砲",
-  "en": "",
+  "en": "120mm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1189,9 +1189,9 @@
   "id": "DATA/SLG/WARM.DAT:25aa",
   "box": "weapon",
   "jp": "100㎜砲",
-  "en": "",
+  "en": "100mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1208,18 +1208,18 @@
   "id": "DATA/SLG/WARM.DAT:263a",
   "box": "weapon",
   "jp": "75㎜砲",
-  "en": "",
+  "en": "75mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2682",
   "box": "weapon",
   "jp": "140㎜滑腔砲",
-  "en": "",
+  "en": "140mm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1236,9 +1236,9 @@
   "id": "DATA/SLG/WARM.DAT:2719",
   "box": "weapon",
   "jp": "120㎜砲",
-  "en": "",
+  "en": "120mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1285,36 +1285,36 @@
   "id": "DATA/SLG/WARM.DAT:2880",
   "box": "weapon",
   "jp": "90㎜砲",
-  "en": "",
+  "en": "90mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:28c5",
   "box": "weapon",
   "jp": "76㎜砲",
-  "en": "",
+  "en": "76mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:290a",
   "box": "weapon",
   "jp": "14㎝滑腔砲",
-  "en": "",
+  "en": "14cm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2955",
   "box": "weapon",
   "jp": "12㎝滑腔砲",
-  "en": "",
+  "en": "12cm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,9 +1351,9 @@
   "id": "DATA/SLG/WARM.DAT:2a81",
   "box": "weapon",
   "jp": "10㎝砲",
-  "en": "",
+  "en": "10cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1390,36 +1390,36 @@
   "id": "DATA/SLG/WARM.DAT:2b9d",
   "box": "weapon",
   "jp": "9㎝砲",
-  "en": "",
+  "en": "9cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2be1",
   "box": "weapon",
   "jp": "7.5㎝砲",
-  "en": "",
+  "en": "7.5cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2c28",
   "box": "weapon",
   "jp": "7.5㎝無反動砲",
-  "en": "",
+  "en": "7.5cm RCL",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2c74",
   "box": "weapon",
   "jp": "135㎜滑腔砲",
-  "en": "",
+  "en": "135mm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1436,9 +1436,9 @@
   "id": "DATA/SLG/WARM.DAT:2d0c",
   "box": "weapon",
   "jp": "125㎜滑腔砲",
-  "en": "",
+  "en": "125mm SB",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1475,27 +1475,27 @@
   "id": "DATA/SLG/WARM.DAT:2e36",
   "box": "weapon",
   "jp": "85㎜砲",
-  "en": "",
+  "en": "85mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2e7c",
   "box": "weapon",
   "jp": "60㎜迫撃砲",
-  "en": "",
+  "en": "60mm Mortar",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:2ede",
   "box": "weapon",
   "jp": "35㎜機関砲",
-  "en": "",
+  "en": "35mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,18 +1542,18 @@
   "id": "DATA/SLG/WARM.DAT:3055",
   "box": "weapon",
   "jp": "15㎜機関銃",
-  "en": "",
+  "en": "15mm MG",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:309f",
   "box": "weapon",
   "jp": "5㎝機関砲",
-  "en": "",
+  "en": "5cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1630,9 +1630,9 @@
   "id": "DATA/SLG/WARM.DAT:32f0",
   "box": "weapon",
   "jp": "40㎜グレネード",
-  "en": "",
+  "en": "40mm Grenade",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1659,18 +1659,18 @@
   "id": "DATA/SLG/WARM.DAT:33cf",
   "box": "weapon",
   "jp": "ライフル",
-  "en": "",
+  "en": "Rifle",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:3417",
   "box": "weapon",
   "jp": "カービン",
-  "en": "",
+  "en": "Carbine",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1777,9 +1777,9 @@
   "id": "DATA/SLG/WARM.DAT:3759",
   "box": "weapon",
   "jp": "スイングファイア",
-  "en": "",
+  "en": "Swingfire",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1816,18 +1816,18 @@
   "id": "DATA/SLG/WARM.DAT:3890",
   "box": "weapon",
   "jp": "対戦車ミサイル",
-  "en": "",
+  "en": "AT Missile",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:38e0",
   "box": "weapon",
   "jp": "対戦車ロケット",
-  "en": "",
+  "en": "AT Rocket",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1844,18 +1844,18 @@
   "id": "DATA/SLG/WARM.DAT:399c",
   "box": "weapon",
   "jp": "203㎜砲",
-  "en": "",
+  "en": "203mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:39e3",
   "box": "weapon",
   "jp": "155㎜砲",
-  "en": "",
+  "en": "155mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1912,18 +1912,18 @@
   "id": "DATA/SLG/WARM.DAT:3b92",
   "box": "weapon",
   "jp": "130㎜砲",
-  "en": "",
+  "en": "130mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:3bd9",
   "box": "weapon",
   "jp": "15㎝砲",
-  "en": "",
+  "en": "15cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1990,27 +1990,27 @@
   "id": "DATA/SLG/WARM.DAT:3dfe",
   "box": "weapon",
   "jp": "460㎜砲",
-  "en": "",
+  "en": "460mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:3e61",
   "box": "weapon",
   "jp": "300㎜ロケット弾",
-  "en": "",
+  "en": "300mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:3eaf",
   "box": "weapon",
   "jp": "120㎜ロケット弾",
-  "en": "",
+  "en": "120mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2027,9 +2027,9 @@
   "id": "DATA/SLG/WARM.DAT:3f4d",
   "box": "weapon",
   "jp": "227㎜ロケット弾",
-  "en": "",
+  "en": "227mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2046,63 +2046,63 @@
   "id": "DATA/SLG/WARM.DAT:3feb",
   "box": "weapon",
   "jp": "130㎜ロケット弾",
-  "en": "",
+  "en": "130mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:4039",
   "box": "weapon",
   "jp": "214㎜ロケット弾",
-  "en": "",
+  "en": "214mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:4087",
   "box": "weapon",
   "jp": "32㎝ロケット弾",
-  "en": "",
+  "en": "32cm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:40d4",
   "box": "weapon",
   "jp": "18㎝ロケット弾",
-  "en": "",
+  "en": "18cm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:4121",
   "box": "weapon",
   "jp": "12㎝ロケット弾",
-  "en": "",
+  "en": "12cm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:416e",
   "box": "weapon",
   "jp": "122㎜ロケット弾",
-  "en": "",
+  "en": "122mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:41bc",
   "box": "weapon",
   "jp": "220㎜ロケット弾",
-  "en": "",
+  "en": "220mm Rkt.",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,9 +2119,9 @@
   "id": "DATA/SLG/WARM.DAT:4268",
   "box": "weapon",
   "jp": "スティンガーFIM",
-  "en": "",
+  "en": "Stinger FIM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2158,9 +2158,9 @@
   "id": "DATA/SLG/WARM.DAT:4386",
   "box": "weapon",
   "jp": "ローラント",
-  "en": "",
+  "en": "Roland",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,9 +2177,9 @@
   "id": "DATA/SLG/WARM.DAT:4432",
   "box": "weapon",
   "jp": "40㎜機関砲",
-  "en": "",
+  "en": "40mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2226,18 +2226,18 @@
   "id": "DATA/SLG/WARM.DAT:45b0",
   "box": "weapon",
   "jp": "5.7㎝機関砲",
-  "en": "",
+  "en": "5.7cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:45fe",
   "box": "weapon",
   "jp": "3.7㎝機関砲",
-  "en": "",
+  "en": "3.7cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2254,18 +2254,18 @@
   "id": "DATA/SLG/WARM.DAT:469b",
   "box": "weapon",
   "jp": "2.5㎝機関砲",
-  "en": "",
+  "en": "2.5cm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:46e8",
   "box": "weapon",
   "jp": "37㎜機関砲",
-  "en": "",
+  "en": "37mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2302,9 +2302,9 @@
   "id": "DATA/SLG/WARM.DAT:482a",
   "box": "weapon",
   "jp": "レイピア",
-  "en": "",
+  "en": "Rapier",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,9 +2431,9 @@
   "id": "DATA/SLG/WARM.DAT:4c19",
   "box": "weapon",
   "jp": "シースパロー",
-  "en": "",
+  "en": "Sea Sparrow",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2450,18 +2450,18 @@
   "id": "DATA/SLG/WARM.DAT:4ca7",
   "box": "weapon",
   "jp": "シーダート",
-  "en": "",
+  "en": "Sea Dart",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:4cf3",
   "box": "weapon",
   "jp": "シーウルフ",
-  "en": "",
+  "en": "Sea Wolf",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2498,9 +2498,9 @@
   "id": "DATA/SLG/WARM.DAT:4e0f",
   "box": "weapon",
   "jp": "アスピーデ",
-  "en": "",
+  "en": "Aspide",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,9 +2527,9 @@
   "id": "DATA/SLG/WARM.DAT:4eec",
   "box": "weapon",
   "jp": "クロタル",
-  "en": "",
+  "en": "Crotale",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2546,9 +2546,9 @@
   "id": "DATA/SLG/WARM.DAT:4f79",
   "box": "weapon",
   "jp": "バラク",
-  "en": "",
+  "en": "Barak",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2605,18 +2605,18 @@
   "id": "DATA/SLG/WARM.DAT:5131",
   "box": "weapon",
   "jp": "ハープーンRGMⅡ",
-  "en": "",
+  "en": "Harpoon RGM II",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:517f",
   "box": "weapon",
   "jp": "ハープーンRGM",
-  "en": "",
+  "en": "Harpoon RGM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2663,36 +2663,36 @@
   "id": "DATA/SLG/WARM.DAT:52e3",
   "box": "weapon",
   "jp": "エグゾセMM40",
-  "en": "",
+  "en": "Exocet MM40",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:532e",
   "box": "weapon",
   "jp": "エグゾセMM38",
-  "en": "",
+  "en": "Exocet MM38",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:5379",
   "box": "weapon",
   "jp": "テセオMk.3",
-  "en": "",
+  "en": "Teseo Mk.3",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:53c3",
   "box": "weapon",
   "jp": "テセオMk.2",
-  "en": "",
+  "en": "Teseo Mk.2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,9 +2709,9 @@
   "id": "DATA/SLG/WARM.DAT:5456",
   "box": "weapon",
   "jp": "ガブリエル2",
-  "en": "",
+  "en": "Gabriel 2",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,18 +2768,18 @@
   "id": "DATA/SLG/WARM.DAT:5629",
   "box": "weapon",
   "jp": "VL-アスロック",
-  "en": "",
+  "en": "VL-ASROC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:5674",
   "box": "weapon",
   "jp": "アスロック",
-  "en": "",
+  "en": "ASROC",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2816,9 +2816,9 @@
   "id": "DATA/SLG/WARM.DAT:57a2",
   "box": "weapon",
   "jp": "スティングレイ",
-  "en": "",
+  "en": "Sting Ray",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,18 +2875,18 @@
   "id": "DATA/SLG/WARM.DAT:5960",
   "box": "weapon",
   "jp": "150㎜砲",
-  "en": "",
+  "en": "150mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:59a9",
   "box": "weapon",
   "jp": "127㎜砲",
-  "en": "",
+  "en": "127mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2913,9 +2913,9 @@
   "id": "DATA/SLG/WARM.DAT:5a87",
   "box": "weapon",
   "jp": "114㎜砲",
-  "en": "",
+  "en": "114mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2952,18 +2952,18 @@
   "id": "DATA/SLG/WARM.DAT:5bab",
   "box": "weapon",
   "jp": "57㎜砲",
-  "en": "",
+  "en": "57mm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:5bf3",
   "box": "weapon",
   "jp": "12.8㎝砲",
-  "en": "",
+  "en": "12.8cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2990,9 +2990,9 @@
   "id": "DATA/SLG/WARM.DAT:5cd1",
   "box": "weapon",
   "jp": "8.8㎝砲",
-  "en": "",
+  "en": "8.8cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3009,9 +3009,9 @@
   "id": "DATA/SLG/WARM.DAT:5d65",
   "box": "weapon",
   "jp": "7.6㎝砲",
-  "en": "",
+  "en": "7.6cm Gun",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,9 +3088,9 @@
   "id": "DATA/SLG/WARM.DAT:5fd4",
   "box": "weapon",
   "jp": "57㎜機関砲",
-  "en": "",
+  "en": "57mm Cannon",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3187,9 +3187,9 @@
   "id": "DATA/SLG/WARM.DAT:631f",
   "box": "weapon",
   "jp": "スピアフィッシュ",
-  "en": "",
+  "en": "Spearfish",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3296,9 +3296,9 @@
   "id": "DATA/SLG/WARM.DAT:6645",
   "box": "weapon",
   "jp": "ハープーンUGM",
-  "en": "",
+  "en": "Harpoon UGM",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3315,9 +3315,9 @@
   "id": "DATA/SLG/WARM.DAT:66d7",
   "box": "weapon",
   "jp": "エグゾセSM39",
-  "en": "",
+  "en": "Exocet SM39",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3364,18 +3364,18 @@
   "id": "DATA/SLG/WARM.DAT:68d7",
   "box": "weapon",
   "jp": "AGM-129",
-  "en": "",
+  "en": "AGM-129",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/WARM.DAT:6921",
   "box": "weapon",
   "jp": "AGM-86",
-  "en": "",
+  "en": "AGM-86",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3402,9 +3402,9 @@
   "id": "DATA/SLG/WARM.DAT:6a11",
   "box": "weapon",
   "jp": "トマホーク",
-  "en": "",
+  "en": "Tomahawk",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3421,9 +3421,9 @@
   "id": "DATA/SLG/WARM.DAT:6af7",
   "box": "weapon",
   "jp": "レーザー",
-  "en": "",
+  "en": "Laser",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

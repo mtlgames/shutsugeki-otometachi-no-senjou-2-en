@@ -2,6 +2,7 @@
 
   python -X utf8 tools/gfx.py GROUP ...     draw gfx/<GROUP>.tsv: gfx/out/<key>.png and, beside it, <key>.jp.png
   python -X utf8 tools/gfx.py all           every group; exit 1 on a label that doesn't fit or leaks out of its rect
+  python -X utf8 tools/gfx.py show KEY ...  gfx/out/<key>.jp.png only
   python -X utf8 tools/gfx.py keys          survey keys (gfx/sources.tsv) without a label yet
 
 gfx/<GROUP>.tsv, tab-separated, # starts a comment line:
@@ -12,13 +13,14 @@ gfx/<GROUP>.tsv, tab-separated, # starts a comment line:
          `from:x,y` (copy the clean area of the same size at x,y of the original), `art` (diffuse the surroundings
          into the lettering only: text over pictures), `keep` (clear nothing)
   style  a row of gfx/styles.tsv
-  align  l, c or r, with t, m or b: `lm`; optionally @x,y,w,h to place the text in another box than rect
+  align  l, c or r, with t, m or b: `lm`; `cm90` reads downwards, `cm-30` climbs at 30 degrees; optionally @x,y,w,h to place the text in another box than rect
   text   English, \\n for a line break
 Labels are squeezed horizontally down to the style's minimum width; past that the run fails: shorten or use a
 narrower style. Styles: name, font (file in fonts/), size, fill, stroke width, stroke colour, minimum xscale, tracking.
 """
-import io
+import math
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 from pathlib import Path
 
@@ -53,7 +55,7 @@ def colour(text):
 def styles():
     return {name: dict(font_name=font, size=int(size), fill=colour(fill), stroke=(int(sw), colour(sc)) if int(sw) else None,
                        least=float(least), tracking=float(track))
-            for name, font, size, fill, sw, sc, least, track in table(GFX / "styles.tsv", 8)}
+            for path in sorted(GFX.glob("*styles.tsv")) for name, font, size, fill, sw, sc, least, track in table(path, 8)}
 
 
 @cache
@@ -88,7 +90,8 @@ def encode(key, image):
     raw = original(key)
     data = image.tobytes()
     pitch = image.width * 4
-    out = gim.encode(raw, gim.parse(raw)[0], [data[i:i + pitch] for i in range(0, len(data), pitch)])
+    # the original palette, always: untouched pixels stay exact, and the game may share or swap palettes
+    out = gim.encode(raw, gim.parse(raw)[0], [data[i:i + pitch] for i in range(0, len(data), pitch)], repalette=False)
     if len(out) != len(raw):
         raise ValueError(f"{key}: size changed")
     return out
@@ -134,7 +137,7 @@ def label(im, box, style, align, text):
     if squeeze < least:
         raise ValueError(f"{text!r} needs a width of {wide * least:.0f}, the box has {box[2]}")
     top, bottom = font.getbbox("Hg", stroke_width=edge // 2)[1::2]
-    spacing = min(0, bottom - top + 2 - sum(font.getmetrics())) if "\n" in lines else 0
+    spacing = min(0, bottom - top - 1 - sum(font.getmetrics())) if "\n" in lines else 0
     typeset.text_image(im.width, im.height, lines, xscale=squeeze, align=align[0], valign=align[1], pad=0,
                        spacing=spacing, canvas=im, box=box, **st)
     return im, squeeze
@@ -155,12 +158,23 @@ def draw(group):
         try:
             images[key][1] = en = clear(en, jp, rect, bg)
             if text != "-":
-                images[key][1], squeeze = label(en, box, style, align, text)
+                x, y, w, h = box
+                angle = int(align[2:] or 0)
+                if angle == 90:
+                    en = en.transpose(Image.Transpose.ROTATE_90)
+                    en = label(en, (y, en.height - x - w, h, w), style, align, text)[0].transpose(Image.Transpose.ROTATE_270)
+                elif angle:
+                    tile = Image.new("RGBA", (round(w / math.cos(math.radians(angle))), h))
+                    tile = label(tile, (0, 0, *tile.size), style, align, text)[0].rotate(-angle, Image.Resampling.BICUBIC, True)
+                    en.alpha_composite(tile, (x + (w - tile.width) // 2, y + (h - tile.height) // 2))
+                else:
+                    en = label(en, box, style, align, text)[0]
+                images[key][1] = en
         except ValueError as err:
             bad.append(f"{group} {key} {rect}: {err}")
         rects[key] += [rect, box]
     for key, (jp, en) in images.items():
-        rest = ImageChops.difference(jp.convert("RGBa"), en.convert("RGBa"))
+        rest = ImageChops.difference(jp.convert("RGBa"), en.convert("RGBa")).point(lambda v: v if v > 8 else 0)   # rounding
         for x, y, w, h in rects[key]:
             rest.paste((0, 0, 0, 0), (x, y, x + w, y + h))
         if box := rest.getbbox(alpha_only=False):
@@ -169,20 +183,31 @@ def draw(group):
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("styles", "sources"))
+    return sorted(p.stem for p in GFX.glob("*.tsv") if not p.stem.endswith("styles") and p.stem != "sources")
+
+
+def finished(group):
+    """[(key, Japanese image, new texture bytes)] of one group, and what is wrong with it."""
+    images, bad = draw(group)
+    return [(key, jp, encode(key, en)) for key, (jp, en) in images.items()], bad
+
+
+def every(names):
+    """finished() of each group, side by side."""
+    with ProcessPoolExecutor(min(4, len(names))) as pool:
+        yield from zip(names, pool.map(finished, names))
 
 
 def replacements():
     """{disc path: bytes} of every file with a redrawn texture, for the build."""
     files = {}
-    for group in groups():
-        images, bad = draw(group)
+    for _, (images, bad) in every(groups()):
         if bad:
             raise ValueError("\n".join(bad))
-        for key, (_, en) in images.items():
+        for key, _, new in images:
             path, offset, size = sources()[key]
             data = files.setdefault(path, bytearray(_files()[path]))
-            data[offset:offset + size] = encode(key, en)
+            data[offset:offset + size] = new
     return {k: bytes(v) for k, v in files.items()}
 
 
@@ -194,13 +219,16 @@ def main(args):
         print("\n".join(k for k in sources() if k not in done))
         return 0
     OUT.mkdir(parents=True, exist_ok=True)
+    if args[0] == "show":
+        for key in args[1:]:
+            picture(original(key)).save(OUT / f"{key}.jp.png")
+        return 0
     failed = []
-    for group in groups() if args == ["all"] else args:
-        images, bad = draw(group)
+    for group, (images, bad) in every(groups() if args == ["all"] else args):
         failed += bad
-        for key, (jp, en) in images.items():
+        for key, jp, new in images:
             jp.save(OUT / f"{key}.jp.png")
-            picture(encode(key, en)).save(OUT / f"{key}.png")   # as the texture's palette stores it
+            picture(new).save(OUT / f"{key}.png")   # as the texture's palette stores it
         print(f"{group}: {len(images)} images" + "".join(f"\n  {b}" for b in bad))
     return 1 if failed else 0
 

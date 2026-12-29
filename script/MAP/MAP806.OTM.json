@@ -3,27 +3,27 @@
   "id": "MAP/MAP806.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵本拠地の制圧\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "",
+  "en": "Victory: Seize the enemy base\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP806.OTM:4033",
   "box": "scenario",
   "jp": "今回の任務は最近この近辺に出没する武装組織の制圧だ。\r\n作戦区域が比較的広いため、進軍するだけで時間がかかりそうだ。\r\n",
-  "en": "",
+  "en": "Subdue the armed group seen around here lately.\\nThe area is fairly wide. The march will take time.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP806.OTM:423d",
   "box": "map_title",
   "jp": "敵拠点制圧作戦",
-  "en": "",
+  "en": "Enemy Base Raid",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -3,27 +3,27 @@
   "id": "MAP/MAP523.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』ベネズエラ首都の占領\r\n\r\n『敗北条件』ブラジル軍司令部の撃破、ブリギッドが撃破される",
-  "en": "",
+  "en": "Victory: Capture the Venezuelan capital\\n\\nDefeat: The Brazilian HQ or Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP523.OTM:4033",
   "box": "scenario",
   "jp": "ＡＣＯから救援要請が入った。陸上戦とはいえ、\r\n地の利は敵にある。慎重に、かつ冷静に対処していこう",
-  "en": "",
+  "en": "The ACO calls for rescue. Even on land, the enemy\\nhas home ground. Let's stay careful and calm.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP523.OTM:423d",
   "box": "map_title",
   "jp": "予想外！？　ＡＣＯからの救援要請",
-  "en": "",
+  "en": "Surprise!? The ACO's SOS",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,9 +40,9 @@
   "id": "MAP/MAP523.OTM:43b9",
   "box": "army",
   "jp": "ベネズエラ",
-  "en": "",
+  "en": "Venezuela",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "id": "MAP/MAP523.OTM:4651",
   "box": "army",
   "jp": "コロンビア",
-  "en": "",
+  "en": "Colombia",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,9 +78,9 @@
   "id": "MAP/MAP523.OTM:48e9",
   "box": "army",
   "jp": "ブラジル",
-  "en": "",
+  "en": "Brazil",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,9 +117,9 @@
   "id": "MAP/MAP523.OTM:1ad26",
   "box": "map_marker",
   "jp": "救出目標",
-  "en": "",
+  "en": "To Rescue",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

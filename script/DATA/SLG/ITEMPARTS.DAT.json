@@ -48,7 +48,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:246",
   "box": "part_help",
   "jp": "通常移動+1 高速移動+1",
-  "en": "Normal Move +1 High-Speed Move +1",
+  "en": "Move +1 Fast Move +1",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -76,7 +76,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3a9",
   "box": "part_help",
   "jp": "通常移動+2 高速移動+2",
-  "en": "Normal Move +2 High-Speed Move +2",
+  "en": "Move +2 Fast Move +2",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -104,7 +104,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:50c",
   "box": "part_help",
   "jp": "通常移動+3 高速移動+3",
-  "en": "Normal Move +3 High-Speed Move +3",
+  "en": "Move +3 Fast Move +3",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -132,7 +132,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:66f",
   "box": "part_help",
   "jp": "高速移動+1",
-  "en": "High-Speed Move +1",
+  "en": "Fast Move +1",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -160,7 +160,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7d2",
   "box": "part_help",
   "jp": "高速移動+2",
-  "en": "High-Speed Move +2",
+  "en": "Fast Move +2",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -188,7 +188,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:935",
   "box": "part_help",
   "jp": "高速移動+3",
-  "en": "High-Speed Move +3",
+  "en": "Fast Move +3",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -282,9 +282,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:de0",
   "box": "part",
   "jp": "車両エンジン改良+2",
-  "en": "",
+  "en": "Improved Veh. Engine +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,9 +311,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f43",
   "box": "part",
   "jp": "車両エンジン改良+3",
-  "en": "",
+  "en": "Improved Veh. Engine +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,9 +340,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:10a6",
   "box": "part",
   "jp": "電子制御スロットル",
-  "en": "",
+  "en": "Electronic Throttle",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,45 +359,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1187",
   "box": "part_help",
   "jp": "通常移動+1 高速移動+1 燃料+15",
-  "en": "",
+  "en": "Move +1 Fast Move +1 Fuel +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1209",
   "box": "part",
   "jp": "軽量化装備+1",
-  "en": "",
+  "en": "Lightweight Gear +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:126a",
   "box": "compatible",
   "jp": "歩兵/工作部隊",
-  "en": "",
+  "en": "Infantry/Engineers",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12ea",
   "box": "part_help",
   "jp": "通常移動+1 高速移動+1 [避]装甲+3 非装甲+3",
-  "en": "",
+  "en": "Move +1 Fast Move +1 [Evade] Armor +3 Soft +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:136c",
   "box": "part",
   "jp": "軽量化装備+2",
-  "en": "",
+  "en": "Lightweight Gear +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,18 +414,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:144d",
   "box": "part_help",
   "jp": "通常移動+2 高速移動+2 [避]装甲+6 非装甲+6",
-  "en": "",
+  "en": "Move +2 Fast Move +2 [Evade] Armor +6 Soft +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14cf",
   "box": "part",
   "jp": "軽量化装備+3",
-  "en": "",
+  "en": "Lightweight Gear +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,27 +442,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:15b0",
   "box": "part_help",
   "jp": "通常移動+3 高速移動+3 [避]装甲+9 非装甲+9",
-  "en": "",
+  "en": "Move +3 Fast Move +3 [Evade] Armor +9 Soft +9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1632",
   "box": "part",
   "jp": "小型特殊重機+1",
-  "en": "",
+  "en": "Compact Machinery +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1693",
   "box": "compatible",
   "jp": "工作部隊",
-  "en": "",
+  "en": "Engineers",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,9 +479,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1795",
   "box": "part",
   "jp": "小型特殊重機+2",
-  "en": "",
+  "en": "Compact Machinery +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,18 +508,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:18f8",
   "box": "part",
   "jp": "新型スクリュー+1",
-  "en": "",
+  "en": "New Propeller +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1959",
   "box": "compatible",
   "jp": "全海上・海中兵器",
-  "en": "",
+  "en": "All Naval/Undersea units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,9 +536,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1a5b",
   "box": "part",
   "jp": "新型スクリュー+2",
-  "en": "",
+  "en": "New Propeller +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,9 +565,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1bbe",
   "box": "part",
   "jp": "機上レーダー強化型+1",
-  "en": "",
+  "en": "Enhanced Air Radar +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,18 +584,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1c9f",
   "box": "part_help",
   "jp": "[索]高空+1 低空+1 地上+1 海上+1",
-  "en": "",
+  "en": "[Recon] High +1 Low +1 Ground +1 Naval +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1d21",
   "box": "part",
   "jp": "機上レーダー強化型+2",
-  "en": "",
+  "en": "Enhanced Air Radar +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,45 +612,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:1e02",
   "box": "part_help",
   "jp": "[索]高空+2 低空+2 地上+2 海上+2",
-  "en": "",
+  "en": "[Recon] High +2 Low +2 Ground +2 Naval +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1e84",
   "box": "part",
   "jp": "新型集積回路 光ＬＳＩ+1",
-  "en": "",
+  "en": "New Optical LSI +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1ee5",
   "box": "compatible",
   "jp": "電子戦機",
-  "en": "",
+  "en": "EW Plane",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1f65",
   "box": "part_help",
   "jp": "[索]高空+1 低空+1 地上+1 海上+1 [命]高空+5 低空+5",
-  "en": "",
+  "en": "[Recon] H+1 L+1 G+1 N+1 [Hit] H+5 L+5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1fe7",
   "box": "part",
   "jp": "新型集積回路 光ＬＳＩ+2",
-  "en": "",
+  "en": "New Optical LSI +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,18 +667,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:20c8",
   "box": "part_help",
   "jp": "[索]高空+2 低空+2 地上+2 海上+2 [命]高空+10 低空+10",
-  "en": "",
+  "en": "[Recon] H+2 L+2 G+2 N+2 [Hit] H+10 L+10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:214a",
   "box": "part",
   "jp": "新型集積回路 光ＬＳＩ+3",
-  "en": "",
+  "en": "New Optical LSI +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,45 +695,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:222b",
   "box": "part_help",
   "jp": "[索]高空+3 低空+3 地上+3 海上+3 [命]高空+15 低空+15",
-  "en": "",
+  "en": "[Recon] H+3 L+3 G+3 N+3 [Hit] H+15 L+15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:22ad",
   "box": "part",
   "jp": "ヘリ用暗視装置改良+1",
-  "en": "",
+  "en": "Heli Night Vision +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:230e",
   "box": "compatible",
   "jp": "攻撃ヘリ/偵察ヘリ",
-  "en": "",
+  "en": "Attack Heli/Scout Heli",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:238e",
   "box": "part_help",
   "jp": "[索]低空+1 地上+1",
-  "en": "",
+  "en": "[Recon] Low +1 Ground +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2410",
   "box": "part",
   "jp": "ヘリ用暗視装置改良+2",
-  "en": "",
+  "en": "Heli Night Vision +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -750,45 +750,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:24f1",
   "box": "part_help",
   "jp": "[索]低空+2 地上+2",
-  "en": "",
+  "en": "[Recon] Low +2 Ground +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2573",
   "box": "part",
   "jp": "車載暗視装置の改良+1",
-  "en": "",
+  "en": "Vehicle Night Vision +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:25d4",
   "box": "compatible",
   "jp": "戦車/戦駆",
-  "en": "",
+  "en": "Tank/AT Vehicle",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2654",
   "box": "part_help",
   "jp": "[索]地上+1",
-  "en": "",
+  "en": "[Recon] Ground +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:26d6",
   "box": "part",
   "jp": "車載暗視装置の改良+2",
-  "en": "",
+  "en": "Vehicle Night Vision +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,45 +805,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:27b7",
   "box": "part_help",
   "jp": "[索]地上+2",
-  "en": "",
+  "en": "[Recon] Ground +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2839",
   "box": "part",
   "jp": "分光波動レーダー",
-  "en": "",
+  "en": "Spectral Wave Radar",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:289a",
   "box": "compatible",
   "jp": "レーダー車両",
-  "en": "",
+  "en": "Radar Vehicle",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:291a",
   "box": "part_help",
   "jp": "隠蔽ランク-3 [索]高空+3 低空+3 [特]ステルス無効化",
-  "en": "",
+  "en": "Conceal Rank-3 [Recon] H+3 L+3 [Special] Negates Stealth",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:299c",
   "box": "part",
   "jp": "ｆｓレーザー",
-  "en": "",
+  "en": "fs Laser",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,81 +860,81 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:2a7d",
   "box": "part_help",
   "jp": "[索]高空+2 低空+2 地上+2 海上+2 海中+2",
-  "en": "",
+  "en": "[Recon] High+2 Low+2 Ground+2 Naval+2 Undersea+2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2aff",
   "box": "part",
   "jp": "偵察員の増員",
-  "en": "",
+  "en": "Extra Scouts",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2b60",
   "box": "compatible",
   "jp": "偵察車",
-  "en": "",
+  "en": "Recon Car",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2be0",
   "box": "part_help",
   "jp": "[索]高空+3 低空+3 地上+3 海上+3 海中+3",
-  "en": "",
+  "en": "[Recon] High+3 Low+3 Ground+3 Naval+3 Undersea+3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2c62",
   "box": "part",
   "jp": "レーダー強化",
-  "en": "",
+  "en": "Radar Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2cc3",
   "box": "compatible",
   "jp": "全対空系の兵器",
-  "en": "",
+  "en": "All Anti-Air units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2d43",
   "box": "part_help",
   "jp": "[索]高空+1 低空+1 地上+1 海上+1 海中+1 [特] ステルス無効化",
-  "en": "",
+  "en": "[Recon] H+1 L+1 G+1 N+1 U+1 [Special] Negates Stealth",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2dc5",
   "box": "part",
   "jp": "超強力懐中電灯",
-  "en": "",
+  "en": "Super Flashlight",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2e26",
   "box": "compatible",
   "jp": "歩兵",
-  "en": "",
+  "en": "Infantry",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -951,36 +951,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:2f28",
   "box": "part",
   "jp": "新型レーダー",
-  "en": "",
+  "en": "New Radar",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:2f89",
   "box": "compatible",
   "jp": "全海上兵器",
-  "en": "",
+  "en": "All Naval units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3009",
   "box": "part_help",
   "jp": "[索]海上+1 海中+1 [特]ステルス・潜水無効化",
-  "en": "",
+  "en": "[Recon] N+1 U+1 [Special] Negates Stealth/Submersion",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:308b",
   "box": "part",
   "jp": "大型増槽",
-  "en": "",
+  "en": "Large Drop Tank",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -997,45 +997,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:316c",
   "box": "part_help",
   "jp": "通常移動-1 高速移動-1 燃料+30",
-  "en": "",
+  "en": "Move -1 Fast Move -1 Fuel +30",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:31ee",
   "box": "part",
   "jp": "燃料タンクの拡張",
-  "en": "",
+  "en": "Expanded Fuel Tank",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:324f",
   "box": "compatible",
   "jp": "給油機",
-  "en": "",
+  "en": "Tanker",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:32cf",
   "box": "part_help",
   "jp": "弾薬+5 燃料+30",
-  "en": "",
+  "en": "Ammo +5 Fuel +30",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3351",
   "box": "part",
   "jp": "コンフォーマルタンク",
-  "en": "",
+  "en": "Conformal Tank",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1052,18 +1052,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3432",
   "box": "part_help",
   "jp": "燃料+30",
-  "en": "",
+  "en": "Fuel +30",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:34b4",
   "box": "part",
   "jp": "ヘリ用増槽+1",
-  "en": "",
+  "en": "Heli Drop Tank +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1080,18 +1080,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3595",
   "box": "part_help",
   "jp": "燃料+10",
-  "en": "",
+  "en": "Fuel +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3617",
   "box": "part",
   "jp": "ヘリ用増槽+2",
-  "en": "",
+  "en": "Heli Drop Tank +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1108,18 +1108,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:36f8",
   "box": "part_help",
   "jp": "燃料+20",
-  "en": "",
+  "en": "Fuel +20",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:377a",
   "box": "part",
   "jp": "追加燃料タンク+1",
-  "en": "",
+  "en": "Extra Fuel Tank +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,9 +1146,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:38dd",
   "box": "part",
   "jp": "追加燃料タンク+2",
-  "en": "",
+  "en": "Extra Fuel Tank +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1175,9 +1175,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3a40",
   "box": "part",
   "jp": "携帯食料",
-  "en": "",
+  "en": "Field Rations",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,9 +1204,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3ba3",
   "box": "part",
   "jp": "燃料消費の効率化",
-  "en": "",
+  "en": "Fuel Efficiency Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1233,36 +1233,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3d06",
   "box": "part",
   "jp": "空戦支援システム+1",
-  "en": "",
+  "en": "Air Combat Support +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3d67",
   "box": "compatible",
   "jp": "戦闘機",
-  "en": "",
+  "en": "Fighter",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3de7",
   "box": "part_help",
   "jp": "火力+1 [命]高空+5 低空+5",
-  "en": "",
+  "en": "Firepower +1 [Hit] High +5 Low +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3e69",
   "box": "part",
   "jp": "空戦支援システム+2",
-  "en": "",
+  "en": "Air Combat Support +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,18 +1279,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:3f4a",
   "box": "part_help",
   "jp": "火力+2 [命]高空+10 低空+10",
-  "en": "",
+  "en": "Firepower +2 [Hit] High +10 Low +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:3fcc",
   "box": "part",
   "jp": "空戦支援システム+3",
-  "en": "",
+  "en": "Air Combat Support +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1307,45 +1307,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:40ad",
   "box": "part_help",
   "jp": "火力+3 [命]高空+15 低空+15",
-  "en": "",
+  "en": "Firepower +3 [Hit] High +15 Low +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:412f",
   "box": "part",
   "jp": "対地攻撃支援機構+1",
-  "en": "",
+  "en": "Ground Atk Support +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4190",
   "box": "compatible",
   "jp": "攻撃機/爆撃機",
-  "en": "",
+  "en": "Attacker/Bomber",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4210",
   "box": "part_help",
   "jp": "火力+1 [命]装甲+5 非装甲+5",
-  "en": "",
+  "en": "Firepower +1 [Hit] Armor +5 Soft +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4292",
   "box": "part",
   "jp": "対地攻撃支援機構+2",
-  "en": "",
+  "en": "Ground Atk Support +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1362,18 +1362,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4373",
   "box": "part_help",
   "jp": "火力+2 [命]装甲+10 非装甲+10",
-  "en": "",
+  "en": "Firepower +2 [Hit] Armor +10 Soft +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:43f5",
   "box": "part",
   "jp": "対地攻撃支援機構+3",
-  "en": "",
+  "en": "Ground Atk Support +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1390,45 +1390,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:44d6",
   "box": "part_help",
   "jp": "火力+3 [命]装甲+15 非装甲+15",
-  "en": "",
+  "en": "Firepower +3 [Hit] Armor +15 Soft +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4558",
   "box": "part",
   "jp": "改良型ATM+1",
-  "en": "",
+  "en": "Improved ATGM +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:45b9",
   "box": "compatible",
   "jp": "攻撃ヘリ",
-  "en": "",
+  "en": "Attack Heli",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4639",
   "box": "part_help",
   "jp": "火力+1",
-  "en": "",
+  "en": "Firepower +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:46bb",
   "box": "part",
   "jp": "改良型ATM+2",
-  "en": "",
+  "en": "Improved ATGM +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1445,18 +1445,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:479c",
   "box": "part_help",
   "jp": "火力+2",
-  "en": "",
+  "en": "Firepower +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:481e",
   "box": "part",
   "jp": "改良型ATM+3",
-  "en": "",
+  "en": "Improved ATGM +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1473,27 +1473,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:48ff",
   "box": "part_help",
   "jp": "火力+3 [命]装甲+10",
-  "en": "",
+  "en": "Firepower +3 [Hit] Armor +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4981",
   "box": "part",
   "jp": "機銃の増設+1",
-  "en": "",
+  "en": "Extra Machine Gun +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:49e2",
   "box": "compatible",
   "jp": "輸ヘリ/偵ヘリ/兵輸/歩車",
-  "en": "",
+  "en": "Transport Heli/Scout Heli/APC/IFV",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1510,9 +1510,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4ae4",
   "box": "part",
   "jp": "機銃の増設+2",
-  "en": "",
+  "en": "Extra Machine Gun +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1539,18 +1539,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4c47",
   "box": "part",
   "jp": "弾薬の改良+1",
-  "en": "",
+  "en": "Improved Ammo +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:4ca8",
   "box": "compatible",
   "jp": "自走",
-  "en": "",
+  "en": "SP Gun",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,9 +1567,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4daa",
   "box": "part",
   "jp": "弾薬の改良+2",
-  "en": "",
+  "en": "Improved Ammo +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1596,9 +1596,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4f0d",
   "box": "part",
   "jp": "弾薬の改良+3",
-  "en": "",
+  "en": "Improved Ammo +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,27 +1615,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:4fee",
   "box": "part_help",
   "jp": "火力+3",
-  "en": "",
+  "en": "Firepower +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5070",
   "box": "part",
   "jp": "新型弾頭+1",
-  "en": "",
+  "en": "New Warhead +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:50d1",
   "box": "compatible",
   "jp": "輸艦・補艦・ホバー以外の海上・海中兵器",
-  "en": "",
+  "en": "Naval/Undersea, not Trans/Tender/Hover",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1652,9 +1652,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:51d3",
   "box": "part",
   "jp": "新型弾頭+2",
-  "en": "",
+  "en": "New Warhead +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1681,36 +1681,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5336",
   "box": "part",
   "jp": "ティガーシベン",
-  "en": "",
+  "en": "Tiger Sieben",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5397",
   "box": "compatible",
   "jp": "歩兵・工作部隊以外の全兵器",
-  "en": "",
+  "en": "All units (not Infantry/Engineers)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5417",
   "box": "part_help",
   "jp": "耐久度+5 火力+3",
-  "en": "",
+  "en": "Durability +5 Firepower +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5499",
   "box": "part",
   "jp": "空力特性の向上+1",
-  "en": "",
+  "en": "Aerodynamics Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1727,18 +1727,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:557a",
   "box": "part_help",
   "jp": "[避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
-  "en": "",
+  "en": "[Evade] High+3 Low+3 Armor+3 Soft+3 Naval+3 Undersea+3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:55fc",
   "box": "part",
   "jp": "空力特性の向上+2",
-  "en": "",
+  "en": "Aerodynamics Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1755,18 +1755,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:56dd",
   "box": "part_help",
   "jp": "[避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
-  "en": "",
+  "en": "[Evade] High+6 Low+6 Armor+6 Soft+6 Naval+6 Undersea+6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:575f",
   "box": "part",
   "jp": "空力特性の向上+3",
-  "en": "",
+  "en": "Aerodynamics Boost +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,18 +1783,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5840",
   "box": "part_help",
   "jp": "[避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
-  "en": "",
+  "en": "[Evade] High+9 Low+9 Armor+9 Soft+9 Naval+9 Undersea+9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:58c2",
   "box": "part",
   "jp": "新型対艦防御ECM+1",
-  "en": "",
+  "en": "New Anti-Ship ECM +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1811,18 +1811,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:59a3",
   "box": "part_help",
   "jp": "[避]海上+6",
-  "en": "",
+  "en": "[Evade] Naval +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5a25",
   "box": "part",
   "jp": "新型対艦防御ECM+2",
-  "en": "",
+  "en": "New Anti-Ship ECM +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1839,18 +1839,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5b06",
   "box": "part_help",
   "jp": "[避]海上+9",
-  "en": "",
+  "en": "[Evade] Naval +9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5b88",
   "box": "part",
   "jp": "対地用ECMの強化+1",
-  "en": "",
+  "en": "Ground ECM Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,18 +1867,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5c69",
   "box": "part_help",
   "jp": "[避]装甲+3 非装甲+3 海上+3",
-  "en": "",
+  "en": "[Evade] Armor +3 Soft +3 Naval +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5ceb",
   "box": "part",
   "jp": "対地用ECMの強化+2",
-  "en": "",
+  "en": "Ground ECM Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1895,18 +1895,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5dcc",
   "box": "part_help",
   "jp": "[避]装甲+6 非装甲+6 海上+6",
-  "en": "",
+  "en": "[Evade] Armor +6 Soft +6 Naval +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5e4e",
   "box": "part",
   "jp": "対地用ECMの強化+3",
-  "en": "",
+  "en": "Ground ECM Boost +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1923,72 +1923,72 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:5f2f",
   "box": "part_help",
   "jp": "[避]装甲+9 非装甲+9 海上+9",
-  "en": "",
+  "en": "[Evade] Armor +9 Soft +9 Naval +9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:5fb1",
   "box": "part",
   "jp": "自動回避システム",
-  "en": "",
+  "en": "Auto-Evade System",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6012",
   "box": "compatible",
   "jp": "戦闘機/攻撃機/爆撃機/攻撃ヘリ",
-  "en": "",
+  "en": "Fighter/Attacker/Bomber/Attack Heli",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6092",
   "box": "part_help",
   "jp": "[特]自ターン時全回避率99%",
-  "en": "",
+  "en": "[Special] All evade rates 99% on your own turn",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6114",
   "box": "part",
   "jp": "新型対空用ECM+1",
-  "en": "",
+  "en": "New Anti-Air ECM +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6175",
   "box": "compatible",
   "jp": "全高空・低空兵器",
-  "en": "",
+  "en": "All High/Low Altitude units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:61f5",
   "box": "part_help",
   "jp": "[避]高空+3 低空+3",
-  "en": "",
+  "en": "[Evade] High +3 Low +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6277",
   "box": "part",
   "jp": "新型対空用ECM+2",
-  "en": "",
+  "en": "New Anti-Air ECM +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2005,18 +2005,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6358",
   "box": "part_help",
   "jp": "[避]高空+6 低空+6",
-  "en": "",
+  "en": "[Evade] High +6 Low +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:63da",
   "box": "part",
   "jp": "新型対空用ECM+3",
-  "en": "",
+  "en": "New Anti-Air ECM +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2033,18 +2033,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:64bb",
   "box": "part_help",
   "jp": "[避]高空+9 低空+9",
-  "en": "",
+  "en": "[Evade] High +9 Low +9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:653d",
   "box": "part",
   "jp": "ヘリ用新型内臓ECM",
-  "en": "",
+  "en": "New Internal Heli ECM",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,18 +2071,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:66a0",
   "box": "part",
   "jp": "下部装甲版の増設+1",
-  "en": "",
+  "en": "Extra Belly Armor +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6701",
   "box": "compatible",
   "jp": "輸送機/給油機/全低空兵器",
-  "en": "",
+  "en": "Transport Plane/Tanker/All Low Altitude",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2099,9 +2099,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6803",
   "box": "part",
   "jp": "下部装甲版の増設+2",
-  "en": "",
+  "en": "Extra Belly Armor +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2128,9 +2128,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6966",
   "box": "part",
   "jp": "下部装甲版の増設+3",
-  "en": "",
+  "en": "Extra Belly Armor +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2157,18 +2157,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6ac9",
   "box": "part",
   "jp": "反応装甲+1",
-  "en": "",
+  "en": "Reactive Armor +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6b2a",
   "box": "compatible",
   "jp": "歩兵以外の地上兵器",
-  "en": "",
+  "en": "Ground units (not Infantry)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2185,9 +2185,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6c2c",
   "box": "part",
   "jp": "反応装甲+2",
-  "en": "",
+  "en": "Reactive Armor +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2214,9 +2214,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6d8f",
   "box": "part",
   "jp": "反応装甲+3",
-  "en": "",
+  "en": "Reactive Armor +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2243,36 +2243,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:6ef2",
   "box": "part",
   "jp": "車体の装甲化+1",
-  "en": "",
+  "en": "Armored Body +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6f53",
   "box": "compatible",
   "jp": "補給車",
-  "en": "",
+  "en": "Supply Truck",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:6fd3",
   "box": "part_help",
   "jp": "装甲硬化 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
-  "en": "",
+  "en": "Armor Hardening [Evade] H+3 L+3 A+3 S+3 N+3 U+3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:7055",
   "box": "part",
   "jp": "車体の装甲化+2",
-  "en": "",
+  "en": "Armored Body +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2289,18 +2289,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7136",
   "box": "part_help",
   "jp": "装甲硬化 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
-  "en": "",
+  "en": "Armor Hardening [Evade] H+6 L+6 A+6 S+6 N+6 U+6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:71b8",
   "box": "part",
   "jp": "車体の装甲化+3",
-  "en": "",
+  "en": "Armored Body +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2317,18 +2317,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7299",
   "box": "part_help",
   "jp": "装甲硬化 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
-  "en": "",
+  "en": "Armor Hardening [Evade] H+9 L+9 A+9 S+9 N+9 U+9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:731b",
   "box": "part",
   "jp": "限定ステルス機能",
-  "en": "",
+  "en": "Limited Stealth",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2355,9 +2355,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:747e",
   "box": "part",
   "jp": "新型ECM+1",
-  "en": "",
+  "en": "New ECM +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2384,9 +2384,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:75e1",
   "box": "part",
   "jp": "新型ECM+2",
-  "en": "",
+  "en": "New ECM +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2413,9 +2413,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7744",
   "box": "part",
   "jp": "強化型ECM",
-  "en": "",
+  "en": "Enhanced ECM",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2442,18 +2442,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:78a7",
   "box": "part",
   "jp": "対空ECMの向上+1",
-  "en": "",
+  "en": "Anti-Air ECM Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:7908",
   "box": "compatible",
   "jp": "輸艦/補給艦",
-  "en": "",
+  "en": "Transport Ship/Tender",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2470,9 +2470,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7a0a",
   "box": "part",
   "jp": "対空ECMの向上+2",
-  "en": "",
+  "en": "Anti-Air ECM Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2499,9 +2499,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7b6d",
   "box": "part",
   "jp": "対空ECMの向上+3",
-  "en": "",
+  "en": "Anti-Air ECM Boost +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2528,18 +2528,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7cd0",
   "box": "part",
   "jp": "新型デコイ+1",
-  "en": "",
+  "en": "New Decoy +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:7d31",
   "box": "compatible",
   "jp": "潜水",
-  "en": "",
+  "en": "Submarine",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,9 +2556,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7e33",
   "box": "part",
   "jp": "新型デコイ+2",
-  "en": "",
+  "en": "New Decoy +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2585,9 +2585,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:7f96",
   "box": "part",
   "jp": "新型爆弾+1",
-  "en": "",
+  "en": "New Bomb +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2604,18 +2604,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8077",
   "box": "part_help",
   "jp": "[命]装甲+5 非装甲+5 海上+5",
-  "en": "",
+  "en": "[Hit] Armor +5 Soft +5 Naval +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:80f9",
   "box": "part",
   "jp": "新型爆弾+2",
-  "en": "",
+  "en": "New Bomb +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2632,18 +2632,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:81da",
   "box": "part_help",
   "jp": "[命]装甲+10 非装甲+10 海上+10",
-  "en": "",
+  "en": "[Hit] Armor +10 Soft +10 Naval +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:825c",
   "box": "part",
   "jp": "新型爆弾+3",
-  "en": "",
+  "en": "New Bomb +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2660,18 +2660,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:833d",
   "box": "part_help",
   "jp": "[命]装甲+15 非装甲+15 海上+15",
-  "en": "",
+  "en": "[Hit] Armor +15 Soft +15 Naval +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:83bf",
   "box": "part",
   "jp": "対空機関砲の増設+1",
-  "en": "",
+  "en": "Extra AA Cannon +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2688,18 +2688,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:84a0",
   "box": "part_help",
   "jp": "[避]低空+3 [命]低空+5",
-  "en": "",
+  "en": "[Evade] Low +3 [Hit] Low +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8522",
   "box": "part",
   "jp": "対空機関砲の増設+2",
-  "en": "",
+  "en": "Extra AA Cannon +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2716,18 +2716,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8603",
   "box": "part_help",
   "jp": "[避]低空+6 [命]低空+10",
-  "en": "",
+  "en": "[Evade] Low +6 [Hit] Low +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8685",
   "box": "part",
   "jp": "対空機関砲の増設+3",
-  "en": "",
+  "en": "Extra AA Cannon +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2744,18 +2744,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8766",
   "box": "part_help",
   "jp": "[避]低空+9 [命]低空+15",
-  "en": "",
+  "en": "[Evade] Low +9 [Hit] Low +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:87e8",
   "box": "part",
   "jp": "オート照準装置+1",
-  "en": "",
+  "en": "Auto-Targeting +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2772,18 +2772,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:88c9",
   "box": "part_help",
   "jp": "[命]高空+5 低空+5 装甲+5 非装甲+5 海上+5",
-  "en": "",
+  "en": "[Hit] High +5 Low +5 Armor +5 Soft +5 Naval +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:894b",
   "box": "part",
   "jp": "オート照準装置+2",
-  "en": "",
+  "en": "Auto-Targeting +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2800,18 +2800,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8a2c",
   "box": "part_help",
   "jp": "[命]高空+10 低空+10 装甲+10 非装甲+10 海上+10",
-  "en": "",
+  "en": "[Hit] High +10 Low +10 Armor +10 Soft +10 Naval +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8aae",
   "box": "part",
   "jp": "オート照準装置+3",
-  "en": "",
+  "en": "Auto-Targeting +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2828,18 +2828,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8b8f",
   "box": "part_help",
   "jp": "[命]高空+15 低空+15 装甲+15 非装甲+15 海上+15",
-  "en": "",
+  "en": "[Hit] High +15 Low +15 Armor +15 Soft +15 Naval +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8c11",
   "box": "part",
   "jp": "対空システムの向上+1",
-  "en": "",
+  "en": "AA System Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2856,18 +2856,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8cf2",
   "box": "part_help",
   "jp": "[避]高空+3 低空+3 [命]高空+5 低空+5",
-  "en": "",
+  "en": "[Evade] High +3 Low +3 [Hit] High +5 Low +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8d74",
   "box": "part",
   "jp": "対空システムの向上+2",
-  "en": "",
+  "en": "AA System Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2884,45 +2884,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:8e55",
   "box": "part_help",
   "jp": "[避]高空+6 低空+6 [命]高空+10 低空+10",
-  "en": "",
+  "en": "[Evade] High +6 Low +6 [Hit] High +10 Low +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8ed7",
   "box": "part",
   "jp": "新型ウェポンラック",
-  "en": "",
+  "en": "New Weapon Rack",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8f38",
   "box": "compatible",
   "jp": "戦闘機/攻撃機/VTOL/爆撃機",
-  "en": "",
+  "en": "Fighter/Attacker/VTOL/Bomber",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:8fb8",
   "box": "part_help",
   "jp": "弾薬+2",
-  "en": "",
+  "en": "Ammo +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:903a",
   "box": "part",
   "jp": "小型ATM+1",
-  "en": "",
+  "en": "Compact ATGM +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2949,9 +2949,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:919d",
   "box": "part",
   "jp": "小型ATM+2",
-  "en": "",
+  "en": "Compact ATGM +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2968,27 +2968,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:927e",
   "box": "part_help",
   "jp": "弾薬+3",
-  "en": "",
+  "en": "Ammo +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9300",
   "box": "part",
   "jp": "弾薬スペースの拡張",
-  "en": "",
+  "en": "Expanded Ammo Space",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9361",
   "box": "compatible",
   "jp": "戦車/戦駆/自走",
-  "en": "",
+  "en": "Tank/AT Vehicle/SP Gun",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3005,9 +3005,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9463",
   "box": "part",
   "jp": "荷台の大型化+1",
-  "en": "",
+  "en": "Larger Cargo Bed +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,9 +3034,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:95c6",
   "box": "part",
   "jp": "荷台の大型化+2",
-  "en": "",
+  "en": "Larger Cargo Bed +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3063,9 +3063,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9729",
   "box": "part",
   "jp": "荷台の大型化+3",
-  "en": "",
+  "en": "Larger Cargo Bed +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3082,18 +3082,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:980a",
   "box": "part_help",
   "jp": "弾薬+4",
-  "en": "",
+  "en": "Ammo +4",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:988c",
   "box": "part",
   "jp": "布製弾帯",
-  "en": "",
+  "en": "Cloth Ammo Belt",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3120,9 +3120,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:99ef",
   "box": "part",
   "jp": "装甲の強化+1",
-  "en": "",
+  "en": "Armor Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3139,18 +3139,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9ad0",
   "box": "part_help",
   "jp": "耐久度+2",
-  "en": "",
+  "en": "Durability +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9b52",
   "box": "part",
   "jp": "装甲の強化+2",
-  "en": "",
+  "en": "Armor Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3167,18 +3167,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9c33",
   "box": "part_help",
   "jp": "耐久度+5 [避]装甲+3 非装甲+3",
-  "en": "",
+  "en": "Durability +5 [Evade] Armor +3 Soft +3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9cb5",
   "box": "part",
   "jp": "装甲の強化+3",
-  "en": "",
+  "en": "Armor Boost +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3195,18 +3195,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9d96",
   "box": "part_help",
   "jp": "耐久度+10 [避]装甲+6 非装甲+6",
-  "en": "",
+  "en": "Durability +10 [Evade] Armor +6 Soft +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:9e18",
   "box": "part",
   "jp": "追加装甲+1",
-  "en": "",
+  "en": "Add-On Armor +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3233,9 +3233,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:9f7b",
   "box": "part",
   "jp": "追加装甲+2",
-  "en": "",
+  "en": "Add-On Armor +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3252,18 +3252,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a05c",
   "box": "part_help",
   "jp": "耐久度+5 [避]装甲-3 非装甲-3 海上-3",
-  "en": "",
+  "en": "Durability +5 [Evade] Armor -3 Soft -3 Naval -3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a0de",
   "box": "part",
   "jp": "追加装甲+3",
-  "en": "",
+  "en": "Add-On Armor +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3280,18 +3280,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a1bf",
   "box": "part_help",
   "jp": "耐久度+10 [避]装甲-6 非装甲-6 海上-6",
-  "en": "",
+  "en": "Durability +10 [Evade] Armor -6 Soft -6 Naval -6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a241",
   "box": "part",
   "jp": "新繊維素材スーツ+1",
-  "en": "",
+  "en": "New Fiber Suit +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3318,9 +3318,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a3a4",
   "box": "part",
   "jp": "新繊維素材スーツ+2",
-  "en": "",
+  "en": "New Fiber Suit +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3337,18 +3337,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a485",
   "box": "part_help",
   "jp": "耐久度+4",
-  "en": "",
+  "en": "Durability +4",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a507",
   "box": "part",
   "jp": "新繊維素材スーツ+3",
-  "en": "",
+  "en": "New Fiber Suit +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3365,18 +3365,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a5e8",
   "box": "part_help",
   "jp": "耐久度+6",
-  "en": "",
+  "en": "Durability +6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a66a",
   "box": "part",
   "jp": "ダメコンの強化+1",
-  "en": "",
+  "en": "Damage Control +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3393,18 +3393,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a74b",
   "box": "part_help",
   "jp": "耐久度+2 [避]高空+3 低空+3 装甲+3 非装甲+3 海上+3 海中+3",
-  "en": "",
+  "en": "Durability+2 [Evade] H+3 L+3 A+3 S+3 N+3 U+3",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a7cd",
   "box": "part",
   "jp": "ダメコンの強化+2",
-  "en": "",
+  "en": "Damage Control +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3421,18 +3421,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:a8ae",
   "box": "part_help",
   "jp": "耐久度+5 [避]高空+6 低空+6 装甲+6 非装甲+6 海上+6 海中+6",
-  "en": "",
+  "en": "Durability+5 [Evade] H+6 L+6 A+6 S+6 N+6 U+6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:a930",
   "box": "part",
   "jp": "ダメコンの強化+3",
-  "en": "",
+  "en": "Damage Control +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3449,18 +3449,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:aa11",
   "box": "part_help",
   "jp": "耐久度+10 [避]高空+9 低空+9 装甲+9 非装甲+9 海上+9 海中+9",
-  "en": "",
+  "en": "Durability+10 [Evade] H+9 L+9 A+9 S+9 N+9 U+9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:aa93",
   "box": "part",
   "jp": "パーツのモジュール化",
-  "en": "",
+  "en": "Modular Parts",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3477,18 +3477,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:ab74",
   "box": "part_help",
   "jp": "[特]補充される機数が増加する",
-  "en": "",
+  "en": "[Special] Reinforces more units at a time",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:abf6",
   "box": "part",
   "jp": "整備性の向上",
-  "en": "",
+  "en": "Easier Maintenance",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3515,9 +3515,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:ad59",
   "box": "part",
   "jp": "整備の簡略化",
-  "en": "",
+  "en": "Simple Maintenance",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3544,9 +3544,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:aebc",
   "box": "part",
   "jp": "フェイルセイフの強化",
-  "en": "",
+  "en": "Fail-Safe Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3563,18 +3563,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:af9d",
   "box": "part_help",
   "jp": "[特]ダメージを受けている場合、ターンの頭に補充される",
-  "en": "",
+  "en": "[Special] Reinforces at the start of the turn if damaged",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b01f",
   "box": "part",
   "jp": "整備システムの向上",
-  "en": "",
+  "en": "Maintenance Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3601,9 +3601,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b182",
   "box": "part",
   "jp": "土建機材の搭載",
-  "en": "",
+  "en": "Construction Gear",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3620,18 +3620,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b263",
   "box": "part_help",
   "jp": "工作能力の追加",
-  "en": "",
+  "en": "Adds engineering ability",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b2e5",
   "box": "part",
   "jp": "ベテラン整備兵",
-  "en": "",
+  "en": "Veteran Mechanic",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3648,18 +3648,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b3c6",
   "box": "part_help",
   "jp": "[特]補充されると全機補充される",
-  "en": "",
+  "en": "[Special] Reinforcing restores every unit at once",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b448",
   "box": "part",
   "jp": "特殊塗料",
-  "en": "",
+  "en": "Special Paint",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3676,45 +3676,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b529",
   "box": "part_help",
   "jp": "ステルスランク+4",
-  "en": "",
+  "en": "Stealth Rank +4",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b5ab",
   "box": "part",
   "jp": "可変ノズル+1",
-  "en": "",
+  "en": "Vectoring Nozzle +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b60c",
   "box": "compatible",
   "jp": "戦闘機/攻撃機/爆撃機",
-  "en": "",
+  "en": "Fighter/Attacker/Bomber",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b68c",
   "box": "part_help",
   "jp": "[特]VTOL性能の追加",
-  "en": "",
+  "en": "[Special] Adds VTOL capability",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b70e",
   "box": "part",
   "jp": "可変ノズル+2",
-  "en": "",
+  "en": "Vectoring Nozzle +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3731,27 +3731,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b7ef",
   "box": "part_help",
   "jp": "通常移動+1 高速移動+1 [特]VTOL性能の追加",
-  "en": "",
+  "en": "Move +1 Fast Move +1 [Special] Adds VTOL capability",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b871",
   "box": "part",
   "jp": "着陸装置の強化",
-  "en": "",
+  "en": "Landing Gear Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:b8d2",
   "box": "compatible",
   "jp": "早警戒/偵機/対潜機",
-  "en": "",
+  "en": "AEW Plane/Recon Jet/ASW Plane",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3768,9 +3768,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b9d4",
   "box": "part",
   "jp": "光学迷彩服",
-  "en": "",
+  "en": "Optical Camo Suit",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3787,18 +3787,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:bab5",
   "box": "part_help",
   "jp": "ステルスランク+9",
-  "en": "",
+  "en": "Stealth Rank +9",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bb37",
   "box": "part",
   "jp": "地雷除去セット",
-  "en": "",
+  "en": "Mine Clearing Kit",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3815,45 +3815,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:bc18",
   "box": "part_help",
   "jp": "地雷除去+1",
-  "en": "",
+  "en": "Mine Clearing +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bc9a",
   "box": "part",
   "jp": "兵員室の追加",
-  "en": "",
+  "en": "Troop Compartment",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bcfb",
   "box": "compatible",
   "jp": "攻撃ヘリ/戦車",
-  "en": "",
+  "en": "Attack Heli/Tank",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bd7b",
   "box": "part_help",
   "jp": "[特]占領能力を持たせる [避]装甲-6 非装甲-6",
-  "en": "",
+  "en": "[Special] Adds ability to capture [Evade] A-6 S-6",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bdfd",
   "box": "part",
   "jp": "歩兵の心得",
-  "en": "",
+  "en": "Infantry Know-How",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3870,18 +3870,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:bede",
   "box": "part_help",
   "jp": "[特]工作部隊に占領能力を持たせる",
-  "en": "",
+  "en": "[Special] Lets Engineers capture",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:bf60",
   "box": "part",
   "jp": "長距離誘導射撃装置",
-  "en": "",
+  "en": "Long-Range Guided Fire",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3898,18 +3898,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c041",
   "box": "part_help",
   "jp": "射程+1",
-  "en": "",
+  "en": "Range +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c0c3",
   "box": "part",
   "jp": "長砲身化+1",
-  "en": "",
+  "en": "Long Barrel +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3936,9 +3936,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c226",
   "box": "part",
   "jp": "長砲身化+2",
-  "en": "",
+  "en": "Long Barrel +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3955,27 +3955,27 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c307",
   "box": "part_help",
   "jp": "射程+2",
-  "en": "",
+  "en": "Range +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c389",
   "box": "part",
   "jp": "追尾システムの改良+1",
-  "en": "",
+  "en": "Improved Tracking +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c3ea",
   "box": "compatible",
   "jp": "対空",
-  "en": "",
+  "en": "Anti-Air",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3992,63 +3992,63 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c4ec",
   "box": "part",
   "jp": "早期探知システム",
-  "en": "",
+  "en": "Early Detection System",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c54d",
   "box": "compatible",
   "jp": "歩兵以外の兵器",
-  "en": "",
+  "en": "All units (not Infantry)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c5cd",
   "box": "part_help",
   "jp": "[索]高空+3 低空+3 地上+3 海上+1 海中+1 [迎]高空+1 低空+1",
-  "en": "",
+  "en": "[Recon] H+3 L+3 G+3 N+1 U+1 [Intercept] H+1 L+1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c64f",
   "box": "part",
   "jp": "小型警戒システム",
-  "en": "",
+  "en": "Compact Alert System",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c6b0",
   "box": "compatible",
   "jp": "海上・海中兵器以外",
-  "en": "",
+  "en": "All units (not Naval/Undersea)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c730",
   "box": "part_help",
   "jp": "[特]不意打ちを受けなくなる",
-  "en": "",
+  "en": "[Special] Immune to surprise attacks",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c7b2",
   "box": "part",
   "jp": "携帯型警戒システム",
-  "en": "",
+  "en": "Portable Alert System",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4075,63 +4075,63 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:c915",
   "box": "part",
   "jp": "高精度照準装置",
-  "en": "",
+  "en": "Precision Sight",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c976",
   "box": "compatible",
   "jp": "全兵器",
-  "en": "",
+  "en": "All units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:c9f6",
   "box": "part_help",
   "jp": "[特]クリティカル率上昇",
-  "en": "",
+  "en": "[Special] Raises critical rate",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ca78",
   "box": "part",
   "jp": "生産効率の向上+1",
-  "en": "",
+  "en": "Production Boost +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cad9",
   "box": "compatible",
   "jp": "全兵器（歩兵、工作部隊を除く）",
-  "en": "",
+  "en": "All units (not Infantry/Engineers)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cb59",
   "box": "part_help",
   "jp": "[特]編制費を抑えることが出来る",
-  "en": "",
+  "en": "[Special] Lowers formation costs",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cbdb",
   "box": "part",
   "jp": "生産効率の向上+2",
-  "en": "",
+  "en": "Production Boost +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4158,36 +4158,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:cd3e",
   "box": "part",
   "jp": "金塊（小）",
-  "en": "",
+  "en": "Gold Bar (S)",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cd9f",
   "box": "compatible",
   "jp": "装備不可",
-  "en": "",
+  "en": "Can't be equipped",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ce1f",
   "box": "part_help",
   "jp": "売れる",
-  "en": "",
+  "en": "Can be sold",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:cea1",
   "box": "part",
   "jp": "金塊（中）",
-  "en": "",
+  "en": "Gold Bar (M)",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4204,18 +4204,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:cf82",
   "box": "part_help",
   "jp": "そこそこの額で売れる",
-  "en": "",
+  "en": "Sells for a decent price",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:d004",
   "box": "part",
   "jp": "金塊（大）",
-  "en": "",
+  "en": "Gold Bar (L)",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4232,18 +4232,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d0e5",
   "box": "part_help",
   "jp": "かなりの額で売れる",
-  "en": "",
+  "en": "Sells for a very high price",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:d167",
   "box": "part",
   "jp": "ヘリ用高出力エンジン",
-  "en": "",
+  "en": "High-Power Heli Engine",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4270,9 +4270,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d2ca",
   "box": "part",
   "jp": "新型スクリュー+3",
-  "en": "",
+  "en": "New Propeller +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4299,9 +4299,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d42d",
   "box": "part",
   "jp": "レーダー情報解析装置",
-  "en": "",
+  "en": "Radar Data Analyzer",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4328,9 +4328,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d590",
   "box": "part",
   "jp": "偵察ポッド",
-  "en": "",
+  "en": "Recon Pod",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4357,9 +4357,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d6f3",
   "box": "part",
   "jp": "艦載レーダー強化型",
-  "en": "",
+  "en": "Enhanced Ship Radar",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4376,18 +4376,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d7d4",
   "box": "part_help",
   "jp": "[索]海上+2 海中+2",
-  "en": "",
+  "en": "[Recon] Naval +2 Undersea +2",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:d856",
   "box": "part",
   "jp": "新型航空FCS+1",
-  "en": "",
+  "en": "New Aerial FCS +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4414,9 +4414,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:d9b9",
   "box": "part",
   "jp": "新型航空FCS+2",
-  "en": "",
+  "en": "New Aerial FCS +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4473,9 +4473,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:dc7f",
   "box": "part",
   "jp": "新型爆撃システム+1",
-  "en": "",
+  "en": "New Bombing System +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4492,18 +4492,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:dd60",
   "box": "part_help",
   "jp": "[避]装甲+3 非装甲+3 海上+3 [命]装甲+5 非装甲+5 海上+5",
-  "en": "",
+  "en": "[Evade] A+3 S+3 N+3 [Hit] A+5 S+5 N+5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:dde2",
   "box": "part",
   "jp": "新型爆撃システム+2",
-  "en": "",
+  "en": "New Bombing System +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4520,18 +4520,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:dec3",
   "box": "part_help",
   "jp": "[避]装甲+6 非装甲+6 海上+6 [命]装甲+10 非装甲+10 海上+10",
-  "en": "",
+  "en": "[Evade] A+6 S+6 N+6 [Hit] A+10 S+10 N+10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:df45",
   "box": "part",
   "jp": "新型爆撃システム+3",
-  "en": "",
+  "en": "New Bombing System +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4548,18 +4548,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e026",
   "box": "part_help",
   "jp": "[避]装甲+9 非装甲+9 海上+9 [命]装甲+15 非装甲+15 海上+15",
-  "en": "",
+  "en": "[Evade] A+9 S+9 N+9 [Hit] A+15 S+15 N+15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e0a8",
   "box": "part",
   "jp": "機銃の増設+3",
-  "en": "",
+  "en": "Extra Machine Gun +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4586,18 +4586,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e20b",
   "box": "part",
   "jp": "主砲口径の拡大",
-  "en": "",
+  "en": "Larger Main Gun",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e26c",
   "box": "compatible",
   "jp": "戦車/戦駆/偵察",
-  "en": "",
+  "en": "Tank/AT Vehicle/Recon Car",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4614,9 +4614,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e36e",
   "box": "part",
   "jp": "新型ECMポッド中",
-  "en": "",
+  "en": "New ECM Pod (M)",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4643,9 +4643,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e4d1",
   "box": "part",
   "jp": "新型ECMポッド大",
-  "en": "",
+  "en": "New ECM Pod (L)",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4672,36 +4672,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e634",
   "box": "part",
   "jp": "対空FCS改良型+1",
-  "en": "",
+  "en": "Improved AA FCS +1",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e695",
   "box": "compatible",
   "jp": "対空系の兵器全て",
-  "en": "",
+  "en": "All Anti-Air units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e715",
   "box": "part_help",
   "jp": "[命]高空+5 低空+5",
-  "en": "",
+  "en": "[Hit] High +5 Low +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e797",
   "box": "part",
   "jp": "対空FCS改良型+2",
-  "en": "",
+  "en": "Improved AA FCS +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4718,18 +4718,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e878",
   "box": "part_help",
   "jp": "[命]高空+10 低空+10",
-  "en": "",
+  "en": "[Hit] High +10 Low +10",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:e8fa",
   "box": "part",
   "jp": "対空FCS改良型+3",
-  "en": "",
+  "en": "Improved AA FCS +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4746,18 +4746,18 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:e9db",
   "box": "part_help",
   "jp": "[命]高空+15 低空+15",
-  "en": "",
+  "en": "[Hit] High +15 Low +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ea5d",
   "box": "part",
   "jp": "対空システムの向上+3",
-  "en": "",
+  "en": "AA System Boost +3",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4774,45 +4774,45 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:eb3e",
   "box": "part_help",
   "jp": "[避]高空+9 低空+9 [命]高空+15 低空+15",
-  "en": "",
+  "en": "[Evade] High +9 Low +9 [Hit] High +15 Low +15",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ebc0",
   "box": "part",
   "jp": "予備弾倉の追加",
-  "en": "",
+  "en": "Extra Magazine",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ec21",
   "box": "compatible",
   "jp": "対空系の兵器/偵察車/歩車",
-  "en": "",
+  "en": "Anti-Air/Recon Car/IFV",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:eca1",
   "box": "part_help",
   "jp": "弾薬+1",
-  "en": "",
+  "en": "Ammo +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ed23",
   "box": "part",
   "jp": "金属製弾帯",
-  "en": "",
+  "en": "Metal Ammo Belt",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4839,36 +4839,36 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:ee86",
   "box": "part",
   "jp": "雪風の舵輪",
-  "en": "",
+  "en": "Yukikaze's Helm",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:eee7",
   "box": "compatible",
   "jp": "駆逐艦",
-  "en": "",
+  "en": "Destroyer",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ef67",
   "box": "part_help",
   "jp": "[避]高空+20 低空+20 装甲+20 非装甲+20 海上+20 海中+20",
-  "en": "",
+  "en": "[Evade] H+20 L+20 A+20 S+20 N+20 U+20",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:efe9",
   "box": "part",
   "jp": "ECCM強化",
-  "en": "",
+  "en": "ECCM Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4895,99 +4895,99 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f14c",
   "box": "part",
   "jp": "電磁カーボン装甲",
-  "en": "",
+  "en": "EM Carbon Armor",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f1ad",
   "box": "compatible",
   "jp": "歩兵・工作部隊以外の全地上兵器",
-  "en": "",
+  "en": "All Ground units (not Infantry/Engineers)",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f22d",
   "box": "part_help",
   "jp": "耐久度+5 ECM回避+5",
-  "en": "",
+  "en": "Durability +5 ECM Evade +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f2af",
   "box": "part",
   "jp": "新素材船体外板",
-  "en": "",
+  "en": "New Hull Plating",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f310",
   "box": "compatible",
   "jp": "全ての海上・海中兵器",
-  "en": "",
+  "en": "All Naval/Undersea units",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f390",
   "box": "part_help",
   "jp": "耐久度+10 ECM回避+5",
-  "en": "",
+  "en": "Durability +10 ECM Evade +5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f412",
   "box": "part",
   "jp": "小型ソノブイ",
-  "en": "",
+  "en": "Compact Sonobuoy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f473",
   "box": "compatible",
   "jp": "輸送機",
-  "en": "",
+  "en": "Transport Plane",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f4f3",
   "box": "part_help",
   "jp": "[索]海中+1",
-  "en": "",
+  "en": "[Recon] Undersea +1",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f575",
   "box": "part",
   "jp": "対潜ヘリの搭載",
-  "en": "",
+  "en": "Onboard ASW Heli",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:f5d6",
   "box": "compatible",
   "jp": "戦艦/揚艦",
-  "en": "",
+  "en": "Battleship/Amphib",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5004,9 +5004,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f6d8",
   "box": "part",
   "jp": "追尾システムの改良+2",
-  "en": "",
+  "en": "Improved Tracking +2",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5033,9 +5033,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f83b",
   "box": "part",
   "jp": "誘導システムの向上",
-  "en": "",
+  "en": "Guidance Boost",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5062,9 +5062,9 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f99e",
   "box": "part",
   "jp": "新警戒管制システム",
-  "en": "",
+  "en": "New Alert & Control",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5081,729 +5081,729 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:fa7f",
   "box": "part_help",
   "jp": "[迎]高空+2 低空+2 [特]不意打ちを受けなくなる",
-  "en": "",
+  "en": "[Intercept] H+2 L+2 [Special] Immune to surprise attacks",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:fb01",
   "box": "part",
   "jp": "デバッグ用3939ススメる",
-  "en": "",
+  "en": "Debug 3939 Advance",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:fb62",
   "box": "compatible",
   "jp": "デバッグ用",
-  "en": "",
+  "en": "For debugging",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:fbe2",
   "box": "part_help",
   "jp": "デバッグ用",
-  "en": "",
+  "en": "For debugging",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:fc64",
   "box": "part",
   "jp": "パーツ182",
-  "en": "",
+  "en": "Part 182",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:fdc7",
   "box": "part",
   "jp": "パーツ183",
-  "en": "",
+  "en": "Part 183",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:ff2a",
   "box": "part",
   "jp": "パーツ184",
-  "en": "",
+  "en": "Part 184",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1008d",
   "box": "part",
   "jp": "パーツ185",
-  "en": "",
+  "en": "Part 185",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:101f0",
   "box": "part",
   "jp": "パーツ186",
-  "en": "",
+  "en": "Part 186",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10353",
   "box": "part",
   "jp": "パーツ187",
-  "en": "",
+  "en": "Part 187",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:104b6",
   "box": "part",
   "jp": "パーツ188",
-  "en": "",
+  "en": "Part 188",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10619",
   "box": "part",
   "jp": "パーツ189",
-  "en": "",
+  "en": "Part 189",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1077c",
   "box": "part",
   "jp": "パーツ190",
-  "en": "",
+  "en": "Part 190",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:108df",
   "box": "part",
   "jp": "パーツ191",
-  "en": "",
+  "en": "Part 191",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10a42",
   "box": "part",
   "jp": "パーツ192",
-  "en": "",
+  "en": "Part 192",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10ba5",
   "box": "part",
   "jp": "パーツ193",
-  "en": "",
+  "en": "Part 193",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10d08",
   "box": "part",
   "jp": "パーツ194",
-  "en": "",
+  "en": "Part 194",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10e6b",
   "box": "part",
   "jp": "パーツ195",
-  "en": "",
+  "en": "Part 195",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:10fce",
   "box": "part",
   "jp": "パーツ196",
-  "en": "",
+  "en": "Part 196",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11131",
   "box": "part",
   "jp": "パーツ197",
-  "en": "",
+  "en": "Part 197",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11294",
   "box": "part",
   "jp": "パーツ198",
-  "en": "",
+  "en": "Part 198",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:113f7",
   "box": "part",
   "jp": "パーツ199",
-  "en": "",
+  "en": "Part 199",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1155a",
   "box": "part",
   "jp": "パーツ200",
-  "en": "",
+  "en": "Part 200",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:116bd",
   "box": "part",
   "jp": "機動力0",
-  "en": "",
+  "en": "Mobility 0",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1179e",
   "box": "part_help",
   "jp": "通常移動-99 高速移動-99",
-  "en": "",
+  "en": "Move -99 Fast Move -99",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11820",
   "box": "part",
   "jp": "弱体化",
-  "en": "",
+  "en": "Weakened",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11901",
   "box": "part_help",
   "jp": "                 \n[避]超高空-10高空-10低空-10装甲-10非装甲-10海上-10海中-10\n[命]超高空-10高空-10低空-10装甲-10非装甲-10海上-10海",
-  "en": "",
+  "en": " \\n[Evade] VH-10 H-10 L-10 A-10 S-10 N-10 U-10\\n[Hit] VH-10 H-10 L-10 A-10 S-10 N-10 U-10",
   "max": 128,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11983",
   "box": "part",
   "jp": "パーツ203",
-  "en": "",
+  "en": "Part 203",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11ae6",
   "box": "part",
   "jp": "パーツ204",
-  "en": "",
+  "en": "Part 204",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11c49",
   "box": "part",
   "jp": "パーツ205",
-  "en": "",
+  "en": "Part 205",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11dac",
   "box": "part",
   "jp": "パーツ206",
-  "en": "",
+  "en": "Part 206",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:11f0f",
   "box": "part",
   "jp": "パーツ207",
-  "en": "",
+  "en": "Part 207",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12072",
   "box": "part",
   "jp": "パーツ208",
-  "en": "",
+  "en": "Part 208",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:121d5",
   "box": "part",
   "jp": "パーツ209",
-  "en": "",
+  "en": "Part 209",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12338",
   "box": "part",
   "jp": "強化人間",
-  "en": "",
+  "en": "Enhanced Human",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12419",
   "box": "part_help",
   "jp": "[避]高空+12 低空+12 装甲+12 非装甲+12 海上+12 海中+12 [命]高空+5 低空+5 装甲+5 非装甲+5 海上+5 海中+5",
-  "en": "",
+  "en": "[Evade] H+12 L+12 A+12 S+12 N+12 U+12 [Hit] H+5 L+5 A+5 S+5 N+5 U+5",
   "max": 127,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1249b",
   "box": "part",
   "jp": "パーツ211",
-  "en": "",
+  "en": "Part 211",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:125fe",
   "box": "part",
   "jp": "パーツ212",
-  "en": "",
+  "en": "Part 212",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12761",
   "box": "part",
   "jp": "パーツ213",
-  "en": "",
+  "en": "Part 213",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:128c4",
   "box": "part",
   "jp": "パーツ214",
-  "en": "",
+  "en": "Part 214",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12a27",
   "box": "part",
   "jp": "パーツ215",
-  "en": "",
+  "en": "Part 215",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12b8a",
   "box": "part",
   "jp": "パーツ216",
-  "en": "",
+  "en": "Part 216",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12ced",
   "box": "part",
   "jp": "パーツ217",
-  "en": "",
+  "en": "Part 217",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12e50",
   "box": "part",
   "jp": "パーツ218",
-  "en": "",
+  "en": "Part 218",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:12fb3",
   "box": "part",
   "jp": "パーツ219",
-  "en": "",
+  "en": "Part 219",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13116",
   "box": "part",
   "jp": "パーツ220",
-  "en": "",
+  "en": "Part 220",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13279",
   "box": "part",
   "jp": "パーツ221",
-  "en": "",
+  "en": "Part 221",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:133dc",
   "box": "part",
   "jp": "パーツ222",
-  "en": "",
+  "en": "Part 222",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1353f",
   "box": "part",
   "jp": "パーツ223",
-  "en": "",
+  "en": "Part 223",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:136a2",
   "box": "part",
   "jp": "パーツ224",
-  "en": "",
+  "en": "Part 224",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13805",
   "box": "part",
   "jp": "パーツ225",
-  "en": "",
+  "en": "Part 225",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13968",
   "box": "part",
   "jp": "パーツ226",
-  "en": "",
+  "en": "Part 226",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13acb",
   "box": "part",
   "jp": "パーツ227",
-  "en": "",
+  "en": "Part 227",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13c2e",
   "box": "part",
   "jp": "パーツ228",
-  "en": "",
+  "en": "Part 228",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13d91",
   "box": "part",
   "jp": "パーツ229",
-  "en": "",
+  "en": "Part 229",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:13ef4",
   "box": "part",
   "jp": "パーツ230",
-  "en": "",
+  "en": "Part 230",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14057",
   "box": "part",
   "jp": "パーツ231",
-  "en": "",
+  "en": "Part 231",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:141ba",
   "box": "part",
   "jp": "パーツ232",
-  "en": "",
+  "en": "Part 232",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1431d",
   "box": "part",
   "jp": "パーツ233",
-  "en": "",
+  "en": "Part 233",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14480",
   "box": "part",
   "jp": "パーツ234",
-  "en": "",
+  "en": "Part 234",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:145e3",
   "box": "part",
   "jp": "パーツ235",
-  "en": "",
+  "en": "Part 235",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14746",
   "box": "part",
   "jp": "パーツ236",
-  "en": "",
+  "en": "Part 236",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:148a9",
   "box": "part",
   "jp": "パーツ237",
-  "en": "",
+  "en": "Part 237",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14a0c",
   "box": "part",
   "jp": "パーツ238",
-  "en": "",
+  "en": "Part 238",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14b6f",
   "box": "part",
   "jp": "パーツ239",
-  "en": "",
+  "en": "Part 239",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14cd2",
   "box": "part",
   "jp": "パーツ240",
-  "en": "",
+  "en": "Part 240",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14e35",
   "box": "part",
   "jp": "パーツ241",
-  "en": "",
+  "en": "Part 241",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:14f98",
   "box": "part",
   "jp": "パーツ242",
-  "en": "",
+  "en": "Part 242",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:150fb",
   "box": "part",
   "jp": "パーツ243",
-  "en": "",
+  "en": "Part 243",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1525e",
   "box": "part",
   "jp": "パーツ244",
-  "en": "",
+  "en": "Part 244",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:153c1",
   "box": "part",
   "jp": "パーツ245",
-  "en": "",
+  "en": "Part 245",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15524",
   "box": "part",
   "jp": "パーツ246",
-  "en": "",
+  "en": "Part 246",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15687",
   "box": "part",
   "jp": "パーツ247",
-  "en": "",
+  "en": "Part 247",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:157ea",
   "box": "part",
   "jp": "パーツ248",
-  "en": "",
+  "en": "Part 248",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1594d",
   "box": "part",
   "jp": "パーツ249",
-  "en": "",
+  "en": "Part 249",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15ab0",
   "box": "part",
   "jp": "パーツ250",
-  "en": "",
+  "en": "Part 250",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15c13",
   "box": "part",
   "jp": "パーツ251",
-  "en": "",
+  "en": "Part 251",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15d76",
   "box": "part",
   "jp": "パーツ252",
-  "en": "",
+  "en": "Part 252",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:15ed9",
   "box": "part",
   "jp": "パーツ253",
-  "en": "",
+  "en": "Part 253",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1603c",
   "box": "part",
   "jp": "パーツ254",
-  "en": "",
+  "en": "Part 254",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "DATA/SLG/ITEMPARTS.DAT:1619f",
   "box": "part",
   "jp": "パーツ255",
-  "en": "",
+  "en": "Part 255",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  }
 ]

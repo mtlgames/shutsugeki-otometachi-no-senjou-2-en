@@ -3,27 +3,27 @@
   "id": "MAP/MAP624.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』ＡＣＯ海軍基地を占領\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Capture the ACO naval base\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP624.OTM:4033",
   "box": "scenario",
   "jp": "パールハーバー基地のＡＣＯ所属艦から攻撃を受けた。\r\n真相を探るためにも敵を撃退し、ＡＣＯの海軍基地を確保せよ！",
-  "en": "",
+  "en": "ACO ships at Pearl Harbor attacked us. To get to\\nthe truth, repel them and secure the naval base!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP624.OTM:423d",
   "box": "map_title",
   "jp": "絶体絶命！！　放たれた禁忌の矢",
-  "en": "",
+  "en": "Crisis!! Forbidden Arrow",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,9 +50,9 @@
   "id": "MAP/MAP624.OTM:4505",
   "box": "army",
   "jp": "ACO傘下PMC",
-  "en": "",
+  "en": "ACO-Backed PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

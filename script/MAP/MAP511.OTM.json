@@ -3,27 +3,27 @@
   "id": "MAP/MAP511.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』アリアンロッドを目標地点に到達する。\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: The Arianrhod reaches the destination\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP511.OTM:4033",
   "box": "scenario",
   "jp": "偽装した揚陸艦を目標地点まで運ぶことが今回の任務です。\r\nその為にも私たちが囮となって派手に動き回る必要があります。",
-  "en": "",
+  "en": "Our job is to get a disguised landing ship to its\\ndestination, so we must be big, loud decoys.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP511.OTM:423d",
   "box": "map_title",
   "jp": "計略発動！！　スエズ運河突破を援護せよ！",
-  "en": "",
+  "en": "Ruse Afoot!! Cover the Suez Run!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,18 +40,18 @@
   "id": "MAP/MAP511.OTM:43b9",
   "box": "army",
   "jp": "NSエジプト",
-  "en": "",
+  "en": "NS Egypt",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP511.OTM:4505",
   "box": "army",
   "jp": "イタリア傘下PMC",
-  "en": "",
+  "en": "Italian-Backed PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,18 +68,18 @@
   "id": "MAP/MAP511.OTM:479d",
   "box": "army",
   "jp": "NSドイツアフリカ",
-  "en": "",
+  "en": "NS Germany Africa",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP511.OTM:48e9",
   "box": "army",
   "jp": "NSEU諜報部",
-  "en": "",
+  "en": "NSEU Intelligence",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

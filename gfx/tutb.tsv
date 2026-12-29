@@ -1,0 +1,290 @@
+# key	rect	bg	style	align	text
+# 1271: attacking
+# keep rows with `-` only let a label's stroke pass its box by a pixel or two
+1271_0	32,17,72,25	row	tutb-glow	cm	-
+1271_0	30,16,245,135	keep	tutb-glow	cm	-
+1271_0	31,19,76,12	keep	tutb-midglow	cm	Select the unit
+1271_0	31,19,76,12	keep	tutb-mid	cm	Select the unit
+1271_0	31,30,76,12	keep	tutb-midglow	cm	that will attack
+1271_0	31,30,76,12	keep	tutb-mid	cm	that will attack
+1271_0	143,19,113,21	row	tutb-bigglow	cm	-
+1271_0	135,22,134,20	keep	tutb-bigglow	cm	The attack begins
+1271_0	135,22,134,20	keep	tutb-big	cm	The attack begins
+1271_0	48,118,93,31	row	tutb-glow	cm	-
+1271_0	45,118,108,16	keep	tutb-glow	cm	Select a unit to see
+1271_0	45,118,108,16	keep	tutb-cap	cm	Select a unit to see
+1271_0	45,133,108,16	keep	tutb-glow	cm	the results forecast
+1271_0	45,133,108,16	keep	tutb-cap	cm	the results forecast
+# 1272: moving
+1272_0	29,12,91,32	row	tutb-glow	cm	-
+1272_0	29,10,255,142	keep	tutb-glow	cm	-
+1272_0	29,12,94,16	keep	tutb-glow	cm	Select the unit
+1272_0	29,12,94,16	keep	tutb-cap	cm	Select the unit
+1272_0	29,28,94,16	keep	tutb-glow	cm	to be moved
+1272_0	29,28,94,16	keep	tutb-cap	cm	to be moved
+1272_0	132,15,147,35	row	tutb-glow	cm	-
+1272_0	131,16,150,16	keep	tutb-glow	cm	The provisional move shows.
+1272_0	131,16,150,16	keep	tutb-cap	cm	The provisional move shows.
+1272_0	131,35,150,16	keep	tutb-glow	cm	If all is well, the unit moves
+1272_0	131,35,150,16	keep	tutb-cap	cm	If all is well, the unit moves
+1272_0	59,115,111,35	row	tutb-glow	cm	-
+1272_0	55,115,120,16	keep	tutb-glow	cm	Selecting Move shows
+1272_0	55,115,120,16	keep	tutb-cap	cm	Selecting Move shows
+1272_0	55,132,120,16	keep	tutb-glow	cm	the movement range
+1272_0	55,132,120,16	keep	tutb-cap	cm	the movement range
+# 1273: recon
+1273_0	146,41,9,25	from:146,68	tutb-glow	cm	-
+1273_0	155,41,89,25	row	tutb-glow	cm	-
+1273_0	68,39,214,108	keep	tutb-glow	cm	-
+1273_0	148,41,132,13	keep	tutb-midglow	cm	Much is out of sight, so the
+1273_0	148,41,132,13	keep	tutb-mid	cm	Much is out of sight, so the
+1273_0	148,53,132,13	keep	tutb-midglow	cm	enemy could be anywhere
+1273_0	148,53,132,13	keep	tutb-mid	cm	enemy could be anywhere
+1273_0	76,118,79,28	row	tutb-glow	cm	-
+1273_0	155,118,18,28	from:155,88	tutb-glow	cm	-
+1273_0	70,119,110,14	keep	tutb-midglow	cm	Visibility widens, and
+1273_0	70,119,110,14	keep	tutb-mid	cm	Visibility widens, and
+1273_0	70,132,110,14	keep	tutb-midglow	cm	hidden enemies appear
+1273_0	70,132,110,14	keep	tutb-mid	cm	hidden enemies appear
+# 1274: deploying
+1274_0	30,19,112,27	row	tutb-glow	cm	-
+1274_0	30,19,112,15	keep	tutb-glow	cm	You can deploy from
+1274_0	30,19,112,15	keep	tutb-cap	cm	You can deploy from
+1274_0	30,32,112,15	keep	tutb-glow	cm	Arianrhod and Brigid
+1274_0	30,32,112,15	keep	tutb-cap	cm	Arianrhod and Brigid
+1274_0	162,34,119,31	row	tutb-glow	cm	-
+1274_0	30,17,254,135	keep	tutb-glow	cm	-
+1274_0	162,33,120,15	keep	tutb-glow	cm	Place the unit
+1274_0	162,33,120,15	keep	tutb-cap	cm	Place the unit
+1274_0	162,48,120,15	keep	tutb-glow	cm	on the map.
+1274_0	162,48,120,15	keep	tutb-cap	cm	on the map.
+1274_0	54,113,74,20	row	tutb-glow	cm	-
+1274_0	54,133,130,18	row	tutb-glow	cm	-
+1274_0	146,118,17,8	#ffffff	tutb-ui	cm	-
+1274_0	147,117,32,11	keep	tutb-ui	cm	Yakumo
+1274_0	52,116,90,17	keep	tutb-glow	cm	Select the unit
+1274_0	52,116,90,17	keep	tutb-cap	cm	Select the unit
+1274_0	53,133,130,17	keep	tutb-glow	cm	you want to deploy
+1274_0	53,133,130,17	keep	tutb-cap	cm	you want to deploy
+# 1275: what can carry what
+1275_0	36,1,292,19	row	tutb-title	lm	-
+1275_0	39,3,17,13	#103890	tutb-title	lm	-
+1275_0	41,4,13,11	#ffffff	tutb-title	lm	-
+1275_0	5,0,463,248	keep	tutb-title	lm	-
+1275_0	60,1,266,18	keep	tutb-title	lm	Limits on Carrying and Unloading
+1275_0	7,29,58,13	row	tutb-th	lm	Transport
+1275_0	125,29,88,13	row	tutb-th	cm	Units Carried
+1275_0	232,29,88,13	row	tutb-th	cm	Can Carry
+1275_0	338,29,129,13	row	tutb-th	cm	Loading / Unloading Terrain
+1275_0	5,52,101,13	row	tutb-th	lm@7,52,99,13	Transport Plane
+1275_0	5,74,101,13	row	tutb-th	lm@7,74,99,13	Transport Heli
+1275_0	5,97,101,13	row	tutb-th	lm@7,97,99,13	IFV
+1275_0	5,119,101,13	row	tutb-th	lm@7,119,99,13	APC
+1275_0	5,141,101,13	row	tutb-th	lm@7,141,99,13	Carrier
+1275_0	5,163,101,13	row	tutb-th	lm@7,163,99,13	Heli Carrier
+1275_0	5,186,101,13	row	tutb-th	lm@7,186,99,13	Assault Ship
+1275_0	5,208,101,13	row	tutb-th	lm@7,208,99,13	Hovercraft
+1275_0	5,231,101,13	row	tutb-th	lm@7,231,99,13	Transport Ship
+1275_0	222,51,112,14	row	tutb-td	cm	Infantry, some ground units
+1275_0	222,74,112,14	row	tutb-td	cm	Infantry, light vehicles
+1275_0	222,96,112,14	row	tutb-td	cm	Infantry
+1275_0	222,118,112,14	row	tutb-td	cm	Infantry
+1275_0	222,141,112,14	row	tutb-td	cm	Carrier Air, VTOL, Heli
+1275_0	222,163,112,14	row	tutb-td	cm	VTOL, Heli
+1275_0	222,185,112,14	row	tutb-td	cm	All ground units
+1275_0	222,208,112,14	row	tutb-td	cm	All ground units
+1275_0	222,230,112,14	row	tutb-td	cm	All ground units
+1275_0	345,51,120,14	row	tutb-td	cm	Air Base, Airport
+1275_0	345,74,120,14	row	tutb-td	cm	Some passable terrain
+1275_0	345,96,120,14	row	tutb-td	cm	Passable terrain
+1275_0	345,118,120,14	row	tutb-td	cm	Passable terrain
+1275_0	345,141,120,14	row	tutb-td	cm	Passable terrain
+1275_0	345,163,120,14	row	tutb-td	cm	Passable terrain
+1275_0	345,185,120,14	row	tutb-td	cm	Passable terrain
+1275_0	345,208,120,14	row	tutb-td	cm	Some passable terrain
+1275_0	345,230,120,14	row	tutb-td	cm	Naval Base, Port
+# 1276: loading
+1276_0	46,38,66,34	row	tutb-glow	cm	-
+1276_0	30,19,254,123	keep	tutb-glow	cm	-
+1276_0	34,39,88,16	keep	tutb-glow	cm	Select the unit
+1276_0	34,39,88,16	keep	tutb-cap	cm	Select the unit
+1276_0	34,55,88,16	keep	tutb-glow	cm	to be loaded
+1276_0	34,55,88,16	keep	tutb-cap	cm	to be loaded
+1276_0	175,21,97,30	row	tutb-glow	cm	-
+1276_0	164,21,118,15	keep	tutb-glow	cm	Move to the machine
+1276_0	164,21,118,15	keep	tutb-cap	cm	Move to the machine
+1276_0	164,35,118,15	keep	tutb-glow	cm	it will board
+1276_0	164,35,118,15	keep	tutb-cap	cm	it will board
+1276_0	43,119,74,21	row	tutb-bigglow	cm	-
+1276_0	31,119,100,21	keep	tutb-glow	cm	Loading complete!
+1276_0	31,119,100,21	keep	tutb-cap	cm	Loading complete!
+# 1277: unit window (screenshot)
+1277_0	105,110,33,11	art	tutb-pop	cm@85,110,72,11	Special Forces
+1277_0	34,122,40,10	#ffffff	tutb-ui	lm@35,121,70,11	Special Forces
+# 1278: terrain table (screenshot): names, then the column heads turned on their side
+1278_0	28,58,45,9	#c3c3c3	tutb-grid	lm@28,58,44,9	Transport
+1278_0	28,68,45,8	#a4a4a4	tutb-grid	lm@28,68,44,8	Trans. Heli
+1278_0	28,78,45,8	#c3c3c3	tutb-grid	lm@28,78,44,8	IFV
+1278_0	28,87,45,8	#a4a4a4	tutb-grid	lm@28,87,44,8	APC
+1278_0	28,97,45,8	#c3c3c3	tutb-grid	lm@28,97,44,8	Carrier
+1278_0	28,106,45,8	#a4a4a4	tutb-grid	lm@28,106,44,8	Heli Carr./Air
+1278_0	28,116,45,8	#c3c3c3	tutb-grid	lm@28,116,44,8	Heli Carr./Land
+1278_0	28,126,45,8	#a4a4a4	tutb-grid	lm@28,126,44,8	Assault/Air
+1278_0	28,136,45,8	#c3c3c3	tutb-grid	lm@28,136,44,8	Assault/Land
+1278_0	28,145,45,8	#a4a4a4	tutb-grid	lm@28,145,44,8	Hovercraft
+1278_0	75,11,8,33	#ffde45	tutb-grid	lm90	Blank
+1278_0	84,11,8,33	#ffde45	tutb-grid	lm90	Plains
+1278_0	93,11,8,33	#ffde45	tutb-grid	lm90	Farm
+1278_0	102,11,8,33	#ffde45	tutb-grid	lm90	Woods
+1278_0	111,11,8,33	#ffde45	tutb-grid	lm90	Forest
+1278_0	120,11,8,33	#ffde45	tutb-grid	lm90	Jungle
+1278_0	129,11,8,33	#ffde45	tutb-grid	lm90	Desert
+1278_0	138,11,8,33	#ffde45	tutb-grid	lm90	Beach
+1278_0	147,11,8,33	#ffde45	tutb-grid	lm90	Wilds
+1278_0	156,11,8,33	#ffde45	tutb-grid	lm90	Hills
+1278_0	166,11,8,33	#ffde45	tutb-grid	lm90	Dunes
+1278_0	175,11,8,33	#ffde45	tutb-grid	lm90	Mtn
+1278_0	184,11,8,33	#ffde45	tutb-grid	lm90	Peaks
+1278_0	193,11,8,33	#ffde45	tutb-grid	lm90	Bog
+1278_0	202,11,8,33	#ffde45	tutb-grid	lm90	River
+1278_0	211,11,8,33	#ffde45	tutb-grid	lm90	D.River
+1278_0	220,11,8,33	#ffde45	tutb-grid	lm90	Lake
+1278_0	229,11,8,33	#ffde45	tutb-grid	lm90	Snow
+1278_0	238,11,8,33	#ffde45	tutb-grid	lm90	S.Farm
+1278_0	247,11,8,33	#ffde45	tutb-grid	lm90	S.Wds
+1278_0	257,11,8,33	#ffde45	tutb-grid	lm90	S.Frst
+1278_0	266,11,8,33	#ffde45	tutb-grid	lm90	S.Wild
+1278_0	275,11,8,33	#ffde45	tutb-grid	lm90	S.Hills
+# 1279: movement range (screenshot)
+1279_0	90,30,20,11	#ffffff	tutb-ui	rm@74,30,35,11	Soldier
+1279_0	36,121,28,9	#ffffff	tutb-ui	lm@37,119,60,11	Marines
+# 1280: capturing
+1280_0	47,11,100,18	row	tutb-glow	cm	-
+1280_0	30,10,250,55	keep	tutb-glow	cm	-
+1280_0	32,11,132,18	keep	tutb-glow	cm	Buildings you can capture
+1280_0	32,11,132,18	keep	tutb-cap	cm	Buildings you can capture
+1280_0	165,37,98,24	row	tutb-red	cm	-
+1280_0	150,36,128,13	keep	tutb-red	cm	* There are other
+1280_0	150,49,128,13	keep	tutb-red	cm	capturable buildings
+# 1281: the three kinds of resupply
+1281_0	37,11,238,17	row	tutb-glow	lm	-
+1281_0	34,10,252,142	keep	tutb-glow	lm	-
+1281_0	37,29,238,16	row	tutb-glow	lm	-
+1281_0	37,46,238,16	row	tutb-glow	lm	-
+1281_0	35,11,248,17	keep	tutb-glow	lm	Resupply: Restocks spent fuel and ammo.
+1281_0	36,11,246,17	keep	tutb-cap	lm	Resupply: Restocks spent fuel and ammo.
+1281_0	35,28,248,17	keep	tutb-glow	lm	Repair: Restores machines' lost durability.
+1281_0	36,28,246,17	keep	tutb-cap	lm	Repair: Restores machines' lost durability.
+1281_0	35,45,248,17	keep	tutb-glow	lm	Reinforce: Replaces a unit's lost machines.
+1281_0	36,45,246,17	keep	tutb-cap	lm	Reinforce: Replaces a unit's lost machines.
+1281_0	125,117,152,38	row	tutb-red	cm	-
+1281_0	122,118,158,17	keep	tutb-red	cm	* There are other buildings
+1281_0	122,134,158,17	keep	tutb-red	cm	where you can resupply
+# 1282: where each kind of machine is served; red notes are placed after the black text
+1282_0	7,27,461,171	keep	tutb-th	lm	-
+1282_0	10,29,77,12	row	tutb-th	lm	Machine Type
+1282_0	140,29,62,12	row	tutb-th	cm	Resupply At
+1282_0	206,29,102,12	row	tutb-th	lm	* ( ) = when adjacent
+1282_0	345,29,110,12	row	tutb-th	cm	Reinforce / Repair At
+1282_0	8,51,80,13	row	tutb-th	lm	Aircraft
+1282_0	8,73,80,13	row	tutb-th	lm	Carrier Air
+1282_0	8,95,80,13	row	tutb-th	lm	VTOL
+1282_0	8,117,80,13	row	tutb-th	lm	Heli
+1282_0	8,139,80,13	row	tutb-th	lm	Ground Units
+1282_0	8,161,80,13	row	tutb-th	lm	Hovercraft
+1282_0	8,183,80,13	row	tutb-th	lm	Ships
+1282_0	119,46,348,21	row	tutb-tds	lm	-
+1282_0	119,69,348,21	row	tutb-tds	lm	-
+1282_0	119,91,348,21	row	tutb-tds	lm	-
+1282_0	119,113,348,21	row	tutb-tds	lm	-
+1282_0	119,135,348,20	row	tutb-tds	lm	-
+1282_0	119,156,348,25	row	tutb-tds	lm	-
+1282_0	119,181,348,17	row	tutb-tds	lm	-
+1282_0	119,52,92,10	keep	tutb-tds	lm	Air Base, Airport (Tanker
+1282_0	208,52,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	243,52,6,10	keep	tutb-tds	lm	)
+1282_0	119,74,120,10	keep	tutb-tds	lm	Air Base, Airport, Carrier (Tanker
+1282_0	236,74,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	271,74,6,10	keep	tutb-tds	lm	)
+1282_0	119,91,231,10	keep	tutb-tds	lm	Air Base, Airport, Fortress, Carrier, some Heli Carriers,
+1282_0	119,101,105,10	keep	tutb-tds	lm	some Assault Ships (Tanker
+1282_0	221,101,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	256,101,70,10	keep	tutb-tds	lm	, Supply Truck)
+1282_0	119,113,29,10	keep	tutb-tds	lm	Capital
+1282_0	145,113,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	180,113,45,10	keep	tutb-tds	lm	, Large City
+1282_0	222,113,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	257,113,40,10	keep	tutb-tds	lm	, Air Base,
+1282_0	119,123,231,10	keep	tutb-tds	lm	Airport, Fortress, Carrier, Heli Carrier, some Assault Ships (Supply Truck)
+1282_0	119,135,122,10	keep	tutb-tds	lm	Capital, Large/Medium/Small City
+1282_0	238,135,38,10	keep	tutb-reds	lm	(fuel only)
+1282_0	273,135,50,10	keep	tutb-tds	lm	, Army Base,
+1282_0	119,145,231,10	keep	tutb-tds	lm	Factory, Fortress, some Heli Carriers, Assault Ship, Hovercraft (Supply Truck)
+1282_0	119,157,231,10	keep	tutb-tds	lm	Capital, Large City, Medium City, Army Base, Factory, Naval Base, Port,
+1282_0	119,167,231,10	keep	tutb-tds	lm	some Assault Ships (Supply Truck)
+1282_0	119,184,150,10	keep	tutb-tds	lm	Naval Base, Port (Supply Ship)
+1282_0	354,52,62,10	keep	tutb-tds	lm	Air Base, Airport
+1282_0	416,52,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,70,62,10	keep	tutb-tds	lm	Air Base, Airport
+1282_0	416,70,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,80,29,10	keep	tutb-tds	lm	Carrier
+1282_0	381,80,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,92,62,10	keep	tutb-tds	lm	Air Base, Airport
+1282_0	416,92,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,102,29,10	keep	tutb-tds	lm	Carrier
+1282_0	381,102,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,114,62,10	keep	tutb-tds	lm	Air Base, Airport
+1282_0	416,114,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,124,29,10	keep	tutb-tds	lm	Carrier
+1282_0	381,124,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,135,100,10	keep	tutb-tds	lm	Capital, Army Base,
+1282_0	354,145,31,10	keep	tutb-tds	lm	Factory
+1282_0	383,145,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,157,100,10	keep	tutb-tds	lm	Capital, Army Base,
+1282_0	354,167,71,10	keep	tutb-tds	lm	Factory, Port, Naval Base
+1282_0	424,167,46,10	keep	tutb-reds	lm	(repair only)
+1282_0	354,184,62,10	keep	tutb-tds	lm	Naval Base, Port
+1282_0	413,184,46,10	keep	tutb-reds	lm	(repair only)
+# 1283: destroying
+1283_0	31,13,220,19	row	tutb-glow	lm	-
+1283_0	32,15,15,15	#102868	tutb-glow	lm	-
+1283_0	34,17,11,11	#ffffff	tutb-glow	lm	-
+1283_0	51,12,213,18	keep	tutb-glow	lm	Buildings that can be destroyed
+1283_0	52,12,211,18	keep	tutb-cap	lm	Buildings that can be destroyed
+1283_0	153,55,128,31	row	tutb-red	cm	-
+1283_0	152,55,132,15	keep	tutb-red	cm	* Other buildings can
+1283_0	152,69,132,15	keep	tutb-red	cm	be destroyed, too
+1283_0	43,91,90,18	row	tutb-glow	lm	-
+1283_0	45,95,12,12	#102868	tutb-glow	lm	-
+1283_0	47,97,8,8	#ffffff	tutb-glow	lm	-
+1283_0	30,11,250,137	keep	tutb-glow	lm	-
+1283_0	57,90,120,16	keep	tutb-midglow	lm	Destroyed Buildings
+1283_0	58,90,118,16	keep	tutb-mid	lm	Destroyed Buildings
+1283_0	48,108,224,42	row	tutb-mid	lm	-
+1283_0	50,109,222,13	keep	tutb-mid	lm	Units can no longer garrison in a destroyed building.
+1283_0	50,122,222,13	keep	tutb-mid	lm	Also, a destroyed pillbox leaves wilds behind, and a
+1283_0	50,135,222,13	keep	tutb-mid	lm	destroyed road disappears entirely.
+# 1284: converting
+1284_0	34,13,123,23	row	tutb-bigglow	lm	-
+1284_0	37,17,17,17	#102868	tutb-bigglow	lm	-
+1284_0	39,19,13,13	#ffffff	tutb-bigglow	lm	-
+1284_0	30,10,255,136	keep	tutb-bigglow	lm	-
+1284_0	56,12,110,20	keep	tutb-bigglow	lm	How to Convert
+1284_0	57,12,108,20	keep	tutb-big	lm	How to Convert
+1284_0	33,35,150,18	row	tutb-midglow	cm	-
+1284_0	31,35,156,13	keep	tutb-midglow	cm	Weapons that must convert to attack
+1284_0	31,35,156,13	keep	tutb-mid	cm	Weapons that must convert to attack
+1284_0	193,12,72,17	row	tutb-glow	cm	-
+1284_0	186,11,88,17	keep	tutb-glow	cm	Select a unit
+1284_0	186,11,88,17	keep	tutb-cap	cm	Select a unit
+1284_0	198,59,74,43	row	tutb-glow	cm	-
+1284_0	196,60,86,15	keep	tutb-midglow	cm	Choose Convert
+1284_0	196,60,86,15	keep	tutb-mid	cm	Choose Convert
+1284_0	196,73,86,15	keep	tutb-midglow	cm	on the
+1284_0	196,73,86,15	keep	tutb-mid	cm	on the
+1284_0	196,86,86,15	keep	tutb-midglow	cm	command panel
+1284_0	196,86,86,15	keep	tutb-mid	cm	command panel
+1284_0	159,124,69,23	row	tutb-glow	cm	-
+1284_0	130,125,100,19	keep	tutb-glow	cm	Converted!
+1284_0	130,125,100,19	keep	tutb-cap	cm	Converted!
+1284_0	169,95,26,11	row	tutb-pop	cm	Convert

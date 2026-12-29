@@ -2498,63 +2498,63 @@
   "id": "INTER/COSTUME:5b60c",
   "box": "choice",
   "jp": "茜の服装を変える\n",
-  "en": "",
+  "en": "Change Akane's outfit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b61e",
   "box": "choice",
   "jp": "ミサキの服装を変える\n",
-  "en": "",
+  "en": "Change Misaki's outfit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b634",
   "box": "choice",
   "jp": "リーリアの服装を変える\n",
-  "en": "",
+  "en": "Change Ri-Ria's outfit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b64c",
   "box": "choice",
   "jp": "祐子の服装を変える\n",
-  "en": "",
+  "en": "Change Yuko's outfit",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b660",
   "box": "choice",
   "jp": "やっぱりやめた\n",
-  "en": "",
+  "en": "Never mind",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b67a",
   "box": "choice",
   "jp": "制服LOVE\n",
-  "en": "",
+  "en": "Uniform LOVE",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "INTER/COSTUME:5b684",
   "box": "choice",
   "jp": "インナースーツLOVE\n",
-  "en": "",
+  "en": "Inner Suit LOVE",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

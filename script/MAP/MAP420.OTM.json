@@ -3,27 +3,27 @@
   "id": "MAP/MAP420.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』コロンビア首都の占領\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Capture the Colombian capital\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP420.OTM:4033",
   "box": "scenario",
   "jp": "牟田口の足取りを追うために、南米に到着。\r\nしかし南米はＡＣＯと親ＮＳＥＵが睨みを効かせている。\r\nなるべく波風を立てずに突破するんだ！",
-  "en": "",
+  "en": "We're in South America on Mutaguchi's trail, but\\nthe ACO and pro-NSEU forces watch it closely.\\nBreak through with as few waves as possible!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP420.OTM:423d",
   "box": "map_title",
   "jp": "敵は南米にあり！　上陸作戦開始せよ！",
-  "en": "",
+  "en": "Enemy in South America! Land!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,9 +40,9 @@
   "id": "MAP/MAP420.OTM:43b9",
   "box": "army",
   "jp": "コロンビア軍",
-  "en": "",
+  "en": "Colombian Army",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "id": "MAP/MAP420.OTM:4651",
   "box": "army",
   "jp": "エクアドル軍",
-  "en": "",
+  "en": "Ecuadorian Army",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

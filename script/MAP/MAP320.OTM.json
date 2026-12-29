@@ -3,27 +3,27 @@
   "id": "MAP/MAP320.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』SCCとアームテック軍司令部の撃破\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Destroy the SCC and Armtech HQs\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP320.OTM:4033",
   "box": "scenario",
   "jp": "ＳＣＣの輸送船団らしき一団を確認その追跡をするためには、\r\nまず敵の迎撃部隊を排除しなければならない。一刻も早く\r\n敵を排除し、追跡を再開しましょう。",
-  "en": "",
+  "en": "We've spotted what looks like an SCC convoy. To\\ntrack it, we must first clear the interceptors.\\nLet's beat them fast and resume the pursuit.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP320.OTM:423d",
   "box": "map_title",
   "jp": "急転直下！！　輸送船団を追跡せよ！",
-  "en": "",
+  "en": "Twist!! Chase That Convoy!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,27 +50,27 @@
   "id": "MAP/MAP320.OTM:4505",
   "box": "army",
   "jp": "ACO",
-  "en": "",
+  "en": "ACO",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP320.OTM:4651",
   "box": "army",
   "jp": "アームテック",
-  "en": "",
+  "en": "Armtech",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP320.OTM:479d",
   "box": "army",
   "jp": "ACO所属PMC",
-  "en": "",
+  "en": "ACO-Affiliated PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,9 +707,9 @@
   "id": "MAP/MAP320.OTM:1d43e",
   "box": "unit",
   "jp": "F-15SE サイレントイーグル",
-  "en": "",
+  "en": "F-15SE Silent Eagle",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

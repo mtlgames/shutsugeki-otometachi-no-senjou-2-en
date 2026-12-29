@@ -3,27 +3,27 @@
   "id": "MAP/MAP100.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』母国復興戦線の撃破\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Defeat the Homeland Restoration Front\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:4033",
   "box": "scenario",
   "jp": "対馬が母国復興戦線に占拠された。\r\nＳＡＧＥは日本海軍と協力して鎮圧活動に当たれ。",
-  "en": "",
+  "en": "The Homeland Restoration Front holds Tsushima.\\nSAGE will help the Japanese Navy put them down.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:423d",
   "box": "map_title",
   "jp": "緊急発進！！　対馬奪還作戦開始せよ！",
-  "en": "",
+  "en": "Scramble!! Retake Tsushima!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,72 +40,72 @@
   "id": "MAP/MAP100.OTM:43b9",
   "box": "army",
   "jp": "母国復興戦線",
-  "en": "",
+  "en": "Homeland Front",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:4505",
   "box": "army",
   "jp": "ソ連傘下PMC",
-  "en": "",
+  "en": "Soviet-Backed PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:4651",
   "box": "army",
   "jp": "日本海軍",
-  "en": "",
+  "en": "Japanese Navy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:479d",
   "box": "army",
   "jp": "PURPLE",
-  "en": "",
+  "en": "PURPLE",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:48e9",
   "box": "army",
   "jp": "CYAN",
-  "en": "",
+  "en": "CYAN",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:4a35",
   "box": "army",
   "jp": "ORANGE",
-  "en": "",
+  "en": "ORANGE",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:4b81",
   "box": "army",
   "jp": "MAGENTA",
-  "en": "",
+  "en": "MAGENTA",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP100.OTM:1ad01",
   "box": "map_marker",
   "jp": "勝利目標",
-  "en": "",
+  "en": "Objective",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

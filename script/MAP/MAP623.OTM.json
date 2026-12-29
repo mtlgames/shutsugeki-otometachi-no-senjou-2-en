@@ -3,27 +3,27 @@
   "id": "MAP/MAP623.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』輸送艦が目標地点に到達\r\n\r\n『敗北条件』輸送艦の撃沈",
-  "en": "",
+  "en": "Victory: The transport reaches the destination\\n\\nDefeat: The transport is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP623.OTM:4033",
   "box": "scenario",
   "jp": "艦隊の進行ルートの要所であるパナマ運河の封鎖が今回の任務です。\r\n敵は全力でそれを阻止しに来ますが、それをかいくぐり\r\n輸送船を指定のポイントまで運んでください。",
-  "en": "",
+  "en": "Blockade the Panama Canal, key to the fleet's\\nroute. The enemy will go all out to stop us. Slip\\nby and get the transport to the set point.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP623.OTM:423d",
   "box": "map_title",
   "jp": "四面楚歌！？　パナマ運河を封鎖せよ",
-  "en": "",
+  "en": "Trapped!? Seal Panama Canal",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,9 +60,9 @@
   "id": "MAP/MAP623.OTM:4651",
   "box": "army",
   "jp": "NSEU艦隊",
-  "en": "",
+  "en": "NSEU Fleet",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

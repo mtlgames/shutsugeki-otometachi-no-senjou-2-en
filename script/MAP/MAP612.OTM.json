@@ -3,27 +3,27 @@
   "id": "MAP/MAP612.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』全NSドイツ司令部の撃破\r\n\r\n『敗北条件』NSウクライナの全滅、ブリギットの撃沈",
-  "en": "",
+  "en": "Victory: Destroy all NS German HQs\\n\\nDefeat: NS Ukraine is wiped out or Brigid is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP612.OTM:4033",
   "box": "scenario",
   "jp": "ウクライナがＮＳＥＵを離脱した。ＮＳＥＵはそれを\r\n阻止するために全軍を上げてウクライナに進軍。\r\n今回はＳＡＧＥ本社らと連携しこれを防衛せよ！！",
-  "en": "",
+  "en": "Ukraine has left the NSEU, which is marching in\\nwith its entire army to stop it. Work with SAGE\\nheadquarters and defend Ukraine!!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP612.OTM:423d",
   "box": "map_title",
   "jp": "完全復活！！　見えない敵をあぶり出せ！！",
-  "en": "",
+  "en": "Full Revival!! Expose Unseen Foe",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,9 +60,9 @@
   "id": "MAP/MAP612.OTM:4651",
   "box": "army",
   "jp": "NSウクライナ",
-  "en": "",
+  "en": "NS Ukraine",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -89,18 +89,18 @@
   "id": "MAP/MAP612.OTM:4a35",
   "box": "army",
   "jp": "SAGE本社",
-  "en": "",
+  "en": "SAGE Headquarters",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP612.OTM:4b81",
   "box": "army",
   "jp": "英連邦",
-  "en": "",
+  "en": "Commonwealth",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,9 +738,9 @@
   "id": "MAP/MAP612.OTM:1d582",
   "box": "unit",
   "jp": "救出目標",
-  "en": "",
+  "en": "Rescue Target",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

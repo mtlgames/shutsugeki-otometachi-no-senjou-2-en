@@ -1,0 +1,18 @@
+# key	rect	bg	style	align	text
+# tags and tab titles the game draws turned a quarter clockwise
+1784_416A0	2,3,10,30	#ffffff	ui-tagred	cm90@1,2,12,33	vs Ship
+1784_416A0	2,39,10,30	#000000	ui-tag	cm90@1,38,12,33	vs Ship
+1784_416A0	2,75,10,30	#ffffff	ui-tagred	cm90@1,74,12,33	vs Sub
+1784_416A0	2,111,10,30	#000000	ui-tag	cm90@1,110,12,33	vs Sub
+1784_416A0	2,147,10,30	#ffffff	ui-tagred	cm90@1,146,12,33	Bombing
+1784_416A0	2,183,10,30	#000000	ui-tag	cm90@1,182,12,33	Bombing
+1784_416A0	16,3,10,30	#ffffff	ui-tagred	cm90@15,2,12,33	vs Air 1
+1784_416A0	16,39,10,30	#000000	ui-tag	cm90@15,38,12,33	vs Air 1
+1784_416A0	16,75,10,30	#ffffff	ui-tagred	cm90@15,74,12,33	vs Air 2
+1784_416A0	16,111,10,30	#000000	ui-tag	cm90@15,110,12,33	vs Air 2
+1784_416A0	16,147,10,30	#ffffff	ui-tagred	cm90@15,146,12,33	vs Land1
+1784_416A0	16,183,10,30	#000000	ui-tag	cm90@15,182,12,33	vs Land1
+1784_416A0	16,219,10,30	#ffffff	ui-tagred	cm90@15,218,12,33	vs Land2
+1784_416A0	16,255,10,30	#000000	ui-tag	cm90@15,254,12,33	vs Land2
+1784_416A0	128,6,12,47	#000000	ui-tag	cm90@128,5,13,49	Unit Traits
+1784_416A0	215,6,10,44	#000000	ui-tag	cm90@215,5,11,49	Move

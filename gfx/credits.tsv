@@ -1,0 +1,103 @@
+# key	rect	bg	style	align	text
+1034_0	306,23,159,209	#252322ff	credits-name	cm	-
+1034_0	306,47,159,18	keep	credits-head	cm	Character Design
+1034_0	306,65,159,18	keep	credits-name	cm	Studio En
+1034_0	306,83,159,18	keep	credits-name	cm	Matsutaro Tanaka
+1034_0	306,101,159,18	keep	credits-name	cm	Kurotanbo
+1034_0	306,119,159,18	keep	credits-name	cm	.Ree
+1034_0	306,156,159,18	keep	credits-head	cm	Original Art Coloring
+1034_0	306,174,159,18	keep	credits-name	cm	Ha.n.d Co., Ltd.
+1035_0	16,23,159,209	#252322ff	credits-name	cm	-
+1035_0	16,48,159,18	keep	credits-head	cm	Technical Support
+1035_0	16,66,159,18	keep	credits-name	cm	Hisataka Koga
+1035_0	16,84,159,18	keep	credits-name	cm	Seiji Tomoda
+1035_0	16,102,159,18	keep	credits-name	cm	Toshio Awata
+1035_0	16,138,159,18	keep	credits-head	cm	Direction
+1035_0	16,156,159,18	keep	credits-name	cm	Takeshi Satomori
+1035_0	16,174,159,18	keep	credits-name	cm	Toru Manaka
+1035_0	16,192,159,18	keep	credits-name	cm	Toshihiko Yasumura
+1036_0	16,23,159,209	#252322ff	credits-name	cm	-
+1036_0	16,93,159,18	keep	credits-head	cm	Scenario
+1036_0	16,111,159,18	keep	credits-name	cm	Kyosui Kizuki
+1036_0	16,129,159,18	keep	credits-name	cm	Banya Izumi
+1036_0	16,147,159,18	keep	credits-name	cm	Kohakubo
+1037_0	306,23,159,209	#252322ff	credits-name	cm	-
+1037_0	336,18,90,5	#252322ff	credits-name	cm	-
+1037_0	336,232,79,5	#252322ff	credits-name	cm	-
+1037_0	306,22,159,18	keep	credits-head	cm	Cast
+1037_0	306,39,159,18	keep	credits-name	cm	Ryoko Tanaka
+1037_0	306,57,159,18	keep	credits-name	cm	Yuki Kajita
+1037_0	306,74,159,18	keep	credits-name	cm	Megumi Maeda
+1037_0	306,91,159,18	keep	credits-name	cm	Hotori Asami
+1037_0	306,108,159,18	keep	credits-name	cm	Ringo Aoba
+1037_0	306,125,159,18	keep	credits-name	cm	Mitsu Takashiro
+1037_0	306,143,159,18	keep	credits-name	cm	Maki Kobayashi
+1037_0	306,160,159,18	keep	credits-name	cm	Kei Mizusawa
+1037_0	306,177,159,18	keep	credits-name	cm	Risa Asaki
+1037_0	306,195,159,18	keep	credits-name	cm	Yukari Hirayama
+1037_0	306,212,159,18	keep	credits-name	cm	Naho Sawamiya
+1038_0	16,23,159,209	#252322ff	credits-name	cm	-
+1038_0	46,18,90,5	#252322ff	credits-name	cm	-
+1038_0	46,232,79,5	#252322ff	credits-name	cm	-
+1038_0	16,21,159,18	keep	credits-head	cm	Cast
+1038_0	16,38,159,18	keep	credits-name	cm	Matsuri Mizuguchi
+1038_0	16,55,159,18	keep	credits-name	cm	Yukina Fujimori
+1038_0	16,72,159,18	keep	credits-name	cm	Akane Ueda
+1038_0	16,89,159,18	keep	credits-name	cm	Yuki Kondo
+1038_0	16,107,159,18	keep	credits-name	cm	Risa Yukino
+1038_0	16,124,159,18	keep	credits-name	cm	Haruko Suzuki
+1038_0	16,141,159,18	keep	credits-name	cm	Yu Iino
+1038_0	16,159,159,18	keep	credits-name	cm	Keiko Nakamura
+1038_0	16,176,159,18	keep	credits-name	cm	Tomoe Jinbo
+1038_0	16,193,159,18	keep	credits-name	cm	Yuana Miyazawa
+1038_0	16,210,159,18	keep	credits-name	cm	Shiho Tachibana
+1039_0	306,23,159,209	#252322ff	credits-name	cm	-
+1039_0	306,58,159,18	keep	credits-head	cm	Cast
+1039_0	306,76,159,18	keep	credits-name	cm	Kengo Kawanishi
+1039_0	306,94,159,18	keep	credits-name	cm	Kanji Suzumori
+1039_0	306,112,159,18	keep	credits-name	cm	Tomoyoshi Fukatsu
+1039_0	306,130,159,18	keep	credits-name	cm	Akihiro Azuma
+1039_0	306,148,159,18	keep	credits-name	cm	Yusuke Katagiri
+1039_0	306,166,159,18	keep	credits-name	cm	Tetsuto Furukawa
+1039_0	306,184,159,18	keep	credits-name	cm	Norio Kobayashi
+1040_0	16,23,159,209	#252322ff	credits-name	cm	-
+1040_0	16,57,159,18	keep	credits-head	cm	Cast
+1040_0	16,75,159,18	keep	credits-name	cm	Hironori Ishikawa
+1040_0	16,93,159,18	keep	credits-name	cm	Jun Ozaki
+1040_0	16,111,159,18	keep	credits-name	cm	Yuichi Masuda
+1040_0	16,129,159,18	keep	credits-name	cm	Soichiro Sakai
+1040_0	16,147,159,18	keep	credits-name	cm	Tomoya Sawaguchi
+1040_0	16,165,159,18	keep	credits-name	cm	Ichiro Kataoka
+1040_0	16,183,159,18	keep	credits-name	cm	Akito Sakuragi
+1041_0	306,23,159,209	#252322ff	credits-name	cm	-
+1041_0	306,33,159,18	keep	credits-head	cm	Graphics
+1041_0	306,51,159,18	keep	credits-name	cm	Rokuhiku-san
+1041_0	306,69,159,18	keep	credits-name	cm	Ryota Nakano
+1041_0	306,87,159,18	keep	credits-name	cm	Ishinari Mita
+1041_0	306,105,159,18	keep	credits-name	cm	Mika Wakabayashi
+1041_0	306,123,159,18	keep	credits-name	cm	Yoshie Higuchi
+1041_0	306,159,159,18	keep	credits-head	cm	3D Graphics
+1041_0	306,177,159,18	keep	credits-name	cm	Masaki Kajiwara
+1041_0	306,195,159,18	keep	credits-name	cm	Kento Kuroki
+1042_0	16,23,159,209	#252322ff	credits-name	cm	-
+1042_0	16,67,159,18	keep	credits-head	cm	Backgrounds
+1042_0	16,85,159,18	keep	credits-name	cm	Hokkyokusei Co., Ltd.
+1042_0	16,103,159,18	keep	credits-cond	cm	Red Entertainment Corporation
+1042_0	16,121,159,18	keep	credits-name	cm	DREAMSKY (DALIAN)
+1042_0	16,157,159,18	keep	credits-head	cm	Voice Production
+1042_0	16,175,159,18	keep	credits-name	cm	Rock'n Banana Ltd.
+1043_0	306,23,159,209	#252322ff	credits-name	cm	-
+1043_0	306,35,159,18	keep	credits-head	cm	Movie
+1043_0	306,53,159,18	keep	credits-name	cm	Takashi Ezoe
+1043_0	306,90,159,18	keep	credits-head	cm	Theme Song
+1043_0	306,111,159,18	keep	credits-name	cm	'Our Journey ~Endless World~'
+1043_0	308,137,74,18	keep	credits-name	rm	Vocals:
+1043_0	385,137,77,18	keep	credits-name	lm	yozuca*
+1043_0	308,155,74,18	keep	credits-name	rm	Lyrics:
+1043_0	385,155,77,18	keep	credits-name	lm	yozuca*
+1043_0	308,173,74,18	keep	credits-name	rm	Music:
+1043_0	385,173,77,18	keep	credits-name	lm	Ken Masutani
+1043_0	308,191,74,18	keep	credits-name	rm	Arrangement:
+1043_0	385,191,77,18	keep	credits-name	lm	Takago Azuma
+1043_0	308,209,74,18	keep	credits-name	rm	Supervision:
+1043_0	385,209,77,18	keep	credits-name	lm	Yutaka Koyanagi

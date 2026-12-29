@@ -1,0 +1,19 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+# map cards: a light halo first, then the coloured word on its black sticker on top (size keeps both unsqueezed)
+slga_halo	sans-b	16	#d8d8d8	4	#d8d8d8	0.65	0
+slga_blue	sans-b	16	#b0d0f8	2	#101010	0.65	0
+slga_yellow	sans-b	16	#f8d850	2	#101010	0.65	0
+slga_green	sans-b	16	#98f0b8	2	#101010	0.65	0
+slga_peach	sans-b	16	#e0b098	2	#101010	0.65	0
+slga_violet	sans-b	16	#c8a8f0	2	#101010	0.65	0
+slga_white	sans-b	16	#f0f8ff	2	#101010	0.65	0
+slga_cream	sans-b	16	#f8f890	2	#101010	0.65	0
+# black on light panels and table heads
+slga_label	sans-cond-b	12	#101010	0	#000000	0.75	0
+slga_head	sans-b	12	#101010	0	#000000	0.7	0
+slga_cell	sans-cond-b	11	#101010	0	#000000	0.75	0
+# white with a dark outline: panel labels, buttons, role tags
+slga_panel	sans-cond-b	12	#ffffff	2	#303030	0.7	0
+slga_button	sans-b	13	#ffffff	2	#303030	0.7	0
+slga_slant	sans-b	10	#ffffff	0	#000000	0.65	0
+slga_big	sans-b	22	#ffffff	2	#404040	0.7	0

@@ -41,6 +41,8 @@ parts (Read with offset/limit, about 120 lines at a time): a whole read may come
   quotation marks around a line that has a speaker, and thoughts stay in (parentheses).
 - Names: exactly as in the terms file. In a message you may use a pronoun where English would; other glossary terms must
   appear. A real weapon, vehicle or place gets its usual English name.
+- Children stay children: Annerose, Anneliese, Simon and Elina (15), Marina, Lilia, Manabi and Beth are young or read as
+  young. Where the Japanese makes a lewd joke or innuendo about them, keep the plot beat and make it harmless.
 - Avoid: "Ah," / "Eh?" / "Well then" / "as expected" for every さすが, やはり, まあ; "that person"; "It can't be helped".
   Say what an English speaker would say in that spot.
 

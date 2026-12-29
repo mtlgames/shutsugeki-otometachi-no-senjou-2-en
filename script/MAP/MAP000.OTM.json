@@ -3,27 +3,27 @@
   "id": "MAP/MAP000.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』5人の撃墜\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Shoot down 5 pilots\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP000.OTM:4033",
   "box": "scenario",
   "jp": "ＳＡＧＥ８７０支社に入って２日目。\r\n先輩たちから俺が指揮官としてふさわしいかの適性検査が始まった。\r\n見事彼女らを撃退し、彼女たちの信頼を勝ち取れ！",
-  "en": "",
+  "en": "Day two at SAGE Branch 870. My seniors have\\nstarted an aptitude test to see if I'm fit to\\ncommand. Beat them and win their trust!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP000.OTM:423d",
   "box": "map_title",
   "jp": "適性検査！！　民間軍事会社も楽じゃない",
-  "en": "",
+  "en": "Aptitude Test!! PMC Life's Tough",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,9 +161,9 @@
   "id": "MAP/MAP000.OTM:1c721",
   "box": "production",
   "jp": "日本",
-  "en": "",
+  "en": "Japan",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -132,7 +132,7 @@ def test_original_text():
     assert counts["scripts"] == 255 and counts["maps"] == 38
     assert counts["jumps"] == 610679 and counts["titles"] == 345
     assert counts["lines"] == 68301 and counts["dialogue"] == 51659 and counts["choice"] == 1125
-    assert counts["fields"] == 55906 and counts["refs"] == 1081
+    assert counts["fields"] == 55906 and counts["refs"] == 1062
     assert counts["system"] == 28 and counts["disc_title"] == 1
 
 

@@ -88,7 +88,7 @@ def problems(e, en):
         return ["empty English"]
     out = []
     message = e["box"] == "dialogue"
-    plain = en.replace(fitting.PAGE, " ").replace("\\n", " ")
+    plain = re.sub(r"(\\n)+", " ", en.replace(fitting.PAGE, " "))
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
     if bad := sorted({c for c in plain if not " " <= c <= "~" and c not in SYMBOLS and not JAPANESE.match(c)} | set(plain) & {"\\", "♥"}):

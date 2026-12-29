@@ -3,27 +3,27 @@
   "id": "MAP/MAP900.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵の全滅\r\n\r\n『敗北条件』味方の全滅",
-  "en": "",
+  "en": "Victory: Wipe out the enemy\\n\\nDefeat: Our side is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP900.OTM:4033",
   "box": "scenario",
   "jp": "敵は装甲車と歩兵を中心とした\r\n小規模ゲリラだが総戦力は不明。\r\n油断は出来ない。",
-  "en": "",
+  "en": "A small guerrilla band, mostly armored cars\\nand infantry, but its full strength is unknown.\\nDon't let your guard down.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP900.OTM:423d",
   "box": "map_title",
   "jp": "いざ出撃！！ ８７０部隊",
-  "en": "",
+  "en": "Move Out!! Unit 870",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,9 +40,9 @@
   "id": "MAP/MAP900.OTM:43b9",
   "box": "army",
   "jp": "ゲリラ",
-  "en": "",
+  "en": "Guerrillas",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

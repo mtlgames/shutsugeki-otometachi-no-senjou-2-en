@@ -1,0 +1,30 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+# slide captions, drawn twice: teal outer ring first, then white with a navy rim
+tuta_ring	LiberationSans-Bold.ttf	20	#00c0c8	3	#00c0c8	0.7	0
+tuta_cap	LiberationSans-Bold.ttf	20	#ffffff	2	#102068	0.7	0
+tuta_ring2	LiberationSans-Bold.ttf	17	#00c0c8	3	#00c0c8	0.7	0
+tuta_cap2	LiberationSans-Bold.ttf	17	#ffffff	2	#102068	0.7	0
+tuta_ring3	LiberationSansNarrow-Bold.ttf	13	#00c0c8	3	#00c0c8	0.75	0
+tuta_cap3	LiberationSansNarrow-Bold.ttf	13	#ffffff	2	#102068	0.75	0
+# slide 2: heading, column heads, turn bracket
+tuta_title	LiberationSans-Bold.ttf	10	#ffffff	1	#1838a0	0.7	0
+tuta_col	LiberationSansNarrow-Bold.ttf	10	#ffffff	1	#1838a0	0.75	0
+tuta_turn	LiberationSans-Bold.ttf	12	#f07000	1	#102068	0.75	0
+# faction chart
+tuta_blue	LiberationSansNarrow-Bold.ttf	11	#ffffff	2	#2818b8	0.75	0
+tuta_red	LiberationSansNarrow-Bold.ttf	11	#ffffff	2	#e83048	0.75	0
+tuta_red_t	LiberationSansNarrow-Bold.ttf	13	#ffffff	1	#b83040	0.7	0
+tuta_blu_t	LiberationSansNarrow-Bold.ttf	11	#ffffff	1	#3870c0	0.75	0
+tuta_grn_t	LiberationSansNarrow-Bold.ttf	13	#ffffff	1	#289028	0.7	0
+tuta_sage	LiberationSans-Bold.ttf	11	#ffffff	1	#3850d0	0.75	0
+tuta_band	LiberationSansNarrow-Bold.ttf	10	#ffffff	1	#601808	0.75	0
+tuta_yel	LiberationSans-Bold.ttf	11	#ffffff	1	#907000	0.7	0
+tuta_pur	LiberationSans-Bold.ttf	11	#ffffff	1	#701888	0.7	0
+# screenshot lettering
+tuta_hud	LiberationSansNarrow-Bold.ttf	9	#202020	0	#000000	0.75	0
+tuta_hudd	LiberationSansNarrow-Bold.ttf	9	#101010	0	#000000	0.75	0
+tuta_key	LiberationSansNarrow-Bold.ttf	8	#202020	0	#000000	0.75	0
+tuta_keyd	LiberationSansNarrow-Bold.ttf	8	#101010	0	#000000	0.75	0
+tuta_btn	LiberationSans-Bold.ttf	9	#303030	1	#f0f0f0	0.75	0
+tuta_btnd	LiberationSans-Bold.ttf	9	#181818	1	#787878	0.75	0
+tuta_name	LiberationSans-Bold.ttf	10	#202020	0	#000000	0.75	0

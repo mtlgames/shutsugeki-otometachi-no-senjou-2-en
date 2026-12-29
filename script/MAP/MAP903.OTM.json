@@ -13,18 +13,18 @@
   "id": "MAP/MAP903.OTM:4033",
   "box": "scenario",
   "jp": "我らが愛する島のため、侵略者を殲滅せよ！",
-  "en": "",
+  "en": "For the island we love, wipe out the invaders!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP903.OTM:423d",
   "box": "map_title",
   "jp": "島国愛歌",
-  "en": "",
+  "en": "Island Love Song",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

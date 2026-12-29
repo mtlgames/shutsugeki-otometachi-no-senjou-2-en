@@ -1,0 +1,21 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+# slide captions: a cyan glow pass under a white-on-navy pass
+tutb-glow	sans-b	12	#30d8e8	3	#30d8e8	0.65	0
+tutb-cap	sans-b	12	#ffffff	2	#102868	0.65	0
+tutb-bigglow	sans-b	15	#30d8e8	3	#30d8e8	0.65	0
+tutb-big	sans-b	15	#ffffff	2	#102868	0.65	0
+tutb-midglow	sans-cond-b	11	#30d8e8	2	#30d8e8	0.7	0
+tutb-mid	sans-cond-b	11	#ffffff	1	#102868	0.7	0
+# red footnotes with a white rim
+tutb-red	sans-b	12	#f01818	2	#ffffff	0.65	0
+# tables
+tutb-title	sans-b	14	#ffffff	2	#2060c0	0.65	0
+tutb-th	sans-b	11	#ffffff	2	#2060c0	0.65	0
+tutb-td	sans-cond-b	11	#101010	0	#000000	0.7	0
+tutb-tds	sans-cond-b	9	#101010	0	#000000	0.75	0
+tutb-reds	sans-cond-b	9	#e01010	0	#000000	0.75	0
+# terrain table of the screenshot
+tutb-grid	sans-cond-b	8	#101010	0	#000000	0.7	0
+# lettering inside the game screenshots
+tutb-pop	sans-b	9	#ffffff	1	#303030	0.65	0
+tutb-ui	sans-cond-b	9	#202020	0	#000000	0.7	0

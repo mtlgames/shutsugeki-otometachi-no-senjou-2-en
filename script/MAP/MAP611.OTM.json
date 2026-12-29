@@ -3,27 +3,27 @@
   "id": "MAP/MAP611.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』NSドイツの首都の占領\r\n　　　　　　または全ての司令部の撃破\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Capture the NS German capital\\n             or destroy all HQs\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:4033",
   "box": "scenario",
   "jp": "ＮＳＥＵで発生した内紛に発生した連合を援護をすることになった。\r\nさしあたってアドリア海に存在するＮＳＥＵの部隊と交戦し、\r\nこれを殲滅してください。",
-  "en": "",
+  "en": "We're to support the Allies who arose from the\\nNSEU's infighting. For now, engage the NSEU units\\nin the Adriatic and wipe them out.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:423d",
   "box": "map_title",
   "jp": "復帰初戦！！　アドリア海に渦巻く陰謀",
-  "en": "",
+  "en": "Comeback!! Adriatic Conspiracy",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,45 +40,45 @@
   "id": "MAP/MAP611.OTM:43b9",
   "box": "army",
   "jp": "NSドイツ",
-  "en": "",
+  "en": "NS Germany",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:4505",
   "box": "army",
   "jp": "NSハンガリー",
-  "en": "",
+  "en": "NS Hungary",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:4651",
   "box": "army",
   "jp": "NSルーマニア",
-  "en": "",
+  "en": "NS Romania",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:479d",
   "box": "army",
   "jp": "クロアチア",
-  "en": "",
+  "en": "Croatia",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP611.OTM:48e9",
   "box": "army",
   "jp": "セルビア",
-  "en": "",
+  "en": "Serbia",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -95,9 +95,9 @@
   "id": "MAP/MAP611.OTM:4b81",
   "box": "army",
   "jp": "GND",
-  "en": "",
+  "en": "GND",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

@@ -1,0 +1,196 @@
+# key	rect	bg	style	align	text
+# 1784_416A0 has no rows: all its lettering is rotated 90 degrees, which gfx.py cannot draw yet
+1784_650	7,101,48,21	#e47300	ui-yesno	cm	Yes
+1784_650	68,101,48,21	#444a54	ui-yesno	cm	Yes
+1784_650	129,101,48,21	#e47300	ui-yesno	cm	No
+1784_650	190,101,48,21	#444a54	ui-yesno	cm	No
+1786_4F930	7,101,48,21	#e47300	ui-yesno	cm	Yes
+1786_4F930	68,101,48,21	#444a54	ui-yesno	cm	Yes
+1786_4F930	129,101,48,21	#e47300	ui-yesno	cm	No
+1786_4F930	190,101,48,21	#444a54	ui-yesno	cm	No
+# stripes repeat every 8 px, so each piece is copied from the clean left end, a multiple of 8 px away
+1786_4CA70	38,3,24,23	from:14,3	button	cm	-
+1786_4CA70	62,3,16,23	from:14,3	button	cm	-
+1786_4CA70	78,3,14,23	from:14,3	button	cm	-
+1786_4CA70	38,3,54,23	keep	button	cm	Yes
+1786_4CA70	38,32,24,23	from:14,32	button	cm	-
+1786_4CA70	62,32,16,23	from:14,32	button	cm	-
+1786_4CA70	78,32,14,23	from:14,32	button	cm	-
+1786_4CA70	38,32,54,23	keep	button	cm	Yes
+1786_4CA70	38,61,24,23	from:14,61	button	cm	-
+1786_4CA70	62,61,16,23	from:14,61	button	cm	-
+1786_4CA70	78,61,14,23	from:14,61	button	cm	-
+1786_4CA70	38,61,54,23	keep	button	cm	Yes
+1786_4E1D0	38,3,24,23	from:14,3	button	cm	-
+1786_4E1D0	62,3,16,23	from:14,3	button	cm	-
+1786_4E1D0	78,3,14,23	from:14,3	button	cm	-
+1786_4E1D0	38,3,54,23	keep	button	cm	No
+1786_4E1D0	38,32,24,23	from:14,32	button	cm	-
+1786_4E1D0	62,32,16,23	from:14,32	button	cm	-
+1786_4E1D0	78,32,14,23	from:14,32	button	cm	-
+1786_4E1D0	38,32,54,23	keep	button	cm	No
+1786_4E1D0	38,61,24,23	from:14,61	button	cm	-
+1786_4E1D0	62,61,16,23	from:14,61	button	cm	-
+1786_4E1D0	78,61,14,23	from:14,61	button	cm	-
+1786_4E1D0	38,61,54,23	keep	button	cm	No
+# weapon spec sheet
+1784_1F170	9,5,54,12	#adadad	label	lm	Unit Name
+1784_1F170	9,17,57,12	#adadad	label	lm	Unit Type
+1784_1F170	157,17,57,12	#ffffff	label	lm	Crew Type
+1784_1F170	313,5,57,12	#ffffff	label	lm	Branch
+1784_1F170	313,17,60,12	#ffffff	label	lm	Move Type
+1784_1F170	166,39,50,12	#edbe23	label	lm	Price
+1784_1F170	314,39,70,12	#edbe23	label	lm	Unit Size
+1784_1F170	314,51,72,12	#edbe23	label	lm	Forming Cost
+1784_1F170	166,69,54,12	#ffffff	label	lm	Durability
+1784_1F170	166,82,75,12	#ffffff	label	lm	Normal Move
+1784_1F170	166,94,75,12	#ffffff	label	lm	ECM Evade
+1784_1F170	313,69,55,12	#ffffff	label	lm	Fuel
+1784_1F170	313,81,62,13	#ffffff	label	lm	Fast Move
+# row heads on the grey wedge: two-pixel strips that follow its slanted edge
+1784_1F170	9,110,41,2	#adadad	small	lm	-
+1784_1F170	50,110,14,2	#ffffff	small	lm	-
+1784_1F170	9,112,42,2	#adadad	small	lm	-
+1784_1F170	51,112,13,2	#ffffff	small	lm	-
+1784_1F170	9,114,43,2	#adadad	small	lm	-
+1784_1F170	52,114,12,2	#ffffff	small	lm	-
+1784_1F170	9,116,43,2	#adadad	small	lm	-
+1784_1F170	52,116,12,2	#ffffff	small	lm	-
+1784_1F170	9,118,44,2	#adadad	small	lm	-
+1784_1F170	53,118,11,2	#ffffff	small	lm	-
+1784_1F170	9,120,45,2	#adadad	small	lm	-
+1784_1F170	54,120,10,2	#ffffff	small	lm	-
+1784_1F170	9,122,46,2	#adadad	small	lm	-
+1784_1F170	55,122,9,2	#ffffff	small	lm	-
+1784_1F170	9,124,47,2	#adadad	small	lm	-
+1784_1F170	56,124,8,2	#ffffff	small	lm	-
+1784_1F170	9,126,48,2	#adadad	small	lm	-
+1784_1F170	57,126,7,2	#ffffff	small	lm	-
+1784_1F170	9,128,49,2	#adadad	small	lm	-
+1784_1F170	58,128,6,2	#ffffff	small	lm	-
+1784_1F170	9,130,50,2	#adadad	small	lm	-
+1784_1F170	59,130,5,2	#ffffff	small	lm	-
+1784_1F170	9,132,51,2	#adadad	small	lm	-
+1784_1F170	60,132,4,2	#ffffff	small	lm	-
+1784_1F170	9,134,52,2	#adadad	small	lm	-
+1784_1F170	61,134,3,2	#ffffff	small	lm	-
+1784_1F170	9,136,54,2	#adadad	small	lm	-
+1784_1F170	63,136,1,2	#ffffff	small	lm	-
+1784_1F170	9,138,55,2	#adadad	small	lm	-
+1784_1F170	9,140,57,2	#adadad	small	lm	-
+1784_1F170	9,142,58,2	#adadad	small	lm	-
+1784_1F170	9,144,60,2	#adadad	small	lm	-
+1784_1F170	64,110,42,12	#ffffff	small	cm@60,110,51,12	High
+1784_1F170	132,110,42,12	#ffffff	small	cm@128,110,51,12	Low
+1784_1F170	201,110,51,12	#ffffff	small	cm	Armored
+1784_1F170	269,110,51,12	#ffffff	small	cm	Soft
+1784_1F170	332,110,51,12	#ffffff	small	cm	Naval
+1784_1F170	400,110,45,12	#ffffff	small	cm	Undersea
+1784_1F170	64,122,42,12	#ffffff	small	cm@60,122,51,12	High
+1784_1F170	132,122,42,12	#ffffff	small	cm@128,122,51,12	Low
+1784_1F170	196,122,51,12	#ffffff	small	cm	Ground
+1784_1F170	264,122,51,12	#ffffff	small	cm	Naval
+1784_1F170	332,122,51,12	#ffffff	small	cm	Undersea
+1784_1F170	69,134,37,12	#ffffff	small	cm@60,134,51,12	High
+1784_1F170	132,134,42,12	#ffffff	small	cm@128,134,51,12	Low
+1784_1F170	196,134,51,12	#ffffff	small	cm	Ground
+1784_1F170	264,134,51,12	#ffffff	small	cm	Naval
+1784_1F170	332,134,51,12	#ffffff	small	cm	Undersea
+1784_1F170	9,110,59,12	keep	small	lm	Evade
+1784_1F170	9,122,59,12	keep	small	lm	Recon Range
+1784_1F170	9,134,59,12	keep	small	lm	Intercept Range
+# weapon table heads
+1784_1F170	8,179,42,11	#edbe23	ui-col	lm	Weapon
+1784_1F170	105,179,25,11	#edbe23	ui-col	cm	Power
+1784_1F170	130,179,25,11	#edbe23	ui-col	cm	Atks
+1784_1F170	156,179,26,11	#edbe23	ui-col	cm	Range
+1784_1F170	182,179,26,11	#edbe23	ui-col	cm	Ammo
+1784_1F170	211,179,15,11	#edbe23	ui-col	cm	H
+1784_1F170	233,179,15,11	#edbe23	ui-col	cm	L
+1784_1F170	254,179,15,11	#edbe23	ui-col	cm	A
+1784_1F170	276,179,15,11	#edbe23	ui-col	cm	S
+1784_1F170	297,179,15,11	#edbe23	ui-col	cm	N
+1784_1F170	320,179,15,11	#edbe23	ui-col	cm	U
+1784_1F170	339,179,26,11	#edbe23	ui-col	cm	Trait
+1784_1F170	365,179,26,11	#edbe23	ui-col	cm	Attack
+1784_1F170	391,179,25,11	#edbe23	ui-col	cm	Mega
+1784_1F170	416,179,25,11	#edbe23	ui-col	cm	Destroy
+1784_1F170	441,179,27,11	#edbe23	ui-col	cm	Supply
+1784_1F170	244,165,56,12	#000000	ui-yesno	cm	Accuracy
+1784_1F170	368,165,74,12	#000000	ui-yesno	cm	Performance
+# column tabs
+1787_63A0	6,44,40,15	row	label	lm@7,44,39,15	H/Lv.
+1787_63A0	77,44,40,15	row	label	lm@78,44,39,15	L/Lv.
+1787_63A0	148,44,41,15	row	label	lm@150,44,39,15	A/Lv.
+1787_63A0	219,44,40,15	row	label	lm@220,44,39,15	S/Lv.
+1787_63A0	290,44,41,15	row	label	lm@292,44,39,15	N/Lv.
+1787_63A0	361,44,41,15	row	label	lm@363,44,39,15	U/Lv.
+1787_63A0	434,43,30,16	row	label	cm	Trait
+# every stat bar is copied from the empty one at 131,27
+1787_1A750	11,3,62,12	from:131,27	label	lm@12,3,80,12	Durability
+1787_1A750	11,15,62,12	from:131,27	label	lm@12,15,80,12	Normal Move
+1787_1A750	11,27,62,12	from:131,27	label	lm@12,27,80,12	ECM Evade
+1787_1A750	131,3,62,12	from:131,27	label	lm@132,3,80,12	Fuel
+1787_1A750	131,15,62,12	from:131,27	label	lm@132,15,80,12	Fast Move
+# coloured squares: the vertical gradient is rebuilt from the clean rows above and below
+1787_1A750	255,2,17,16	col	ui-square	cm	H
+1787_1A750	275,2,17,16	col	ui-square	cm	L
+1787_1A750	295,2,17,16	col	ui-square	cm	A
+1787_1A750	315,2,17,16	col	ui-square	cm	S
+1787_1A750	335,2,17,16	col	ui-square	cm	N
+1787_1A750	355,2,17,16	col	ui-square	cm	U
+# role tags, red on white and white on black
+1787_1A750	2,135,32,11	#ffffff	ui-tagred	cm	vs Air
+1787_1A750	38,135,32,11	#000000	ui-tag	cm	vs Air
+1787_1A750	74,135,32,11	#ffffff	ui-tagred	cm	vs Air 2
+1787_1A750	110,135,32,11	#000000	ui-tag	cm	vs Air 2
+1787_1A750	146,135,32,11	#ffffff	ui-tagred	cm	vs Land
+1787_1A750	182,135,32,11	#000000	ui-tag	cm	vs Land
+1787_1A750	218,135,32,11	#ffffff	ui-tagred	cm	vs Land 2
+1787_1A750	254,135,32,11	#000000	ui-tag	cm	vs Land 2
+1787_1A750	2,149,32,11	#ffffff	ui-tagred	cm	vs Ship
+1787_1A750	38,149,32,11	#000000	ui-tag	cm	vs Ship
+1787_1A750	74,149,32,11	#ffffff	ui-tagred	cm	vs Sub
+1787_1A750	110,149,32,11	#000000	ui-tag	cm	vs Sub
+1787_1A750	146,149,32,11	#ffffff	ui-tagred	cm	Bombing
+1787_1A750	182,149,32,11	#000000	ui-tag	cm	Bombing
+# step buttons (PIROT typo) and funds
+1787_2FC70	6,8,88,22	row	ui-step	cm	PILOT
+1787_2FC70	6,58,88,22	row	ui-stepon	cm	PILOT
+1787_2FC70	36,104,33,20	row	button	lm@37,106,60,18	Funds
+1788_D6B0	367,3,55,22	row	button	lm@367,5,115,20	CG Completion
+# gallery buttons: normal, selected, normal
+1788_1AD30	0,0,128,20	clear	ui-gal	lm@1,0,127,20	CG Gallery
+1788_1AD30	0,20,128,20	clear	ui-galon	lm@1,20,127,20	CG Gallery
+1788_1AD30	0,40,128,20	clear	ui-gal	lm@1,40,127,20	CG Gallery
+1788_1BE90	0,0,128,20	clear	ui-gal	lm@1,0,127,20	Scene Replay
+1788_1BE90	0,20,128,20	clear	ui-galon	lm@1,20,127,20	Scene Replay
+1788_1BE90	0,40,128,20	clear	ui-gal	lm@1,40,127,20	Scene Replay
+1788_1CFF0	0,0,128,20	clear	ui-gal	lm@1,0,127,20	Music Room
+1788_1CFF0	0,20,128,20	clear	ui-galon	lm@1,20,127,20	Music Room
+1788_1CFF0	0,40,128,20	clear	ui-gal	lm@1,40,127,20	Music Room
+# battle HUD: horizontal scanlines, so each label area is copied from x=130 of the same rows
+2668_105C0	14,1,37,15	from:130,1	ui-hud	lm@14,1,60,15	Unit
+2668_105C0	51,21,38,16	from:130,21	ui-hud	lm@51,21,70,16	Durability
+2668_105C0	68,54,38,15	from:130,54	ui-hud	lm@68,54,70,15	Weapon
+2668_105C0	5,124,38,16	from:130,124	ui-hud	lm@5,124,70,16	Durability
+2668_105C0	21,156,38,15	from:130,156	ui-hud	lm@21,156,70,15	Weapon
+2668_105C0	5,175,37,14	from:130,175	ui-hud	lm@5,175,60,14	Unit
+# room for descenders and anti-aliasing that reach a pixel past the boxes above; nothing is cleared
+1784_1F170	370,17,4,12	keep	label	lm	-
+1784_1F170	384,51,3,12	keep	label	lm	-
+1784_1F170	296,176,8,1	keep	label	lm	-
+1784_1F170	181,179,1,11	keep	label	lm	-
+1784_1F170	207,179,1,11	keep	label	lm	-
+1784_1F170	364,179,1,11	keep	label	lm	-
+1784_1F170	390,179,1,11	keep	label	lm	-
+1787_1A750	177,149,1,11	keep	label	lm	-
+1787_1A750	217,135,1,11	keep	label	lm	-
+1787_1A750	250,135,1,11	keep	label	lm	-
+1787_1A750	253,135,1,11	keep	label	lm	-
+1787_1A750	286,135,1,11	keep	label	lm	-
+1784_1F170	208,179,1,11	keep	label	lm	-
+1784_1F170	468,179,1,11	keep	label	lm	-
+2668_105C0	95,69,12,1	keep	label	lm	-
+2668_105C0	58,140,12,1	keep	label	lm	-
+2668_105C0	48,171,12,1	keep	label	lm	-

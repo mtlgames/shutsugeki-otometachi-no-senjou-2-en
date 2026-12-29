@@ -1,0 +1,530 @@
+# key	rect	bg	style	align	text
+1793_20850	3,3,3,35	from:115,3	slga_halo	lm	-
+1793_20850	51,3,12,31	from:431,3	slga_halo	lm	-
+1793_20850	51,34,12,4	from:431,26	slga_halo	lm	-
+1793_20850	6,3,45,35	row	slga_halo	lm	-
+1793_20850	4,4,107,34	keep	slga_halo	lm	Capital
+1793_20850	4,4,107,34	keep	slga_blue	lm	Capital
+1793_20850	115,3,3,37	from:115,3	slga_halo	lm	-
+1793_20850	175,3,12,31	from:431,3	slga_halo	lm	-
+1793_20850	175,34,12,6	from:431,26	slga_halo	lm	-
+1793_20850	118,3,57,37	row	slga_halo	lm	-
+1793_20850	116,4,107,34	keep	slga_halo	lm	Large City
+1793_20850	116,4,107,34	keep	slga_blue	lm	Large City
+1793_20850	227,3,3,35	from:115,3	slga_halo	lm	-
+1793_20850	292,3,12,31	from:431,3	slga_halo	lm	-
+1793_20850	292,34,12,4	from:431,26	slga_halo	lm	-
+1793_20850	230,3,62,35	row	slga_halo	lm	-
+1793_20850	228,4,107,34	keep	slga_halo	lm	Medium City
+1793_20850	228,4,107,34	keep	slga_blue	lm	Medium City
+1793_20850	339,3,3,33	from:115,3	slga_halo	lm	-
+1793_20850	408,3,12,31	from:431,3	slga_halo	lm	-
+1793_20850	408,34,12,2	from:431,26	slga_halo	lm	-
+1793_20850	342,3,66,33	row	slga_halo	lm	-
+1793_20850	339,36,3,4	from:115,36	slga_halo	lm	-
+1793_20850	374,36,12,4	from:431,28	slga_halo	lm	-
+1793_20850	342,36,32,4	row	slga_halo	lm	-
+1793_20850	340,4,107,34	keep	slga_halo	lm	Small City
+1793_20850	340,4,107,34	keep	slga_blue	lm	Small City
+1793_20850	3,79,8,34	from:115,307	slga_halo	lm	-
+1793_20850	11,79,34,34	from:162,307	slga_halo	lm	-
+1793_20850	45,79,4,34	from:172,307	slga_halo	lm	-
+1793_20850	49,79,58,34	from:161,307	slga_halo	lm	-
+1793_20850	3,113,8,4	from:115,333	slga_halo	lm	-
+1793_20850	11,113,34,4	from:162,333	slga_halo	lm	-
+1793_20850	45,113,4,4	from:172,333	slga_halo	lm	-
+1793_20850	49,113,58,4	from:161,333	slga_halo	lm	-
+1793_20850	4,80,107,34	keep	slga_halo	lm	Air Base
+1793_20850	4,80,107,34	keep	slga_blue	lm	Air Base
+1793_20850	115,79,8,34	from:115,307	slga_halo	lm	-
+1793_20850	123,79,34,34	from:162,307	slga_halo	lm	-
+1793_20850	157,79,4,34	from:172,307	slga_halo	lm	-
+1793_20850	161,79,17,34	from:161,307	slga_halo	lm	-
+1793_20850	115,113,8,4	from:115,333	slga_halo	lm	-
+1793_20850	123,113,34,4	from:162,333	slga_halo	lm	-
+1793_20850	157,113,4,4	from:172,333	slga_halo	lm	-
+1793_20850	161,113,17,4	from:161,333	slga_halo	lm	-
+1793_20850	116,80,107,34	keep	slga_halo	lm	Airport
+1793_20850	116,80,107,34	keep	slga_blue	lm	Airport
+1793_20850	227,79,8,34	from:115,307	slga_halo	lm	-
+1793_20850	235,79,34,34	from:162,307	slga_halo	lm	-
+1793_20850	269,79,4,34	from:172,307	slga_halo	lm	-
+1793_20850	273,79,59,34	from:161,307	slga_halo	lm	-
+1793_20850	227,113,8,4	from:115,333	slga_halo	lm	-
+1793_20850	235,113,34,4	from:162,333	slga_halo	lm	-
+1793_20850	269,113,4,4	from:172,333	slga_halo	lm	-
+1793_20850	273,113,59,4	from:161,333	slga_halo	lm	-
+1793_20850	228,80,107,34	keep	slga_halo	lm	Army Base
+1793_20850	228,80,107,34	keep	slga_yellow	lm	Army Base
+1793_20850	339,79,8,34	from:115,307	slga_halo	lm	-
+1793_20850	347,79,34,34	from:162,307	slga_halo	lm	-
+1793_20850	381,79,4,34	from:172,307	slga_halo	lm	-
+1793_20850	385,79,24,34	from:161,307	slga_halo	lm	-
+1793_20850	339,113,8,1	from:115,333	slga_halo	lm	-
+1793_20850	347,113,34,1	from:162,333	slga_halo	lm	-
+1793_20850	381,113,4,1	from:172,333	slga_halo	lm	-
+1793_20850	385,113,24,1	from:161,333	slga_halo	lm	-
+1793_20850	340,80,107,34	keep	slga_halo	lm	Factory
+1793_20850	340,80,107,34	keep	slga_yellow	lm	Factory
+1793_20850	3,155,8,34	from:115,307	slga_halo	lm	-
+1793_20850	11,155,34,34	from:162,307	slga_halo	lm	-
+1793_20850	45,155,4,34	from:172,307	slga_halo	lm	-
+1793_20850	49,155,59,34	from:161,307	slga_halo	lm	-
+1793_20850	3,189,8,4	from:115,333	slga_halo	lm	-
+1793_20850	11,189,34,4	from:162,333	slga_halo	lm	-
+1793_20850	45,189,4,4	from:172,333	slga_halo	lm	-
+1793_20850	49,189,59,4	from:161,333	slga_halo	lm	-
+1793_20850	4,156,107,34	keep	slga_halo	lm	Naval Base
+1793_20850	4,156,107,34	keep	slga_green	lm	Naval Base
+1793_20850	115,155,8,34	from:115,307	slga_halo	lm	-
+1793_20850	123,155,34,34	from:162,307	slga_halo	lm	-
+1793_20850	157,155,4,34	from:172,307	slga_halo	lm	-
+1793_20850	161,155,8,34	from:161,307	slga_halo	lm	-
+1793_20850	115,189,8,4	from:115,333	slga_halo	lm	-
+1793_20850	123,189,34,4	from:162,333	slga_halo	lm	-
+1793_20850	157,189,4,4	from:172,333	slga_halo	lm	-
+1793_20850	161,189,8,4	from:161,333	slga_halo	lm	-
+1793_20850	116,156,107,34	keep	slga_halo	lm	Port
+1793_20850	116,156,107,34	keep	slga_green	lm	Port
+1793_20850	227,155,8,30	from:115,307	slga_halo	lm	-
+1793_20850	235,155,34,30	from:162,307	slga_halo	lm	-
+1793_20850	269,155,4,30	from:172,307	slga_halo	lm	-
+1793_20850	273,155,59,30	from:161,307	slga_halo	lm	-
+1793_20850	228,156,107,34	keep	slga_halo	lm	Radar Base
+1793_20850	228,156,107,34	keep	slga_yellow	lm	Radar Base
+1793_20850	339,155,8,25	from:115,307	slga_halo	lm	-
+1793_20850	347,155,34,25	from:162,307	slga_halo	lm	-
+1793_20850	381,155,4,25	from:172,307	slga_halo	lm	-
+1793_20850	385,155,14,25	from:161,307	slga_halo	lm	-
+1793_20850	339,180,8,9	from:115,332	slga_halo	lm	-
+1793_20850	347,180,25,9	from:162,332	slga_halo	lm	-
+1793_20850	339,189,8,3	from:115,333	slga_halo	lm	-
+1793_20850	347,189,25,3	from:162,333	slga_halo	lm	-
+1793_20850	340,156,107,34	keep	slga_halo	lm	Fortress
+1793_20850	340,156,107,34	keep	slga_yellow	lm	Fortress
+1793_20850	3,231,8,34	from:115,307	slga_halo	lm	-
+1793_20850	11,231,34,34	from:162,307	slga_halo	lm	-
+1793_20850	45,231,4,34	from:172,307	slga_halo	lm	-
+1793_20850	49,231,54,34	from:161,307	slga_halo	lm	-
+1793_20850	3,265,8,1	from:115,333	slga_halo	lm	-
+1793_20850	11,265,34,1	from:162,333	slga_halo	lm	-
+1793_20850	45,265,4,1	from:172,333	slga_halo	lm	-
+1793_20850	49,265,54,1	from:161,333	slga_halo	lm	-
+1793_20850	4,232,107,34	keep	slga_halo	lm	Laboratory
+1793_20850	4,232,107,34	keep	slga_peach	lm	Laboratory
+1793_20850	115,231,8,32	from:115,307	slga_halo	lm	-
+1793_20850	123,231,34,32	from:162,307	slga_halo	lm	-
+1793_20850	157,231,4,32	from:172,307	slga_halo	lm	-
+1793_20850	161,231,30,32	from:161,307	slga_halo	lm	-
+1793_20850	115,263,8,2	from:115,339	slga_halo	lm	-
+1793_20850	123,263,26,2	from:162,339	slga_halo	lm	-
+1793_20850	115,265,8,3	from:115,333	slga_halo	lm	-
+1793_20850	123,265,26,3	from:162,333	slga_halo	lm	-
+1793_20850	116,232,107,34	keep	slga_halo	lm	Power Plant
+1793_20850	116,232,107,34	keep	slga_violet	lm	Power Plant
+1793_20850	227,231,8,32	from:115,307	slga_halo	lm	-
+1793_20850	235,231,34,32	from:162,307	slga_halo	lm	-
+1793_20850	269,231,4,32	from:172,307	slga_halo	lm	-
+1793_20850	273,231,15,32	from:161,307	slga_halo	lm	-
+1793_20850	227,263,8,2	from:115,339	slga_halo	lm	-
+1793_20850	235,263,26,2	from:162,339	slga_halo	lm	-
+1793_20850	227,265,8,3	from:115,333	slga_halo	lm	-
+1793_20850	235,265,26,3	from:162,333	slga_halo	lm	-
+1793_20850	228,232,107,34	keep	slga_halo	lm	Oil Field
+1793_20850	228,232,107,34	keep	slga_peach	lm	Oil Field
+1793_20850	339,231,8,34	from:115,307	slga_halo	lm	-
+1793_20850	347,231,34,34	from:162,307	slga_halo	lm	-
+1793_20850	381,231,4,34	from:172,307	slga_halo	lm	-
+1793_20850	385,231,9,34	from:161,307	slga_halo	lm	-
+1793_20850	339,265,8,4	from:115,333	slga_halo	lm	-
+1793_20850	347,265,34,4	from:162,333	slga_halo	lm	-
+1793_20850	381,265,4,4	from:172,333	slga_halo	lm	-
+1793_20850	385,265,9,4	from:161,333	slga_halo	lm	-
+1793_20850	340,232,107,34	keep	slga_halo	lm	Dam
+1793_20850	340,232,107,34	keep	slga_blue	lm	Dam
+1793_20850	3,307,8,34	from:115,307	slga_halo	lm	-
+1793_20850	11,307,34,34	from:162,307	slga_halo	lm	-
+1793_20850	45,307,4,34	from:172,307	slga_halo	lm	-
+1793_20850	49,307,36,34	from:161,307	slga_halo	lm	-
+1793_20850	3,341,8,3	from:115,333	slga_halo	lm	-
+1793_20850	11,341,34,3	from:162,333	slga_halo	lm	-
+1793_20850	45,341,1,3	from:172,333	slga_halo	lm	-
+1793_20850	4,308,107,34	keep	slga_halo	lm	Shelter
+1793_20850	4,308,107,34	keep	slga_violet	lm	Shelter
+1793_20850	115,307,8,34	from:115,307	slga_halo	lm	-
+1793_20850	123,307,34,34	from:162,307	slga_halo	lm	-
+1793_20850	157,307,3,34	from:172,307	slga_halo	lm	-
+1793_20850	116,308,107,34	keep	slga_halo	lm	Bridge
+1793_20850	116,308,107,34	keep	slga_white	lm	Bridge
+1793_20850	339,307,8,34	from:115,307	slga_halo	lm	-
+1793_20850	347,307,34,34	from:162,307	slga_halo	lm	-
+1793_20850	381,307,4,34	from:172,307	slga_halo	lm	-
+1793_20850	385,307,12,34	from:161,307	slga_halo	lm	-
+1793_20850	339,341,8,3	from:115,333	slga_halo	lm	-
+1793_20850	347,341,26,3	from:162,333	slga_halo	lm	-
+1793_20850	340,308,107,34	keep	slga_halo	lm	Expenses
+1793_20850	340,308,107,34	keep	slga_cream	lm	Expenses
+1793_50D70	7,21,1,16	from:63,21	slga_label	lm	-
+1793_50D70	8,21,8,16	from:56,21	slga_label	lm	-
+1793_50D70	16,21,8,16	from:56,21	slga_label	lm	-
+1793_50D70	24,21,8,16	from:56,21	slga_label	lm	-
+1793_50D70	32,21,8,16	from:56,21	slga_label	lm	-
+1793_50D70	40,21,7,16	from:56,21	slga_label	lm	-
+1793_50D70	8,21,50,16	keep	slga_label	lm	Firepower
+1793_50D70	431,21,1,16	from:383,21	slga_label	lm	-
+1793_50D70	432,21,8,16	from:376,21	slga_label	lm	-
+1793_50D70	440,21,8,16	from:376,21	slga_label	lm	-
+1793_50D70	448,21,8,16	from:376,21	slga_label	lm	-
+1793_50D70	456,21,8,16	from:376,21	slga_label	lm	-
+1793_50D70	464,21,8,16	from:376,21	slga_label	lm	-
+1793_50D70	472,21,2,16	from:376,21	slga_label	lm	-
+1793_50D70	422,21,51,16	keep	slga_label	rm	Firepower
+1793_50D70	7,49,1,16	from:63,49	slga_label	lm	-
+1793_50D70	8,49,8,16	from:56,49	slga_label	lm	-
+1793_50D70	16,49,8,16	from:56,49	slga_label	lm	-
+1793_50D70	24,49,8,16	from:56,49	slga_label	lm	-
+1793_50D70	32,49,8,16	from:56,49	slga_label	lm	-
+1793_50D70	40,49,7,16	from:56,49	slga_label	lm	-
+1793_50D70	8,49,50,16	keep	slga_label	lm	Attacks
+1793_50D70	431,49,1,16	from:383,49	slga_label	lm	-
+1793_50D70	432,49,8,16	from:376,49	slga_label	lm	-
+1793_50D70	440,49,8,16	from:376,49	slga_label	lm	-
+1793_50D70	448,49,8,16	from:376,49	slga_label	lm	-
+1793_50D70	456,49,8,16	from:376,49	slga_label	lm	-
+1793_50D70	464,49,8,16	from:376,49	slga_label	lm	-
+1793_50D70	472,49,2,16	from:376,49	slga_label	lm	-
+1793_50D70	422,49,51,16	keep	slga_label	rm	Attacks
+1793_50D70	7,76,1,16	from:63,76	slga_label	lm	-
+1793_50D70	8,76,8,16	from:56,76	slga_label	lm	-
+1793_50D70	16,76,8,16	from:56,76	slga_label	lm	-
+1793_50D70	24,76,8,16	from:56,76	slga_label	lm	-
+1793_50D70	32,76,8,16	from:56,76	slga_label	lm	-
+1793_50D70	40,76,8,16	from:56,76	slga_label	lm	-
+1793_50D70	48,76,6,16	from:56,76	slga_label	lm	-
+1793_50D70	8,76,50,16	keep	slga_label	lm	Hit Rate
+1793_50D70	431,76,1,16	from:383,76	slga_label	lm	-
+1793_50D70	432,76,8,16	from:376,76	slga_label	lm	-
+1793_50D70	440,76,8,16	from:376,76	slga_label	lm	-
+1793_50D70	448,76,8,16	from:376,76	slga_label	lm	-
+1793_50D70	456,76,8,16	from:376,76	slga_label	lm	-
+1793_50D70	464,76,8,16	from:376,76	slga_label	lm	-
+1793_50D70	472,76,2,16	from:376,76	slga_label	lm	-
+1793_50D70	422,76,51,16	keep	slga_label	rm	Hit Rate
+1793_712A0	7,21,1,16	from:63,21	slga_label	lm	-
+1793_712A0	8,21,8,16	from:56,21	slga_label	lm	-
+1793_712A0	16,21,8,16	from:56,21	slga_label	lm	-
+1793_712A0	24,21,8,16	from:56,21	slga_label	lm	-
+1793_712A0	32,21,8,16	from:56,21	slga_label	lm	-
+1793_712A0	40,21,7,16	from:56,21	slga_label	lm	-
+1793_712A0	8,21,50,16	keep	slga_label	lm	Firepower
+1793_712A0	431,21,1,16	from:383,21	slga_label	lm	-
+1793_712A0	432,21,8,16	from:376,21	slga_label	lm	-
+1793_712A0	440,21,8,16	from:376,21	slga_label	lm	-
+1793_712A0	448,21,8,16	from:376,21	slga_label	lm	-
+1793_712A0	456,21,8,16	from:376,21	slga_label	lm	-
+1793_712A0	464,21,8,16	from:376,21	slga_label	lm	-
+1793_712A0	472,21,2,16	from:376,21	slga_label	lm	-
+1793_712A0	422,21,51,16	keep	slga_label	rm	Firepower
+1793_712A0	7,49,1,16	from:63,49	slga_label	lm	-
+1793_712A0	8,49,8,16	from:56,49	slga_label	lm	-
+1793_712A0	16,49,8,16	from:56,49	slga_label	lm	-
+1793_712A0	24,49,8,16	from:56,49	slga_label	lm	-
+1793_712A0	32,49,8,16	from:56,49	slga_label	lm	-
+1793_712A0	40,49,7,16	from:56,49	slga_label	lm	-
+1793_712A0	8,49,50,16	keep	slga_label	lm	Attacks
+1793_712A0	431,49,1,16	from:383,49	slga_label	lm	-
+1793_712A0	432,49,8,16	from:376,49	slga_label	lm	-
+1793_712A0	440,49,8,16	from:376,49	slga_label	lm	-
+1793_712A0	448,49,8,16	from:376,49	slga_label	lm	-
+1793_712A0	456,49,8,16	from:376,49	slga_label	lm	-
+1793_712A0	464,49,8,16	from:376,49	slga_label	lm	-
+1793_712A0	472,49,2,16	from:376,49	slga_label	lm	-
+1793_712A0	422,49,51,16	keep	slga_label	rm	Attacks
+1793_712A0	7,76,1,16	from:63,76	slga_label	lm	-
+1793_712A0	8,76,8,16	from:56,76	slga_label	lm	-
+1793_712A0	16,76,8,16	from:56,76	slga_label	lm	-
+1793_712A0	24,76,8,16	from:56,76	slga_label	lm	-
+1793_712A0	32,76,8,16	from:56,76	slga_label	lm	-
+1793_712A0	40,76,8,16	from:56,76	slga_label	lm	-
+1793_712A0	48,76,6,16	from:56,76	slga_label	lm	-
+1793_712A0	8,76,50,16	keep	slga_label	lm	Hit Rate
+1793_712A0	431,76,1,16	from:383,76	slga_label	lm	-
+1793_712A0	432,76,8,16	from:376,76	slga_label	lm	-
+1793_712A0	440,76,8,16	from:376,76	slga_label	lm	-
+1793_712A0	448,76,8,16	from:376,76	slga_label	lm	-
+1793_712A0	456,76,8,16	from:376,76	slga_label	lm	-
+1793_712A0	464,76,8,16	from:376,76	slga_label	lm	-
+1793_712A0	472,76,2,16	from:376,76	slga_label	lm	-
+1793_712A0	422,76,51,16	keep	slga_label	rm	Hit Rate
+1793_857D0	13,2,5,17	from:5,2	slga_label	lm	-
+1793_857D0	18,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	26,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	34,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	42,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	50,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	58,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	66,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	74,2,8,17	from:2,2	slga_label	lm	-
+1793_857D0	82,2,7,17	from:2,2	slga_label	lm	-
+1793_857D0	165,2,6,17	from:157,2	slga_label	lm	-
+1793_857D0	171,2,8,17	from:155,2	slga_label	lm	-
+1793_857D0	179,2,8,17	from:155,2	slga_label	lm	-
+1793_857D0	187,2,8,17	from:155,2	slga_label	lm	-
+1793_857D0	195,2,3,17	from:155,2	slga_label	lm	-
+1793_857D0	198,2,6,17	from:230,2	slga_label	lm	-
+1793_857D0	204,2,8,17	from:228,2	slga_label	lm	-
+1793_857D0	212,2,8,17	from:228,2	slga_label	lm	-
+1793_857D0	220,2,7,17	from:228,2	slga_label	lm	-
+1793_857D0	310,2,4,17	from:302,2	slga_label	lm	-
+1793_857D0	314,2,8,17	from:298,2	slga_label	lm	-
+1793_857D0	322,2,8,17	from:298,2	slga_label	lm	-
+1793_857D0	330,2,8,17	from:298,2	slga_label	lm	-
+1793_857D0	338,2,4,17	from:298,2	slga_label	lm	-
+1793_857D0	395,2,6,17	from:387,2	slga_label	lm	-
+1793_857D0	401,2,8,17	from:385,2	slga_label	lm	-
+1793_857D0	409,2,8,17	from:385,2	slga_label	lm	-
+1793_857D0	417,2,8,17	from:385,2	slga_label	lm	-
+1793_857D0	425,2,8,17	from:385,2	slga_label	lm	-
+1793_857D0	433,2,8,17	from:385,2	slga_label	lm	-
+1793_857D0	1,2,99,17	keep	slga_head	cm	Unit Type
+1793_857D0	102,2,191,17	keep	slga_head	cm	Unit Name
+1793_857D0	297,2,57,17	keep	slga_head	cm	Strength
+1793_857D0	356,2,118,17	keep	slga_head	cm	Crew
+1793_DE730	68,11,53,38	row	slga_panel	cm@62,11,65,38	Squad Name\nUnit Name
+1793_DE730	68,59,53,23	row	slga_panel	cm@62,59,65,23	Strength
+1793_DE730	68,99,53,23	row	slga_panel	cm@62,99,65,23	Strength
+1793_DE730	68,132,53,19	row	slga_panel	cm@62,132,65,19	Cost
+1793_17B250	68,21,2,20	from:124,21	slga_label	lm	-
+1793_17B250	70,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	78,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	86,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	94,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	102,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	110,21,8,20	from:118,21	slga_label	lm	-
+1793_17B250	118,21,3,20	from:118,21	slga_label	lm	-
+1793_17B250	62,21,65,20	keep	slga_panel	cm	Squad Name
+1793_17B250	68,80,2,20	from:124,80	slga_label	lm	-
+1793_17B250	70,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	78,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	86,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	94,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	102,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	110,80,8,20	from:118,80	slga_label	lm	-
+1793_17B250	118,80,3,20	from:118,80	slga_label	lm	-
+1793_17B250	62,80,65,20	keep	slga_panel	cm	Unit Name
+1793_17B250	68,132,2,19	from:124,132	slga_label	lm	-
+1793_17B250	70,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	78,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	86,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	94,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	102,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	110,132,8,19	from:118,132	slga_label	lm	-
+1793_17B250	118,132,3,19	from:118,132	slga_label	lm	-
+1793_17B250	62,132,65,19	keep	slga_panel	cm	Cost
+1793_DE730	253,132,56,19	row	slga_panel	cm@244,132,70,19	Funds Left
+1793_17B250	253,132,1,19	from:237,132	slga_label	lm	-
+1793_17B250	254,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	262,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	270,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	278,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	286,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	294,132,8,19	from:230,132	slga_label	lm	-
+1793_17B250	302,132,7,19	from:230,132	slga_label	lm	-
+1793_17B250	244,132,70,19	keep	slga_panel	cm	Funds Left
+1793_DE730	6,201,95,19	row	slga_button	cm@7,201,93,19	Repair
+1793_DE730	111,201,95,19	row	slga_button	cm@112,201,93,19	Repair
+1793_DE730	216,201,95,19	row	slga_button	cm@217,201,93,19	Reinforce
+1793_DE730	321,201,95,19	row	slga_button	cm@322,201,93,19	Reinforce
+1793_DE730	6,230,95,19	row	slga_button	cm@7,230,93,19	Repair & Reinforce
+1793_DE730	111,230,95,19	row	slga_button	cm@112,230,93,19	Repair & Reinforce
+1793_17B250	12,201,1,19	from:12,201	slga_label	lm	-
+1793_17B250	13,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	21,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	29,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	37,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	45,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	53,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	61,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	69,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	77,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	85,201,8,19	from:5,201	slga_label	lm	-
+1793_17B250	93,201,1,19	from:5,201	slga_label	lm	-
+1793_17B250	5,201,96,19	keep	slga_button	cm	Fuel
+1793_17B250	117,201,1,19	from:117,201	slga_label	lm	-
+1793_17B250	118,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	126,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	134,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	142,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	150,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	158,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	166,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	174,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	182,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	190,201,8,19	from:110,201	slga_label	lm	-
+1793_17B250	198,201,1,19	from:110,201	slga_label	lm	-
+1793_17B250	110,201,96,19	keep	slga_button	cm	Fuel
+1793_17B250	222,201,1,19	from:222,201	slga_label	lm	-
+1793_17B250	223,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	231,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	239,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	247,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	255,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	263,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	271,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	279,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	287,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	295,201,8,19	from:215,201	slga_label	lm	-
+1793_17B250	303,201,1,19	from:215,201	slga_label	lm	-
+1793_17B250	215,201,96,19	keep	slga_button	cm	Ammo
+1793_17B250	327,201,1,19	from:327,201	slga_label	lm	-
+1793_17B250	328,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	336,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	344,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	352,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	360,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	368,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	376,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	384,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	392,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	400,201,8,19	from:320,201	slga_label	lm	-
+1793_17B250	408,201,1,19	from:320,201	slga_label	lm	-
+1793_17B250	320,201,96,19	keep	slga_button	cm	Ammo
+1793_17B250	12,230,1,19	from:12,230	slga_label	lm	-
+1793_17B250	13,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	21,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	29,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	37,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	45,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	53,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	61,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	69,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	77,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	85,230,8,19	from:5,230	slga_label	lm	-
+1793_17B250	93,230,1,19	from:5,230	slga_label	lm	-
+1793_17B250	5,230,96,19	keep	slga_button	cm	Fuel & Ammo
+1793_17B250	117,230,1,19	from:117,230	slga_label	lm	-
+1793_17B250	118,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	126,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	134,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	142,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	150,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	158,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	166,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	174,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	182,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	190,230,8,19	from:110,230	slga_label	lm	-
+1793_17B250	198,230,1,19	from:110,230	slga_label	lm	-
+1793_17B250	110,230,96,19	keep	slga_button	cm	Fuel & Ammo
+1793_120DD0	92,2,3,20	from:64,2	slga_label	lm	-
+1793_120DD0	95,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	102,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	109,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	116,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	123,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	130,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	137,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	144,2,4,20	from:60,2	slga_label	lm	-
+1793_120DD0	80,2,80,20	keep	slga_head	cm	Weapon Name
+1793_120DD0	204,2,3,20	from:64,2	slga_label	lm	-
+1793_120DD0	207,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	214,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	221,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	228,2,7,20	from:60,2	slga_label	lm	-
+1793_120DD0	194,2,52,20	keep	slga_head	cm	Ammo
+1793_120DD0	340,2,3,20	from:424,2	slga_label	lm	-
+1793_120DD0	343,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	350,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	357,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	364,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	371,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	378,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	385,2,7,20	from:420,2	slga_label	lm	-
+1793_120DD0	392,2,6,20	from:420,2	slga_label	lm	-
+1793_120DD0	320,2,98,20	keep	slga_head	cm	Current Weapon
+1793_120DD0	24,128,86,28	clear	slga_big	cm@1,128,128,28	vs Air 1
+1793_120DD0	142,128,100,28	clear	slga_big	cm@129,128,128,28	vs Air 2
+1793_120DD0	279,128,96,28	clear	slga_big	cm@260,128,128,28	vs Land 1
+1793_120DD0	401,128,104,28	clear	slga_big	cm@386,128,122,28	vs Land 2
+1793_120DD0	24,156,80,30	clear	slga_big	cm@1,156,128,28	vs Ship
+1793_120DD0	148,156,84,30	clear	slga_big	cm@129,156,128,28	vs Sub
+1793_120DD0	282,156,82,30	clear	slga_big	cm@260,156,128,28	Bombing
+1793_1392F0	3,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	10,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	17,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	24,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	31,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	38,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	45,59,7,18	from:52,59	slga_label	lm	-
+1793_1392F0	52,59,1,18	from:52,59	slga_label	lm	-
+1793_1392F0	3,59,83,18	keep	slga_cell	lm	Op Time
+1793_1392F0	90,59,3,18	from:146,59	slga_label	lm	-
+1793_1392F0	93,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	100,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	107,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	114,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	121,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	128,59,7,18	from:142,59	slga_label	lm	-
+1793_1392F0	135,59,5,18	from:142,59	slga_label	lm	-
+1793_1392F0	90,59,83,18	keep	slga_cell	lm	Op Budget
+1793_1392F0	177,59,4,18	from:247,59	slga_label	lm	-
+1793_1392F0	181,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	188,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	195,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	202,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	209,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	216,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	223,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	230,59,7,18	from:244,59	slga_label	lm	-
+1793_1392F0	237,59,6,18	from:244,59	slga_label	lm	-
+1793_1392F0	177,59,83,18	keep	slga_cell	lm	Surviving Units
+1793_1392F0	264,59,3,18	from:334,59	slga_label	lm	-
+1793_1392F0	267,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	274,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	281,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	288,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	295,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	302,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	309,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	316,59,7,18	from:330,59	slga_label	lm	-
+1793_1392F0	323,59,4,18	from:330,59	slga_label	lm	-
+1793_1392F0	264,59,83,18	keep	slga_cell	lm	Buildings Held
+1793_1392F0	351,59,3,18	from:421,59	slga_label	lm	-
+1793_1392F0	354,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	361,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	368,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	375,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	382,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	389,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	396,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	403,59,7,18	from:417,59	slga_label	lm	-
+1793_1392F0	410,59,4,18	from:417,59	slga_label	lm	-
+1793_1392F0	351,59,83,18	keep	slga_cell	lm	Units Produced
+1793_1392F0	2,79,63,43	#ffffff	slga_cell	lm	-
+1793_1392F0	3,79,80,15	keep	slga_cell	lm	Turn Limit
+1793_1392F0	3,93,80,15	keep	slga_cell	lm	Turns Taken
+1793_1392F0	3,107,80,15	keep	slga_cell	lm	Turns Left
+1793_1392F0	89,79,63,43	#ffffff	slga_cell	lm	-
+1793_1392F0	90,79,80,15	keep	slga_cell	lm	Budget
+1793_1392F0	90,93,80,15	keep	slga_cell	lm	Expenses
+1793_1392F0	90,107,80,15	keep	slga_cell	lm	Balance
+1793_1392F0	176,79,63,43	#ffffff	slga_cell	lm	-
+1793_1392F0	177,79,80,15	keep	slga_cell	lm	Total Units
+1793_1392F0	177,93,80,15	keep	slga_cell	lm	Units Lost
+1793_1392F0	177,107,80,15	keep	slga_cell	lm	Surviving
+1793_1392F0	263,79,63,43	#ffffff	slga_cell	lm	-
+1793_1392F0	264,79,80,15	keep	slga_cell	lm	Total Bldgs
+1793_1392F0	264,93,80,15	keep	slga_cell	lm	Unclaimed
+1793_1392F0	264,107,80,15	keep	slga_cell	lm	Captured
+1793_1392F0	350,79,63,43	#ffffff	slga_cell	lm	-
+1793_1392F0	351,79,80,15	keep	slga_cell	lm	Total Slots
+1793_1392F0	351,93,80,15	keep	slga_cell	lm	Produced
+1793_1392F0	351,107,80,15	keep	slga_cell	lm	Slots Left
+# tags that climb at 30 degrees
+1793_120DD0	0,88,59,40	clear	slga_slant	cm-30	DEFAULT
+1793_120DD0	67,88,43,40	clear	slga_slant	cm-30	vs Air
+1793_120DD0	113,88,50,40	clear	slga_slant	cm-30	vs Air 2
+1793_120DD0	177,88,43,40	clear	slga_slant	cm-30	vs Land
+1793_120DD0	222,88,50,40	clear	slga_slant	cm-30	vs Land 2
+1793_120DD0	283,88,43,40	clear	slga_slant	cm-30	vs Ship
+1793_120DD0	339,88,42,40	clear	slga_slant	cm-30	vs Sub
+1793_120DD0	392,88,44,40	clear	slga_slant	cm-30	Bombing

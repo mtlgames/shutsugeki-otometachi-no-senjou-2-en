@@ -30,8 +30,7 @@ class Elf:
                 self._relocs(off, size)
 
     def _relocs(self, off, size):
-        his = []
-        used = False
+        his, last = {}, None   # by the register the lui loads: a lo can follow another symbol's hi
         for i in range(off, off + size, 8):
             r_off, info = struct.unpack_from("<II", self.d, i)
             kind, ofs, adr = info & 0xFF, info >> 8 & 0xFF, info >> 16 & 0xFF
@@ -43,16 +42,13 @@ class Elf:
             elif kind == 4:
                 self._add((word & 0x3FFFFFF) * 4 + base, at)
             elif kind == 5:
-                if used:
-                    his, used = [], False
-                his.append((at, word & 0xFFFF))
-            elif kind == 6:
+                last = his[word >> 16 & 31] = (at, word & 0xFFFF)
+            elif kind == 6 and last:
                 lo = (word & 0xFFFF ^ 0x8000) - 0x8000
-                for hi_at, hi in his:
-                    target = ((hi << 16) + lo + base) & 0xFFFFFFFF
-                    self._add(target, at)
-                    self.ref_at[hi_at] = target
-                used = True
+                hi_at, hi = his.get(word >> 21 & 31, last)
+                target = ((hi << 16) + lo + base) & 0xFFFFFFFF
+                self._add(target, at)
+                self.ref_at.setdefault(hi_at, target)
 
     def _add(self, target, at):
         self.xrefs[target].append(at)

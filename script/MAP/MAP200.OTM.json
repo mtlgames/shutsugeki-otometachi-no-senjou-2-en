@@ -3,27 +3,27 @@
   "id": "MAP/MAP200.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』ソ連軍残党軍の撃破\r\n\r\n『敗北条件』ブリギッドが撃破される",
-  "en": "",
+  "en": "Victory: Defeat the Soviet remnants\\n\\nDefeat: Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP200.OTM:4033",
   "box": "scenario",
   "jp": "ついに始まった、母国復興戦線との決着の時。\r\nなにやら敵の動きがおかしいが、ともかく\r\n目の前の敵を殲滅することに集中しよう。",
-  "en": "",
+  "en": "At last, the showdown with the Homeland\\nRestoration Front. They're acting strangely,\\nbut focus on wiping out the enemy before us.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP200.OTM:423d",
   "box": "map_title",
   "jp": "決戦！！　母国復興戦線を排除せよ",
-  "en": "",
+  "en": "Crush the Homeland Front!!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,27 +50,27 @@
   "id": "MAP/MAP200.OTM:4505",
   "box": "army",
   "jp": "インド軍",
-  "en": "",
+  "en": "Indian Army",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP200.OTM:4651",
   "box": "army",
   "jp": "ソ連残党",
-  "en": "",
+  "en": "Soviet Remnants",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP200.OTM:479d",
   "box": "army",
   "jp": "SCC",
-  "en": "",
+  "en": "SCC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,9 +822,9 @@
   "id": "MAP/MAP200.OTM:1dbd6",
   "box": "unit",
   "jp": "勝利目標",
-  "en": "",
+  "en": "Objective",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

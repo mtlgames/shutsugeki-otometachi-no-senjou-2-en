@@ -13,18 +13,18 @@
   "id": "MAP/MAP905.OTM:338",
   "box": "objectives",
   "jp": "『勝利条件』\r\n敵の全滅\r\n\r\n『敗北条件』\r\n味方の全滅",
-  "en": "",
+  "en": "Victory:\\nWipe out the enemy\\n\\nDefeat:\\nOur side is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP905.OTM:4033",
   "box": "scenario",
   "jp": "俺、この戦いが終わったら、\r\n伝えるんだ――。心の中に宿る、\r\nこの想いを。",
-  "en": "",
+  "en": "When this battle is over,\\nI'm going to say it-- these feelings\\nthat dwell inside my heart.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

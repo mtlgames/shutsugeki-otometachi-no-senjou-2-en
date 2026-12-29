@@ -3,27 +3,27 @@
   "id": "MAP/MAP802.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵本拠地制圧、もしくは敵全滅\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "",
+  "en": "Victory: Seize the enemy base or wipe them out\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP802.OTM:4033",
   "box": "scenario",
   "jp": "武装集団に都市が占領された。\r\n至急部隊を派遣し、川を超えて武装集団を鎮圧せよ！！",
-  "en": "",
+  "en": "An armed group has seized a city. Send units at\\nonce, cross the river and put them down!!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP802.OTM:423d",
   "box": "map_title",
   "jp": "あの川を超えろ！！",
-  "en": "",
+  "en": "Cross That River!!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,27 +40,27 @@
   "id": "MAP/MAP802.OTM:43b9",
   "box": "army",
   "jp": "第三勢力",
-  "en": "",
+  "en": "Third Force",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP802.OTM:4505",
   "box": "army",
   "jp": "GREEN",
-  "en": "",
+  "en": "GREEN",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP802.OTM:4651",
   "box": "army",
   "jp": "YELLOW",
-  "en": "",
+  "en": "YELLOW",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

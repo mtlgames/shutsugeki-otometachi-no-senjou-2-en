@@ -13,27 +13,27 @@
   "id": "MAP/MAP902.OTM:338",
   "box": "objectives",
   "jp": "敵の全滅",
-  "en": "",
+  "en": "Wipe out the enemy",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP902.OTM:4033",
   "box": "scenario",
   "jp": "某月某日、A国がN国に対し、\r\n誤ってミサイル射撃を行ってしまい、\r\nN国はA国に対し報復を決意。",
-  "en": "",
+  "en": "One day, Country A fired a missile at\\nCountry N by mistake. Country N has resolved\\nto retaliate against Country A.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP902.OTM:423d",
   "box": "map_title",
   "jp": "God der Zorn Gottes",
-  "en": "",
+  "en": "God der Zorn Gottes",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,9 +50,9 @@
   "id": "MAP/MAP902.OTM:43b9",
   "box": "army",
   "jp": "A国",
-  "en": "",
+  "en": "Country A",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

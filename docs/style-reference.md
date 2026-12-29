@@ -11,7 +11,7 @@ close to Shoichi; short clean sentences, a little pulp swagger where the Japanes
 | Yuu | 私, 〜わよ, 〜かしら, ふふっ, ☆ | Playful, unflappable boss who runs the room. "Oh, relax." Teases, then turns razor-sharp in a crisis |
 | Akane | です～, ふわぁ, はわわ, drawn-out vowels, ☆ | Bubbly, clumsy, polite junior. "Fwaaah...", "Captaaain!", run-on excitement |
 | Misaki | 〜でしょ, 〜わね, teasing | Cool, flirtatious ace with a wall behind the smile. Short, confident, ironic |
-| Yuko | えと, はうう, です/ます | Shy, apologetic, gentle. "Um...", "Awww...", trailing sentences; quietly stubborn when it matters |
+| Yuko | えと, はうう, です/ます; 〜だね, 〜かなー once at ease | Shy and apologetic at first: "Um...", "Awww...". At ease (from chapter 2) casual, cheeky, teasing; shy again when praised |
 | Ri-Ria | です/ます, 貴方, flat, exact | Precise and formal, no contractions in early chapters, few feelings shown; thaws a little with Shoichi |
 | Estelle | 〜だ, 〜してくれ, soldierly | Upright knightly soldier woman. Crisp, serious, blushes badly |
 | Alice | 〜わよ, だ・め！ | Bossy big-sister medic. Scolds because she cares |
@@ -21,7 +21,6 @@ close to Shoichi; short clean sentences, a little pulp swagger where the Japanes
 | Tsukasa | アタシ, 〜じゃん, ♪, お姉さん | Breezy big-sis operator, gossip and nudges. "C'mon", "Ooh, somebody's jealous!" |
 | Tsubasa | アタシ, はーい, ☆ | Peppy junior operator, short bursts of cheer. A boy in a girls' uniform: he/him |
 | Rina | flat です/ます, obedient | Flat, formal, no contractions |
-| Ralf | 僕, 〜だよ | Tomboy mechanic, quick and eager |
 | Elina | 私, 〜でしょ | Sharp-tongued, always correcting Simon |
 | JDF Commander | 〜たまえ, 〜かね | Pompous petty bureaucrat. "Now listen here", "Hold your tongue!" |
 | Shoko | アタシ, 〜の, 〜てば | Tomboy mechanic, fiery about machines and her grandfather |
@@ -41,8 +40,8 @@ close to Shoichi; short clean sentences, a little pulp swagger where the Japanes
 | Annerose, Anneliese | 〜だよー, ねえねえ, あれれ～ | Gleeful child terrors who finish each other's thoughts. Sing-song, "Heeey", "Aww, no fair!" |
 | Melissa | アンタ, 〜なの！？ | Proud, explosive pilot. "What is WRONG with you people!?" |
 | Volt | お前ら, 〜するぞ | Drill-sergeant commander, stern and fair |
-| Hermod | オメェ, 〜ねえ, 〜ぜ | Foul-mouthed wrench jockey. "Ain't my damn fault!", drops g's |
-| Ralf | アタシ-type girl speech, 〜もん | Hot-blooded mechanic girl, threatens people with spanners |
+| Hermod | オメェ, 〜ねえ, 〜ぜ | Foul-mouthed pilot and field boss. "Ain't my damn fault!", drops g's |
+| Ralf | アタシ-type girl speech, 〜もん | Hot-blooded tomboy mechanic, sometimes 僕; threatens people with wrenches, shy and clumsy with strangers |
 | Simon | オレ, 〜だろ, うるせえ | Loudmouth hothead. "Shut it!", "I'll flatten the lot of 'em!" |
 | Elina | アタシ, 〜のよ | Sharp-tongued, competitive; every line at Simon is a jab |
 | Saito | ったく, 〜ねえ | Tired captain babysitting them. "For cryin' out loud..." |

@@ -3,27 +3,27 @@
   "id": "MAP/MAP410.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』NSイギリス軍とNSイタリア軍の司令部を撃破する。\r\n\r\n『敗北条件』ブリギッドが撃破される",
-  "en": "",
+  "en": "Victory: Destroy NS United Kingdom and NS Italy HQs\\n\\nDefeat: Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP410.OTM:4033",
   "box": "scenario",
   "jp": "今回の作戦は、ＡＣＯ傘下のＰＭＣ・エチオピア軍と協力して\r\n敵を撃退します。ＡＣＯの救援に向かうか、\r\nエチオピア首都の安全を確保するかは隊長の判断次第です。",
-  "en": "",
+  "en": "We'll repel the enemy with the ACO's PMC and\\nthe Ethiopian army. Rescue the ACO, or secure\\nEthiopia's capital? That's your call, Captain.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP410.OTM:423d",
   "box": "map_title",
   "jp": "エチオピア解放作戦　選んだ道",
-  "en": "",
+  "en": "Free Ethiopia: Our Path",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,9 +40,9 @@
   "id": "MAP/MAP410.OTM:43b9",
   "box": "army",
   "jp": "NSイタリア",
-  "en": "",
+  "en": "NS Italy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,27 +59,27 @@
   "id": "MAP/MAP410.OTM:4651",
   "box": "army",
   "jp": "NSイギリス",
-  "en": "",
+  "en": "NS United Kingdom",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP410.OTM:479d",
   "box": "army",
   "jp": "エチオピア軍",
-  "en": "",
+  "en": "Ethiopian Army",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP410.OTM:48e9",
   "box": "army",
   "jp": "現地勢力",
-  "en": "",
+  "en": "Local Forces",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

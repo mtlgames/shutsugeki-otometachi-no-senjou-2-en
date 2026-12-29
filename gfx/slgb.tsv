@@ -1,0 +1,205 @@
+# key	rect	bg	style	align	text
+# auto-turn buttons (rows 22 px apart); each flat grey inside is cleared as a middle block plus top and bottom strips
+1793_15AD30	208,82,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,84,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	208,98,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,82,31,18	keep	slgb_btn	cm	Stop
+1793_15AD30	254,82,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,84,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	254,98,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,82,31,18	keep	slgb_btnoff	cm	Stop
+1793_15AD30	208,104,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,106,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	208,120,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,104,31,18	keep	slgb_btn	cm	Resume
+1793_15AD30	254,104,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,106,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	254,120,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,104,31,18	keep	slgb_btnoff	cm	Resume
+1793_15AD30	208,126,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,128,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	207,142,28,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,126,31,18	keep	slgb_btn	cm@207,126,29,18	Cancel
+1793_15AD30	254,126,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,128,31,14	#797878	slgb_btn	cm	-
+1793_15AD30	254,142,27,2	#797878	slgb_btn	cm	-
+1793_15AD30	252,126,31,18	keep	slgb_btnoff	cm@253,126,29,18	Cancel
+1793_15AD30	208,148,116,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,150,120,14	#797878	slgb_btn	cm	-
+1793_15AD30	208,164,116,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,148,120,18	keep	slgb_btn	cm	Turn Automated
+1793_15AD30	208,170,116,2	#797878	slgb_btn	cm	-
+1793_15AD30	206,172,120,14	#797878	slgb_btn	cm	-
+1793_15AD30	208,186,116,2	#797878	slgb_btn	cm	-
+# the long Japanese runs one pixel into each red bracket
+1793_15AD30	205,174,1,9	#d72200	slgb_btn	cm	-
+1793_15AD30	326,174,1,9	#d72200	slgb_btn	cm	-
+1793_15AD30	206,170,120,18	keep	slgb_btn	cm	Computer Army Thinking
+# unit commands: 96x30 cells
+1793_1E1080	0,0,96,30	clear	slgb_glow	cm	Wait
+1793_1E1080	0,0,96,30	keep	slgb_cmd	cm	Wait
+1793_1E1080	96,0,96,30	clear	slgb_glow	cm	Move
+1793_1E1080	96,0,96,30	keep	slgb_cmd	cm	Move
+1793_1E1080	192,0,96,30	clear	slgb_glow	cm	Attack 1
+1793_1E1080	192,0,96,30	keep	slgb_cmd	cm	Attack 1
+1793_1E1080	288,0,96,30	clear	slgb_glow	cm	Attack 2
+1793_1E1080	288,0,96,30	keep	slgb_cmd	cm	Attack 2
+1793_1E1080	384,0,96,30	clear	slgb_glow	cm	Bridge
+1793_1E1080	384,0,96,30	keep	slgb_cmd	cm	Bridge
+1793_1E1080	0,30,96,30	clear	slgb_glow	cm	Attack 3
+1793_1E1080	0,30,96,30	keep	slgb_cmd	cm	Attack 3
+1793_1E1080	96,30,96,30	clear	slgb_glow	cm	Destroy
+1793_1E1080	96,30,96,30	keep	slgb_cmd	cm	Destroy
+1793_1E1080	192,30,96,30	clear	slgb_glow2	cm	Change Loadout
+1793_1E1080	192,30,96,30	keep	slgb_cmd2	cm	Change Loadout
+1793_1E1080	288,30,96,30	clear	slgb_glow	cm	Jam
+1793_1E1080	288,30,96,30	keep	slgb_cmd	cm	Jam
+1793_1E1080	384,30,96,30	clear	slgb_glow	cm	Attack 4
+1793_1E1080	384,30,96,30	keep	slgb_cmd	cm	Attack 4
+1793_1E1080	0,60,96,30	clear	slgb_glow	cm	Airdrop
+1793_1E1080	0,60,96,30	keep	slgb_cmd	cm	Airdrop
+1793_1E1080	96,60,96,30	clear	slgb_glow	cm	Resupply
+1793_1E1080	96,60,96,30	keep	slgb_cmd	cm	Resupply
+1793_1E1080	192,60,96,30	clear	slgb_glow	cm	Convert
+1793_1E1080	192,60,96,30	keep	slgb_cmd	cm	Convert
+1793_1E1080	288,60,96,30	clear	slgb_glow	cm	Pillbox
+1793_1E1080	288,60,96,30	keep	slgb_cmd	cm	Pillbox
+1793_1E1080	0,90,96,30	clear	slgb_glow	cm	Remove
+1793_1E1080	0,90,96,30	keep	slgb_cmd	cm	Remove
+1793_1E1080	96,90,96,30	clear	slgb_glow	cm	Disband
+1793_1E1080	96,90,96,30	keep	slgb_cmd	cm	Disband
+1793_1E1080	192,90,96,30	clear	slgb_glow	cm	Rebuild
+1793_1E1080	192,90,96,30	keep	slgb_cmd	cm	Rebuild
+1793_1E1080	288,90,96,30	clear	slgb_glow	cm	Capture
+1793_1E1080	288,90,96,30	keep	slgb_cmd	cm	Capture
+# system menu buttons, three states 31 px apart; stripes repeat every 8 px, so patch from the clean left end
+1793_1F0C20	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F0C20	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F0C20	16,3,224,24	keep	slgb_menu	cm	End Phase
+1793_1F0C20	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F0C20	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F0C20	16,34,224,24	keep	slgb_menu	cm	End Phase
+1793_1F0C20	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F0C20	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F0C20	16,65,224,24	keep	slgb_menu	cm	End Phase
+1793_1F3D90	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F3D90	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F3D90	16,3,224,24	keep	slgb_menu	cm	End Turn
+1793_1F3D90	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F3D90	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F3D90	16,34,224,24	keep	slgb_menu	cm	End Turn
+1793_1F3D90	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F3D90	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F3D90	16,65,224,24	keep	slgb_menu	cm	End Turn
+1793_1F6F00	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F6F00	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1F6F00	16,3,224,24	keep	slgb_menu	cm	Automate Turn
+1793_1F6F00	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F6F00	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1F6F00	16,34,224,24	keep	slgb_menu	cm	Automate Turn
+1793_1F6F00	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F6F00	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1F6F00	16,65,224,24	keep	slgb_menu	cm	Automate Turn
+1793_1FA060	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1FA060	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1FA060	16,3,224,24	keep	slgb_menu	cm	Deployed Units
+1793_1FA060	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1FA060	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1FA060	16,34,224,24	keep	slgb_menu	cm	Deployed Units
+1793_1FA060	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1FA060	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1FA060	16,65,224,24	keep	slgb_menu	cm	Deployed Units
+1793_1FD1C0	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1FD1C0	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_1FD1C0	16,3,224,24	keep	slgb_menu	cm	Check Status
+1793_1FD1C0	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1FD1C0	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_1FD1C0	16,34,224,24	keep	slgb_menu	cm	Check Status
+1793_1FD1C0	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1FD1C0	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_1FD1C0	16,65,224,24	keep	slgb_menu	cm	Check Status
+1793_200320	72,3,56,24	from:16,3	slgb_menu	cm	-
+1793_200320	128,3,56,24	from:16,3	slgb_menu	cm	-
+1793_200320	184,3,4,24	from:16,3	slgb_menu	cm	-
+1793_200320	16,3,224,24	keep	slgb_menu	cm	Change Player
+1793_200320	72,34,56,24	from:16,34	slgb_menu	cm	-
+1793_200320	128,34,56,24	from:16,34	slgb_menu	cm	-
+1793_200320	184,34,4,24	from:16,34	slgb_menu	cm	-
+1793_200320	16,34,224,24	keep	slgb_menu	cm	Change Player
+1793_200320	72,65,56,24	from:16,65	slgb_menu	cm	-
+1793_200320	128,65,56,24	from:16,65	slgb_menu	cm	-
+1793_200320	184,65,4,24	from:16,65	slgb_menu	cm	-
+1793_200320	16,65,224,24	keep	slgb_menu	cm	Change Player
+# single-map headers; hatching repeats every 7 px
+1794_22550	198,145,96,18	from:303,145	headline	lm@199,144,150,20	Victory Conditions
+1794_22550	198,190,80,18	from:359,190	headline	lm	-
+1794_22550	278,190,79,18	from:362,190	headline	lm	-
+1794_22550	198,190,159,18	keep	headline	lm@199,189,159,20	Map Comments
+1794_22550	1,238,55,12	#ffffff	slgb_color	cm@1,236,55,16	MAGENTA
+# faction setup
+1794_43360	147,53,47,20	clear	slgb_side	cm@138,53,62,20	Army Name
+1794_43360	2,86,52,18	clear	slgb_field	cm@0,86,53,18	Control
+1794_43360	140,86,68,18	clear	slgb_field	cm@132,86,77,18	Production Type
+1794_43360	2,105,52,17	clear	slgb_field	cm@0,105,54,17	Funds
+1794_43360	147,105,54,17	clear	slgb_field	cm@140,105,68,17	Max Units
+1794_43360	312,105,36,17	clear	slgb_field	cm@300,105,60,17	Action
+1794_43360	0,122,54,17	clear	slgb_field	cm	Max Funds
+1794_43360	147,122,54,17	clear	slgb_field	cm@140,122,68,17	Max Output
+1794_43360	312,122,36,17	clear	slgb_field	cm@300,122,60,17	Ratio
+# unit list head
+# first cell is flat; the rest has diagonal stripes, so each pixel row is patched from clean row 2, shifted to match
+1795_21E90	14,3,76,17	#ecbf22	label	cm@2,3,100,17	Unit Type
+1795_21E90	165,3,60,1	from:166,2	label	cm	-
+1795_21E90	165,4,60,1	from:167,2	label	cm	-
+1795_21E90	165,5,60,1	from:168,2	label	cm	-
+1795_21E90	165,6,60,1	from:162,2	label	cm	-
+1795_21E90	165,7,60,1	from:169,2	label	cm	-
+1795_21E90	165,8,60,1	from:163,2	label	cm	-
+1795_21E90	165,9,60,1	from:164,2	label	cm	-
+1795_21E90	165,10,60,1	from:165,2	label	cm	-
+1795_21E90	165,11,60,1	from:166,2	label	cm	-
+1795_21E90	165,12,60,1	from:167,2	label	cm	-
+1795_21E90	165,13,60,1	from:168,2	label	cm	-
+1795_21E90	165,14,60,1	from:168,2	label	cm	-
+1795_21E90	165,15,60,1	from:162,2	label	cm	-
+1795_21E90	165,16,60,1	from:163,2	label	cm	-
+1795_21E90	165,17,60,1	from:164,2	label	cm	-
+1795_21E90	165,18,60,1	from:165,2	label	cm	-
+1795_21E90	165,19,60,1	from:166,2	label	cm	-
+1795_21E90	165,3,60,17	keep	label	cm@106,3,188,17	Unit Name
+1795_21E90	308,3,34,1	from:309,2	label	cm	-
+1795_21E90	308,4,34,1	from:310,2	label	cm	-
+1795_21E90	308,5,34,1	from:311,2	label	cm	-
+1795_21E90	308,6,34,1	from:305,2	label	cm	-
+1795_21E90	308,7,34,1	from:312,2	label	cm	-
+1795_21E90	308,8,34,1	from:306,2	label	cm	-
+1795_21E90	308,9,34,1	from:307,2	label	cm	-
+1795_21E90	308,10,34,1	from:308,2	label	cm	-
+1795_21E90	308,11,34,1	from:309,2	label	cm	-
+1795_21E90	308,12,34,1	from:310,2	label	cm	-
+1795_21E90	308,13,34,1	from:311,2	label	cm	-
+1795_21E90	308,14,34,1	from:311,2	label	cm	-
+1795_21E90	308,15,34,1	from:305,2	label	cm	-
+1795_21E90	308,16,34,1	from:306,2	label	cm	-
+1795_21E90	308,17,34,1	from:307,2	label	cm	-
+1795_21E90	308,18,34,1	from:308,2	label	cm	-
+1795_21E90	308,19,34,1	from:309,2	label	cm	-
+1795_21E90	308,3,34,17	keep	label	cm@298,3,55,17	Strength
+1795_21E90	394,3,34,1	from:395,2	label	cm	-
+1795_21E90	394,4,34,1	from:396,2	label	cm	-
+1795_21E90	394,5,34,1	from:397,2	label	cm	-
+1795_21E90	394,6,34,1	from:391,2	label	cm	-
+1795_21E90	394,7,34,1	from:398,2	label	cm	-
+1795_21E90	394,8,34,1	from:392,2	label	cm	-
+1795_21E90	394,9,34,1	from:393,2	label	cm	-
+1795_21E90	394,10,34,1	from:394,2	label	cm	-
+1795_21E90	394,11,34,1	from:395,2	label	cm	-
+1795_21E90	394,12,34,1	from:396,2	label	cm	-
+1795_21E90	394,13,34,1	from:397,2	label	cm	-
+1795_21E90	394,14,34,1	from:397,2	label	cm	-
+1795_21E90	394,15,34,1	from:391,2	label	cm	-
+1795_21E90	394,16,34,1	from:392,2	label	cm	-
+1795_21E90	394,17,34,1	from:393,2	label	cm	-
+1795_21E90	394,18,34,1	from:394,2	label	cm	-
+1795_21E90	394,19,34,1	from:395,2	label	cm	-
+1795_21E90	394,3,34,17	keep	label	cm@357,3,110,17	Price

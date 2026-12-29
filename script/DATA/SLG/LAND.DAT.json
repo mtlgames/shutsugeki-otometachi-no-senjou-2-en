@@ -453,9 +453,9 @@
   "id": "DATA/SLG/LAND.DAT:3843",
   "box": "terrain",
   "jp": "発電所",
-  "en": "",
+  "en": "Power",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,9 +1022,9 @@
   "id": "DATA/SLG/LAND.DAT:7be4",
   "box": "terrain",
   "jp": "線路",
-  "en": "",
+  "en": "Rail",
   "max": null,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

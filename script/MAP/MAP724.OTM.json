@@ -3,27 +3,27 @@
   "id": "MAP/MAP724.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵軍の全滅\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: Wipe out the enemy army\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP724.OTM:4033",
   "box": "scenario",
   "jp": "東京への核攻撃を阻止するためにも敵部隊の壊滅は必須。\r\n敵がどのような手段で核を持ち込むかは判明していない。\r\n注意して作戦を遂行せよ！！",
-  "en": "",
+  "en": "To stop a nuclear strike on Tokyo, the enemy must\\nbe destroyed. We don't know how they mean to\\nbring the nuke in. Proceed with caution!!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP724.OTM:423d",
   "box": "map_title",
   "jp": "最終決戦！！　悲しみのない空へ",
-  "en": "",
+  "en": "Finale!! A Sorrowless Sky",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,9 +50,9 @@
   "id": "MAP/MAP724.OTM:4505",
   "box": "army",
   "jp": "NSEU傘下PMC",
-  "en": "",
+  "en": "NSEU-Backed PMC",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -69,18 +69,18 @@
   "id": "MAP/MAP724.OTM:479d",
   "box": "army",
   "jp": "日連",
-  "en": "",
+  "en": "Federation",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP724.OTM:48e9",
   "box": "army",
   "jp": "日連海軍",
-  "en": "",
+  "en": "Federation Navy",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

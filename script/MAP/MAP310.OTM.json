@@ -3,27 +3,27 @@
   "id": "MAP/MAP310.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』アリアンロッドが目標地点に到着\r\n\r\n『敗北条件』アリアンロッドの撃沈",
-  "en": "",
+  "en": "Victory: The Arianrhod reaches the destination\\n\\nDefeat: The Arianrhod is sunk",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP310.OTM:4033",
   "box": "scenario",
   "jp": "敵がこちらの策に嵌ってくれたのは良いが、\r\n依然こちらが不利であることは変わりない。\r\n一刻も早くアリアンロッドを目標地点まで脱出させよう",
-  "en": "",
+  "en": "The enemy fell for our plan, but the odds are\\nstill against us. Let's get the Arianrhod out\\nto the destination as fast as we can.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP310.OTM:423d",
   "box": "map_title",
   "jp": "急速離脱！！　あの海峡を突破せよ！",
-  "en": "",
+  "en": "Swift Escape!! Run the Strait!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,18 +40,18 @@
   "id": "MAP/MAP310.OTM:43b9",
   "box": "army",
   "jp": "SCC艦隊",
-  "en": "",
+  "en": "SCC Fleet",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP310.OTM:4505",
   "box": "army",
   "jp": "イラン軍",
-  "en": "",
+  "en": "Iranian Army",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,9 +68,9 @@
   "id": "MAP/MAP310.OTM:479d",
   "box": "army",
   "jp": "SAGE艦隊",
-  "en": "",
+  "en": "SAGE Fleet",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,9 +107,9 @@
   "id": "MAP/MAP310.OTM:1ad01",
   "box": "map_marker",
   "jp": "目標地点",
-  "en": "",
+  "en": "Destination",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

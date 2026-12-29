@@ -13,18 +13,18 @@
   "id": "MAP/MAP904.OTM:4033",
   "box": "scenario",
   "jp": "願わくば、この戦いが\r\n先の繁栄を齎す希望の光であらんことを。",
-  "en": "",
+  "en": "May this battle be a light of hope\\nthat brings prosperity in days to come.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP904.OTM:423d",
   "box": "map_title",
   "jp": "Wish",
-  "en": "",
+  "en": "Wish",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -41,9 +41,9 @@
   "id": "MAP/MAP904.OTM:43b9",
   "box": "army",
   "jp": "イギリス",
-  "en": "",
+  "en": "United Kingdom",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

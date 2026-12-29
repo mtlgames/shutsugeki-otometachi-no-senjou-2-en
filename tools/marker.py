@@ -2,19 +2,16 @@
 import argparse
 import json
 import re
-import struct
 import subprocess
 import sys
 from pathlib import Path
-from tempfile import TemporaryDirectory
 
 import build
 import extract
 import fields
 import iso9660
-import sd
-import advfont
 import layout
+from inject import edited_elf, insert
 
 ROOT = build.ROOT
 IMAGE = ROOT / 'build/marker.iso'
@@ -94,74 +91,6 @@ def markers():
             if r['max'] and len(en) > r['max']:
                 raise ValueError((r['id'], len(en), r['max']))
             yield bank, r, en
-
-
-def edited_elf(raw, edits):
-    elf, _ = fields.executable(raw)
-    data = bytearray(elf.d)
-    advfont.patch(elf, data)
-    # The database accessor shares the parser's type names. Redirect its LO16
-    # to the detail view's display-only array. The first 57 types match.
-    if elf.ref_at[0x10e4f0] != 0x29e7c8 or any(
-            elf.u32(0x29e7c8+i) == 0 or elf.cstr(elf.u32(0x29e7c8+i)) != elf.cstr(elf.u32(0x29d318+i))
-            for i in range(0, 57*4, 4)):
-        raise ValueError('unit type arrays differ')
-    struct.pack_into('<H', data, elf.off(0x10e4f0), 0xd318)
-    for pos, edit in edits.items():
-        p = elf.off(pos)
-        if len(edit) > data.index(0, p) - p:
-            raise ValueError(f'overrun at {pos:x}')
-        data[p:p+len(edit)+1] = edit + b'\0'
-    return data
-
-
-def program(raw, edits):
-    import pyeboot
-    data = edited_elf(raw, edits)
-    with TemporaryDirectory() as tmp:
-        src, signed, check = [Path(tmp) / filename for filename in ('input.elf','output.bin','check.elf')]
-        src.write_bytes(data)
-        pyeboot.sign(str(src), str(signed), '1')
-        out = signed.read_bytes()
-        if not out.startswith(b'~PSP') or not pyeboot.decrypt(str(signed), str(check)):
-            raise ValueError('signing failed')
-        if check.read_bytes() != data:
-            raise ValueError('signed program failed round trip')
-        return out
-
-
-def insert(bank, raw, rows):
-    script = rows[0][0]['box'] in ('dialogue', 'speaker', 'choice', 'chapter', 'place')
-    edits = {}
-    messages = {}
-    for row, en in rows:
-        start = int(row['id'].rsplit(':', 1)[1], 16)
-        if row['box'] == 'dialogue':
-            messages[start] = [s.encode('cp932') for s in en.splitlines(True)]
-        else:
-            edits[start] = en.encode(row.get('codec', 'cp932'))
-    if bank == extract.EBOOT:
-        return program(raw, edits)
-    if script:
-        result = sd.rewrite(raw, sd.inspect(raw), edits, messages=messages)
-        sd.inspect(result)
-        return result
-    data = bytearray(raw)
-    for field in reversed(list(fields.data_fields(bank, raw))):
-        edit = edits.pop(field.pos, None)
-        if edit is None:
-            continue
-        if field.limit is None:
-            data[field.pos:field.end] = edit
-        else:
-            if len(edit) > field.limit:
-                raise ValueError(f'{bank}:{field.pos:x} too long')
-            data[field.pos:field.pos+len(edit)+1] = edit + b'\0'
-            if bank == 'PARAM.SFO':
-                struct.pack_into('<I', data, field.refs[0], len(edit)+1)
-    if edits:
-        raise ValueError(f'{bank}: unmatched edits')
-    return bytes(data)
 
 
 def export():

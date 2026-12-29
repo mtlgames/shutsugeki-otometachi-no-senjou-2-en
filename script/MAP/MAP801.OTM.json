@@ -3,45 +3,45 @@
   "id": "MAP/MAP801.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』反抗勢力の本拠地の制圧\r\n\r\n『敗北条件』メリッサの死亡または、味方本拠地陥落",
-  "en": "",
+  "en": "Victory: Seize the rebel base\\n\\nDefeat: Melissa dies or our base falls",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP801.OTM:4033",
   "box": "scenario",
   "jp": "敵の隙を突いて、軍事施設の破壊に成功！でも。まだ油断は出来ない。合流ポイントに向かって増援を迎えた後、反撃開始よ！\r\n",
-  "en": "",
+  "en": "Caught them napping and blew the base! But stay sharp. Meet backup at the rally point, then hit back!",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP801.OTM:423d",
   "box": "map_title",
   "jp": "本領発揮！！　エリートは伊達じゃない！",
-  "en": "",
+  "en": "True Talent!! Elite for a Reason!",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP801.OTM:426d",
   "box": "army",
   "jp": "鎮圧部隊",
-  "en": "",
+  "en": "Suppression Unit",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP801.OTM:43b9",
   "box": "army",
   "jp": "反抗勢力",
-  "en": "",
+  "en": "Rebels",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -108,9 +108,9 @@
   "id": "MAP/MAP801.OTM:1ad01",
   "box": "map_marker",
   "jp": "合流ポイント",
-  "en": "",
+  "en": "Rally Point",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

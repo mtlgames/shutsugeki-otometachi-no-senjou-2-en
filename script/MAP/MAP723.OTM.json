@@ -3,27 +3,27 @@
   "id": "MAP/MAP723.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』指定された巡洋艦３隻を撃沈する\r\n\r\n『敗北条件』ブリギットが撃破される",
-  "en": "",
+  "en": "Victory: Sink the 3 designated cruisers\\n\\nDefeat: Brigid is destroyed",
   "max": 401,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP723.OTM:4033",
   "box": "scenario",
   "jp": "この戦いを制すれば南米の戦いは収束するはずだ、\r\n敵はＮＳＥＵ、Ｊ機関など強敵ばかりだが、\r\n未来のためにもこの一戦は必ず勝つ。",
-  "en": "",
+  "en": "Win this, and the war in South America should\\nend. The NSEU, the J Agency: strong foes all, but\\nfor the future's sake, we will win this one.",
   "max": 511,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "MAP/MAP723.OTM:423d",
   "box": "map_title",
   "jp": "最終決戦！！　未来への一歩",
-  "en": "",
+  "en": "Finale!! To the Future",
   "max": 41,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,9 +50,9 @@
   "id": "MAP/MAP723.OTM:4505",
   "box": "army",
   "jp": "NSEU",
-  "en": "",
+  "en": "NSEU",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,9 +397,9 @@
   "id": "MAP/MAP723.OTM:1bf5c",
   "box": "unit",
   "jp": " 勝利目標",
-  "en": "",
+  "en": "Objective",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,9 +1112,9 @@
   "id": "MAP/MAP723.OTM:1ecec",
   "box": "unit",
   "jp": "M1A3 スーパーエイブラムス",
-  "en": "",
+  "en": "M1A3 Super Abrams",
   "max": 31,
-  "status": "new",
+  "status": "done",
   "notes": ""
  },
  {

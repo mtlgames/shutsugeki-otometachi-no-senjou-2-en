@@ -3,6 +3,7 @@ build/
 work/
 dist/
 release/
+gfx/out/
 .venv/
 __pycache__/
 tools/*/

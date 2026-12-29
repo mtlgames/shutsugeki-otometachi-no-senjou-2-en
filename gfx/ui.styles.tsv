@@ -1,0 +1,11 @@
+# name	font	size	fill	stroke width	stroke colour	minimum xscale	tracking
+ui-yesno	sans-b	13	#ffffff	0	#000000	0.7	0
+ui-col	sans-cond-b	11	#101010	0	#000000	0.65	0
+ui-square	sans-b	13	#ffffff	1	#303030	0.7	0
+ui-tagred	sans-cond-b	10	#850000	0	#000000	0.65	0
+ui-tag	sans-cond-b	10	#ffffff	0	#000000	0.65	0
+ui-step	sans-b	21	#ffffff	2	#585757	0.7	0
+ui-stepon	sans-b	21	#ffffff	2	#000000	0.7	0
+ui-gal	sans-b	15	#000000	1	#00000072	0.7	0
+ui-galon	sans-b	15	#ffffff	2	#000000	0.7	0
+ui-hud	sans-b	13	#b0fdb9	1	#05090d	0.7	0
