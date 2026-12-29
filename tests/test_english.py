@@ -30,8 +30,8 @@ import text  # noqa: E402
 JAPANESE = batches.JAPANESE
 SCRIPT_BOXES = ("dialogue", "speaker", "choice", "chapter", "place")
 WIDE = re.compile("[ぁ-ゖァ-ヺ一-鿿]")
-# two or more full-width kana in a row, as cp932 bytes
-KANA = re.compile(rb"(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|\x81\x5b){2,}")
+# two or more full-width kana or kanji in a row, as cp932 bytes
+WIDE_RUN = re.compile(rb"(?:\x82[\x9f-\xf1]|\x83[\x40-\x7e\x80-\x96]|\x81\x5b|[\x88-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc]){2,}")
 # the program's string pools, and the number tables inside them whose bytes happen to decode as Japanese
 POOLS = ((0x23e7c4, 0x23f654, "utf-8"), (0x27fd00, 0x28ee00, "cp932"))
 NOT_TEXT = {
@@ -100,7 +100,12 @@ def script():
 
 
 @pytest.fixture(scope="module")
-def built(tmp_path_factory, script):
+def wanted(script):
+    return expected(script)
+
+
+@pytest.fixture(scope="module")
+def built(tmp_path_factory, wanted):
     """(the expected English rows by bank, {bank: (original bytes, bytes read back from a fresh image)})"""
     updates = build.text_files()
     image = tmp_path_factory.mktemp("english") / "english.iso"
@@ -115,7 +120,7 @@ def built(tmp_path_factory, script):
                 f.seek(lba * 2048)
                 files[path[len(extract.SD_PREFIX):-3] if path.endswith(".SD") else path] = raw, f.read(size)
     image.unlink()   # 1.6 GB
-    return expected(script), files
+    return wanted, files
 
 
 def test_every_bank_built(built):
@@ -161,7 +166,7 @@ def test_scripts(built):
     assert checked["dialogue"] > 20000, checked
 
 
-def test_a_dropped_line_fails(script):
+def test_a_dropped_line_fails(wanted):
     """The build inserting one line less than the script has must not pass."""
     bank, dropped = "INTER/0_00_YUUKO", "INTER/0_00_YUUKO:5ba54"
     rows = build.banks()[bank]
@@ -169,7 +174,7 @@ def test_a_dropped_line_fails(script):
     raw = next(raw for path, raw in extract.sources() if path == f"{extract.SD_PREFIX}{bank}.SD")
     new = inject.insert(bank, raw, [x for x in rows if x[0]["id"] != dropped])
     with pytest.raises(AssertionError):
-        check_script(bank, raw, new, expected(script)[bank])
+        check_script(bank, raw, new, wanted[bank])
 
 
 def test_tables(built, script):
@@ -194,16 +199,21 @@ def test_tables(built, script):
         assert not english, f"{bank}: not found {list(english)[:5]}"
 
 
-def test_no_kana_outside_fields(built):
-    """Table and map files: kana is in a field (test_tables) or after the terminator of a fixed-size slot, unread."""
+def test_no_japanese_outside_fields(built):
+    """Script, table and map files: Japanese is in a string the tests above read, or after the terminator of a
+    fixed-size slot, unread."""
     banks, files = built
     for bank, (_, new) in files.items():
-        if bank == extract.EBOOT or bank == "PARAM.SFO" or banks[bank][0][0]["box"] in SCRIPT_BOXES:
+        if bank == extract.EBOOT or bank == "PARAM.SFO":
             continue
-        spans = [(f.pos, f.end if f.limit is None else f.pos + f.limit + 1) for f in fields.data_fields(bank, new)]
-        for m in KANA.finditer(new):
+        if banks[bank][0][0]["box"] in SCRIPT_BOXES:
+            _, new, strings, _ = sd.inspect(new)
+            spans = [(s.pos, s.end) for s in strings]
+        else:
+            spans = [(f.pos, f.end if f.limit is None else f.pos + f.limit + 1) for f in fields.data_fields(bank, new)]
+        for m in WIDE_RUN.finditer(new):
             assert any(a <= m.start() < b for a, b in spans), \
-                f"{bank}:{m.start():x} {m[0].decode('cp932')!r} is in no field"
+                f"{bank}:{m.start():x} {m[0].decode('cp932', 'replace')!r} is in no field"
 
 
 def string_at(elf, address):
@@ -241,9 +251,21 @@ def test_program(built, script):
         value = row["jp"]
         if JAPANESE.search(value):
             assert reason(row), f"{at:x} stays {value!r}"
-    # Then every byte of the two string pools, referenced or not. Japanese there is one of: a row with a reason (above);
-    # what is left of a translated string's original, which nothing points at; numbers that decode as Japanese.
-    stated = {row["jp"] for row in kept.values()}
+    stay = {at: row["jp"] for at, row in kept.items()}
+    bad = unexplained(now, stay, [f for f in original if f.pos in english])
+    assert not bad, f"{len(bad)} unexplained: {bad}"
+    # and Japanese that may stay at one place may not be at another: the ON button of the settings
+    key = "河川"
+    assert key in stay.values() and string_at(now, 0x284e38) == b"ON"
+    start = now.off(0x284e38)
+    now.d = now.d[:start] + key.encode("cp932") + now.d[start + 4:]
+    assert [at for at, _ in unexplained(now, stay, [f for f in original if f.pos in english])] == ["284e38"]
+
+
+def unexplained(now, stay, moved):
+    """Japanese in the two string pools, every byte of them, referenced or not, that is none of: a string of `stay`
+    ({address: text}) at its own address; what is left of the original of a translated string (`moved`), which nothing
+    points at; numbers that decode as Japanese."""
     referenced = set(now.xrefs) | set(now.ref_at.values())
     bad = []
     for lo, hi, codec in POOLS:
@@ -258,14 +280,14 @@ def test_program(built, script):
             # full-width only: the pools' numbers decode to stray half-width kana
             if not WIDE.search(value) or not value.replace("\r", "").replace("\n", "").isprintable():
                 continue
-            if start in kept or value in stated:
+            if stay.get(start) == value:
                 continue
             # the original of a string that moved, or the tail a shorter English left of it
-            if start not in referenced and any(f.pos <= start < f.end and f.pos in english for f in original):
+            if start not in referenced and any(f.pos <= start < f.end for f in moved):
                 continue
             if not any(start in r for ranges in NOT_TEXT.values() for r in ranges):
                 bad.append((f"{start:x}", value[:30]))
-    assert not bad, f"{len(bad)} unexplained: {bad}"
+    return bad
 
 
 def test_boxes(built, tmp_path):

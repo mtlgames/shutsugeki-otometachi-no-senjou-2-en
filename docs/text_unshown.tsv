@@ -1,0 +1,3 @@
+DATA/SLG/ITEMPARTS.DAT:2	Part 0, the empty first entry: no unit can equip it and no list holds it
+DATA/SLG/ITEMPARTS.DAT:1619f	Part 255, an unused entry: no unit, shop or reward gives it
+SYSDIR/EBOOT.BIN:2829b8	a frame of two stars around a name, without letters: the names are toured on marker_*

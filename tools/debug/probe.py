@@ -207,13 +207,21 @@ def probe(iso, name, scene, steps, out=None, trace=False):
                 before, _, after = keys.partition('@')
                 old = old.replace('_', ' ').replace('\\n', '\n')
                 for i, s in enumerate(group_texts(group)):
-                    g.swap = lambda drawn, new=s: drawn.replace(old, new)
-                    g.keys(before.replace(',', ';'))
-                    if not any(s.replace('\n', '\\n') in t for t in drawn):
+                    g.swap = lambda drawn, new=s: (drawn if old not in (plain := drawn.replace('\r', ''))
+                                                   else plain.replace(old, new))
+                    for _ in range(3):              # a lost key press puts a screen that KEYS toggle out of step
+                        g.keys(before.replace(',', ';'))
+                        if any(s.replace('\n', '\\n') in t for t in drawn):
+                            break
+                    else:
                         raise RuntimeError(f'{old!r} was not drawn, so {s!r} was not either')
                     shoot(f'{shot}{i:03d}')
                     g.keys(after.replace(',', ';'))
                 g.swap = lambda drawn: drawn
+            elif step.startswith('replace '):
+                # replace OLD NEW (`_` for a space): from here on the game draws NEW for OLD (a text drawn once, on loading)
+                old, new = (s.replace('_', ' ') for s in step.split()[1:])
+                g.swap = lambda drawn, old=old, new=new: drawn.replace(old, new)
             elif step.startswith('saves '):
                 # saves FIRST: fill the save slots with copies of slot 0 that carry the chapter titles and places from
                 # number FIRST on, in their PARAM.SFO as the game writes it (the firmware's dialog is where they show).

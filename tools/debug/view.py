@@ -359,9 +359,14 @@ def pictures(iso, out):
         parts = [b"\x33" + command + bytes.fromhex("030018000000331c0c00c8000000") for _, command in sorted(names.items())]
         code = b"\x14" + b"".join(parts) + b"%" + bytes(5)
         at = v.end - len(code) - 64
+        g.keys("6 cross;30 -")                  # hide the message window: it covers a third of the picture
         g.write(at, code)
         g.set_pc(at)
-        g.go(6, ["circle"])
+        for _ in range(30):                     # the first press can get lost
+            g.go(3, ["circle"])
+            g.go(3)
+            if v.pc() != at:
+                break
         at += 1
         for stem, part in zip(sorted(names), parts):
             at += len(part)
@@ -387,6 +392,10 @@ def main():
     ap.add_argument("--ids", type=Path)
     ap.add_argument("--out", type=Path)
     a = ap.parse_args()
+    if a.cmd in ("pictures", "shoot"):
+        a.out = a.out.resolve()
+        for old in a.out.glob("*.png"):         # an old shot must not pass for one of this run
+            old.unlink()
     if a.cmd == "pictures":
         return pictures(a.iso.resolve(), a.out)
     if a.cmd != "shoot":

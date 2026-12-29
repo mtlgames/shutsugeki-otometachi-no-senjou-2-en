@@ -29,7 +29,7 @@ gallery_scenes	gallery	down;circle;200 -;@locked;gallery_rows;8 -;@titles
 gallery_music	gallery	down;down;circle;180 -;@music;l;60 -;@music2
 single	single_maps	@maps;circle;150 -;@brief;circle;150 -;@army;circle;200 -;circle;200 -;cross;100 -;start;150 -;@start;right;circle;300 -;circle;300 -;circle;600 -;@map;triangle;@info;triangle;@stats
 database	new	$system;@menu;down;down;down;circle;240 -;@db;circle;200 -;@sub;circle;@more
-matrix	new	$system;down;down;down;down;circle;240 -;@matrix;circle;120 -;@info
+matrix	new	$system;down;down;down;down;circle;240 -;walk 4 1 p circle,-,-,-,-;walk 24 12 q down;walk 24 12 r right
 system_menu	new	$system;@m0;down;@m1;down;@m2;down;@m3;down;@m4;down;@m5;down;@m6;down;@m7
 history	new	1200 -;circle;200 -;circle;200 -;up;120 -;@log
 formation	new	$parts;@units;start;180 -;@menu;r;r;down;r;@skill;l;l;l;triangle;circle;circle;@detail
@@ -46,19 +46,18 @@ weapons_[0:130 130:270]	new	crop 0,186,480,20;$units;circle;200 -;swap weapon:* 
 unit_types	new	crop 0,0,310,30;$units;circle;200 -;swap unit_type Fighter u 6 down,50 -,6 up,50 -,@
 move_types	new	crop 300,0,180,30;$units;circle;200 -;swap stat High_Altitude m 6 down,50 -,6 up,50 -,@
 compatible	new	crop 0,96,480,48;$parts;start;200 -;circle;200 -;inventory;300 -;circle;200 -;swap compatible All_High_Altitude_units c 6 down,30 -,6 up,40 -,@
-armies	single_maps	crop 0,110,480,30;circle;150 -;circle;150 -;swap army SAGE a 6 cross,150 -,6 circle,150 -,@
+armies	single_maps	crop 160,8,320,24;circle;150 -;circle;150 -;swap army SAGE a 6 cross,150 -,6 circle,150 -,6 circle,150 -,@
 objectives	single_maps	crop 0,72,480,150;circle;150 -;swap objectives Victory:_Wipe_out_the_enemy\n\nDefeat:_Our_side_is_wiped_out o 6 cross,150 -,6 circle,150 -,@
-markers	new	crop 120,30,240,80;$field;r;190 right;45 up;30 -;swap map_marker Objective m 6 triangle,60 -,6 triangle,60 -,6 triangle,60 -,@
+marker_[Destination To_Rescue Rally_Point]	new	replace Objective *;$field;r;190 right;45 up;30 -;@m
 map_status	new	crop 0,254,480,18;$hills;swap hud_field Hills h 6 right,30 -,6 left,40 -,@
-matrix_rows	new	crop 0,80,480,20;$system;down;down;down;down;circle;240 -;swap matrix_label Income m 6 circle,60 -,6 circle,60 -,6 circle,60 -,6 circle,60 -,@
 units_down	new	$units;circle;200 -;walk 216 24 u r,r,r,down
 units_rest	new	$units;circle;200 -;walk 214 999 x down;walk 220 24 u r,r,r,down
 production	new	crop 0,254,480,18;$units;swap production All p 6 rtrigger,30 -,6 ltrigger,60 -,@
 part_list	new	crop 0,96,480,48;$parts;start;200 -;circle;200 -;inventory;300 -;circle;200 -;walk 254 8 p down
 part_help	new	crop 0,60,480,180;$parts;details f1fa8 a2 56 254 4 h
-skill_help	new	crop 0,12,480,64;$parts;start;180 -;details f1e9c a0 0 92 1 s
+skill_help	new	crop 0,12,480,64;$parts;start;180 -;details f1e9c a0 0 93 1 s
 pilots_[0:54 54:107]	new	$parts;start;180 -;swap pilot:* Shoichi_Nogi p 6 circle,150 -,6 start,200 -,@
-short_names	new	crop 0,36,162,48;$bought2;r;r;swap short_name Akane n 6 rtrigger,60 -,6 ltrigger,60 -,@
+short_names	new	crop 0,36,162,48;$bought2;r;r;swap short_name Ri-Ria n 6 rtrigger,60 -,6 ltrigger,60 -,@
 terrain	new	crop 0,254,480,18;$hills;swap terrain Hills t 6 right,30 -,6 left,40 -,@
 controls	new	crop 0,254,480,18;$hills;swap controls Hills_Income:_0_Sight:_-/-/-/-/- c 6 right,30 -,6 left,40 -,@
 quotes	single_maps	crop 200,218,280,38;$battle;quotes battle_quote q

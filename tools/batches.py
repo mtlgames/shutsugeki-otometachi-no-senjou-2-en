@@ -220,6 +220,7 @@ def merge(new, overwrite):
     print(f"merged: {changed} rows changed")
 
 
+@cache
 def keep_jp():
     rows = [x.split(None, 1) for x in KEEP.read_text(encoding="utf-8").splitlines() if x and x[0] != "#"] if KEEP.exists() else []
     if short := [r[0] for r in rows if len(r) < 2]:

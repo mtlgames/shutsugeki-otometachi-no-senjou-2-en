@@ -75,7 +75,8 @@ def places(line, widths=WIDTH):
 
 
 def wrap(text, columns=COLUMNS):
-    """Greedy word wrap. A word longer than the row is an error: the grid has no hyphenation."""
+    """Greedy word wrap, but no word alone on the last row when the row above can spare one. A word longer than the row
+    is an error: there is no hyphenation."""
     out = [""]
     for word in text.split():
         if len(word) > columns:
@@ -85,6 +86,10 @@ def wrap(text, columns=COLUMNS):
             out[-1] = joined
         else:
             out.append(word)
+    if len(out) > 1 and " " not in out[-1] and out[-2].count(" ") > 1:
+        above, word = out[-2].rsplit(" ", 1)
+        if len(word) + 1 + len(out[-1]) <= columns:
+            out[-2:] = above, f"{word} {out[-1]}"
     return out
 
 
@@ -124,6 +129,7 @@ if __name__ == "__main__":
     a, b = pages(long)
     assert a[-1].endswith("stops.") and b[0].startswith("And") and " ".join(a + b) == long
     assert pages("One.[page]Two.") == [["One."], ["Two."]]
+    assert pages("Ngh!? That shot... Were they aiming at me!?") == [["Ngh!? That shot... Were they aiming", "at me!?"]]
     for bad in ("x" * 39, "W" * 38,"word " * 60, "[page]Two."):
         try:
             pages(bad)

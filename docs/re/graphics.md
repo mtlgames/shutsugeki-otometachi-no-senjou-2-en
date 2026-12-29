@@ -35,11 +35,14 @@ Status column: `todo` = redraw in English (D5), `keep` = stays.
 | 1770_8C80, `PSP_GAME/ICON0.PNG`, OP movie | IMAGE, XMB, movie | game logo | 出撃!!乙女たちの戦場2 + subtitle | keep (D5: no official English logo) |
 | `USRDIR/MOVIE/OTOSEN.PMF` | movie | name cards already carry romaji; song credits overlay is Japanese | 作詞, 作曲, 編曲, 監修 | done (`tools/movie.py`) |
 
+Slide TU02 ("How the Game Flows") keeps two thumbnails of the Japanese game: their letters are 4 px high and can't be read
+in either language (zoomed in the emulator, phase 8).
+
 Of the keys in `gfx/sources.tsv` only 1260_0 (an empty grey panel) and 1290_0 (a map picture) have no lettering and so no labels;
 `tests/test_graphics.py` holds the list. `tools/gfx.py` fails the build when a decoded texture differs from the original
 anywhere outside its rects.
 
-No Japanese: PSP_ADV (all), CHARA portraits/SLG256/cut-ins, ARM96/ARMS192 (first sheets only, rest not read), BG
+No Japanese: PSP_ADV (all), CHARA portraits/SLG256/cut-ins, ARM96/ARMS192 (all 878, bare units), BG
 (except dummies), CONFIGUI, MSGWIN, PREPARE, TUTOTEX, LOADING, TRANS, EFFECT, RF models, `PIC1.PNG`.
 
 The title menu (ニューゲーム ...) is font text from the EBOOT, not art. The rest of the menus seen only in play still

@@ -4,9 +4,10 @@
   python -X utf8 tools/tour.py sheets                    contact sheets of all shots: work/qa/tour/, work/qa/tour_jp/
   python -X utf8 tools/tour.py cover                    which texts were seen: work/qa/cover/ for the skill's textcover.py
   python -X utf8 tools/tour.py centred                  the boxes of docs/centred.tsv hold their text in the middle
-  python -X utf8 tools/tour.py passed                   phase 8's check: messages, coverage, centred boxes, verdicts
+  python -X utf8 tools/tour.py passed                   phase 8's check: messages, coverage, centred boxes, verdicts, boot
 """
 import re
+import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -48,6 +49,7 @@ def one(language, name):
     out = SHOOT / language / name
     for old in [*out.glob("*.png"), *out.glob("*.txt")]:
         old.unlink()
+    shutil.rmtree(out / "memstick" / "PSP" / "SAVEDATA", ignore_errors=True)    # the last run's saves
     scene, steps = rows()[name]
     probe(warp.ISO if language == "jp" else BUILT, name, scene, steps, out, trace=language == "en")
 
@@ -163,7 +165,9 @@ def passed():
     cover()
     parts = (["tools/debug/view.py", "check"], ["tools/tour.py", "centred"],
              ["tools/skill.py", "textcover.py", COVER, COVER / "strings.tsv", "--waive", "docs/text_unshown.tsv"],
-             ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"])
+             ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts"],
+             ["tools/skill.py", "emu.py", BUILT, "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt", "--smoke",
+              "--timeout", "3600"])
     running = [subprocess.Popen([sys.executable, "-X", "utf8", *map(str, p)], cwd=ROOT, stdin=subprocess.DEVNULL,
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT) for p in parts]
     bad = 0

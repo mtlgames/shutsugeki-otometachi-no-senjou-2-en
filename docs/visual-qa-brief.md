@@ -54,7 +54,18 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   share the window with its Yes and No. Judge whether the text is whole, readable and inside its place;
 - quotes_*: the speech bubble is drawn over a map for the test, so the button line covers its lowest pixels;
 - capture_* and saves_*: the black Save and Load screens are the PSP's, drawn by the emulator;
-- choice_*: the message under the options is the scene's last one.
+- choice_*: the message under the options is the scene's last one;
+- pictures_*: staff cards and tutorial slides one after the other. The slide "How the Game Flows" holds two thumbnails of
+  the game whose letters are 4 px high: unreadable in any language, and left as they are;
+- messages_*: single messages out of their scene, so a sheet does not read as a conversation. The original splits long
+  sentences over several messages: one may begin or end in the middle of a sentence, bracket or quote;
+- checked against the original, which does the same: list entries sliding under the Funds panel and the top edge of the
+  screen, settings sliding under the CONFIG banner and the button line, map names showing through "Select this map?",
+  a first row left empty in "Dismiss them?", "Sell this?" and "Discard this?", and ": Seized!" (a name goes before it);
+- lists whose entries are toured elsewhere: gallery scenes and tutorial lessons replay dialogue (every message of the
+  game is compared letter by letter by `tools/debug/view.py`), parts on part_help_*, pilots on skill_help_*, units on
+  units_* and database_*. "Part 225" and the like are the game's own unused entries;
+- C'wealth (Commonwealth) and American Continental Org. are shortened to fit their fields.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

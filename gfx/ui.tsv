@@ -102,9 +102,9 @@
 # weapon table heads
 1784_1F170	8,179,42,11	#edbe23	ui-col	lm	Weapon
 1784_1F170	105,179,25,11	#edbe23	ui-col	cm	Power
-1784_1F170	130,179,25,11	#edbe23	ui-col	cm	Attacks
+1784_1F170	130,179,25,11	#edbe23	ui-col	cm@131,179,23,11	Attacks
 1784_1F170	156,179,26,11	#edbe23	ui-col	cm	Range
-1784_1F170	182,179,26,11	#edbe23	ui-col	cm	Ammo
+1784_1F170	182,179,26,11	#edbe23	ui-col	cm@184,179,23,11	Ammo
 1784_1F170	211,179,15,11	#edbe23	ui-col	cm	H
 1784_1F170	233,179,15,11	#edbe23	ui-col	cm	L
 1784_1F170	254,179,15,11	#edbe23	ui-col	cm	A
@@ -112,10 +112,10 @@
 1784_1F170	297,179,15,11	#edbe23	ui-col	cm	N
 1784_1F170	320,179,15,11	#edbe23	ui-col	cm	U
 1784_1F170	339,179,26,11	#edbe23	ui-col	cm	Trait
-1784_1F170	365,179,26,11	#edbe23	ui-col	cm	Attack
-1784_1F170	391,179,25,11	#edbe23	ui-col	cm	Mega
-1784_1F170	416,179,25,11	#edbe23	ui-col	cm	Destroy
-1784_1F170	441,179,27,11	#edbe23	ui-col	cm	Supply
+1784_1F170	365,179,26,11	#edbe23	ui-col	cm@367,179,22,11	Attack
+1784_1F170	391,179,25,11	#edbe23	ui-col	cm@393,179,20,11	Mega
+1784_1F170	416,179,25,11	#edbe23	ui-col	cm@417,179,24,11	Destroy
+1784_1F170	441,179,27,11	#edbe23	ui-col	cm@444,179,23,11	Supply
 1784_1F170	244,165,56,12	#000000	ui-yesno	cm	Accuracy
 1784_1F170	368,165,74,12	#000000	ui-yesno	cm	Performance
 # column tabs
