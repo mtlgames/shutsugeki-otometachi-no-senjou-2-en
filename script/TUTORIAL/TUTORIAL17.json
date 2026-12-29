@@ -2558,7 +2558,7 @@
   "id": "TUTORIAL/TUTORIAL17:5b77a",
   "box": "dialogue",
   "jp": "「で、その設営方法ですが、設営できる場所には限りが\n　あるみたいなんです。それにトーチカの設営には工作\n　物資が２つ必要だから、残数には注意が必要かな」\n",
-  "en": "Now, about how to build them... It seems there are only certain places where you can. And each pillbox takes 2 construction supplies, so please watch how many you have left.",
+  "en": "Now, about how to build them... It seems there are only certain places where you can. And each pillbox takes 2 Work Supplies, so please watch how many you have left.",
   "max": null,
   "status": "done",
   "notes": "",

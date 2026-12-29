@@ -2559,7 +2559,7 @@
   "id": "TUTORIAL/TUTORIAL11:5b790",
   "box": "dialogue",
   "jp": "「破壊を行うことができる部隊は限られているわ。まず\n　機体に破壊能力がある部隊。それから、建物破壊力を\n　持っている武器を装備した部隊。このどちらかね」\n",
-  "en": "Only certain units can destroy things. Either the machine itself has the Destroy ability, or the unit is equipped with a weapon that has building-destruction power. One or the other.",
+  "en": "Only certain units can destroy things. Either the machine itself has the Destroy ability, or it's equipped with a weapon that can damage buildings. One or the other.",
   "max": null,
   "status": "done",
   "notes": "",

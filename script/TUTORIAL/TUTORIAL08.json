@@ -2688,7 +2688,7 @@
   "id": "TUTORIAL/TUTORIAL08:5bad8",
   "box": "dialogue",
   "jp": "「それからヘリから降りるときだが……、まず第一に\n　載せたばかりの時、つまり同じターンでは歩兵の方\n　が行動が終了しているので降ろすことはできない」\n",
-  "en": "As for getting off the helicopter... First of all, right after loading, that is, during the same turn, the infantry has already finished its action, so it cannot be unloaded.",
+  "en": "As for unloading the helicopter... You cannot unload the infantry on the same turn it boards. Boarding uses up its action for that turn.",
   "max": null,
   "status": "done",
   "notes": "",

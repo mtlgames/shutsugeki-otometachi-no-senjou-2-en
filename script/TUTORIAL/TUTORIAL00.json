@@ -2844,7 +2844,7 @@
   "id": "TUTORIAL/TUTORIAL00:5bf7f",
   "box": "dialogue",
   "jp": "「自分の番が回ってきて、一通りの陣営が行動し\n　終わるまでを、私達は『ターン』と呼んでいる。\n　これが勝利するまで続けられるんだ」\n",
-  "en": "From the start of your turn until every army has finished acting is what we call a 'turn'. This continues until you achieve victory.",
+  "en": "We call the entire cycle, from the moment you take command until every army has finished acting, a 'turn'. The cycle repeats until you win.",
   "max": null,
   "status": "done",
   "notes": "",

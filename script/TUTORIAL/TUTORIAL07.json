@@ -2532,7 +2532,7 @@
   "id": "TUTORIAL/TUTORIAL07:5b6be",
   "box": "dialogue",
   "jp": "「出撃地点は作戦によって変化するみたいね。ウチの場\n　合だと装甲列車か揚陸艦が多いのかな。で選択すると\n　このように出撃可能な部隊のリストが表示されるわ」\n",
-  "en": "It looks like the deployment point changes with the operation. For us, it's usually the armored train or the landing ship, I guess. Select it, and you get a list of units ready to deploy, like this.",
+  "en": "It looks like the deployment point changes with the operation. For us, it's usually the armored train or the assault ship, I guess. Select it, and you get a list of units ready to deploy, like this.",
   "max": null,
   "status": "done",
   "notes": "",

@@ -3477,7 +3477,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:ab74",
   "box": "part_help",
   "jp": "[特]補充される機数が増加する",
-  "en": "[Special] Reinforces more units at a time",
+  "en": "[Special] More replacements per Reinforce",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -3563,7 +3563,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:af9d",
   "box": "part_help",
   "jp": "[特]ダメージを受けている場合、ターンの頭に補充される",
-  "en": "[Special] Reinforces at the start of the turn if damaged",
+  "en": "[Special] If damaged, gets reinforcements at turn start",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -3648,7 +3648,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b3c6",
   "box": "part_help",
   "jp": "[特]補充されると全機補充される",
-  "en": "[Special] Reinforcing restores every unit at once",
+  "en": "[Special] Reinforce replaces all losses",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -3749,7 +3749,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:b8d2",
   "box": "compatible",
   "jp": "早警戒/偵機/対潜機",
-  "en": "AEW Plane/Recon Jet/ASW Plane",
+  "en": "AEW/Recon/ASW Planes",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -4904,7 +4904,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:f1ad",
   "box": "compatible",
   "jp": "歩兵・工作部隊以外の全地上兵器",
-  "en": "All Ground units (not Infantry/Engineers)",
+  "en": "All ground units (not Infantry/Engineers)",
   "max": 127,
   "status": "done",
   "notes": ""
@@ -5090,7 +5090,7 @@
   "id": "DATA/SLG/ITEMPARTS.DAT:fb01",
   "box": "part",
   "jp": "デバッグ用3939ススメる",
-  "en": "Debug 3939 Advance",
+  "en": "Debug Fast-Forward",
   "max": 31,
   "status": "done",
   "notes": ""

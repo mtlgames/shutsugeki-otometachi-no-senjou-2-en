@@ -3,7 +3,7 @@
   "id": "MAP/MAP800.OTM:1a6",
   "box": "objectives",
   "jp": "『勝利条件』敵指揮官機の撃破、もしくは一定ターン経過\r\n\r\n『敗北条件』味方本拠地陥落、もしくは自軍全滅",
-  "en": "Victory: Destroy enemy leader or last the set turns\\n\\nDefeat: Our base falls or our army is wiped out",
+  "en": "Victory: Destroy command unit or run out the clock\\n\\nDefeat: Our base falls or our army is wiped out",
   "max": 401,
   "status": "done",
   "notes": ""
@@ -12,7 +12,7 @@
   "id": "MAP/MAP800.OTM:4033",
   "box": "scenario",
   "jp": "世界中に存在する反抗勢力が一同に手を結ぶなど考えられない。\r\nこの戦いの裏には必ず奴らが居るはず、\r\nここで奴らのしっぽを掴んでやる！",
-  "en": "Rebels all over the world joining hands? No way.\\nThose people must be behind this battle. Here's\\nwhere we catch them by the tail!",
+  "en": "Rebels worldwide joining forces? No way.\\nThose people must be behind this battle.\\nNow's our chance to prove it!",
   "max": 511,
   "status": "done",
   "notes": ""

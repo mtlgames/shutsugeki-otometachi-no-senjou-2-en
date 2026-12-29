@@ -219,7 +219,7 @@
   "id": "CHARA/CHARADAT.BIN:e49",
   "box": "battle_quote",
   "jp": "「よしっ、攻撃に移ります！」",
-  "en": "\"Okay! Um, starting my attack run!\"",
+  "en": "\"All right! Going on the attack!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -597,7 +597,7 @@
   "id": "CHARA/CHARADAT.BIN:2831",
   "box": "battle_quote",
   "jp": "「君、面白くないなぁ…もうイッちゃえ！」",
-  "en": "\"Aww, you're no fun... Just get off already!\"",
+  "en": "\"Aww, you're no fun... Down you go!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -606,7 +606,7 @@
   "id": "CHARA/CHARADAT.BIN:2871",
   "box": "battle_quote",
   "jp": "「大丈夫、ローゼがじっくり相手したげるね？」",
-  "en": "\"Don't worry, Rose'll take her time with you!\"",
+  "en": "\"Don't worry! Rose can play all day!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -615,7 +615,7 @@
   "id": "CHARA/CHARADAT.BIN:28b1",
   "box": "battle_quote",
   "jp": "「ほらほら、もう我慢できないの？」",
-  "en": "\"C'mon, c'mon, can't hold it in anymore?\"",
+  "en": "\"C'mon, c'mon! Giving up already?\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -741,7 +741,7 @@
   "id": "CHARA/CHARADAT.BIN:305d",
   "box": "battle_quote",
   "jp": "「こちらラルフ！　交戦を開始します」",
-  "en": "\"Ralf here! Starting my engagement!\"",
+  "en": "\"Ralf here! Engaging!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -786,7 +786,7 @@
   "id": "CHARA/CHARADAT.BIN:3301",
   "box": "battle_quote",
   "jp": "「逃がさない」",
-  "en": "\"You won't get away.\"",
+  "en": "\"You cannot escape.\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1128,7 +1128,7 @@
   "id": "CHARA/CHARADAT.BIN:4861",
   "box": "battle_quote",
   "jp": "「当たってくださいよー」",
-  "en": "\"Please hit, would you?\"",
+  "en": "\"Please let this hit!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1264,7 +1264,7 @@
   "id": "CHARA/CHARADAT.BIN:5271",
   "box": "battle_quote",
   "jp": "「ナイスキル！ってな」",
-  "en": "\"Nice kill! Or so they say!\"",
+  "en": "\"Nice kill! Heh heh!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1364,7 +1364,7 @@
   "id": "CHARA/CHARADAT.BIN:57f9",
   "box": "battle_quote",
   "jp": "「おいおい、そんな腕で大丈夫かぁ？」",
-  "en": "\"Dude, you sure you're okay with those skills?\"",
+  "en": "\"Dude, you sure you can fight like that?\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1544,7 +1544,7 @@
   "id": "CHARA/CHARADAT.BIN:6289",
   "box": "battle_quote",
   "jp": "「くらえ！　我が渾身の一撃！」",
-  "en": "\"Take this! My blow of blows!\"",
+  "en": "\"Take this! My fiercest blow!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1553,7 +1553,7 @@
   "id": "CHARA/CHARADAT.BIN:62c9",
   "box": "battle_quote",
   "jp": "「見よ！　我が勇姿！」",
-  "en": "\"Behold! My gallant figure!\"",
+  "en": "\"Behold me in all my glory!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -1589,7 +1589,7 @@
   "id": "CHARA/CHARADAT.BIN:652d",
   "box": "battle_quote",
   "jp": "「コレで、仕舞とする！」",
-  "en": "\"With this, we call it a day!\"",
+  "en": "\"This'll put an end to it!\"",
   "max": 63,
   "status": "done",
   "notes": ""
@@ -3267,7 +3267,7 @@
   "id": "CHARA/CHARADAT.BIN:121de",
   "box": "pilot",
   "jp": "英連邦軍兵士",
-  "en": "Commonwealth Unit",
+  "en": "C'wealth Soldier",
   "max": 31,
   "status": "done",
   "notes": ""

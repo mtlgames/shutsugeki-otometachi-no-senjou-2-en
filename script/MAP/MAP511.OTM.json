@@ -12,7 +12,7 @@
   "id": "MAP/MAP511.OTM:4033",
   "box": "scenario",
   "jp": "偽装した揚陸艦を目標地点まで運ぶことが今回の任務です。\r\nその為にも私たちが囮となって派手に動き回る必要があります。",
-  "en": "Our job is to get a disguised landing ship to its\\ndestination, so we must be big, loud decoys.",
+  "en": "We must get a disguised assault ship to its\\ndestination. Let's make some noise as decoys!",
   "max": 511,
   "status": "done",
   "notes": ""
@@ -68,7 +68,7 @@
   "id": "MAP/MAP511.OTM:479d",
   "box": "army",
   "jp": "NSドイツアフリカ",
-  "en": "NS Germany Africa",
+  "en": "NS German Africa",
   "max": 31,
   "status": "done",
   "notes": ""

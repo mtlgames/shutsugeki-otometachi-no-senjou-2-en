@@ -254,7 +254,7 @@
   "id": "DATA/EDIT/WARM.DAT:864",
   "box": "weapon",
   "jp": "40/25mm機関砲",
-  "en": "40/25mm Gun",
+  "en": "40/25mm Cn.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -803,7 +803,7 @@
   "id": "DATA/EDIT/WARM.DAT:1a10",
   "box": "weapon",
   "jp": "対地ﾛｹｯﾄ",
-  "en": "Ground Rocket",
+  "en": "A/G Rocket",
   "max": null,
   "status": "done",
   "notes": ""

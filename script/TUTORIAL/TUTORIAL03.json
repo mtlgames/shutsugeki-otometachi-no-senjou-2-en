@@ -2662,7 +2662,7 @@
   "id": "TUTORIAL/TUTORIAL03:5ba5e",
   "box": "dialogue",
   "jp": "「その技術を取り入れた『ステルス』能力を持つ機体は\n　有視界でも発見する事は困難だ。滅多に遭遇する事は\n　ないかもしれないけど用心に越したことは無いな」\n",
-  "en": "Machines built with it have the 'Stealth' ability, and they are hard to detect even when in sight. You may rarely run into one, but you can never be too careful.",
+  "en": "Machines with this technology have the 'Stealth' ability. They are hard to detect even within your field of vision. You may rarely encounter one, but you can never be too careful.",
   "max": null,
   "status": "done",
   "notes": "",

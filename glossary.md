@@ -171,7 +171,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 日防祭 | JDF Festival | | | |
 
 Forms of address: Yulia to Mutaguchi 主 -> my lord (off duty "Mutaguchi-san"; 本来の主/本当の主 original/true lord); Elena to Alek
-ご主人さま -> Master; Simon to Saito 師匠 -> Sensei, Keita to Saito -> boss man; Alek to Shoichi 隊長殿 -> (my good) Captain.
+ご主人さま -> Master; Simon to Saito 師匠 -> Sensei, Keita to Saito 旦那 -> boss man (斉藤さん stays Saito-san); Echelon's はん is dropped, his wise-guy voice carries it; Alek to Shoichi 隊長殿 -> (my good) Captain.
 Preferred, not checked: 陣営イベント faction event, 過激派/穏健派 hard-liners/moderates (Federation), 抗戦派 die-hards (HRF),
 連合艦隊 Combined Fleet, 帝都 imperial capital, 作戦室 operations room, 特別対応班/特殊対応班 Special Response Team ("the team" after that), 特別即応班 Special Rapid Response
 Team, 陸戦隊 ground combat team, 総務課/総務部 General Affairs, 支社長 (branch) director, 強化実験 enhancement experiment,

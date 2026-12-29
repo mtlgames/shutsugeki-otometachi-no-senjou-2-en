@@ -2664,7 +2664,7 @@
   "id": "TUTORIAL/TUTORIAL09:5babb",
   "box": "dialogue",
   "jp": "「建物には占領耐久度ってのがあるから、\n　この占領耐久度が０にならないと自分の陣営が\n　利用できるようにならないわけ」\n",
-  "en": "See, buildings have this thing called Capture HP, and our army can't use the place until that Capture HP drops to 0.",
+  "en": "See, buildings have this thing called Capture Durability, and our army can't use the place until that drops to 0.",
   "max": null,
   "status": "done",
   "notes": "",

@@ -3624,7 +3624,7 @@
   "id": "DATA/EDIT/WEAPON.DAT:abe2",
   "box": "unit",
   "jp": "AH-1W スーパーコブラ",
-  "en": "AH-1W Super Cobra",
+  "en": "AH-1W SuperCobra",
   "max": null,
   "status": "done",
   "notes": ""
@@ -7761,7 +7761,7 @@
   "id": "DATA/EDIT/WEAPON.DAT:1bed5",
   "box": "unit",
   "jp": "九三式近距離地対空誘導弾",
-  "en": "Type 93 SAM",
+  "en": "93 SR-SAM",
   "max": null,
   "status": "done",
   "notes": ""

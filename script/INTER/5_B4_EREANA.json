@@ -2611,7 +2611,7 @@
   "id": "INTER/5_B4_EREANA:5b89f",
   "box": "dialogue",
   "jp": "「姉さんは、本来なら単体で複数の兵器の\n　情報統制を行ってイージスシステムと同等の事を\n　行える個体なのです」\n",
-  "en": "My sister is, by design, a unit that can control the information of multiple weapons all on her own, and so do the equivalent of the Aegis System.",
+  "en": "My sister was designed to coordinate data across multiple weapons systems entirely on her own. She can perform the same functions as the Aegis System.",
   "max": null,
   "status": "done",
   "notes": "",
