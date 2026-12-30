@@ -112,7 +112,8 @@ class Game:
         self.repeat = self.repeat + 1 if here == self.last_stop else 0
         self.last_stop = here
         if self.repeat > 8:
-            raise RuntimeError(f"CPU stalled at {st['pc']:#x}, see {self.run.log.name}")
+            log = getattr(self.run.log, "path", self.run.log.name)  # .name in skill versions before CappedLog
+            raise RuntimeError(f"CPU stalled at {st['pc']:#x}, see {log}")
 
     def __enter__(self):
         return self
