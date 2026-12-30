@@ -1,3 +1,9 @@
 DATA/SLG/ITEMPARTS.DAT:2	Part 0, the empty first entry: no unit can equip it and no list holds it
 DATA/SLG/ITEMPARTS.DAT:1619f	Part 255, an unused entry: no unit, shop or reward gives it
 SYSDIR/EBOOT.BIN:2829b8	a frame of two stars around a name, without letters: the names are toured on marker_*
+SYSDIR/EBOOT.BIN:28ce08	Pact prompt (border): the original game never draws it, its message box 1887c is empty (docs/re/data.md)
+SYSDIR/EBOOT.BIN:28cea0	Pact prompt (soil): the original game never draws it, its message box 1887c is empty (docs/re/data.md)
+SYSDIR/EBOOT.BIN:28cf38	Pact prompt (base): the original game never draws it, its message box 1887c is empty (docs/re/data.md)
+SYSDIR/EBOOT.BIN:28cfd8	Pact prompt (unit): the original game never draws it, its message box 1887c is empty (docs/re/data.md)
+SYSDIR/EBOOT.BIN:28d020	Pact prompt (suicide attack): the original game never draws it, its message box 1887c is empty (docs/re/data.md)
+SYSDIR/EBOOT.BIN:28d078	Alliance prompt (suicide attack): the original game never draws it, its message box 1887c is empty (docs/re/data.md)

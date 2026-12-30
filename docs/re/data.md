@@ -16,6 +16,21 @@
   a cell to each entry with strcmp (0x1c6794). Preserve matching literals. Check for reuse on screen in
   the marker build, particularly 0x28b628 and 0x28ba40 which also have direct code references.
 
+## Pact and suicide attack prompts the game never draws - verified in the original program
+
+- The texts 0x28ce08, 28ce54, 28cea0, 28cee8, 28cf38, 28cf80, 28cfd8, 28d020, 28d078, 28d0d4, 28d10c and 28d150 (titles
+  28ce4c, 28ce90, 28d06c, 28d178) are only ever handed to 0x128f00(window, text, title, buttons). It has 11 callers, and
+  its one call goes to 0x1887c, which is `jr $ra; move $v0, $zero`: a message box left empty in the PSP version. The
+  callers take only 7 as No, so 0 goes on as if Yes was pressed.
+- Proof: relocations give each text these references alone (`elfx.py xref`), and the two instructions at 0x1887c are the
+  same in the decrypted original, v1.0 and the build after it. In a running battle of that build, with the pact (then the
+  alliance) set in memory and the command number changed to 0x78, 28d020 and 28d078 reached 0x128f00 with the army name
+  filled in; no text was drawn (hooks on 14d50 and 14080) and the attack went ahead. For the other ten it is the code alone.
+- `%s` is an army name: 0x17f894(state, army) gives state + 0x27228 + 168 * army, the name first (32 bytes), allies as
+  bits at +0x2c, pacts as bits at +0x9c. The state pointer is at 0x295b48, the army whose turn it is at state + 0x902ac.
+  The longest name in the maps is `Commonwealth PMC` (MAP512, 211 px).
+- The tour's `dialogs` row puts these texts in another confirm box, so a shot of it does not show that a player sees them.
+
 ## Data files - verified by extraction and byte comparison in tests/test_extract.py
 
 | File(s) | Kind | Japanese |

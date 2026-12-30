@@ -39,7 +39,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   address, scans every script and table byte outside the parsed strings, and has the reviewer's case as a negative test.
 - **Done, phase 8:** the whole tour is `tools/debug/menus.tsv` (rows), shot and laid out by `tools/tour.py`; every message
   of the game is drawn by the game itself and compared letter by letter by `tools/debug/view.py check`. One command is the
-  phase's check: `tools/tour.py passed` (messages, text coverage, centred boxes, codex verdicts, boot). Three strings can't
+  phase's check: `tools/tour.py passed` (messages, text coverage, centred boxes, codex verdicts, boot). Nine strings can't
   be reached (`docs/text_unshown.tsv`). Codex passed 291 of the 302 sheets; the last 11 (tiny lettering on tutorial
   slides, the longest names in a dialog) were ruled by hand beside the original, reasons in `work/qa/verdicts/hand.tsv`.
   SLG/6_A2_SLG:5ecad shows Tsubasa's plate where the scene has Tsukasa: the
@@ -60,6 +60,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `2268ee183bb0d385b720f8f0a4711f37f486fc83`; re-applied byte-identical; `patchaudit.py` ok, 8.5 MB carried, no original
   data), and packaged `release/Shutsugeki_Otometachi_no_Senjou_2_EN_v1.0.zip` (6,535,286 bytes, SHA-1
   `7f6e41ba035c60de07fc63bd1396f80a21a743e3`).
+- **Waiting for the next release (D14):** 10 lines corrected after v1.0, on main but in no release; the owner wants them to
+  go out with the game's next update, not alone.
+  A player can see 3 of them: `DATA/SLG/WARM.DAT:86e` `40/25mm Cannon`, `MAP/MAP724.OTM:423d`
+  `Finale!! To a Sky Without Sadness!`, `DATA/SLG/PRODUCTTYPE.DAT:f77a` `Soviet-Backed PMC` (also in MAP100 and MAP908).
+  `DATA/EDIT/WARM.DAT:864` is the same cannon in a table the program never names (it opens `Data\SLG\warm.dat`); its
+  English also goes into `RF/RFWEAPON.DAT`, not seen on screen. The other 6 are the pact prompts `SYSDIR/EBOOT.BIN:28ce08`, `28cea0`, `28cf38`, `28cfd8`, `28d020`,
+  `28d078`, which the original game never draws (`docs/re/data.md`): don't promise them in a changelog.
+  - Seen on screen 2026-12-30, build `e6fa710c`, from a cold boot: the map title (briefing of MAP724, two pages), the cannon
+    (unit list, AC-130 Spectre) and the PMC (unit list, production filter in the footer).
+  - Passed on that build: `check.py`, `jp_left`, `boxes`, `debug_off`, `textcover.py`, `tour.py centred`, `view.py check`,
+    smoke. Against v1.0 only these lines and their copies differ (file by file, the program string by string).
+  - Still to see: `Soviet-Backed PMC` in play on MAP100 and MAP908, and the cannon's name from `RF/RFWEAPON.DAT`, if the
+    game shows it at all. The six prompts can't be seen.
+  - Left for the release itself: the tour. 19 sheets ran on this build, 283 are from v1.0, so `qa_gate.py check` calls them
+    STALE (their verdicts are all `ok`). The frames of v1.0's tour are deleted: `tour.py sheets` drops every sheet whose
+    row was not shot again, so copy `work/qa/tour` first or shoot every row. Then `release.py`, README and version.
 - **Next:** player bug reports (`gh issue list --label bug`); owner playtest, real PSP / Vita hardware if desired.
 - **After any script edit:** `batches.py chapters`, `review.py story NAME ...` for the changed chapters, then
   `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then the new verdict lines
